@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
-  "catalogId": "daily-quid-2026-11-28-78a5131316a7",
-  "generatedAt": "2026-11-28T14:56:53.077Z",
+  "catalogId": "daily-quid-2026-12-02-0d46ac2a4590",
+  "generatedAt": "2026-12-02T00:59:21.887Z",
   "edition": "manual",
   "language": "it-IT",
   "stories": [
     {
-      "id": "story-541ede519580f329",
-      "title": "Comportamenti ripetitivi focalizzati sul corpo: studio sugli adolescenti",
-      "summary": "Uno studio trasversale su un ampio campione scolastico mostra che i comportamenti ripetitivi focalizzati sul corpo sono comuni negli adolescenti, ma circa uno su dieci li vive con disagio, associato a sintomi internalizzanti e bullismo.",
-      "content": "Uno studio trasversale pubblicato su BMJ Mental Health, basato sull'OxWell Student Survey, ha indagato i comportamenti ripetitivi focalizzati sul corpo negli adolescenti, come strapparsi i capelli o staccarsi la pelle. I ricercatori spiegano che questi comportamenti sono stati finora studiati soprattutto come disturbi separati nelle popolazioni adulte, con poche informazioni sulla loro co-occorsa, sul disagio associato e sul rapporto con la salute mentale più ampia in campioni basati sulla popolazione. Dalla survey emerge che la maggior parte degli adolescenti ha riportato almeno un comportamento di questo tipo, e che la maggior parte di loro ha provato poco o nessun disagio. Tuttavia, circa un adolescente su dieci ha riferito comportamenti ripetitivi focalizzati sul corpo vissuti come fonte di disagio. Questi casi sono stati fortemente associati a sintomi internalizzanti e al bullismo. Gli autori sottolineano che questi comportamenti non sono intrinsecamente patologici, ma che una minoranza sostanziale di giovani li vive come una fonte significativa di sofferenza, spesso trascurata o sottovalutata. Secondo lo studio, un maggiore riconoscimento in ambito di ricerca, sanità e istruzione potrebbe permettere di identificare bisogni insoddisfatti e offrire supporto, anche se il testo non specifica quali interventi o risultati clinici attendersi.",
-      "spokenText": "Uno studio trasversale pubblicato su BMJ Mental Health, basato sull'OxWell Student Survey, ha indagato i comportamenti ripetitivi focalizzati sul corpo negli adolescenti, come strapparsi i capelli o staccarsi la pelle. I ricercatori spiegano che questi comportamenti sono stati finora studiati soprattutto come disturbi separati nelle popolazioni adulte, con poche informazioni sulla loro co-occorsa, sul disagio associato e sul rapporto con la salute mentale più ampia in campioni basati sulla popolazione. Dalla survey emerge che la maggior parte degli adolescenti ha riportato almeno un comportamento di questo tipo, e che la maggior parte di loro ha provato poco o nessun disagio. Tuttavia, circa un adolescente su dieci ha riferito comportamenti ripetitivi focalizzati sul corpo vissuti come fonte di disagio. Questi casi sono stati fortemente associati a sintomi internalizzanti e al bullismo. Gli autori sottolineano che questi comportamenti non sono intrinsecamente patologici, ma che una minoranza sostanziale di giovani li vive come una fonte significativa di sofferenza, spesso trascurata o sottovalutata. Secondo lo studio, un maggiore riconoscimento in ambito di ricerca, sanità e istruzione potrebbe permettere di identificare bisogni insoddisfatti e offrire supporto, anche se il testo non specifica quali interventi o risultati clinici attendersi.",
+      "id": "story-50bb93512b9434fb",
+      "title": "Disastri naturali e salute mentale: lo studio coreano su quasi tremila persone",
+      "summary": "Un'analisi pubblicata su BJPsych Open mostra che chi ha subito danni psicologici da disastri naturali presenta livelli significativamente più alti di depressione, ansia e disturbo da stress post-traumatico, con ricadute su isolamento sociale e relazioni interpersonali.",
+      "content": "Uno studio pubblicato su BJPsych Open ha analizzato le risposte di 2956 persone esposte a sette disastri naturali avvenuti in Corea tra il 2020 e il 2022. I dati provengono dal Disaster Harm Recovery Level Survey, condotto dal Korea Disaster Safety Research Institute. I ricercatori Jae-Won Kwak e Yun-Jung Choi hanno valutato depressione, ansia e disturbo da stress post-traumatico usando strumenti validati. Il gruppo che ha riferito danni psicologici causati dai disastri ha mostrato livelli significativamente più alti di depressione, ansia e disturbo da stress post-traumatico rispetto al gruppo che non li ha riferiti. Sono emerse anche differenze significative nelle diagnosi psichiatriche pregresse e negli indicatori di salute mentale: le persone esposte hanno descritto isolamento sociale, disagio nelle attività sociali e difficoltà nelle relazioni interpersonali. Gli autori concludono che i disastri naturali possono provocare problemi di salute mentale seri e di lungo periodo, e che non solo il trauma psicologico, ma anche l'isolamento sociale può compromettere significativamente il benessere psicologico. Lo studio non fornisce stime di prevalenza complessive né indica percentuali precise di aumento dei sintomi.",
+      "spokenText": "Uno studio pubblicato su BJPsych Open ha analizzato le risposte di 2956 persone esposte a sette disastri naturali avvenuti in Corea tra il 2020 e il 2022. I dati provengono dal Disaster Harm Recovery Level Survey, condotto dal Korea Disaster Safety Research Institute. I ricercatori Jae-Won Kwak e Yun-Jung Choi hanno valutato depressione, ansia e disturbo da stress post-traumatico usando strumenti validati. Il gruppo che ha riferito danni psicologici causati dai disastri ha mostrato livelli significativamente più alti di depressione, ansia e disturbo da stress post-traumatico rispetto al gruppo che non li ha riferiti. Sono emerse anche differenze significative nelle diagnosi psichiatriche pregresse e negli indicatori di salute mentale: le persone esposte hanno descritto isolamento sociale, disagio nelle attività sociali e difficoltà nelle relazioni interpersonali. Gli autori concludono che i disastri naturali possono provocare problemi di salute mentale seri e di lungo periodo, e che non solo il trauma psicologico, ma anche l'isolamento sociale può compromettere significativamente il benessere psicologico. Lo studio non fornisce stime di prevalenza complessive né indica percentuali precise di aumento dei sintomi.",
       "category": "altro",
       "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-11-20T07:01:27.000Z",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
       "tags": [
         "altro"
       ],
       "importance": 55,
       "mustInclude": false,
-      "estimatedSeconds": 78,
+      "estimatedSeconds": 71,
       "source": {
-        "name": "BMJ Mental Health",
-        "url": "http://mentalhealth.bmj.com/cgi/content/short/29/1/e302871?rss=1"
+        "name": "BJPsych Open",
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12160?rft_dat=source%3Ddrss"
       },
       "analysis": {
-        "mainFact": "Uno studio trasversale su un ampio campione scolastico mostra che i comportamenti ripetitivi focalizzati sul corpo sono comuni negli adolescenti, ma circa uno su dieci li vive con disagio, associato a sintomi internalizzanti e bullismo.",
+        "mainFact": "Un'analisi pubblicata su BJPsych Open mostra che chi ha subito danni psicologici da disastri naturali presenta livelli significativamente più alti di depressione, ansia e disturbo da stress post-traumatico, con ricadute su isolamento sociale e relazioni interpersonali.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Uno studio trasversale su un ampio campione scolastico mostra che i comportamenti ripetitivi focalizzati sul corpo sono comuni negli adolescenti, ma circa uno su dieci li vive con disagio, associato a sintomi internalizzanti e bullismo."
+          "Un'analisi pubblicata su BJPsych Open mostra che chi ha subito danni psicologici da disastri naturali presenta livelli significativamente più alti di depressione, ansia e disturbo da stress post-traumatico, con ricadute su isolamento sociale e relazioni interpersonali."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
@@ -36,92 +36,93 @@
       }
     },
     {
-      "id": "story-a2e11cd490fba6ca",
-      "title": "Sanità come infrastruttura di pace per le comunità immigrate",
-      "summary": "Uno studio su BMJ Mental Health propone di considerare gli incontri tra operatori sanitari e immigrati come spazi per costruire fiducia e ridurre il conflitto sociale, con ricadute sulla pratica psicoterapeutica.",
-      "content": "Una ricerca pubblicata su BMJ Mental Health propone di guardare al sistema sanitario, e quindi anche agli spazi di psicoterapia, come a un'infrastruttura di pace nelle relazioni con le comunità immigrate. Gli autori definiscono conflitto non come violenza armata, ma come sfiducia, esclusione, paura e rapporti avversari che nascono quando le istituzioni pubbliche diventano fonti di minaccia anziché di sostegno. Al contrario, la pace viene intesa come fiducia, inclusione e coesione sociale. Secondo lo studio, per le persone immigrate gli incontri con i servizi di salute non riguardano solo l'accesso alle cure, ma anche l'esperienza di dignità, sicurezza e fiducia. Le pratiche quotidiane degli operatori possono quindi mitigare, riprodurre o intensificare queste dinamiche di conflitto. Il lavoro non fornisce dati clinici, stime numeriche o protocolli validati, ma offre un quadro concettuale per chi esercita la psicoterapia, suggerendo che la qualità della relazione istituzionale possa influire sul senso di sicurezza dei pazienti immigrati. Le conseguenze pratiche restano da documentare attraverso studi successivi.",
-      "spokenText": "Una ricerca pubblicata su BMJ Mental Health propone di guardare al sistema sanitario, e quindi anche agli spazi di psicoterapia, come a un'infrastruttura di pace nelle relazioni con le comunità immigrate. Gli autori definiscono conflitto non come violenza armata, ma come sfiducia, esclusione, paura e rapporti avversari che nascono quando le istituzioni pubbliche diventano fonti di minaccia anziché di sostegno. Al contrario, la pace viene intesa come fiducia, inclusione e coesione sociale. Secondo lo studio, per le persone immigrate gli incontri con i servizi di salute non riguardano solo l'accesso alle cure, ma anche l'esperienza di dignità, sicurezza e fiducia. Le pratiche quotidiane degli operatori possono quindi mitigare, riprodurre o intensificare queste dinamiche di conflitto. Il lavoro non fornisce dati clinici, stime numeriche o protocolli validati, ma offre un quadro concettuale per chi esercita la psicoterapia, suggerendo che la qualità della relazione istituzionale possa influire sul senso di sicurezza dei pazienti immigrati. Le conseguenze pratiche restano da documentare attraverso studi successivi.",
+      "id": "story-bb678fcda46b26c9",
+      "title": "Tricotillomania e autolesioni: associazione significativa in studio nazionale",
+      "summary": "Uno studio nazionale longitudinale su dati oggettivi documenta per la prima volta un'associazione significativa tra diagnosi ICD-10 di tricotillomania ed eventi di autolesione registrati, suggerendo la necessità di indagare i fattori eziologici condivisi tra i due disturbi.",
+      "content": "Uno studio nazionale, longitudinale e basato su dati oggettivi documenta per la prima volta un'associazione significativa tra la tricotillomania, diagnosticata secondo la classificazione ICD-10, e gli eventi di autolesione registrati. La ricerca, pubblicata su BMJ Mental Health, è la prima indagine di popolazione che esamina il legame tra il disturbo da strappamento dei capelli e l'autolesione. Gli autori sottolineano che i due disturbi condividono caratteristiche cliniche, ma finora era sconosciuta l'entità della loro co-occorrenza. I risultati indicano l'importanza di approfondire i fattori eziologici comuni per comprendere perché alcune persone mettano in atto entrambi i comportamenti. Lo studio non fornisce stime numeriche sulla prevalenza della co-occorrenza né indica protocolli operativi, e lascia aperte le incertezze sui meccanismi alla base dell'associazione. Per chi esercita la psicoterapia, il dato suggerisce di considerare la possibile compresenza di autolesioni nei pazienti con tricotillomania, in attesa di ulteriori evidenze.",
+      "spokenText": "Uno studio nazionale, longitudinale e basato su dati oggettivi documenta per la prima volta un'associazione significativa tra la tricotillomania, diagnosticata secondo la classificazione ICD-10, e gli eventi di autolesione registrati. La ricerca, pubblicata su BMJ Mental Health, è la prima indagine di popolazione che esamina il legame tra il disturbo da strappamento dei capelli e l'autolesione. Gli autori sottolineano che i due disturbi condividono caratteristiche cliniche, ma finora era sconosciuta l'entità della loro co-occorrenza. I risultati indicano l'importanza di approfondire i fattori eziologici comuni per comprendere perché alcune persone mettano in atto entrambi i comportamenti. Lo studio non fornisce stime numeriche sulla prevalenza della co-occorrenza né indica protocolli operativi, e lascia aperte le incertezze sui meccanismi alla base dell'associazione. Per chi esercita la psicoterapia, il dato suggerisce di considerare la possibile compresenza di autolesioni nei pazienti con tricotillomania, in attesa di ulteriori evidenze.",
       "category": "altro",
       "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-11-05T11:53:16.000Z",
+      "publishedAt": "2026-11-26T11:40:47.000Z",
       "tags": [
         "altro"
       ],
-      "importance": 52,
+      "importance": 55,
       "mustInclude": false,
-      "estimatedSeconds": 65,
+      "estimatedSeconds": 58,
       "source": {
         "name": "BMJ Mental Health",
-        "url": "http://mentalhealth.bmj.com/cgi/content/short/29/1/e302959?rss=1"
+        "url": "http://mentalhealth.bmj.com/cgi/content/short/29/1/e302712?rss=1"
       },
       "analysis": {
-        "mainFact": "Uno studio su BMJ Mental Health propone di considerare gli incontri tra operatori sanitari e immigrati come spazi per costruire fiducia e ridurre il conflitto sociale, con ricadute sulla pratica psicoterapeutica.",
+        "mainFact": "Uno studio nazionale longitudinale su dati oggettivi documenta per la prima volta un'associazione significativa tra diagnosi ICD-10 di tricotillomania ed eventi di autolesione registrati, suggerendo la necessità di indagare i fattori eziologici condivisi tra i due disturbi.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Uno studio su BMJ Mental Health propone di considerare gli incontri tra operatori sanitari e immigrati come spazi per costruire fiducia e ridurre il conflitto sociale, con ricadute sulla pratica psicoterapeutica."
+          "Uno studio nazionale longitudinale su dati oggettivi documenta per la prima volta un'associazione significativa tra diagnosi ICD-10 di tricotillomania ed eventi di autolesione registrati, suggerendo la necessità di indagare i fattori eziologici condivisi tra i due disturbi."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
-        "numbersAndDates": []
+        "numbersAndDates": [
+          "10"
+        ]
       }
     },
     {
-      "id": "story-4605e803ffe7b17a",
-      "title": "Appello per il vaccino Rsv agli anziani e ai fragili",
-      "summary": "Nove associazioni di pazienti chiedono di inserire la vaccinazione contro il virus respiratorio sinciziale nel calendario nazionale e nei Lea per over 75 e fragili, stanziando fondi già nella legge di Bilancio 2027.",
-      "content": "Nove associazioni di pazienti hanno lanciato un appello alla Camera dei deputati per chiedere l'inserimento della vaccinazione contro il virus respiratorio sinciziale nel calendario vaccinale nazionale e nei Livelli essenziali di assistenza. La richiesta riguarda in particolare le persone con più di 75 anni e quelle dai 60 anni con malattie croniche, prevedendo l'accesso anche per gli adulti più giovani in condizioni di elevata fragilità clinica, con un'offerta gratuita e omogenea in tutte le Regioni. Le associazioni chiedono inoltre che nella legge di Bilancio 2027, attualmente all'esame del Parlamento, venga previsto un primo fondo dedicato per avviare la vaccinazione nei soggetti fragili. Massimo Andreoni, professore di Malattie infettive all'Università di Roma Tor Vergata e membro del Consiglio superiore di sanità, ha ricordato che ogni anno si calcolano almeno 25-26mila ospedalizzazioni e circa 1.800 decessi legati al virus, e che un vaccino con oltre l'80% di efficacia potrebbe eliminare gran parte di questi costi. Andreoni ha anche sottolineato che il virus incide pesantemente sulle comorbilità, favorendo eventi cardiovascolari come infarti e ictus. Maria Rosaria Campitiello, capo del Dipartimento della prevenzione del Ministero della Salute, ha spiegato che il ministro ha chiesto fondi finalizzati agli over-75 e agli over-60 con pluripatologie, e che si è fidurosi che parte dei finanziamenti sul calendario vaccinale siano destinati a questa fascia d'età.",
-      "spokenText": "Nove associazioni di pazienti hanno lanciato un appello alla Camera dei deputati per chiedere l'inserimento della vaccinazione contro il virus respiratorio sinciziale nel calendario vaccinale nazionale e nei Livelli essenziali di assistenza. La richiesta riguarda in particolare le persone con più di 75 anni e quelle dai 60 anni con malattie croniche, prevedendo l'accesso anche per gli adulti più giovani in condizioni di elevata fragilità clinica, con un'offerta gratuita e omogenea in tutte le Regioni. Le associazioni chiedono inoltre che nella legge di Bilancio 2027, attualmente all'esame del Parlamento, venga previsto un primo fondo dedicato per avviare la vaccinazione nei soggetti fragili. Massimo Andreoni, professore di Malattie infettive all'Università di Roma Tor Vergata e membro del Consiglio superiore di sanità, ha ricordato che ogni anno si calcolano almeno 25-26mila ospedalizzazioni e circa 1.800 decessi legati al virus, e che un vaccino con oltre l'80% di efficacia potrebbe eliminare gran parte di questi costi. Andreoni ha anche sottolineato che il virus incide pesantemente sulle comorbilità, favorendo eventi cardiovascolari come infarti e ictus. Maria Rosaria Campitiello, capo del Dipartimento della prevenzione del Ministero della Salute, ha spiegato che il ministro ha chiesto fondi finalizzati agli over-75 e agli over-60 con pluripatologie, e che si è fidurosi che parte dei finanziamenti sul calendario vaccinale siano destinati a questa fascia d'età.",
+      "id": "story-f31d07c01f175190",
+      "title": "Primo caso umano di virus Shamonda in Europa, rischio basso per la popolazione",
+      "summary": "ECDC ed EFSA hanno pubblicato una valutazione del rischio dopo la prima infezione umana nota di SHAV, rilevata nell'ottobre 2026. Il rischio per la salute pubblica è considerato basso per la popolazione generale, ma medio per le persone con difese immunitarie gravemente compromesse.",
+      "content": "L'ECDC e l'EFSA hanno pubblicato una valutazione congiunta sul virus Shamonda, dopo il primo caso umano noto di infezione, registrato nell'ottobre 2026 in Europa. Il virus circola da circa sei mesi in diversi paesi europei, soprattutto tra gli animali, ma finora è stato segnalato un solo caso umano. La persona colpita era già in cura per una malattia grave, il che l'ha resa più vulnerabile rispetto alla popolazione generale. La via esatta di contagio resta sconosciuta. Questo singolo caso indica che il virus può infettare l'uomo e causare encefalite, ma non ci sono ancora prove scientifiche sugli effetti nelle persone con sistema immunitario sano. Per questo motivo, l'impatto sulla salute pubblica è attualmente valutato come basso per la popolazione generale, le donne in gravidanza e i neonati, ma medio per chi ha difese immunitarie fortemente indebolite. Gli esperti ritengono altamente probabile che il virus continui a diffondersi tra gli animali nell'Unione europea, principalmente attraverso il movimento di animali infetti e le zanzare pungitrici. L'attività ridotta di questi insetti durante l'inverno potrebbe limitare temporaneamente la trasmissione, mentre la trasmissione attraverso gli alimenti non è considerata una via rilevante. Nei bovini l'infezione causa generalmente malattia di breve durata, riduzione della produzione di latte e bassa mortalità, mentre l'impatto riproduttivo completo, inclusi aborti e malformazioni congenite, non è ancora noto. L'incertezza è particolarmente rilevante per pecore e capre, dato che circa l'80% dei parti avviene tra gennaio e maggio. EFSA ed ECDC sottolineano che, dati i dati limitati sulle infezioni umane, sono necessarie ulteriori indagini per aumentare la certezza della valutazione.",
+      "spokenText": "L'ECDC e l'EFSA hanno pubblicato una valutazione congiunta sul virus Shamonda, dopo il primo caso umano noto di infezione, registrato nell'ottobre 2026 in Europa. Il virus circola da circa sei mesi in diversi paesi europei, soprattutto tra gli animali, ma finora è stato segnalato un solo caso umano. La persona colpita era già in cura per una malattia grave, il che l'ha resa più vulnerabile rispetto alla popolazione generale. La via esatta di contagio resta sconosciuta. Questo singolo caso indica che il virus può infettare l'uomo e causare encefalite, ma non ci sono ancora prove scientifiche sugli effetti nelle persone con sistema immunitario sano. Per questo motivo, l'impatto sulla salute pubblica è attualmente valutato come basso per la popolazione generale, le donne in gravidanza e i neonati, ma medio per chi ha difese immunitarie fortemente indebolite. Gli esperti ritengono altamente probabile che il virus continui a diffondersi tra gli animali nell'Unione europea, principalmente attraverso il movimento di animali infetti e le zanzare pungitrici. L'attività ridotta di questi insetti durante l'inverno potrebbe limitare temporaneamente la trasmissione, mentre la trasmissione attraverso gli alimenti non è considerata una via rilevante. Nei bovini l'infezione causa generalmente malattia di breve durata, riduzione della produzione di latte e bassa mortalità, mentre l'impatto riproduttivo completo, inclusi aborti e malformazioni congenite, non è ancora noto. L'incertezza è particolarmente rilevante per pecore e capre, dato che circa l'80% dei parti avviene tra gennaio e maggio. EFSA ed ECDC sottolineano che, dati i dati limitati sulle infezioni umane, sono necessarie ulteriori indagini per aumentare la certezza della valutazione.",
+      "category": "attualita",
+      "editorialGroup": "salute",
+      "publishedAt": "2026-11-30T15:10:18.000Z",
+      "tags": [
+        "attualita"
+      ],
+      "importance": 85,
+      "mustInclude": false,
+      "estimatedSeconds": 104,
+      "source": {
+        "name": "ECDC News",
+        "url": "https://www.ecdc.europa.eu/en/news-events/shamonda-efsa-and-ecdc-assess-animal-and-public-health-risks"
+      },
+      "analysis": {
+        "mainFact": "ECDC ed EFSA hanno pubblicato una valutazione del rischio dopo la prima infezione umana nota di SHAV, rilevata nell'ottobre 2026. Il rischio per la salute pubblica è considerato basso per la popolazione generale, ma medio per le persone con difese immunitarie gravemente compromesse.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "ECDC ed EFSA hanno pubblicato una valutazione del rischio dopo la prima infezione umana nota di SHAV, rilevata nell'ottobre 2026. Il rischio per la salute pubblica è considerato basso per la popolazione generale, ma medio per le persone con difese immunitarie gravemente compromesse."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "2026"
+        ]
+      }
+    },
+    {
+      "id": "story-9570744998346670",
+      "title": "Manifesto per le malattie rare: obiettivo diagnosi e cure più rapide",
+      "summary": "Presentato alla Camera il Manifesto per le persone con malattie rare, che coinvolge circa due milioni di italiani. Dieci impegni per ridurre i ritardi diagnostici, superare le disuguaglianze territoriali e garantire accesso equo alle cure e alla ricerca.",
+      "content": "È stato presentato oggi alla Camera il Manifesto per le persone con malattie rare, nell'ambito dell'incontro \"Ogni malattia conta\". In Italia queste patologie interessano circa due milioni di persone e comprendono oltre ottomila malattie diverse. Il documento punta a ridurre i ritardi diagnostici, rafforzare le reti assistenziali e superare le disuguaglianze territoriali nell'accesso alle cure. Tra i problemi segnalati ci sono le lunghe attese per arrivare a una diagnosi, la difficoltà di individuare il centro specialistico più adatto e la discontinuità nell'assistenza, con un carico economico e psicologico che ricade anche sulle famiglie. Il Manifesto raccoglie dieci impegni rivolti a istituzioni, comunità scientifica, professionisti sanitari e associazioni dei pazienti. Le priorità includono diagnosi tempestive, continuità assistenziale, pari opportunità di cura su tutto il territorio e accesso equo ai farmaci, compresi quelli orfani e le terapie innovative. Il documento richiama inoltre la piena attuazione della Legge 175 del 2021 e del Piano nazionale malattie rare 2023-2026, insieme al miglioramento dei sistemi informativi e del monitoraggio. Particolare attenzione è riservata anche ai tumori rari, per i quali la bassa incidenza rende essenziale la concentrazione delle competenze e la collaborazione tra centri. Giovanni Grignani, direttore dell'oncologia dell'Irccs Candiolo, ha dichiarato che solo modificando le regole di presa in carico dei pazienti si potrà offrire il meglio della medicina disponibile. Enrica Rossi, presidente della Desmoid Foundation, ha ricordato che il tumore desmoide colpisce due persone ogni milione di abitanti ogni anno, sottolineando che dietro ogni numero ci sono persone con una storia e una famiglia.",
+      "spokenText": "È stato presentato oggi alla Camera il Manifesto per le persone con malattie rare, nell'ambito dell'incontro \"Ogni malattia conta\". In Italia queste patologie interessano circa due milioni di persone e comprendono oltre ottomila malattie diverse. Il documento punta a ridurre i ritardi diagnostici, rafforzare le reti assistenziali e superare le disuguaglianze territoriali nell'accesso alle cure. Tra i problemi segnalati ci sono le lunghe attese per arrivare a una diagnosi, la difficoltà di individuare il centro specialistico più adatto e la discontinuità nell'assistenza, con un carico economico e psicologico che ricade anche sulle famiglie. Il Manifesto raccoglie dieci impegni rivolti a istituzioni, comunità scientifica, professionisti sanitari e associazioni dei pazienti. Le priorità includono diagnosi tempestive, continuità assistenziale, pari opportunità di cura su tutto il territorio e accesso equo ai farmaci, compresi quelli orfani e le terapie innovative. Il documento richiama inoltre la piena attuazione della Legge 175 del 2021 e del Piano nazionale malattie rare 2023-2026, insieme al miglioramento dei sistemi informativi e del monitoraggio. Particolare attenzione è riservata anche ai tumori rari, per i quali la bassa incidenza rende essenziale la concentrazione delle competenze e la collaborazione tra centri. Giovanni Grignani, direttore dell'oncologia dell'Irccs Candiolo, ha dichiarato che solo modificando le regole di presa in carico dei pazienti si potrà offrire il meglio della medicina disponibile. Enrica Rossi, presidente della Desmoid Foundation, ha ricordato che il tumore desmoide colpisce due persone ogni milione di abitanti ogni anno, sottolineando che dietro ogni numero ci sono persone con una storia e una famiglia.",
       "category": "salute",
       "editorialGroup": "salute",
-      "publishedAt": "2026-11-28T11:36:42.000Z",
+      "publishedAt": "2026-12-01T17:30:55.000Z",
       "tags": [
         "salute"
       ],
       "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 87,
+      "estimatedSeconds": 101,
       "source": {
         "name": "ANSA Salute",
-        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/28/virus-respiratorio-sinciziale-appello-per-vaccini-ad-anziani-e-fragili_bd233708-6ac0-47da-90bf-1385f219f081.html"
+        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/01/ogni-malattia-conta-un-manifesto-per-diagnosi-e-assistenza-nelle-malattie-rare_c955696b-aca1-427f-9406-a29947d65923.html"
       },
       "analysis": {
-        "mainFact": "Nove associazioni di pazienti chiedono di inserire la vaccinazione contro il virus respiratorio sinciziale nel calendario nazionale e nei Lea per over 75 e fragili, stanziando fondi già nella legge di Bilancio 2027.",
+        "mainFact": "Presentato alla Camera il Manifesto per le persone con malattie rare, che coinvolge circa due milioni di italiani. Dieci impegni per ridurre i ritardi diagnostici, superare le disuguaglianze territoriali e garantire accesso equo alle cure e alla ricerca.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Nove associazioni di pazienti chiedono di inserire la vaccinazione contro il virus respiratorio sinciziale nel calendario nazionale e nei Lea per over 75 e fragili, stanziando fondi già nella legge di Bilancio 2027."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "75",
-          "2027"
-        ]
-      }
-    },
-    {
-      "id": "story-af2afd9d498410c3",
-      "title": "Specializzandi in medicina: turni fino a 250 ore al mese, richiesta di contratto di lavoro",
-      "summary": "Circa 42mila specializzandi in Italia denunciano turni estremi e compensi bassi, chiedendo un contratto di formazione-lavoro per evitare lo sfruttamento nella sanità pubblica.",
-      "content": "Circa 42mila specializzandi in medicina in Italia si trovano in una posizione incerta tra formazione e lavoro. Lo denuncia Giovanni Gallo, responsabile del Settore Giovani del sindacato Anaao Assomed, spiegando che molti di questi medici, pur essendo ancora in percorso post-laurea, vengono impiegati in corsia a tutti gli effetti. I turni possono arrivare fino a 250 ore al mese, con compensi che in alcuni casi scendono a 5 o 6 euro l'ora. La situazione è disomogenea: le condizioni cambiano da scuola a scuola e persino all'interno dello stesso ateneo, con una forte discrezionalità delle università. Sebbene l'orario previsto sia di 38 ore settimanali, nella pratica si supererebbero facilmente le 60 ore. Gli specializzandi chiedono una riforma complessiva che introduca un vero contratto di formazione-lavoro, evitando che il percorso di specializzazione si trasformi in sfruttamento.",
-      "spokenText": "Circa 42mila specializzandi in medicina in Italia si trovano in una posizione incerta tra formazione e lavoro. Lo denuncia Giovanni Gallo, responsabile del Settore Giovani del sindacato Anaao Assomed, spiegando che molti di questi medici, pur essendo ancora in percorso post-laurea, vengono impiegati in corsia a tutti gli effetti. I turni possono arrivare fino a 250 ore al mese, con compensi che in alcuni casi scendono a 5 o 6 euro l'ora. La situazione è disomogenea: le condizioni cambiano da scuola a scuola e persino all'interno dello stesso ateneo, con una forte discrezionalità delle università. Sebbene l'orario previsto sia di 38 ore settimanali, nella pratica si supererebbero facilmente le 60 ore. Gli specializzandi chiedono una riforma complessiva che introduca un vero contratto di formazione-lavoro, evitando che il percorso di specializzazione si trasformi in sfruttamento.",
-      "category": "altro",
-      "editorialGroup": "salute",
-      "publishedAt": "2026-11-28T12:09:53.000Z",
-      "tags": [
-        "altro"
-      ],
-      "importance": 52,
-      "mustInclude": false,
-      "estimatedSeconds": 54,
-      "source": {
-        "name": "ANSA Salute",
-        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/28/specializzandi-turni-fino-a-250-ore-al-mese-serve-contratto-di-lavoro_57d56ba5-9277-4a8d-9067-b542c7ea0415.html"
-      },
-      "analysis": {
-        "mainFact": "Circa 42mila specializzandi in Italia denunciano turni estremi e compensi bassi, chiedendo un contratto di formazione-lavoro per evitare lo sfruttamento nella sanità pubblica.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Circa 42mila specializzandi in Italia denunciano turni estremi e compensi bassi, chiedendo un contratto di formazione-lavoro per evitare lo sfruttamento nella sanità pubblica."
+          "Presentato alla Camera il Manifesto per le persone con malattie rare, che coinvolge circa due milioni di italiani. Dieci impegni per ridurre i ritardi diagnostici, superare le disuguaglianze territoriali e garantire accesso equo alle cure e alla ricerca."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
@@ -129,29 +130,29 @@
       }
     },
     {
-      "id": "story-3385df7efc75cbf5",
-      "title": "COP31 ad Antalya fallisce senza accordo politico",
-      "summary": "La COP31 si è conclusa senza adottare l'Antalya Pact: UE, Panama e altri paesi hanno bloccato il testo per l'assenza di riferimenti espliciti ai combustibili fossili e di certezze sulla finanza per l'adattamento, mentre l'Accordo di Parigi resta in vigore.",
-      "content": "La COP31 di Antalya si è chiusa senza adottare l'Antalya Pact, la decisione che avrebbe dovuto definire l'indirizzo politico della conferenza. Dopo oltre 45 ore di prolungamento, il presidente turco Murat Kurum ha annunciato l'assenza di consenso e ha deciso di non presentare un altro testo. L'Unione Europea, Panama, Regno Unito, Norvegia, Isole Marshall e Vanuatu si sono opposti al compromesso, criticando la debolezza della mitigazione, l'assenza di riferimenti espliciti ai combustibili fossili e la scarsità di risorse per l'adattamento. Il ministro irlandese Darragh O'Brien ha definito la conferenza dirottata da qualche petrostato. Ani Dasgupta del World Resources Institute ha parlato di fallimento della leadership politica, ma non dell'Accordo di Parigi, che continua a prescrivere obblighi, trasparenza e revisione degli impegni nazionali. Resta comunque il vuoto su come mettere a terra gli obiettivi in modo multilaterale. Tra le proposte rimaste fuori dalle decisioni negoziate c'è l'elettrificazione, sostenuta da oltre settanta paesi, e il programma biennale su montagne e clima cercato dal Nepal. Il Gruppo africano e alcuni paesi sudamericani avevano accettato un compromesso insoddisfacente pur di mantenere aperto il tavolo, ma l'intesa non è stata raggiunta.",
-      "spokenText": "La COP31 di Antalya si è chiusa senza adottare l'Antalya Pact, la decisione che avrebbe dovuto definire l'indirizzo politico della conferenza. Dopo oltre 45 ore di prolungamento, il presidente turco Murat Kurum ha annunciato l'assenza di consenso e ha deciso di non presentare un altro testo. L'Unione Europea, Panama, Regno Unito, Norvegia, Isole Marshall e Vanuatu si sono opposti al compromesso, criticando la debolezza della mitigazione, l'assenza di riferimenti espliciti ai combustibili fossili e la scarsità di risorse per l'adattamento. Il ministro irlandese Darragh O'Brien ha definito la conferenza dirottata da qualche petrostato. Ani Dasgupta del World Resources Institute ha parlato di fallimento della leadership politica, ma non dell'Accordo di Parigi, che continua a prescrivere obblighi, trasparenza e revisione degli impegni nazionali. Resta comunque il vuoto su come mettere a terra gli obiettivi in modo multilaterale. Tra le proposte rimaste fuori dalle decisioni negoziate c'è l'elettrificazione, sostenuta da oltre settanta paesi, e il programma biennale su montagne e clima cercato dal Nepal. Il Gruppo africano e alcuni paesi sudamericani avevano accettato un compromesso insoddisfacente pur di mantenere aperto il tavolo, ma l'intesa non è stata raggiunta.",
-      "category": "attualita",
+      "id": "story-50f0e24d43d55356",
+      "title": "AIDS, la scienza ha gli strumenti ma manca la volontà",
+      "summary": "Il giornalista Davide Montesarchio spiega nel podcast \"Avevamo intenzione di sconfiggerlo\" che, nonostante i progressi della ricerca, l'HIV non è stato sconfitto per mancanza di volontà istituzionale e sociale, con diagnosi spesso tardive e contagi in aumento tra i giovani.",
+      "content": "Secondo il giornalista scientifico Davide Montesarchio, autore del podcast \"Avevamo intenzione di sconfiggerlo\", la scienza ha già messo a disposizione strumenti straordinari per fermare l'HIV, ma non è bastato a sconfiggere l'AIDS. Il problema, spiega Montesarchio, non è di natura scientifica, ma deriva dalla mancanza di volontà delle istituzioni e della società. Il contesto è allarmante: in diverse parti del mondo i contagi stanno riprendendo a crescere e in Italia più della metà delle diagnosi avviene in ritardo, quando il virus è già alla soglia dell'AIDS, limitando così l'efficacia delle terapie. Particolarmente preoccupante è l'aumento delle malattie sessualmente trasmissibili tra i giovanissimi, che favoriscono l'ingresso del virus HIV. Montesarchio ricorda che circa il novanta per cento delle nuove diagnosi è dovuto a contagi sessuali, controllabili in modo semplice attraverso l'uso del preservativo e test regolari. L'autore lancia quindi un monito: non ci si può accontentare di limitare il virus, serve che le istituzioni tornino a combattere attivamente la malattia senza abbassare la guardia.",
+      "spokenText": "Secondo il giornalista scientifico Davide Montesarchio, autore del podcast \"Avevamo intenzione di sconfiggerlo\", la scienza ha già messo a disposizione strumenti straordinari per fermare l'HIV, ma non è bastato a sconfiggere l'AIDS. Il problema, spiega Montesarchio, non è di natura scientifica, ma deriva dalla mancanza di volontà delle istituzioni e della società. Il contesto è allarmante: in diverse parti del mondo i contagi stanno riprendendo a crescere e in Italia più della metà delle diagnosi avviene in ritardo, quando il virus è già alla soglia dell'AIDS, limitando così l'efficacia delle terapie. Particolarmente preoccupante è l'aumento delle malattie sessualmente trasmissibili tra i giovanissimi, che favoriscono l'ingresso del virus HIV. Montesarchio ricorda che circa il novanta per cento delle nuove diagnosi è dovuto a contagi sessuali, controllabili in modo semplice attraverso l'uso del preservativo e test regolari. L'autore lancia quindi un monito: non ci si può accontentare di limitare il virus, serve che le istituzioni tornino a combattere attivamente la malattia senza abbassare la guardia.",
+      "category": "salute",
       "editorialGroup": "scienza",
-      "publishedAt": "2026-11-22T14:08:09.000Z",
+      "publishedAt": "2026-12-01T07:00:00.000Z",
       "tags": [
-        "attualita"
+        "salute"
       ],
       "importance": 100,
       "mustInclude": false,
-      "estimatedSeconds": 75,
+      "estimatedSeconds": 66,
       "source": {
         "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it/articoli/cop31-antalya-senza-accordo-fiducia/"
+        "url": "https://www.scienzainrete.it/articoli/aids-podcast-montesarchio-sconfiggerlo/"
       },
       "analysis": {
-        "mainFact": "La COP31 si è conclusa senza adottare l'Antalya Pact: UE, Panama e altri paesi hanno bloccato il testo per l'assenza di riferimenti espliciti ai combustibili fossili e di certezze sulla finanza per l'adattamento, mentre l'Accordo di Parigi resta in vigore.",
+        "mainFact": "Il giornalista Davide Montesarchio spiega nel podcast \"Avevamo intenzione di sconfiggerlo\" che, nonostante i progressi della ricerca, l'HIV non è stato sconfitto per mancanza di volontà istituzionale e sociale, con diagnosi spesso tardive e contagi in aumento tra i giovani.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "La COP31 si è conclusa senza adottare l'Antalya Pact: UE, Panama e altri paesi hanno bloccato il testo per l'assenza di riferimenti espliciti ai combustibili fossili e di certezze sulla finanza per l'adattamento, mentre l'Accordo di Parigi resta in vigore."
+          "Il giornalista Davide Montesarchio spiega nel podcast \"Avevamo intenzione di sconfiggerlo\" che, nonostante i progressi della ricerca, l'HIV non è stato sconfitto per mancanza di volontà istituzionale e sociale, con diagnosi spesso tardive e contagi in aumento tra i giovani."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
@@ -159,102 +160,98 @@
       }
     },
     {
-      "id": "story-475466426ef523ce",
-      "title": "Decifrato il ruolo di Wernicke nel linguaggio",
-      "summary": "Registrazioni dirette nel cervello umano hanno risolto un enigma centenario sull'area di Wernicke, dimostrando il suo coinvolgimento nella produzione del linguaggio e aprendo nuove prospettive per gli impianti cerebrali di persone con paralisi del tratto vocale.",
-      "content": "Una ricerca pubblicata su Nature e condotta da Silva e colleghi su Science ha finalmente decifrato il ruolo misterioso dell'area di Wernicke, una regione cerebrale studiata da oltre un secolo. Grazie a registrazioni dirette all'interno del cervello umano, gli scienziati hanno dimostrato che quest'area non si limita a comprendere il linguaggio, ma partecipa attivamente alla sua produzione. Il risultato è concreto: impianti cerebrali addestrati con dati provenienti da questa zona sono già in grado di decodificare il linguaggio intenzionale di persone affette da paralisi del tratto vocale. Si tratta di un passo avanti significativo per le neuroscienze, che trasforma una curiosità storica in uno strumento potenzialmente utile per restituire la voce a chi l'ha persa, anche se i ricercatori sottolineano che la tecnologia è ancora in fase di sviluppo.",
-      "spokenText": "Una ricerca pubblicata su Nature e condotta da Silva e colleghi su Science ha finalmente decifrato il ruolo misterioso dell'area di Wernicke, una regione cerebrale studiata da oltre un secolo. Grazie a registrazioni dirette all'interno del cervello umano, gli scienziati hanno dimostrato che quest'area non si limita a comprendere il linguaggio, ma partecipa attivamente alla sua produzione. Il risultato è concreto: impianti cerebrali addestrati con dati provenienti da questa zona sono già in grado di decodificare il linguaggio intenzionale di persone affette da paralisi del tratto vocale. Si tratta di un passo avanti significativo per le neuroscienze, che trasforma una curiosità storica in uno strumento potenzialmente utile per restituire la voce a chi l'ha persa, anche se i ricercatori sottolineano che la tecnologia è ancora in fase di sviluppo.",
-      "category": "altro",
+      "id": "story-355ef7f040cc076c",
+      "title": "Algoritmo quantistico di Anthropic indebolisce la fiducia nella crittografia a reticolo",
+      "summary": "Anthropic ha rilasciato un algoritmo quantistico teorico in grado di attaccare due standard di crittografia post-quantistica basati su reticoli strutturati, ma richiede computer e tempi computazionali attualmente inesistenti, quindi non rappresenta una minaccia pratica immediata per la sicurezza di Internet.",
+      "content": "Anthropic, l'azienda di intelligenza artificiale con sede a San Francisco, ha rilasciato il trenta novembre un algoritmo che, in linea di principio, potrebbe rompere due sistemi di crittografia avanzati basati su reticoli strutturati. Si tratta di standard sviluppati proprio per rendere Internet più sicuro contro i futuri computer quantistici. Tuttavia, i ricercatori di crittografia affermano che, per ora, non c'è alcun pericolo pratico per la sicurezza della rete. L'algoritmo richiede infatti una potenza di calcolo così elevata da poter funzionare solo su computer quantistici molto più grandi e avanzati di quelli attualmente esistenti. Inoltre, soffre di quella che gli informatici definiscono inefficienza galattica, il che significa che, in pratica, servirebbero tempi cosmologicamente lunghi per violare le chiavi di crittografia. Yael Kalai del Massachusetts Institute of Technology ha spiegato che l'algoritmo vive, per ora, nella teoria e che nulla è cambiato nel mondo reale. Anche Cloudflare e la stessa Anthropic hanno confermato che i risultati non hanno conseguenze pratiche sui sistemi di sicurezza attuali, anche se riducono la fiducia a lungo termine nei reticoli strutturati. Queste tecnologie derivano da un metodo matematico proposto nel duemilacinque da Oded Regev e sono state selezionate dall'istituto nazionale statunitense per gli standard e la tecnologia per funzionare su smartphone e computer comuni. Attualmente vengono spesso utilizzate in forma ibrida con sistemi più consolidati basati sui numeri primi. Anthropic ha condiviso i risultati in privato con un gruppo di ricercatori il sedici novembre, prima della pubblicazione. Resta incerto se altre aziende di intelligenza artificiale abbiano scoperto vulnerabilità simili non ancora rese pubbliche.",
+      "spokenText": "Anthropic, l'azienda di intelligenza artificiale con sede a San Francisco, ha rilasciato il trenta novembre un algoritmo che, in linea di principio, potrebbe rompere due sistemi di crittografia avanzati basati su reticoli strutturati. Si tratta di standard sviluppati proprio per rendere Internet più sicuro contro i futuri computer quantistici. Tuttavia, i ricercatori di crittografia affermano che, per ora, non c'è alcun pericolo pratico per la sicurezza della rete. L'algoritmo richiede infatti una potenza di calcolo così elevata da poter funzionare solo su computer quantistici molto più grandi e avanzati di quelli attualmente esistenti. Inoltre, soffre di quella che gli informatici definiscono inefficienza galattica, il che significa che, in pratica, servirebbero tempi cosmologicamente lunghi per violare le chiavi di crittografia. Yael Kalai del Massachusetts Institute of Technology ha spiegato che l'algoritmo vive, per ora, nella teoria e che nulla è cambiato nel mondo reale. Anche Cloudflare e la stessa Anthropic hanno confermato che i risultati non hanno conseguenze pratiche sui sistemi di sicurezza attuali, anche se riducono la fiducia a lungo termine nei reticoli strutturati. Queste tecnologie derivano da un metodo matematico proposto nel duemilacinque da Oded Regev e sono state selezionate dall'istituto nazionale statunitense per gli standard e la tecnologia per funzionare su smartphone e computer comuni. Attualmente vengono spesso utilizzate in forma ibrida con sistemi più consolidati basati sui numeri primi. Anthropic ha condiviso i risultati in privato con un gruppo di ricercatori il sedici novembre, prima della pubblicazione. Resta incerto se altre aziende di intelligenza artificiale abbiano scoperto vulnerabilità simili non ancora rese pubbliche.",
+      "category": "tecnologia",
       "editorialGroup": "scienza",
-      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "tags": [
+        "tecnologia"
+      ],
+      "importance": 55,
+      "mustInclude": false,
+      "estimatedSeconds": 103,
+      "source": {
+        "name": "Nature",
+        "url": "https://www.nature.com/articles/d41586-026-03913-3"
+      },
+      "analysis": {
+        "mainFact": "Anthropic ha rilasciato un algoritmo quantistico teorico in grado di attaccare due standard di crittografia post-quantistica basati su reticoli strutturati, ma richiede computer e tempi computazionali attualmente inesistenti, quindi non rappresenta una minaccia pratica immediata per la sicurezza di Internet.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Anthropic ha rilasciato un algoritmo quantistico teorico in grado di attaccare due standard di crittografia post-quantistica basati su reticoli strutturati, ma richiede computer e tempi computazionali attualmente inesistenti, quindi non rappresenta una minaccia pratica immediata per la sicurezza di Internet."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": []
+      }
+    },
+    {
+      "id": "story-058e795b6952a22e",
+      "title": "Banca d'Italia sanziona vertici di Banca Cambiano 1884",
+      "summary": "Banca d'Italia ha multato ex e attuali esponenti di Banca Cambiano 1884 per 834.500 euro, oltre a 210mila euro alla banca, per carenze organizzative e nei controlli emerse tra febbraio e giugno 2025.",
+      "content": "Banca d'Italia ha sanzionato esponenti ed ex esponenti di Banca Cambiano 1884 a seguito delle ispezioni condotte tra febbraio e giugno 2025. Le verifiche avevano contestato una serie di irregolarità, in particolare carenze nell'organizzazione, nei controlli e nella gestione dei rischi. In totale le multe ammontano a 834.500 euro. La sanzione più elevata, pari a 200mila euro, riguarda l'ex direttore generale Francesco Bosio, rimasto in carica per 26 anni. All'ex presidente Paolo Regini, in carica per 27 anni, è stata comminata una multa di 90mila euro. Sanzionati anche l'ex vicepresidente Enzo Anselmi con 50mila euro, gli ex consiglieri Giuseppe Salvi e Mauro Bagni con 36mila euro ciascuno, Francesca Vignolini con 29mila euro, e due manager ancora in carica, Sara Lombardi con 24mila euro e Fausto Falorni con 18.500 euro. Falorni è diventato presidente della banca a partire da giugno 2026. Tra gli ex componenti del collegio sindacale, Gaetano De Gregorio pagherà 55mila euro, mentre Riccardo Passeri e Manuela Sodini 43mila euro ciascuno. La stessa Banca Cambiano è stata sanzionata per 210mila euro.",
+      "spokenText": "Banca d'Italia ha sanzionato esponenti ed ex esponenti di Banca Cambiano 1884 a seguito delle ispezioni condotte tra febbraio e giugno 2025. Le verifiche avevano contestato una serie di irregolarità, in particolare carenze nell'organizzazione, nei controlli e nella gestione dei rischi. In totale le multe ammontano a 834.500 euro. La sanzione più elevata, pari a 200mila euro, riguarda l'ex direttore generale Francesco Bosio, rimasto in carica per 26 anni. All'ex presidente Paolo Regini, in carica per 27 anni, è stata comminata una multa di 90mila euro. Sanzionati anche l'ex vicepresidente Enzo Anselmi con 50mila euro, gli ex consiglieri Giuseppe Salvi e Mauro Bagni con 36mila euro ciascuno, Francesca Vignolini con 29mila euro, e due manager ancora in carica, Sara Lombardi con 24mila euro e Fausto Falorni con 18.500 euro. Falorni è diventato presidente della banca a partire da giugno 2026. Tra gli ex componenti del collegio sindacale, Gaetano De Gregorio pagherà 55mila euro, mentre Riccardo Passeri e Manuela Sodini 43mila euro ciascuno. La stessa Banca Cambiano è stata sanzionata per 210mila euro.",
+      "category": "attualita",
+      "editorialGroup": "finanza",
+      "publishedAt": "2026-12-01T19:12:00.000Z",
+      "tags": [
+        "attualita"
+      ],
+      "importance": 85,
+      "mustInclude": false,
+      "estimatedSeconds": 69,
+      "source": {
+        "name": "Il Sole 24 Ore - Finanza",
+        "url": "https://www.ilsole24ore.com/art/banca-d-italia-sanziona-esponenti-e-ex-esponenti-banca-cambiano-1884-AJOYqvYC"
+      },
+      "analysis": {
+        "mainFact": "Banca d'Italia ha multato ex e attuali esponenti di Banca Cambiano 1884 per 834.500 euro, oltre a 210mila euro alla banca, per carenze organizzative e nei controlli emerse tra febbraio e giugno 2025.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Banca d'Italia ha multato ex e attuali esponenti di Banca Cambiano 1884 per 834.500 euro, oltre a 210mila euro alla banca, per carenze organizzative e nei controlli emerse tra febbraio e giugno 2025."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "1884",
+          "834.500",
+          "2025"
+        ]
+      }
+    },
+    {
+      "id": "story-b5ac8f16a952559d",
+      "title": "Del Vecchio incassa 37 milioni dall'AI, ma l'eredità Delfin resta in tribunale",
+      "summary": "Leonardo Maria Del Vecchio ha realizzato una plusvalenza di oltre 32 milioni di dollari investendo nell'AI tramite Sound Ventures, mentre le cause ereditarie su Delfin si trascinano con un nuovo rinvio a febbraio in Lussemburgo.",
+      "content": "Leonardo Maria Del Vecchio ha capitalizzato la scommessa sull'intelligenza artificiale. L'imprenditore, azionista di Delfin con il 12,5 per cento, ha reso noto tramite il social network X di aver investito tre anni fa 4,6 milioni di dollari nel fondo Sound Ventures, guidato da Ashton Kutcher e Guy Oseary, ottenendo un ritorno di 37 milioni di dollari. Si tratta di un multiplo di 8,1 al netto del carried interest, con un IRR netto dell'89 per cento e una plusvalenza superiore a 32 milioni di dollari. La posizione in Anthropic pesava circa il 75 per cento dell'investimento, realizzato a una valutazione implicita di circa 1,25 miliardi di dollari, successivamente confermata dal timing di un'IPO a circa 1,2 miliardi di dollari. Sul fronte familiare, invece, si allungano i tempi per la sistemazione dell'eredità e degli assetti di Delfin, la holding di famiglia legata al colosso EssilorLuxottica. Il tribunale del Lussemburgo ha rinviato a febbraio l'udienza tra Leonardo Maria Del Vecchio e Rocco Basilico, allargando il procedimento anche alla notifica a Clemente Del Vecchio e alla vendita di una parte delle azioni acquistate da Basilico. Finché la posizione di Basilico resta sub iudice, l'incertezza toccherebbe anche chi ha già rilevato quote della finanziaria da lui e i possibili acquirenti del resto della partecipazione.",
+      "spokenText": "Leonardo Maria Del Vecchio ha capitalizzato la scommessa sull'intelligenza artificiale. L'imprenditore, azionista di Delfin con il 12,5 per cento, ha reso noto tramite il social network X di aver investito tre anni fa 4,6 milioni di dollari nel fondo Sound Ventures, guidato da Ashton Kutcher e Guy Oseary, ottenendo un ritorno di 37 milioni di dollari. Si tratta di un multiplo di 8,1 al netto del carried interest, con un IRR netto dell'89 per cento e una plusvalenza superiore a 32 milioni di dollari. La posizione in Anthropic pesava circa il 75 per cento dell'investimento, realizzato a una valutazione implicita di circa 1,25 miliardi di dollari, successivamente confermata dal timing di un'IPO a circa 1,2 miliardi di dollari. Sul fronte familiare, invece, si allungano i tempi per la sistemazione dell'eredità e degli assetti di Delfin, la holding di famiglia legata al colosso EssilorLuxottica. Il tribunale del Lussemburgo ha rinviato a febbraio l'udienza tra Leonardo Maria Del Vecchio e Rocco Basilico, allargando il procedimento anche alla notifica a Clemente Del Vecchio e alla vendita di una parte delle azioni acquistate da Basilico. Finché la posizione di Basilico resta sub iudice, l'incertezza toccherebbe anche chi ha già rilevato quote della finanziaria da lui e i possibili acquirenti del resto della partecipazione.",
+      "category": "altro",
+      "editorialGroup": "finanza",
+      "publishedAt": "2026-12-01T16:23:59.000Z",
       "tags": [
         "altro"
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 52,
-      "source": {
-        "name": "Nature",
-        "url": "https://www.nature.com/articles/d41586-026-03800-x"
-      },
-      "analysis": {
-        "mainFact": "Registrazioni dirette nel cervello umano hanno risolto un enigma centenario sull'area di Wernicke, dimostrando il suo coinvolgimento nella produzione del linguaggio e aprendo nuove prospettive per gli impianti cerebrali di persone con paralisi del tratto vocale.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Registrazioni dirette nel cervello umano hanno risolto un enigma centenario sull'area di Wernicke, dimostrando il suo coinvolgimento nella produzione del linguaggio e aprendo nuove prospettive per gli impianti cerebrali di persone con paralisi del tratto vocale."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": []
-      }
-    },
-    {
-      "id": "story-ba6644a0cc8e520e",
-      "title": "Inflazione percepita in rialzo, reddito atteso in calo",
-      "summary": "Secondo il sondaggio BCE di ottobre 2026, l'inflazione percepita sale al 4,1% e le attese a 12 mesi al 3,5%, mentre le aspettative di crescita del reddito nominale scendono allo 0,6%.",
-      "content": "La Banca centrale europea ha pubblicato i risultati dell'ottobre 2026 del Consumer Expectations Survey, rilevati tra il primo ottobre e il due novembre. La percezione dell'inflazione negli ultimi dodici mesi è salita al 4,1 per cento, dal 3,6 per cento di settembre, il livello più alto dal luglio 2024. Anche le attese per i prossimi dodici mesi sono aumentate, passando dal 3,1 al 3,5 per cento, restando comunque sotto il quattro per cento registrato a marzo 2026 all'inizio del conflitto. Le aspettative a tre anni sono lievemente cresciute al tre per cento, mentre quelle a cinque anni restano invariate al due virgola cinque per cento, il massimo dall'inizio della serie nell'agosto 2022. Sul fronte del reddito, i consumatori si aspettano una crescita nominale dello zero virgola sei per cento nei prossimi dodici mesi, in calo dall'uno virgola uno per cento di settembre, con il calo più marcato tra i redditi più bassi e quelli più alti. La spesa nominale attesa resta invece ferma al tre virgola sette per cento. Le attese di crescita economica migliorano leggermente, passando da meno uno virgola cinque a meno uno virgola tre per cento, mentre il tasso di disoccupazione atteso tra un anno scende dall'undici virgola tre all'undici per cento. Per quanto riguarda il mercato immobiliare, le attese di crescita dei prezzi delle case scendono dal tre virgola cinque al tre virgola tre per cento, mentre i tassi attesi per i mutui tra dodici mesi restano invariati al quattro virgola nove per cento. La BCE segnala inoltre un aumento delle famiglie che riferiscono un inasprimento dell'accesso al credito, con le aspettative per i prossimi dodici mesi al livello più alto dall'ottobre 2023. I risultati di novembre saranno diffusi il sette gennaio 2027.",
-      "spokenText": "La Banca centrale europea ha pubblicato i risultati dell'ottobre 2026 del Consumer Expectations Survey, rilevati tra il primo ottobre e il due novembre. La percezione dell'inflazione negli ultimi dodici mesi è salita al 4,1 per cento, dal 3,6 per cento di settembre, il livello più alto dal luglio 2024. Anche le attese per i prossimi dodici mesi sono aumentate, passando dal 3,1 al 3,5 per cento, restando comunque sotto il quattro per cento registrato a marzo 2026 all'inizio del conflitto. Le aspettative a tre anni sono lievemente cresciute al tre per cento, mentre quelle a cinque anni restano invariate al due virgola cinque per cento, il massimo dall'inizio della serie nell'agosto 2022. Sul fronte del reddito, i consumatori si aspettano una crescita nominale dello zero virgola sei per cento nei prossimi dodici mesi, in calo dall'uno virgola uno per cento di settembre, con il calo più marcato tra i redditi più bassi e quelli più alti. La spesa nominale attesa resta invece ferma al tre virgola sette per cento. Le attese di crescita economica migliorano leggermente, passando da meno uno virgola cinque a meno uno virgola tre per cento, mentre il tasso di disoccupazione atteso tra un anno scende dall'undici virgola tre all'undici per cento. Per quanto riguarda il mercato immobiliare, le attese di crescita dei prezzi delle case scendono dal tre virgola cinque al tre virgola tre per cento, mentre i tassi attesi per i mutui tra dodici mesi restano invariati al quattro virgola nove per cento. La BCE segnala inoltre un aumento delle famiglie che riferiscono un inasprimento dell'accesso al credito, con le aspettative per i prossimi dodici mesi al livello più alto dall'ottobre 2023. I risultati di novembre saranno diffusi il sette gennaio 2027.",
-      "category": "altro",
-      "editorialGroup": "finanza",
-      "publishedAt": "2026-11-27T09:00:00.000Z",
-      "tags": [
-        "altro"
-      ],
-      "importance": 55,
-      "mustInclude": false,
-      "estimatedSeconds": 115,
-      "source": {
-        "name": "Banca Centrale Europea",
-        "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html"
-      },
-      "analysis": {
-        "mainFact": "Secondo il sondaggio BCE di ottobre 2026, l'inflazione percepita sale al 4,1% e le attese a 12 mesi al 3,5%, mentre le aspettative di crescita del reddito nominale scendono allo 0,6%.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Secondo il sondaggio BCE di ottobre 2026, l'inflazione percepita sale al 4,1% e le attese a 12 mesi al 3,5%, mentre le aspettative di crescita del reddito nominale scendono allo 0,6%."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "2026",
-          "4,1",
-          "12",
-          "3,5",
-          "0,6"
-        ]
-      }
-    },
-    {
-      "id": "story-3191a14a759f79a8",
-      "title": "Mercati in rimonta, Milano guida l'Europa e Anthropic torna sopra il prezzo Ipo",
-      "summary": "Wall Street e le Borse europee chiudono in rialzo dopo il Thanksgiving, con Milano a +1,9% trainata da difesa, banche e tech. Anthropic sale dell'11% tornando sopra il prezzo di collocamento di 83 dollari, mentre gli operatori attendono le decisioni di Bce e Fed sui tassi a dicembre.",
-      "content": "Wall Street chiude in buon rialzo la seduta post-Thanksgiving, segnando la migliore settimana da aprile 2025 per gli indici newyorkesi. In Europa, Piazza Affari si conferma in testa ai listini del Vecchio Continente con un guadagno dell'1,9%, trainata da difesa, banche e tecnologia. Sul fronte delle materie prime, il prezzo del petrolio è in frenata e il gas Ttf ad Amsterdam scivola in area 84 euro. A Wall Street, Anthropic sale dell'11% tornando a scambiare sopra il prezzo di collocamento iniziale di 83 dollari, mentre i chip recuperano con Nvidia a +0,8% e Intel a +5,4%. Il contesto resta segnato dalla volatilità legata all'intelligenza artificiale e al ritorno di Jensen Huang alla guida di Nvidia. Sul versante della politica monetaria, gli operatori guardano ora alle decisioni di Bce e Fed di dicembre: l'inflazione in Francia e Spagna ha rallentato per lo sgonfiamento dei prezzi dell'energia, ma secondo gli analisti questo non dovrebbe influenzare più di tanto l'orientamento della Bce verso un rialzo dei tassi. Resta invece più indietro Parigi, in attesa del giudizio di S&P sul rating sovrano francese, dove l'economia è in recessione tecnica con un Pil in calo dello 0,2% nel terzo trimestre.",
-      "spokenText": "Wall Street chiude in buon rialzo la seduta post-Thanksgiving, segnando la migliore settimana da aprile 2025 per gli indici newyorkesi. In Europa, Piazza Affari si conferma in testa ai listini del Vecchio Continente con un guadagno dell'1,9%, trainata da difesa, banche e tecnologia. Sul fronte delle materie prime, il prezzo del petrolio è in frenata e il gas Ttf ad Amsterdam scivola in area 84 euro. A Wall Street, Anthropic sale dell'11% tornando a scambiare sopra il prezzo di collocamento iniziale di 83 dollari, mentre i chip recuperano con Nvidia a +0,8% e Intel a +5,4%. Il contesto resta segnato dalla volatilità legata all'intelligenza artificiale e al ritorno di Jensen Huang alla guida di Nvidia. Sul versante della politica monetaria, gli operatori guardano ora alle decisioni di Bce e Fed di dicembre: l'inflazione in Francia e Spagna ha rallentato per lo sgonfiamento dei prezzi dell'energia, ma secondo gli analisti questo non dovrebbe influenzare più di tanto l'orientamento della Bce verso un rialzo dei tassi. Resta invece più indietro Parigi, in attesa del giudizio di S&P sul rating sovrano francese, dove l'economia è in recessione tecnica con un Pil in calo dello 0,2% nel terzo trimestre.",
-      "category": "ambiente",
-      "editorialGroup": "finanza",
-      "publishedAt": "2026-11-27T06:14:00.000Z",
-      "tags": [
-        "ambiente"
-      ],
-      "importance": 55,
-      "mustInclude": false,
-      "estimatedSeconds": 78,
+      "estimatedSeconds": 84,
       "source": {
         "name": "Il Sole 24 Ore - Finanza",
-        "url": "https://www.ilsole24ore.com/art/volano-borse-cinesi-shanghai-32percento-shenzhen-63percento-AJro4PUC"
+        "url": "https://www.ilsole24ore.com/art/leonardo-maria-vecchio-capitalizza-sull-ai-mentre-si-allungano-controversie-ereditarie-delfin-AJ7r5aYC"
       },
       "analysis": {
-        "mainFact": "Wall Street e le Borse europee chiudono in rialzo dopo il Thanksgiving, con Milano a +1,9% trainata da difesa, banche e tech. Anthropic sale dell'11% tornando sopra il prezzo di collocamento di 83 dollari, mentre gli operatori attendono le decisioni di Bce e Fed sui tassi a dicembre.",
+        "mainFact": "Leonardo Maria Del Vecchio ha realizzato una plusvalenza di oltre 32 milioni di dollari investendo nell'AI tramite Sound Ventures, mentre le cause ereditarie su Delfin si trascinano con un nuovo rinvio a febbraio in Lussemburgo.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Wall Street e le Borse europee chiudono in rialzo dopo il Thanksgiving, con Milano a +1,9% trainata da difesa, banche e tech. Anthropic sale dell'11% tornando sopra il prezzo di collocamento di 83 dollari, mentre gli operatori attendono le decisioni di Bce e Fed sui tassi a dicembre."
+          "Leonardo Maria Del Vecchio ha realizzato una plusvalenza di oltre 32 milioni di dollari investendo nell'AI tramite Sound Ventures, mentre le cause ereditarie su Delfin si trascinano con un nuovo rinvio a febbraio in Lussemburgo."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "1,9",
-          "11",
-          "83"
+          "32"
         ]
       }
     }
