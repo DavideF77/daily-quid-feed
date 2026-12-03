@@ -1,188 +1,98 @@
 {
   "schemaVersion": 1,
-  "catalogId": "daily-quid-2026-12-02-0d46ac2a4590",
-  "generatedAt": "2026-12-02T00:59:21.887Z",
+  "catalogId": "daily-quid-2026-12-03-0be1613e6f8d",
+  "generatedAt": "2026-12-03T06:05:16.423Z",
   "edition": "manual",
   "language": "it-IT",
   "stories": [
     {
-      "id": "story-50bb93512b9434fb",
-      "title": "Disastri naturali e salute mentale: lo studio coreano su quasi tremila persone",
-      "summary": "Un'analisi pubblicata su BJPsych Open mostra che chi ha subito danni psicologici da disastri naturali presenta livelli significativamente più alti di depressione, ansia e disturbo da stress post-traumatico, con ricadute su isolamento sociale e relazioni interpersonali.",
-      "content": "Uno studio pubblicato su BJPsych Open ha analizzato le risposte di 2956 persone esposte a sette disastri naturali avvenuti in Corea tra il 2020 e il 2022. I dati provengono dal Disaster Harm Recovery Level Survey, condotto dal Korea Disaster Safety Research Institute. I ricercatori Jae-Won Kwak e Yun-Jung Choi hanno valutato depressione, ansia e disturbo da stress post-traumatico usando strumenti validati. Il gruppo che ha riferito danni psicologici causati dai disastri ha mostrato livelli significativamente più alti di depressione, ansia e disturbo da stress post-traumatico rispetto al gruppo che non li ha riferiti. Sono emerse anche differenze significative nelle diagnosi psichiatriche pregresse e negli indicatori di salute mentale: le persone esposte hanno descritto isolamento sociale, disagio nelle attività sociali e difficoltà nelle relazioni interpersonali. Gli autori concludono che i disastri naturali possono provocare problemi di salute mentale seri e di lungo periodo, e che non solo il trauma psicologico, ma anche l'isolamento sociale può compromettere significativamente il benessere psicologico. Lo studio non fornisce stime di prevalenza complessive né indica percentuali precise di aumento dei sintomi.",
-      "spokenText": "Uno studio pubblicato su BJPsych Open ha analizzato le risposte di 2956 persone esposte a sette disastri naturali avvenuti in Corea tra il 2020 e il 2022. I dati provengono dal Disaster Harm Recovery Level Survey, condotto dal Korea Disaster Safety Research Institute. I ricercatori Jae-Won Kwak e Yun-Jung Choi hanno valutato depressione, ansia e disturbo da stress post-traumatico usando strumenti validati. Il gruppo che ha riferito danni psicologici causati dai disastri ha mostrato livelli significativamente più alti di depressione, ansia e disturbo da stress post-traumatico rispetto al gruppo che non li ha riferiti. Sono emerse anche differenze significative nelle diagnosi psichiatriche pregresse e negli indicatori di salute mentale: le persone esposte hanno descritto isolamento sociale, disagio nelle attività sociali e difficoltà nelle relazioni interpersonali. Gli autori concludono che i disastri naturali possono provocare problemi di salute mentale seri e di lungo periodo, e che non solo il trauma psicologico, ma anche l'isolamento sociale può compromettere significativamente il benessere psicologico. Lo studio non fornisce stime di prevalenza complessive né indica percentuali precise di aumento dei sintomi.",
+      "id": "story-429543c7b5d0616e",
+      "title": "Stellantis debole a Piazza Affari dopo i dati sulle immatricolazioni",
+      "summary": "A novembre le vendite di Stellantis sono rimaste stabili in Italia ma sono cresciute meno del mercato, mentre negli Stati Uniti sono calate del 18,8%. Gli analisti di Banca Akros e Intermonte confermano il giudizio neutrale sul titolo.",
+      "content": "Stellantis chiude in debolezza a Piazza Affari dopo i dati sulle immatricolazioni di novembre. In Italia le vendite del gruppo sono cresciute dell'1,2 per cento su base annua, a 29.900 unità, facendo peggio del mercato complessivo, che è avanzato del 5,16 per cento. La quota di mercato mensile è scesa al 22,9 per cento, dal 23 per cento di ottobre. Includendo Leapmotor, le immatricolazioni sono rimaste sostanzialmente stabili a 31.800 unità, con una quota combinata salita al 24,3 per cento. Negli Stati Uniti la performance è stata più debole: le vendite sono calate del 18,8 per cento su base annua, a 84.000 unità, mentre il mercato si è contratto del 6,7 per cento. La flessione è stata determinata principalmente dai veicoli commerciali leggeri e dai pick-up. Gli analisti di Banca Akros sottolineano che i dati evidenziano il perdurare delle difficoltà di Stellantis in entrambi i mercati e confermano la raccomandazione Neutral con target price a 4,5 euro. Anche Intermonte, con rating neutral e target price a 5 euro, giudica i risultati di novembre sotto le attese, citando l'accelerazione della pressione competitiva dei costruttori cinesi, le cui immatricolazioni sono cresciute del 133 per cento anno su anno.",
+      "spokenText": "Stellantis chiude in debolezza a Piazza Affari dopo i dati sulle immatricolazioni di novembre. In Italia le vendite del gruppo sono cresciute dell'1,2 per cento su base annua, a 29.900 unità, facendo peggio del mercato complessivo, che è avanzato del 5,16 per cento. La quota di mercato mensile è scesa al 22,9 per cento, dal 23 per cento di ottobre. Includendo Leapmotor, le immatricolazioni sono rimaste sostanzialmente stabili a 31.800 unità, con una quota combinata salita al 24,3 per cento. Negli Stati Uniti la performance è stata più debole: le vendite sono calate del 18,8 per cento su base annua, a 84.000 unità, mentre il mercato si è contratto del 6,7 per cento. La flessione è stata determinata principalmente dai veicoli commerciali leggeri e dai pick-up. Gli analisti di Banca Akros sottolineano che i dati evidenziano il perdurare delle difficoltà di Stellantis in entrambi i mercati e confermano la raccomandazione Neutral con target price a 4,5 euro. Anche Intermonte, con rating neutral e target price a 5 euro, giudica i risultati di novembre sotto le attese, citando l'accelerazione della pressione competitiva dei costruttori cinesi, le cui immatricolazioni sono cresciute del 133 per cento anno su anno.",
+      "category": "altro",
+      "editorialGroup": "finanza",
+      "publishedAt": "2026-12-02T11:45:48.000Z",
+      "tags": [
+        "altro"
+      ],
+      "importance": 55,
+      "mustInclude": false,
+      "estimatedSeconds": 79,
+      "source": {
+        "name": "Il Sole 24 Ore - Finanza",
+        "url": "https://www.ilsole24ore.com/art/stellantis-debole-piazza-affari-i-dati-immatricolazioni-AJfxlWZC"
+      },
+      "analysis": {
+        "mainFact": "A novembre le vendite di Stellantis sono rimaste stabili in Italia ma sono cresciute meno del mercato, mentre negli Stati Uniti sono calate del 18,8%. Gli analisti di Banca Akros e Intermonte confermano il giudizio neutrale sul titolo.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "A novembre le vendite di Stellantis sono rimaste stabili in Italia ma sono cresciute meno del mercato, mentre negli Stati Uniti sono calate del 18,8%. Gli analisti di Banca Akros e Intermonte confermano il giudizio neutrale sul titolo."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "18,8"
+        ]
+      }
+    },
+    {
+      "id": "story-bd0fe54f435b4243",
+      "title": "ECT e clozapina: sequenza terapeutica nel disturbo dello spettro schizofrenico",
+      "summary": "Uno studio giapponese su oltre 3.200 pazienti mostra che la clozapina viene avviata più spesso dopo l'elettroconvulsivoterapia che prima, solitamente entro un anno, ma resta poco utilizzata nonostante la gravità clinica.",
+      "content": "Uno studio pubblicato su BJPsych Open ha analizzato i percorsi terapeutici reali di 3.213 pazienti con disturbi dello spettro schizofrenico che hanno ricevuto elettroconvulsivoterapia in Giappone, tra l'aprile 2008 e il marzo 2025. I ricercatori hanno confrontato l'avvio della clozapina, trattamento raccomandato per la schizofrenia resistente, con la prima seduta di elettroconvulsivoterapia. Solo il 4,1 per cento dei pazienti ha ricevuto clozapina durante il periodo osservato. L'avvio è avvenuto più frequentemente dopo l'elettroconvulsivoterapia che prima: 78 pazienti, pari al 2,4 per cento, contro 52, pari all'1,6 per cento. Tra chi ha iniziato la clozapina dopo o contestualmente all'elettroconvulsivoterapia, il 65,8 per cento lo ha fatto entro un anno dalla prima seduta. Gli autori suggeriscono che i due trattamenti possano talvolta far parte di un percorso sequenziale comune nella pratica psichiatrica di routine. Tuttavia, la clozapina è rimasta poco utilizzata nonostante la gravità della malattia implicata dal ricorso all'elettroconvulsivoterapia. I dati derivano da un database nazionale di rimborsi ospedalieri e non permettono di stabilire relazioni di causalità.",
+      "spokenText": "Uno studio pubblicato su BJPsych Open ha analizzato i percorsi terapeutici reali di 3.213 pazienti con disturbi dello spettro schizofrenico che hanno ricevuto elettroconvulsivoterapia in Giappone, tra l'aprile 2008 e il marzo 2025. I ricercatori hanno confrontato l'avvio della clozapina, trattamento raccomandato per la schizofrenia resistente, con la prima seduta di elettroconvulsivoterapia. Solo il 4,1 per cento dei pazienti ha ricevuto clozapina durante il periodo osservato. L'avvio è avvenuto più frequentemente dopo l'elettroconvulsivoterapia che prima: 78 pazienti, pari al 2,4 per cento, contro 52, pari all'1,6 per cento. Tra chi ha iniziato la clozapina dopo o contestualmente all'elettroconvulsivoterapia, il 65,8 per cento lo ha fatto entro un anno dalla prima seduta. Gli autori suggeriscono che i due trattamenti possano talvolta far parte di un percorso sequenziale comune nella pratica psichiatrica di routine. Tuttavia, la clozapina è rimasta poco utilizzata nonostante la gravità della malattia implicata dal ricorso all'elettroconvulsivoterapia. I dati derivano da un database nazionale di rimborsi ospedalieri e non permettono di stabilire relazioni di causalità.",
       "category": "altro",
       "editorialGroup": "psicoterapia",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "tags": [
         "altro"
       ],
-      "importance": 55,
+      "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 71,
+      "estimatedSeconds": 67,
       "source": {
         "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12160?rft_dat=source%3Ddrss"
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12151?rft_dat=source%3Ddrss"
       },
       "analysis": {
-        "mainFact": "Un'analisi pubblicata su BJPsych Open mostra che chi ha subito danni psicologici da disastri naturali presenta livelli significativamente più alti di depressione, ansia e disturbo da stress post-traumatico, con ricadute su isolamento sociale e relazioni interpersonali.",
+        "mainFact": "Uno studio giapponese su oltre 3.200 pazienti mostra che la clozapina viene avviata più spesso dopo l'elettroconvulsivoterapia che prima, solitamente entro un anno, ma resta poco utilizzata nonostante la gravità clinica.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Un'analisi pubblicata su BJPsych Open mostra che chi ha subito danni psicologici da disastri naturali presenta livelli significativamente più alti di depressione, ansia e disturbo da stress post-traumatico, con ricadute su isolamento sociale e relazioni interpersonali."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": []
-      }
-    },
-    {
-      "id": "story-bb678fcda46b26c9",
-      "title": "Tricotillomania e autolesioni: associazione significativa in studio nazionale",
-      "summary": "Uno studio nazionale longitudinale su dati oggettivi documenta per la prima volta un'associazione significativa tra diagnosi ICD-10 di tricotillomania ed eventi di autolesione registrati, suggerendo la necessità di indagare i fattori eziologici condivisi tra i due disturbi.",
-      "content": "Uno studio nazionale, longitudinale e basato su dati oggettivi documenta per la prima volta un'associazione significativa tra la tricotillomania, diagnosticata secondo la classificazione ICD-10, e gli eventi di autolesione registrati. La ricerca, pubblicata su BMJ Mental Health, è la prima indagine di popolazione che esamina il legame tra il disturbo da strappamento dei capelli e l'autolesione. Gli autori sottolineano che i due disturbi condividono caratteristiche cliniche, ma finora era sconosciuta l'entità della loro co-occorrenza. I risultati indicano l'importanza di approfondire i fattori eziologici comuni per comprendere perché alcune persone mettano in atto entrambi i comportamenti. Lo studio non fornisce stime numeriche sulla prevalenza della co-occorrenza né indica protocolli operativi, e lascia aperte le incertezze sui meccanismi alla base dell'associazione. Per chi esercita la psicoterapia, il dato suggerisce di considerare la possibile compresenza di autolesioni nei pazienti con tricotillomania, in attesa di ulteriori evidenze.",
-      "spokenText": "Uno studio nazionale, longitudinale e basato su dati oggettivi documenta per la prima volta un'associazione significativa tra la tricotillomania, diagnosticata secondo la classificazione ICD-10, e gli eventi di autolesione registrati. La ricerca, pubblicata su BMJ Mental Health, è la prima indagine di popolazione che esamina il legame tra il disturbo da strappamento dei capelli e l'autolesione. Gli autori sottolineano che i due disturbi condividono caratteristiche cliniche, ma finora era sconosciuta l'entità della loro co-occorrenza. I risultati indicano l'importanza di approfondire i fattori eziologici comuni per comprendere perché alcune persone mettano in atto entrambi i comportamenti. Lo studio non fornisce stime numeriche sulla prevalenza della co-occorrenza né indica protocolli operativi, e lascia aperte le incertezze sui meccanismi alla base dell'associazione. Per chi esercita la psicoterapia, il dato suggerisce di considerare la possibile compresenza di autolesioni nei pazienti con tricotillomania, in attesa di ulteriori evidenze.",
-      "category": "altro",
-      "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-11-26T11:40:47.000Z",
-      "tags": [
-        "altro"
-      ],
-      "importance": 55,
-      "mustInclude": false,
-      "estimatedSeconds": 58,
-      "source": {
-        "name": "BMJ Mental Health",
-        "url": "http://mentalhealth.bmj.com/cgi/content/short/29/1/e302712?rss=1"
-      },
-      "analysis": {
-        "mainFact": "Uno studio nazionale longitudinale su dati oggettivi documenta per la prima volta un'associazione significativa tra diagnosi ICD-10 di tricotillomania ed eventi di autolesione registrati, suggerendo la necessità di indagare i fattori eziologici condivisi tra i due disturbi.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Uno studio nazionale longitudinale su dati oggettivi documenta per la prima volta un'associazione significativa tra diagnosi ICD-10 di tricotillomania ed eventi di autolesione registrati, suggerendo la necessità di indagare i fattori eziologici condivisi tra i due disturbi."
+          "Uno studio giapponese su oltre 3.200 pazienti mostra che la clozapina viene avviata più spesso dopo l'elettroconvulsivoterapia che prima, solitamente entro un anno, ma resta poco utilizzata nonostante la gravità clinica."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "10"
+          "3.200"
         ]
       }
     },
     {
-      "id": "story-f31d07c01f175190",
-      "title": "Primo caso umano di virus Shamonda in Europa, rischio basso per la popolazione",
-      "summary": "ECDC ed EFSA hanno pubblicato una valutazione del rischio dopo la prima infezione umana nota di SHAV, rilevata nell'ottobre 2026. Il rischio per la salute pubblica è considerato basso per la popolazione generale, ma medio per le persone con difese immunitarie gravemente compromesse.",
-      "content": "L'ECDC e l'EFSA hanno pubblicato una valutazione congiunta sul virus Shamonda, dopo il primo caso umano noto di infezione, registrato nell'ottobre 2026 in Europa. Il virus circola da circa sei mesi in diversi paesi europei, soprattutto tra gli animali, ma finora è stato segnalato un solo caso umano. La persona colpita era già in cura per una malattia grave, il che l'ha resa più vulnerabile rispetto alla popolazione generale. La via esatta di contagio resta sconosciuta. Questo singolo caso indica che il virus può infettare l'uomo e causare encefalite, ma non ci sono ancora prove scientifiche sugli effetti nelle persone con sistema immunitario sano. Per questo motivo, l'impatto sulla salute pubblica è attualmente valutato come basso per la popolazione generale, le donne in gravidanza e i neonati, ma medio per chi ha difese immunitarie fortemente indebolite. Gli esperti ritengono altamente probabile che il virus continui a diffondersi tra gli animali nell'Unione europea, principalmente attraverso il movimento di animali infetti e le zanzare pungitrici. L'attività ridotta di questi insetti durante l'inverno potrebbe limitare temporaneamente la trasmissione, mentre la trasmissione attraverso gli alimenti non è considerata una via rilevante. Nei bovini l'infezione causa generalmente malattia di breve durata, riduzione della produzione di latte e bassa mortalità, mentre l'impatto riproduttivo completo, inclusi aborti e malformazioni congenite, non è ancora noto. L'incertezza è particolarmente rilevante per pecore e capre, dato che circa l'80% dei parti avviene tra gennaio e maggio. EFSA ed ECDC sottolineano che, dati i dati limitati sulle infezioni umane, sono necessarie ulteriori indagini per aumentare la certezza della valutazione.",
-      "spokenText": "L'ECDC e l'EFSA hanno pubblicato una valutazione congiunta sul virus Shamonda, dopo il primo caso umano noto di infezione, registrato nell'ottobre 2026 in Europa. Il virus circola da circa sei mesi in diversi paesi europei, soprattutto tra gli animali, ma finora è stato segnalato un solo caso umano. La persona colpita era già in cura per una malattia grave, il che l'ha resa più vulnerabile rispetto alla popolazione generale. La via esatta di contagio resta sconosciuta. Questo singolo caso indica che il virus può infettare l'uomo e causare encefalite, ma non ci sono ancora prove scientifiche sugli effetti nelle persone con sistema immunitario sano. Per questo motivo, l'impatto sulla salute pubblica è attualmente valutato come basso per la popolazione generale, le donne in gravidanza e i neonati, ma medio per chi ha difese immunitarie fortemente indebolite. Gli esperti ritengono altamente probabile che il virus continui a diffondersi tra gli animali nell'Unione europea, principalmente attraverso il movimento di animali infetti e le zanzare pungitrici. L'attività ridotta di questi insetti durante l'inverno potrebbe limitare temporaneamente la trasmissione, mentre la trasmissione attraverso gli alimenti non è considerata una via rilevante. Nei bovini l'infezione causa generalmente malattia di breve durata, riduzione della produzione di latte e bassa mortalità, mentre l'impatto riproduttivo completo, inclusi aborti e malformazioni congenite, non è ancora noto. L'incertezza è particolarmente rilevante per pecore e capre, dato che circa l'80% dei parti avviene tra gennaio e maggio. EFSA ed ECDC sottolineano che, dati i dati limitati sulle infezioni umane, sono necessarie ulteriori indagini per aumentare la certezza della valutazione.",
-      "category": "attualita",
-      "editorialGroup": "salute",
-      "publishedAt": "2026-11-30T15:10:18.000Z",
-      "tags": [
-        "attualita"
-      ],
-      "importance": 85,
-      "mustInclude": false,
-      "estimatedSeconds": 104,
-      "source": {
-        "name": "ECDC News",
-        "url": "https://www.ecdc.europa.eu/en/news-events/shamonda-efsa-and-ecdc-assess-animal-and-public-health-risks"
-      },
-      "analysis": {
-        "mainFact": "ECDC ed EFSA hanno pubblicato una valutazione del rischio dopo la prima infezione umana nota di SHAV, rilevata nell'ottobre 2026. Il rischio per la salute pubblica è considerato basso per la popolazione generale, ma medio per le persone con difese immunitarie gravemente compromesse.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "ECDC ed EFSA hanno pubblicato una valutazione del rischio dopo la prima infezione umana nota di SHAV, rilevata nell'ottobre 2026. Il rischio per la salute pubblica è considerato basso per la popolazione generale, ma medio per le persone con difese immunitarie gravemente compromesse."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "2026"
-        ]
-      }
-    },
-    {
-      "id": "story-9570744998346670",
-      "title": "Manifesto per le malattie rare: obiettivo diagnosi e cure più rapide",
-      "summary": "Presentato alla Camera il Manifesto per le persone con malattie rare, che coinvolge circa due milioni di italiani. Dieci impegni per ridurre i ritardi diagnostici, superare le disuguaglianze territoriali e garantire accesso equo alle cure e alla ricerca.",
-      "content": "È stato presentato oggi alla Camera il Manifesto per le persone con malattie rare, nell'ambito dell'incontro \"Ogni malattia conta\". In Italia queste patologie interessano circa due milioni di persone e comprendono oltre ottomila malattie diverse. Il documento punta a ridurre i ritardi diagnostici, rafforzare le reti assistenziali e superare le disuguaglianze territoriali nell'accesso alle cure. Tra i problemi segnalati ci sono le lunghe attese per arrivare a una diagnosi, la difficoltà di individuare il centro specialistico più adatto e la discontinuità nell'assistenza, con un carico economico e psicologico che ricade anche sulle famiglie. Il Manifesto raccoglie dieci impegni rivolti a istituzioni, comunità scientifica, professionisti sanitari e associazioni dei pazienti. Le priorità includono diagnosi tempestive, continuità assistenziale, pari opportunità di cura su tutto il territorio e accesso equo ai farmaci, compresi quelli orfani e le terapie innovative. Il documento richiama inoltre la piena attuazione della Legge 175 del 2021 e del Piano nazionale malattie rare 2023-2026, insieme al miglioramento dei sistemi informativi e del monitoraggio. Particolare attenzione è riservata anche ai tumori rari, per i quali la bassa incidenza rende essenziale la concentrazione delle competenze e la collaborazione tra centri. Giovanni Grignani, direttore dell'oncologia dell'Irccs Candiolo, ha dichiarato che solo modificando le regole di presa in carico dei pazienti si potrà offrire il meglio della medicina disponibile. Enrica Rossi, presidente della Desmoid Foundation, ha ricordato che il tumore desmoide colpisce due persone ogni milione di abitanti ogni anno, sottolineando che dietro ogni numero ci sono persone con una storia e una famiglia.",
-      "spokenText": "È stato presentato oggi alla Camera il Manifesto per le persone con malattie rare, nell'ambito dell'incontro \"Ogni malattia conta\". In Italia queste patologie interessano circa due milioni di persone e comprendono oltre ottomila malattie diverse. Il documento punta a ridurre i ritardi diagnostici, rafforzare le reti assistenziali e superare le disuguaglianze territoriali nell'accesso alle cure. Tra i problemi segnalati ci sono le lunghe attese per arrivare a una diagnosi, la difficoltà di individuare il centro specialistico più adatto e la discontinuità nell'assistenza, con un carico economico e psicologico che ricade anche sulle famiglie. Il Manifesto raccoglie dieci impegni rivolti a istituzioni, comunità scientifica, professionisti sanitari e associazioni dei pazienti. Le priorità includono diagnosi tempestive, continuità assistenziale, pari opportunità di cura su tutto il territorio e accesso equo ai farmaci, compresi quelli orfani e le terapie innovative. Il documento richiama inoltre la piena attuazione della Legge 175 del 2021 e del Piano nazionale malattie rare 2023-2026, insieme al miglioramento dei sistemi informativi e del monitoraggio. Particolare attenzione è riservata anche ai tumori rari, per i quali la bassa incidenza rende essenziale la concentrazione delle competenze e la collaborazione tra centri. Giovanni Grignani, direttore dell'oncologia dell'Irccs Candiolo, ha dichiarato che solo modificando le regole di presa in carico dei pazienti si potrà offrire il meglio della medicina disponibile. Enrica Rossi, presidente della Desmoid Foundation, ha ricordato che il tumore desmoide colpisce due persone ogni milione di abitanti ogni anno, sottolineando che dietro ogni numero ci sono persone con una storia e una famiglia.",
-      "category": "salute",
-      "editorialGroup": "salute",
-      "publishedAt": "2026-12-01T17:30:55.000Z",
-      "tags": [
-        "salute"
-      ],
-      "importance": 82,
-      "mustInclude": false,
-      "estimatedSeconds": 101,
-      "source": {
-        "name": "ANSA Salute",
-        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/01/ogni-malattia-conta-un-manifesto-per-diagnosi-e-assistenza-nelle-malattie-rare_c955696b-aca1-427f-9406-a29947d65923.html"
-      },
-      "analysis": {
-        "mainFact": "Presentato alla Camera il Manifesto per le persone con malattie rare, che coinvolge circa due milioni di italiani. Dieci impegni per ridurre i ritardi diagnostici, superare le disuguaglianze territoriali e garantire accesso equo alle cure e alla ricerca.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Presentato alla Camera il Manifesto per le persone con malattie rare, che coinvolge circa due milioni di italiani. Dieci impegni per ridurre i ritardi diagnostici, superare le disuguaglianze territoriali e garantire accesso equo alle cure e alla ricerca."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": []
-      }
-    },
-    {
-      "id": "story-50f0e24d43d55356",
-      "title": "AIDS, la scienza ha gli strumenti ma manca la volontà",
-      "summary": "Il giornalista Davide Montesarchio spiega nel podcast \"Avevamo intenzione di sconfiggerlo\" che, nonostante i progressi della ricerca, l'HIV non è stato sconfitto per mancanza di volontà istituzionale e sociale, con diagnosi spesso tardive e contagi in aumento tra i giovani.",
-      "content": "Secondo il giornalista scientifico Davide Montesarchio, autore del podcast \"Avevamo intenzione di sconfiggerlo\", la scienza ha già messo a disposizione strumenti straordinari per fermare l'HIV, ma non è bastato a sconfiggere l'AIDS. Il problema, spiega Montesarchio, non è di natura scientifica, ma deriva dalla mancanza di volontà delle istituzioni e della società. Il contesto è allarmante: in diverse parti del mondo i contagi stanno riprendendo a crescere e in Italia più della metà delle diagnosi avviene in ritardo, quando il virus è già alla soglia dell'AIDS, limitando così l'efficacia delle terapie. Particolarmente preoccupante è l'aumento delle malattie sessualmente trasmissibili tra i giovanissimi, che favoriscono l'ingresso del virus HIV. Montesarchio ricorda che circa il novanta per cento delle nuove diagnosi è dovuto a contagi sessuali, controllabili in modo semplice attraverso l'uso del preservativo e test regolari. L'autore lancia quindi un monito: non ci si può accontentare di limitare il virus, serve che le istituzioni tornino a combattere attivamente la malattia senza abbassare la guardia.",
-      "spokenText": "Secondo il giornalista scientifico Davide Montesarchio, autore del podcast \"Avevamo intenzione di sconfiggerlo\", la scienza ha già messo a disposizione strumenti straordinari per fermare l'HIV, ma non è bastato a sconfiggere l'AIDS. Il problema, spiega Montesarchio, non è di natura scientifica, ma deriva dalla mancanza di volontà delle istituzioni e della società. Il contesto è allarmante: in diverse parti del mondo i contagi stanno riprendendo a crescere e in Italia più della metà delle diagnosi avviene in ritardo, quando il virus è già alla soglia dell'AIDS, limitando così l'efficacia delle terapie. Particolarmente preoccupante è l'aumento delle malattie sessualmente trasmissibili tra i giovanissimi, che favoriscono l'ingresso del virus HIV. Montesarchio ricorda che circa il novanta per cento delle nuove diagnosi è dovuto a contagi sessuali, controllabili in modo semplice attraverso l'uso del preservativo e test regolari. L'autore lancia quindi un monito: non ci si può accontentare di limitare il virus, serve che le istituzioni tornino a combattere attivamente la malattia senza abbassare la guardia.",
-      "category": "salute",
-      "editorialGroup": "scienza",
-      "publishedAt": "2026-12-01T07:00:00.000Z",
-      "tags": [
-        "salute"
-      ],
-      "importance": 100,
-      "mustInclude": false,
-      "estimatedSeconds": 66,
-      "source": {
-        "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it/articoli/aids-podcast-montesarchio-sconfiggerlo/"
-      },
-      "analysis": {
-        "mainFact": "Il giornalista Davide Montesarchio spiega nel podcast \"Avevamo intenzione di sconfiggerlo\" che, nonostante i progressi della ricerca, l'HIV non è stato sconfitto per mancanza di volontà istituzionale e sociale, con diagnosi spesso tardive e contagi in aumento tra i giovani.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Il giornalista Davide Montesarchio spiega nel podcast \"Avevamo intenzione di sconfiggerlo\" che, nonostante i progressi della ricerca, l'HIV non è stato sconfitto per mancanza di volontà istituzionale e sociale, con diagnosi spesso tardive e contagi in aumento tra i giovani."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": []
-      }
-    },
-    {
-      "id": "story-355ef7f040cc076c",
-      "title": "Algoritmo quantistico di Anthropic indebolisce la fiducia nella crittografia a reticolo",
-      "summary": "Anthropic ha rilasciato un algoritmo quantistico teorico in grado di attaccare due standard di crittografia post-quantistica basati su reticoli strutturati, ma richiede computer e tempi computazionali attualmente inesistenti, quindi non rappresenta una minaccia pratica immediata per la sicurezza di Internet.",
-      "content": "Anthropic, l'azienda di intelligenza artificiale con sede a San Francisco, ha rilasciato il trenta novembre un algoritmo che, in linea di principio, potrebbe rompere due sistemi di crittografia avanzati basati su reticoli strutturati. Si tratta di standard sviluppati proprio per rendere Internet più sicuro contro i futuri computer quantistici. Tuttavia, i ricercatori di crittografia affermano che, per ora, non c'è alcun pericolo pratico per la sicurezza della rete. L'algoritmo richiede infatti una potenza di calcolo così elevata da poter funzionare solo su computer quantistici molto più grandi e avanzati di quelli attualmente esistenti. Inoltre, soffre di quella che gli informatici definiscono inefficienza galattica, il che significa che, in pratica, servirebbero tempi cosmologicamente lunghi per violare le chiavi di crittografia. Yael Kalai del Massachusetts Institute of Technology ha spiegato che l'algoritmo vive, per ora, nella teoria e che nulla è cambiato nel mondo reale. Anche Cloudflare e la stessa Anthropic hanno confermato che i risultati non hanno conseguenze pratiche sui sistemi di sicurezza attuali, anche se riducono la fiducia a lungo termine nei reticoli strutturati. Queste tecnologie derivano da un metodo matematico proposto nel duemilacinque da Oded Regev e sono state selezionate dall'istituto nazionale statunitense per gli standard e la tecnologia per funzionare su smartphone e computer comuni. Attualmente vengono spesso utilizzate in forma ibrida con sistemi più consolidati basati sui numeri primi. Anthropic ha condiviso i risultati in privato con un gruppo di ricercatori il sedici novembre, prima della pubblicazione. Resta incerto se altre aziende di intelligenza artificiale abbiano scoperto vulnerabilità simili non ancora rese pubbliche.",
-      "spokenText": "Anthropic, l'azienda di intelligenza artificiale con sede a San Francisco, ha rilasciato il trenta novembre un algoritmo che, in linea di principio, potrebbe rompere due sistemi di crittografia avanzati basati su reticoli strutturati. Si tratta di standard sviluppati proprio per rendere Internet più sicuro contro i futuri computer quantistici. Tuttavia, i ricercatori di crittografia affermano che, per ora, non c'è alcun pericolo pratico per la sicurezza della rete. L'algoritmo richiede infatti una potenza di calcolo così elevata da poter funzionare solo su computer quantistici molto più grandi e avanzati di quelli attualmente esistenti. Inoltre, soffre di quella che gli informatici definiscono inefficienza galattica, il che significa che, in pratica, servirebbero tempi cosmologicamente lunghi per violare le chiavi di crittografia. Yael Kalai del Massachusetts Institute of Technology ha spiegato che l'algoritmo vive, per ora, nella teoria e che nulla è cambiato nel mondo reale. Anche Cloudflare e la stessa Anthropic hanno confermato che i risultati non hanno conseguenze pratiche sui sistemi di sicurezza attuali, anche se riducono la fiducia a lungo termine nei reticoli strutturati. Queste tecnologie derivano da un metodo matematico proposto nel duemilacinque da Oded Regev e sono state selezionate dall'istituto nazionale statunitense per gli standard e la tecnologia per funzionare su smartphone e computer comuni. Attualmente vengono spesso utilizzate in forma ibrida con sistemi più consolidati basati sui numeri primi. Anthropic ha condiviso i risultati in privato con un gruppo di ricercatori il sedici novembre, prima della pubblicazione. Resta incerto se altre aziende di intelligenza artificiale abbiano scoperto vulnerabilità simili non ancora rese pubbliche.",
+      "id": "story-aa0cb70b1ad589b1",
+      "title": "CBT efficace per il disturbo di dismorfia corporea in età evolutiva",
+      "summary": "Una revisione sistematica e meta-analisi pubblicata su BJPsych Open conferma l'efficacia della terapia cognitivo-comportamentale adattata per bambini e adolescenti con disturbo di dismorfia corporea, con riduzione marcata dei sintomi e mantenimento dei risultati a sei mesi.",
+      "content": "Una revisione sistematica e meta-analisi pubblicata su BJPsych Open ha analizzato l'efficacia della terapia cognitivo-comportamentale adattata per bambini e adolescenti con disturbo di dismorfia corporea. Gli autori hanno esaminato otto studi, sei dei quali inclusi nell'analisi quantitativa, seguendo le linee guida Prisma e consultando PubMed, Scopus ed Embase. I risultati mostrano una riduzione ampia e statisticamente significativa della gravità del disturbo dopo il trattamento, con un indice di effetto di meno 1,69 e un intervallo di confidenza tra meno 2,11 e meno 1,27, con p inferiore a 0,001. Miglioramenti significativi sono stati osservati anche per i sintomi depressivi, l'ansia legata all'aspetto, la gravità globale, il funzionamento globale e la consapevolezza della malattia, tutti con p inferiore a 0,001. I guadagni ottenuti sono stati mantenuti nel tempo: la gravità del disturbo non è cambiata significativamente tra il post-trattamento e i tre mesi di follow-up ed è diminuita ulteriormente a sei mesi. Gli autori attribuiscono questi risultati alla terapia cognitivo-comportamentale che incorpora esposizione e prevenzione della risposta, indicandola come intervento di prima linea. Tuttavia, segnalano eterogeneità tra gli studi e progetti non controllati, sottolineando la necessità di trial randomizzati più ampi. La revisione è registrata su Prospero con il numero CRD420251075872.",
+      "spokenText": "Una revisione sistematica e meta-analisi pubblicata su BJPsych Open ha analizzato l'efficacia della terapia cognitivo-comportamentale adattata per bambini e adolescenti con disturbo di dismorfia corporea. Gli autori hanno esaminato otto studi, sei dei quali inclusi nell'analisi quantitativa, seguendo le linee guida Prisma e consultando PubMed, Scopus ed Embase. I risultati mostrano una riduzione ampia e statisticamente significativa della gravità del disturbo dopo il trattamento, con un indice di effetto di meno 1,69 e un intervallo di confidenza tra meno 2,11 e meno 1,27, con p inferiore a 0,001. Miglioramenti significativi sono stati osservati anche per i sintomi depressivi, l'ansia legata all'aspetto, la gravità globale, il funzionamento globale e la consapevolezza della malattia, tutti con p inferiore a 0,001. I guadagni ottenuti sono stati mantenuti nel tempo: la gravità del disturbo non è cambiata significativamente tra il post-trattamento e i tre mesi di follow-up ed è diminuita ulteriormente a sei mesi. Gli autori attribuiscono questi risultati alla terapia cognitivo-comportamentale che incorpora esposizione e prevenzione della risposta, indicandola come intervento di prima linea. Tuttavia, segnalano eterogeneità tra gli studi e progetti non controllati, sottolineando la necessità di trial randomizzati più ampi. La revisione è registrata su Prospero con il numero CRD420251075872.",
       "category": "tecnologia",
-      "editorialGroup": "scienza",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "editorialGroup": "psicoterapia",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
       "tags": [
         "tecnologia"
       ],
       "importance": 55,
       "mustInclude": false,
-      "estimatedSeconds": 103,
+      "estimatedSeconds": 80,
       "source": {
-        "name": "Nature",
-        "url": "https://www.nature.com/articles/d41586-026-03913-3"
+        "name": "BJPsych Open",
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12147?rft_dat=source%3Ddrss"
       },
       "analysis": {
-        "mainFact": "Anthropic ha rilasciato un algoritmo quantistico teorico in grado di attaccare due standard di crittografia post-quantistica basati su reticoli strutturati, ma richiede computer e tempi computazionali attualmente inesistenti, quindi non rappresenta una minaccia pratica immediata per la sicurezza di Internet.",
+        "mainFact": "Una revisione sistematica e meta-analisi pubblicata su BJPsych Open conferma l'efficacia della terapia cognitivo-comportamentale adattata per bambini e adolescenti con disturbo di dismorfia corporea, con riduzione marcata dei sintomi e mantenimento dei risultati a sei mesi.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Anthropic ha rilasciato un algoritmo quantistico teorico in grado di attaccare due standard di crittografia post-quantistica basati su reticoli strutturati, ma richiede computer e tempi computazionali attualmente inesistenti, quindi non rappresenta una minaccia pratica immediata per la sicurezza di Internet."
+          "Una revisione sistematica e meta-analisi pubblicata su BJPsych Open conferma l'efficacia della terapia cognitivo-comportamentale adattata per bambini e adolescenti con disturbo di dismorfia corporea, con riduzione marcata dei sintomi e mantenimento dei risultati a sei mesi."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
@@ -190,69 +100,159 @@
       }
     },
     {
-      "id": "story-058e795b6952a22e",
-      "title": "Banca d'Italia sanziona vertici di Banca Cambiano 1884",
-      "summary": "Banca d'Italia ha multato ex e attuali esponenti di Banca Cambiano 1884 per 834.500 euro, oltre a 210mila euro alla banca, per carenze organizzative e nei controlli emerse tra febbraio e giugno 2025.",
-      "content": "Banca d'Italia ha sanzionato esponenti ed ex esponenti di Banca Cambiano 1884 a seguito delle ispezioni condotte tra febbraio e giugno 2025. Le verifiche avevano contestato una serie di irregolarità, in particolare carenze nell'organizzazione, nei controlli e nella gestione dei rischi. In totale le multe ammontano a 834.500 euro. La sanzione più elevata, pari a 200mila euro, riguarda l'ex direttore generale Francesco Bosio, rimasto in carica per 26 anni. All'ex presidente Paolo Regini, in carica per 27 anni, è stata comminata una multa di 90mila euro. Sanzionati anche l'ex vicepresidente Enzo Anselmi con 50mila euro, gli ex consiglieri Giuseppe Salvi e Mauro Bagni con 36mila euro ciascuno, Francesca Vignolini con 29mila euro, e due manager ancora in carica, Sara Lombardi con 24mila euro e Fausto Falorni con 18.500 euro. Falorni è diventato presidente della banca a partire da giugno 2026. Tra gli ex componenti del collegio sindacale, Gaetano De Gregorio pagherà 55mila euro, mentre Riccardo Passeri e Manuela Sodini 43mila euro ciascuno. La stessa Banca Cambiano è stata sanzionata per 210mila euro.",
-      "spokenText": "Banca d'Italia ha sanzionato esponenti ed ex esponenti di Banca Cambiano 1884 a seguito delle ispezioni condotte tra febbraio e giugno 2025. Le verifiche avevano contestato una serie di irregolarità, in particolare carenze nell'organizzazione, nei controlli e nella gestione dei rischi. In totale le multe ammontano a 834.500 euro. La sanzione più elevata, pari a 200mila euro, riguarda l'ex direttore generale Francesco Bosio, rimasto in carica per 26 anni. All'ex presidente Paolo Regini, in carica per 27 anni, è stata comminata una multa di 90mila euro. Sanzionati anche l'ex vicepresidente Enzo Anselmi con 50mila euro, gli ex consiglieri Giuseppe Salvi e Mauro Bagni con 36mila euro ciascuno, Francesca Vignolini con 29mila euro, e due manager ancora in carica, Sara Lombardi con 24mila euro e Fausto Falorni con 18.500 euro. Falorni è diventato presidente della banca a partire da giugno 2026. Tra gli ex componenti del collegio sindacale, Gaetano De Gregorio pagherà 55mila euro, mentre Riccardo Passeri e Manuela Sodini 43mila euro ciascuno. La stessa Banca Cambiano è stata sanzionata per 210mila euro.",
-      "category": "attualita",
-      "editorialGroup": "finanza",
-      "publishedAt": "2026-12-01T19:12:00.000Z",
+      "id": "story-c3c68372b5cb7cbb",
+      "title": "Tumori, ancora troppi interventi in ospedali con bassi volumi",
+      "summary": "Il Programma Nazionale Esiti di Agenas mostra progressi nella concentrazione degli interventi oncologici, ma persistono criticità per pancreas e retto, dove molti pazienti vengono operati in centri con pochi casi annui, nonostante la maggiore mortalità documentata.",
+      "content": "Secondo il Programma Nazionale Esiti di Agenas, elaborato sui dati del 2025, cresce la concentrazione degli interventi oncologici negli ospedali che rispettano gli standard nazionali, ma permangono criticità a macchia di leopardo, in particolare per i tumori gastrointestinali. Per le resezioni del pancreas, nonostante il raddoppio delle strutture che effettuano almeno cinquanta interventi annui rispetto al 2019, un paziente su cinque viene ancora operato in centri con non più di venti interventi all'anno. La frammentazione è ancora più evidente nella chirurgia del tumore del retto: solo quaranta strutture su circa cinquecento raggiungono la soglia di riferimento di trentatré interventi annui, mentre il quarantuno per cento dei pazienti viene trattato in strutture con volumi non superiori a venti interventi, sebbene sia noto che nei centri a bassi volumi la mortalità è più alta. I progressi più evidenti riguardano seno, prostata e polmone. Per il tumore della mammella, l'ottantanove per cento degli interventi viene effettuato in strutture con almeno centocinquanta operazioni annue, rispetto all'ottantacinque per cento del 2024 e al settantasei per cento del 2019. Per il tumore del polmone, la concentrazione nelle strutture con volumi adeguati passa dal settantadue per cento all'ottantuno per cento.",
+      "spokenText": "Secondo il Programma Nazionale Esiti di Agenas, elaborato sui dati del 2025, cresce la concentrazione degli interventi oncologici negli ospedali che rispettano gli standard nazionali, ma permangono criticità a macchia di leopardo, in particolare per i tumori gastrointestinali. Per le resezioni del pancreas, nonostante il raddoppio delle strutture che effettuano almeno cinquanta interventi annui rispetto al 2019, un paziente su cinque viene ancora operato in centri con non più di venti interventi all'anno. La frammentazione è ancora più evidente nella chirurgia del tumore del retto: solo quaranta strutture su circa cinquecento raggiungono la soglia di riferimento di trentatré interventi annui, mentre il quarantuno per cento dei pazienti viene trattato in strutture con volumi non superiori a venti interventi, sebbene sia noto che nei centri a bassi volumi la mortalità è più alta. I progressi più evidenti riguardano seno, prostata e polmone. Per il tumore della mammella, l'ottantanove per cento degli interventi viene effettuato in strutture con almeno centocinquanta operazioni annue, rispetto all'ottantacinque per cento del 2024 e al settantasei per cento del 2019. Per il tumore del polmone, la concentrazione nelle strutture con volumi adeguati passa dal settantadue per cento all'ottantuno per cento.",
+      "category": "salute",
+      "editorialGroup": "salute",
+      "publishedAt": "2026-12-02T14:54:21.000Z",
       "tags": [
-        "attualita"
+        "salute"
       ],
-      "importance": 85,
+      "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 69,
+      "estimatedSeconds": 78,
       "source": {
-        "name": "Il Sole 24 Ore - Finanza",
-        "url": "https://www.ilsole24ore.com/art/banca-d-italia-sanziona-esponenti-e-ex-esponenti-banca-cambiano-1884-AJOYqvYC"
+        "name": "ANSA Salute",
+        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/02/tumore-agenas-ancora-pazienti-operati-in-ospedali-che-fanno-pochi-interventi_de9ca323-5a3e-40d6-9afa-0e9b5a7c02a0.html"
       },
       "analysis": {
-        "mainFact": "Banca d'Italia ha multato ex e attuali esponenti di Banca Cambiano 1884 per 834.500 euro, oltre a 210mila euro alla banca, per carenze organizzative e nei controlli emerse tra febbraio e giugno 2025.",
+        "mainFact": "Il Programma Nazionale Esiti di Agenas mostra progressi nella concentrazione degli interventi oncologici, ma persistono criticità per pancreas e retto, dove molti pazienti vengono operati in centri con pochi casi annui, nonostante la maggiore mortalità documentata.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Banca d'Italia ha multato ex e attuali esponenti di Banca Cambiano 1884 per 834.500 euro, oltre a 210mila euro alla banca, per carenze organizzative e nei controlli emerse tra febbraio e giugno 2025."
+          "Il Programma Nazionale Esiti di Agenas mostra progressi nella concentrazione degli interventi oncologici, ma persistono criticità per pancreas e retto, dove molti pazienti vengono operati in centri con pochi casi annui, nonostante la maggiore mortalità documentata."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": []
+      }
+    },
+    {
+      "id": "story-47724b0314c70e60",
+      "title": "Ospedali: eccellenze concentrate al Nord, mezzo milione rinuncia alle cure",
+      "summary": "Un'analisi Agenas segnala 21 ospedali di eccellenza, tutti al Centro-Nord, mentre 514.655 italiani in povertà sanitaria hanno rinunciato a farmaci e cure nel 2026.",
+      "content": "Secondo l'analisi della Fondazione Poliambulanza sui dati del Programma Nazionale Esiti 2026 pubblicati da Agenas, in Italia ci sono 21 ospedali con voti eccellenti in tutte le aree cliniche. Dieci si trovano in Veneto, quattro in Lombardia, tre in Emilia-Romagna, due in Piemonte, uno in Toscana e uno nella Provincia autonoma di Trento. Nessuna struttura eccellente è al Sud. La valutazione sintetica riguarda otto aree cliniche e trenta indicatori principali. Tra i migliori si conferma l'Humanitas di Rozzano e compare il Policlinico Santo Stefano di Prato. Parallelamente, il tredicesimo rapporto dell'Osservatorio Povertà Sanitaria Banco Farmaceutico stima che nel 2026 mezzo milione di italiani, precisamente 514.655 persone, abbia rinunciato a farmaci e cure per difficoltà economiche, con un aumento del 2,5 per cento rispetto al 2025. Di questi, 117.855 sono minori. Il rapporto evidenzia anche disuguaglianze nella prevenzione: tra i redditi più bassi solo il 13 per cento ha effettuato un esame alla prostata contro il 27,7 per cento, e solo il 15,2 per cento ha fatto un controllo dei nei contro il 31,6 per cento. Infine, Agenas segnala che tra 1.066 ospedali valutati nel 2025, 848 presentano lacune negli standard di qualità, mentre 18 strutture, prevalentemente piccole, hanno livelli bassi o molto bassi in tutti gli ambiti analizzati.",
+      "spokenText": "Secondo l'analisi della Fondazione Poliambulanza sui dati del Programma Nazionale Esiti 2026 pubblicati da Agenas, in Italia ci sono 21 ospedali con voti eccellenti in tutte le aree cliniche. Dieci si trovano in Veneto, quattro in Lombardia, tre in Emilia-Romagna, due in Piemonte, uno in Toscana e uno nella Provincia autonoma di Trento. Nessuna struttura eccellente è al Sud. La valutazione sintetica riguarda otto aree cliniche e trenta indicatori principali. Tra i migliori si conferma l'Humanitas di Rozzano e compare il Policlinico Santo Stefano di Prato. Parallelamente, il tredicesimo rapporto dell'Osservatorio Povertà Sanitaria Banco Farmaceutico stima che nel 2026 mezzo milione di italiani, precisamente 514.655 persone, abbia rinunciato a farmaci e cure per difficoltà economiche, con un aumento del 2,5 per cento rispetto al 2025. Di questi, 117.855 sono minori. Il rapporto evidenzia anche disuguaglianze nella prevenzione: tra i redditi più bassi solo il 13 per cento ha effettuato un esame alla prostata contro il 27,7 per cento, e solo il 15,2 per cento ha fatto un controllo dei nei contro il 31,6 per cento. Infine, Agenas segnala che tra 1.066 ospedali valutati nel 2025, 848 presentano lacune negli standard di qualità, mentre 18 strutture, prevalentemente piccole, hanno livelli bassi o molto bassi in tutti gli ambiti analizzati.",
+      "category": "altro",
+      "editorialGroup": "salute",
+      "publishedAt": "2026-12-02T16:59:38.000Z",
+      "tags": [
+        "altro"
+      ],
+      "importance": 55,
+      "mustInclude": false,
+      "estimatedSeconds": 84,
+      "source": {
+        "name": "ANSA Salute",
+        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/02/agenas-848-ospedali-con-lacune-in-standard-qualita-18-a-livelli-piu-bassi_29a11547-a2ae-465f-b0a2-abc7eb358295.html"
+      },
+      "analysis": {
+        "mainFact": "Un'analisi Agenas segnala 21 ospedali di eccellenza, tutti al Centro-Nord, mentre 514.655 italiani in povertà sanitaria hanno rinunciato a farmaci e cure nel 2026.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Un'analisi Agenas segnala 21 ospedali di eccellenza, tutti al Centro-Nord, mentre 514.655 italiani in povertà sanitaria hanno rinunciato a farmaci e cure nel 2026."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "1884",
-          "834.500",
-          "2025"
+          "21",
+          "514.655",
+          "2026"
         ]
       }
     },
     {
-      "id": "story-b5ac8f16a952559d",
-      "title": "Del Vecchio incassa 37 milioni dall'AI, ma l'eredità Delfin resta in tribunale",
-      "summary": "Leonardo Maria Del Vecchio ha realizzato una plusvalenza di oltre 32 milioni di dollari investendo nell'AI tramite Sound Ventures, mentre le cause ereditarie su Delfin si trascinano con un nuovo rinvio a febbraio in Lussemburgo.",
-      "content": "Leonardo Maria Del Vecchio ha capitalizzato la scommessa sull'intelligenza artificiale. L'imprenditore, azionista di Delfin con il 12,5 per cento, ha reso noto tramite il social network X di aver investito tre anni fa 4,6 milioni di dollari nel fondo Sound Ventures, guidato da Ashton Kutcher e Guy Oseary, ottenendo un ritorno di 37 milioni di dollari. Si tratta di un multiplo di 8,1 al netto del carried interest, con un IRR netto dell'89 per cento e una plusvalenza superiore a 32 milioni di dollari. La posizione in Anthropic pesava circa il 75 per cento dell'investimento, realizzato a una valutazione implicita di circa 1,25 miliardi di dollari, successivamente confermata dal timing di un'IPO a circa 1,2 miliardi di dollari. Sul fronte familiare, invece, si allungano i tempi per la sistemazione dell'eredità e degli assetti di Delfin, la holding di famiglia legata al colosso EssilorLuxottica. Il tribunale del Lussemburgo ha rinviato a febbraio l'udienza tra Leonardo Maria Del Vecchio e Rocco Basilico, allargando il procedimento anche alla notifica a Clemente Del Vecchio e alla vendita di una parte delle azioni acquistate da Basilico. Finché la posizione di Basilico resta sub iudice, l'incertezza toccherebbe anche chi ha già rilevato quote della finanziaria da lui e i possibili acquirenti del resto della partecipazione.",
-      "spokenText": "Leonardo Maria Del Vecchio ha capitalizzato la scommessa sull'intelligenza artificiale. L'imprenditore, azionista di Delfin con il 12,5 per cento, ha reso noto tramite il social network X di aver investito tre anni fa 4,6 milioni di dollari nel fondo Sound Ventures, guidato da Ashton Kutcher e Guy Oseary, ottenendo un ritorno di 37 milioni di dollari. Si tratta di un multiplo di 8,1 al netto del carried interest, con un IRR netto dell'89 per cento e una plusvalenza superiore a 32 milioni di dollari. La posizione in Anthropic pesava circa il 75 per cento dell'investimento, realizzato a una valutazione implicita di circa 1,25 miliardi di dollari, successivamente confermata dal timing di un'IPO a circa 1,2 miliardi di dollari. Sul fronte familiare, invece, si allungano i tempi per la sistemazione dell'eredità e degli assetti di Delfin, la holding di famiglia legata al colosso EssilorLuxottica. Il tribunale del Lussemburgo ha rinviato a febbraio l'udienza tra Leonardo Maria Del Vecchio e Rocco Basilico, allargando il procedimento anche alla notifica a Clemente Del Vecchio e alla vendita di una parte delle azioni acquistate da Basilico. Finché la posizione di Basilico resta sub iudice, l'incertezza toccherebbe anche chi ha già rilevato quote della finanziaria da lui e i possibili acquirenti del resto della partecipazione.",
-      "category": "altro",
-      "editorialGroup": "finanza",
-      "publishedAt": "2026-12-01T16:23:59.000Z",
+      "id": "story-99ab4d561022a029",
+      "title": "Sostenibilità medievale: il passato insegna l'economia circolare",
+      "summary": "La storica Annette Kehnel mostra come nel Medioevo ridurre, riutilizzare e riciclare fosse normale per preservare i mezzi di sussistenza, offrendo spunti per affrontare le crisi ambientali attuali.",
+      "content": "Secondo la storica Annette Kehnel, professoressa all'Università di Mannheim, l'economia circolare non è un'invenzione moderna. Nel suo libro L'Età verde, pubblicato in Italia da Il Saggiatore, spiega che nel Medioevo ridurre, riutilizzare e riciclare era la normalità. L'obiettivo non era difendere l'ambiente in senso attuale, ma preservare i mezzi di sussistenza, con risultati paragonabili agli obiettivi di sostenibilità odierni. Kehnel osserva che l'esaltazione del progresso è iniziata solo nel Settecento, mentre nella seconda metà del Novecento sembra essersi dimenticato il valore del riuso. Tra gli esempi citati, i terreni lasciati a maggese, il trasporto dei tronchi lungo i fiumi e il dominio del mercato della seconda mano per tessili e arredi fino all'Ottocento. Tra il Quattrocento e il Cinquecento, il microcredito era una pratica quotidiana nelle città europee, mentre nel Tredicesimo secolo sorsero i beghinaggi, comunità di donne autonome basate su mutualismo e autoproduzione, simili agli attuali cohousing. L'autrice invita a riconsiderare il Medioevo non come un'epoca primitiva, ma come una fonte di ispirazione per modelli economici alternativi e non lineari, capaci di guardare al lungo termine e alle generazioni future.",
+      "spokenText": "Secondo la storica Annette Kehnel, professoressa all'Università di Mannheim, l'economia circolare non è un'invenzione moderna. Nel suo libro L'Età verde, pubblicato in Italia da Il Saggiatore, spiega che nel Medioevo ridurre, riutilizzare e riciclare era la normalità. L'obiettivo non era difendere l'ambiente in senso attuale, ma preservare i mezzi di sussistenza, con risultati paragonabili agli obiettivi di sostenibilità odierni. Kehnel osserva che l'esaltazione del progresso è iniziata solo nel Settecento, mentre nella seconda metà del Novecento sembra essersi dimenticato il valore del riuso. Tra gli esempi citati, i terreni lasciati a maggese, il trasporto dei tronchi lungo i fiumi e il dominio del mercato della seconda mano per tessili e arredi fino all'Ottocento. Tra il Quattrocento e il Cinquecento, il microcredito era una pratica quotidiana nelle città europee, mentre nel Tredicesimo secolo sorsero i beghinaggi, comunità di donne autonome basate su mutualismo e autoproduzione, simili agli attuali cohousing. L'autrice invita a riconsiderare il Medioevo non come un'epoca primitiva, ma come una fonte di ispirazione per modelli economici alternativi e non lineari, capaci di guardare al lungo termine e alle generazioni future.",
+      "category": "scienza",
+      "editorialGroup": "scienza",
+      "publishedAt": "2026-11-27T07:00:00.000Z",
       "tags": [
-        "altro"
+        "scienza"
       ],
-      "importance": 52,
+      "importance": 100,
       "mustInclude": false,
-      "estimatedSeconds": 84,
+      "estimatedSeconds": 73,
       "source": {
-        "name": "Il Sole 24 Ore - Finanza",
-        "url": "https://www.ilsole24ore.com/art/leonardo-maria-vecchio-capitalizza-sull-ai-mentre-si-allungano-controversie-ereditarie-delfin-AJ7r5aYC"
+        "name": "Scienza in rete",
+        "url": "https://www.scienzainrete.it/articoli/eta-verde-kehnel-sostenibilita-medioevo/"
       },
       "analysis": {
-        "mainFact": "Leonardo Maria Del Vecchio ha realizzato una plusvalenza di oltre 32 milioni di dollari investendo nell'AI tramite Sound Ventures, mentre le cause ereditarie su Delfin si trascinano con un nuovo rinvio a febbraio in Lussemburgo.",
+        "mainFact": "La storica Annette Kehnel mostra come nel Medioevo ridurre, riutilizzare e riciclare fosse normale per preservare i mezzi di sussistenza, offrendo spunti per affrontare le crisi ambientali attuali.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Leonardo Maria Del Vecchio ha realizzato una plusvalenza di oltre 32 milioni di dollari investendo nell'AI tramite Sound Ventures, mentre le cause ereditarie su Delfin si trascinano con un nuovo rinvio a febbraio in Lussemburgo."
+          "La storica Annette Kehnel mostra come nel Medioevo ridurre, riutilizzare e riciclare fosse normale per preservare i mezzi di sussistenza, offrendo spunti per affrontare le crisi ambientali attuali."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": []
+      }
+    },
+    {
+      "id": "story-7783d44894960b49",
+      "title": "Ibridi tra specie: l’impatto umano sulla biodiversità",
+      "summary": "Una revisione su Mammal Review documenta 289 casi di ibridazione antropogenica in circa cento specie di mammiferi, un fenomeno che gli esperti ritengono ancora sottovalutato per la conservazione della biodiversità.",
+      "content": "Un articolo pubblicato nell’ottobre del 2026 sulla rivista Mammal Review ha documentato 289 casi di studio relativi all’ibridazione antropogenica, ovvero l’incrocio tra specie causato direttamente o indirettamente dall’attività umana, in circa cento specie di mammiferi. Secondo alcuni ricercatori, tra cui Paolo Ciucci della Sapienza Università di Roma, coautore della revisione, l’impatto di questo fenomeno sulla biodiversità è ancora sottovalutato. Le cause principali includono la frammentazione degli habitat, il cambiamento climatico, la traslocazione di specie, la mortalità causata dall’uomo e l’introduzione di specie aliene. Un esempio concreto è quello del lupo orientale nell’Algonquin Provincial Park, in Ontario, che si ibrida con il coyote. Gli esperti spiegano che la riduzione della densità dei lupi, dovuta anche a trappole e armi da fuoco al di fuori delle aree protette, rende più probabile l’accoppiamento con i coyote e gli ibridi. Questo ha conseguenze ecologiche: gli animali più simili al coyote predano meno prede di grandi dimensioni, come alci e cervi, alterando gli equilibri dell’ecosistema. I ricercatori sottolineano che, sebbene esistano tecniche per contenere il problema, i dati sulla loro efficacia sono limitati e la gestione della conservazione è spesso sporadica e poco basata sull’evidenza scientifica.",
+      "spokenText": "Un articolo pubblicato nell’ottobre del 2026 sulla rivista Mammal Review ha documentato 289 casi di studio relativi all’ibridazione antropogenica, ovvero l’incrocio tra specie causato direttamente o indirettamente dall’attività umana, in circa cento specie di mammiferi. Secondo alcuni ricercatori, tra cui Paolo Ciucci della Sapienza Università di Roma, coautore della revisione, l’impatto di questo fenomeno sulla biodiversità è ancora sottovalutato. Le cause principali includono la frammentazione degli habitat, il cambiamento climatico, la traslocazione di specie, la mortalità causata dall’uomo e l’introduzione di specie aliene. Un esempio concreto è quello del lupo orientale nell’Algonquin Provincial Park, in Ontario, che si ibrida con il coyote. Gli esperti spiegano che la riduzione della densità dei lupi, dovuta anche a trappole e armi da fuoco al di fuori delle aree protette, rende più probabile l’accoppiamento con i coyote e gli ibridi. Questo ha conseguenze ecologiche: gli animali più simili al coyote predano meno prede di grandi dimensioni, come alci e cervi, alterando gli equilibri dell’ecosistema. I ricercatori sottolineano che, sebbene esistano tecniche per contenere il problema, i dati sulla loro efficacia sono limitati e la gestione della conservazione è spesso sporadica e poco basata sull’evidenza scientifica.",
+      "category": "scienza",
+      "editorialGroup": "scienza",
+      "publishedAt": "2026-12-02T07:00:00.000Z",
+      "tags": [
+        "scienza"
+      ],
+      "importance": 82,
+      "mustInclude": false,
+      "estimatedSeconds": 77,
+      "source": {
+        "name": "Scienza in rete",
+        "url": "https://www.scienzainrete.it/articoli/ibridazione-antropogenica-biodiversita/"
+      },
+      "analysis": {
+        "mainFact": "Una revisione su Mammal Review documenta 289 casi di ibridazione antropogenica in circa cento specie di mammiferi, un fenomeno che gli esperti ritengono ancora sottovalutato per la conservazione della biodiversità.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Una revisione su Mammal Review documenta 289 casi di ibridazione antropogenica in circa cento specie di mammiferi, un fenomeno che gli esperti ritengono ancora sottovalutato per la conservazione della biodiversità."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "32"
+          "289"
         ]
+      }
+    },
+    {
+      "id": "story-041d644218d9ac53",
+      "title": "Huang alla Camera: Nvidia e i chip verso la Cina",
+      "summary": "Il CEO di Nvidia Jensen Huang è atteso a un'udienza pubblica al Senato dopo che i parlamentari hanno rilevato contraddizioni tra le sue dichiarazioni e quelle del legale aziendale. Al centro ci sono i presunti trasferimenti di chip avanzati verso la Cina e le relazioni con una donna sospettata di spionaggio.",
+      "content": "Il capo di Nvidia Jensen Huang sarà interrogato giovedì in un'udienza pubblica e in diretta davanti a una commissione del Senato, dopo un colloquio a porte chiuse durato quasi dodici ore. I parlamentari hanno riferito di contraddizioni tra le sue risposte e quelle del consigliere generale Tim Teter, definito più diretto. Al centro dell'attenzione ci sono i sospetti che chip avanzati di Nvidia, tra cui i modelli Blackwell, siano finiti in Cina nonostante il divieto vigente dal 2022 per timore che possano rafforzare le capacità militari e tecnologiche di Pechino. Huang dovrà anche chiarire la sua relazione con una donna sospettata di spionaggio per la Cina, già dirigente di MegaSpeed, società singaporese sotto indagine dal 2014 per presunti trasferimenti di chip. Nvidia ha negato di aver venduto chip soggetti a restrizioni a clienti ritenuti in grado di deviarli verso la Cina. Il CEO ha inoltre annunciato nuove strutture interne per il controllo delle esportazioni e la sicurezza nazionale. La Cina ha smentito ogni accusa di spionaggio. L'udienza potrebbe avere conseguenze significative per Huang e per l'azienda, mentre restano aperte domande sul ruolo dell'amministrazione Trump nel suo reintegro come amministratore delegato dopo le dimissioni.",
+      "spokenText": "Il capo di Nvidia Jensen Huang sarà interrogato giovedì in un'udienza pubblica e in diretta davanti a una commissione del Senato, dopo un colloquio a porte chiuse durato quasi dodici ore. I parlamentari hanno riferito di contraddizioni tra le sue risposte e quelle del consigliere generale Tim Teter, definito più diretto. Al centro dell'attenzione ci sono i sospetti che chip avanzati di Nvidia, tra cui i modelli Blackwell, siano finiti in Cina nonostante il divieto vigente dal 2022 per timore che possano rafforzare le capacità militari e tecnologiche di Pechino. Huang dovrà anche chiarire la sua relazione con una donna sospettata di spionaggio per la Cina, già dirigente di MegaSpeed, società singaporese sotto indagine dal 2014 per presunti trasferimenti di chip. Nvidia ha negato di aver venduto chip soggetti a restrizioni a clienti ritenuti in grado di deviarli verso la Cina. Il CEO ha inoltre annunciato nuove strutture interne per il controllo delle esportazioni e la sicurezza nazionale. La Cina ha smentito ogni accusa di spionaggio. L'udienza potrebbe avere conseguenze significative per Huang e per l'azienda, mentre restano aperte domande sul ruolo dell'amministrazione Trump nel suo reintegro come amministratore delegato dopo le dimissioni.",
+      "category": "tecnologia",
+      "editorialGroup": "finanza",
+      "publishedAt": "2026-12-03T05:14:35.000Z",
+      "tags": [
+        "tecnologia"
+      ],
+      "importance": 55,
+      "mustInclude": false,
+      "estimatedSeconds": 78,
+      "source": {
+        "name": "BBC News - Business",
+        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+      },
+      "analysis": {
+        "mainFact": "Il CEO di Nvidia Jensen Huang è atteso a un'udienza pubblica al Senato dopo che i parlamentari hanno rilevato contraddizioni tra le sue dichiarazioni e quelle del legale aziendale. Al centro ci sono i presunti trasferimenti di chip avanzati verso la Cina e le relazioni con una donna sospettata di spionaggio.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Il CEO di Nvidia Jensen Huang è atteso a un'udienza pubblica al Senato dopo che i parlamentari hanno rilevato contraddizioni tra le sue dichiarazioni e quelle del legale aziendale. Al centro ci sono i presunti trasferimenti di chip avanzati verso la Cina e le relazioni con una donna sospettata di spionaggio."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": []
       }
     }
   ]
