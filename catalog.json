@@ -1,98 +1,96 @@
 {
   "schemaVersion": 1,
-  "catalogId": "daily-quid-2026-12-03-0be1613e6f8d",
-  "generatedAt": "2026-12-03T06:05:16.423Z",
+  "catalogId": "daily-quid-2026-12-04-dc76410fae0e",
+  "generatedAt": "2026-12-04T14:14:55.993Z",
   "edition": "manual",
   "language": "it-IT",
   "stories": [
     {
-      "id": "story-429543c7b5d0616e",
-      "title": "Stellantis debole a Piazza Affari dopo i dati sulle immatricolazioni",
-      "summary": "A novembre le vendite di Stellantis sono rimaste stabili in Italia ma sono cresciute meno del mercato, mentre negli Stati Uniti sono calate del 18,8%. Gli analisti di Banca Akros e Intermonte confermano il giudizio neutrale sul titolo.",
-      "content": "Stellantis chiude in debolezza a Piazza Affari dopo i dati sulle immatricolazioni di novembre. In Italia le vendite del gruppo sono cresciute dell'1,2 per cento su base annua, a 29.900 unità, facendo peggio del mercato complessivo, che è avanzato del 5,16 per cento. La quota di mercato mensile è scesa al 22,9 per cento, dal 23 per cento di ottobre. Includendo Leapmotor, le immatricolazioni sono rimaste sostanzialmente stabili a 31.800 unità, con una quota combinata salita al 24,3 per cento. Negli Stati Uniti la performance è stata più debole: le vendite sono calate del 18,8 per cento su base annua, a 84.000 unità, mentre il mercato si è contratto del 6,7 per cento. La flessione è stata determinata principalmente dai veicoli commerciali leggeri e dai pick-up. Gli analisti di Banca Akros sottolineano che i dati evidenziano il perdurare delle difficoltà di Stellantis in entrambi i mercati e confermano la raccomandazione Neutral con target price a 4,5 euro. Anche Intermonte, con rating neutral e target price a 5 euro, giudica i risultati di novembre sotto le attese, citando l'accelerazione della pressione competitiva dei costruttori cinesi, le cui immatricolazioni sono cresciute del 133 per cento anno su anno.",
-      "spokenText": "Stellantis chiude in debolezza a Piazza Affari dopo i dati sulle immatricolazioni di novembre. In Italia le vendite del gruppo sono cresciute dell'1,2 per cento su base annua, a 29.900 unità, facendo peggio del mercato complessivo, che è avanzato del 5,16 per cento. La quota di mercato mensile è scesa al 22,9 per cento, dal 23 per cento di ottobre. Includendo Leapmotor, le immatricolazioni sono rimaste sostanzialmente stabili a 31.800 unità, con una quota combinata salita al 24,3 per cento. Negli Stati Uniti la performance è stata più debole: le vendite sono calate del 18,8 per cento su base annua, a 84.000 unità, mentre il mercato si è contratto del 6,7 per cento. La flessione è stata determinata principalmente dai veicoli commerciali leggeri e dai pick-up. Gli analisti di Banca Akros sottolineano che i dati evidenziano il perdurare delle difficoltà di Stellantis in entrambi i mercati e confermano la raccomandazione Neutral con target price a 4,5 euro. Anche Intermonte, con rating neutral e target price a 5 euro, giudica i risultati di novembre sotto le attese, citando l'accelerazione della pressione competitiva dei costruttori cinesi, le cui immatricolazioni sono cresciute del 133 per cento anno su anno.",
-      "category": "altro",
-      "editorialGroup": "finanza",
-      "publishedAt": "2026-12-02T11:45:48.000Z",
+      "id": "story-98154299d83f10df",
+      "title": "Epidemiologia popolare: imparziale ma non neutrale",
+      "summary": "Il nuovo libro di Fabrizio Bianchi propone un approccio all'epidemiologia ambientale che unisce rigore scientifico e impegno per la giustizia, distinguendo tra soglia di dimostrazione scientifica e soglia di intervento per la salute pubblica.",
+      "content": "Nel suo nuovo libro, Epidemiologia popolare in zone di sacrificio, l'epidemiologo Fabrizio Bianchi raccoglie quarant'anni di studi condotti nei territori più inquinati d'Italia, da Taranto alla Terra dei Fuochi, fino alla Val d'Agri e al Veneto dei PFAS. L'opera, pubblicata da Edizioni ETS, si rivolge a cittadini, medici e amministratori per offrire uno strumento capace di orientarsi nell'incertezza scientifica. Il punto centrale del saggio è la distinzione tra la soglia necessaria per dimostrare un nesso causale e quella per agire in termini di prevenzione. Bianchi sostiene che un ricercatore possa essere imparziale nel metodo, ma non neutrale di fronte alle disuguaglianze sanitarie. Il libro analizza come esposizioni ambientali e svantaggio sociale si sommino nelle cosiddette zone di sacrificio, spostando il focus dall'entità dell'inquinamento a chi ne sopporta effettivamente gli effetti sulla salute.",
+      "spokenText": "Nel suo nuovo libro, Epidemiologia popolare in zone di sacrificio, l'epidemiologo Fabrizio Bianchi raccoglie quarant'anni di studi condotti nei territori più inquinati d'Italia, da Taranto alla Terra dei Fuochi, fino alla Val d'Agri e al Veneto dei PFAS. L'opera, pubblicata da Edizioni ETS, si rivolge a cittadini, medici e amministratori per offrire uno strumento capace di orientarsi nell'incertezza scientifica. Il punto centrale del saggio è la distinzione tra la soglia necessaria per dimostrare un nesso causale e quella per agire in termini di prevenzione. Bianchi sostiene che un ricercatore possa essere imparziale nel metodo, ma non neutrale di fronte alle disuguaglianze sanitarie. Il libro analizza come esposizioni ambientali e svantaggio sociale si sommino nelle cosiddette zone di sacrificio, spostando il focus dall'entità dell'inquinamento a chi ne sopporta effettivamente gli effetti sulla salute.",
+      "category": "cultura",
+      "editorialGroup": "scienza",
+      "publishedAt": "2026-11-25T07:00:00.000Z",
       "tags": [
-        "altro"
+        "cultura"
       ],
-      "importance": 55,
+      "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 79,
+      "estimatedSeconds": 53,
       "source": {
-        "name": "Il Sole 24 Ore - Finanza",
-        "url": "https://www.ilsole24ore.com/art/stellantis-debole-piazza-affari-i-dati-immatricolazioni-AJfxlWZC"
+        "name": "Scienza in rete",
+        "url": "https://www.scienzainrete.it/articoli/epidemiologia-popolare-imparziale-non-neutrale/"
       },
       "analysis": {
-        "mainFact": "A novembre le vendite di Stellantis sono rimaste stabili in Italia ma sono cresciute meno del mercato, mentre negli Stati Uniti sono calate del 18,8%. Gli analisti di Banca Akros e Intermonte confermano il giudizio neutrale sul titolo.",
+        "mainFact": "Il nuovo libro di Fabrizio Bianchi propone un approccio all'epidemiologia ambientale che unisce rigore scientifico e impegno per la giustizia, distinguendo tra soglia di dimostrazione scientifica e soglia di intervento per la salute pubblica.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "A novembre le vendite di Stellantis sono rimaste stabili in Italia ma sono cresciute meno del mercato, mentre negli Stati Uniti sono calate del 18,8%. Gli analisti di Banca Akros e Intermonte confermano il giudizio neutrale sul titolo."
+          "Il nuovo libro di Fabrizio Bianchi propone un approccio all'epidemiologia ambientale che unisce rigore scientifico e impegno per la giustizia, distinguendo tra soglia di dimostrazione scientifica e soglia di intervento per la salute pubblica."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "18,8"
-        ]
+        "numbersAndDates": []
       }
     },
     {
-      "id": "story-bd0fe54f435b4243",
-      "title": "ECT e clozapina: sequenza terapeutica nel disturbo dello spettro schizofrenico",
-      "summary": "Uno studio giapponese su oltre 3.200 pazienti mostra che la clozapina viene avviata più spesso dopo l'elettroconvulsivoterapia che prima, solitamente entro un anno, ma resta poco utilizzata nonostante la gravità clinica.",
-      "content": "Uno studio pubblicato su BJPsych Open ha analizzato i percorsi terapeutici reali di 3.213 pazienti con disturbi dello spettro schizofrenico che hanno ricevuto elettroconvulsivoterapia in Giappone, tra l'aprile 2008 e il marzo 2025. I ricercatori hanno confrontato l'avvio della clozapina, trattamento raccomandato per la schizofrenia resistente, con la prima seduta di elettroconvulsivoterapia. Solo il 4,1 per cento dei pazienti ha ricevuto clozapina durante il periodo osservato. L'avvio è avvenuto più frequentemente dopo l'elettroconvulsivoterapia che prima: 78 pazienti, pari al 2,4 per cento, contro 52, pari all'1,6 per cento. Tra chi ha iniziato la clozapina dopo o contestualmente all'elettroconvulsivoterapia, il 65,8 per cento lo ha fatto entro un anno dalla prima seduta. Gli autori suggeriscono che i due trattamenti possano talvolta far parte di un percorso sequenziale comune nella pratica psichiatrica di routine. Tuttavia, la clozapina è rimasta poco utilizzata nonostante la gravità della malattia implicata dal ricorso all'elettroconvulsivoterapia. I dati derivano da un database nazionale di rimborsi ospedalieri e non permettono di stabilire relazioni di causalità.",
-      "spokenText": "Uno studio pubblicato su BJPsych Open ha analizzato i percorsi terapeutici reali di 3.213 pazienti con disturbi dello spettro schizofrenico che hanno ricevuto elettroconvulsivoterapia in Giappone, tra l'aprile 2008 e il marzo 2025. I ricercatori hanno confrontato l'avvio della clozapina, trattamento raccomandato per la schizofrenia resistente, con la prima seduta di elettroconvulsivoterapia. Solo il 4,1 per cento dei pazienti ha ricevuto clozapina durante il periodo osservato. L'avvio è avvenuto più frequentemente dopo l'elettroconvulsivoterapia che prima: 78 pazienti, pari al 2,4 per cento, contro 52, pari all'1,6 per cento. Tra chi ha iniziato la clozapina dopo o contestualmente all'elettroconvulsivoterapia, il 65,8 per cento lo ha fatto entro un anno dalla prima seduta. Gli autori suggeriscono che i due trattamenti possano talvolta far parte di un percorso sequenziale comune nella pratica psichiatrica di routine. Tuttavia, la clozapina è rimasta poco utilizzata nonostante la gravità della malattia implicata dal ricorso all'elettroconvulsivoterapia. I dati derivano da un database nazionale di rimborsi ospedalieri e non permettono di stabilire relazioni di causalità.",
+      "id": "story-d0faf2fce66e54bd",
+      "title": "Clozapina e pattern di Brugada: un caso di risoluzione in sette giorni",
+      "summary": "Un report su BJPsych Open descrive un paziente con disturbo schizoaffettivo resistente al trattamento in cui il pattern di Brugada tipo 1 è comparso durante il titolaggio di clozapina e litio, insieme a una crisi epilettica; l'interruzione del litio, la riduzione della clozapina e l'avvio di brivaracetam hanno portato alla risoluzione dell'anomalia ECG in una settimana.",
+      "content": "Un caso pubblicato su BJPsych Open getta luce sulla gestione clinica del pattern di Brugada tipo 1 in pazienti trattati con clozapina. Il paziente, un uomo di 35 anni con disturbo schizoaffettivo, tipo bipolare, resistente al trattamento, ha mostrato l'anomalia elettrocardiografica durante il titolaggio di clozapina a 325 milligrammi al giorno e litio a 450 milligrammi al giorno. Nello stesso giorno ha avuto una crisi epilettica generalizzata. Di fronte a questo quadro, cardiologia, neurologia, psichiatria e farmacia hanno tenuto una riunione multidisciplinare per definire il piano terapeutico. Il litio è stato sospeso, la clozapina ridotta a 100 milligrammi al giorno e il paziente ha iniziato brivaracetam come antiepilettico. Sette giorni dopo, un elettrocardiogramma di controllo ha mostrato la risoluzione del pattern di Brugada tipo 1 e il paziente si è stabilizzato. Gli autori sottolineano che il caso offre spunti per la gestione di pazienti con pattern di Brugada in trattamento con clozapina, ma si tratta di un'osservazione singola, quindi i risultati non possono essere generalizzati a tutti i pazienti.",
+      "spokenText": "Un caso pubblicato su BJPsych Open getta luce sulla gestione clinica del pattern di Brugada tipo 1 in pazienti trattati con clozapina. Il paziente, un uomo di 35 anni con disturbo schizoaffettivo, tipo bipolare, resistente al trattamento, ha mostrato l'anomalia elettrocardiografica durante il titolaggio di clozapina a 325 milligrammi al giorno e litio a 450 milligrammi al giorno. Nello stesso giorno ha avuto una crisi epilettica generalizzata. Di fronte a questo quadro, cardiologia, neurologia, psichiatria e farmacia hanno tenuto una riunione multidisciplinare per definire il piano terapeutico. Il litio è stato sospeso, la clozapina ridotta a 100 milligrammi al giorno e il paziente ha iniziato brivaracetam come antiepilettico. Sette giorni dopo, un elettrocardiogramma di controllo ha mostrato la risoluzione del pattern di Brugada tipo 1 e il paziente si è stabilizzato. Gli autori sottolineano che il caso offre spunti per la gestione di pazienti con pattern di Brugada in trattamento con clozapina, ma si tratta di un'osservazione singola, quindi i risultati non possono essere generalizzati a tutti i pazienti.",
       "category": "altro",
       "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
       "tags": [
         "altro"
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 67,
+      "estimatedSeconds": 68,
       "source": {
         "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12151?rft_dat=source%3Ddrss"
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12164?rft_dat=source%3Ddrss"
       },
       "analysis": {
-        "mainFact": "Uno studio giapponese su oltre 3.200 pazienti mostra che la clozapina viene avviata più spesso dopo l'elettroconvulsivoterapia che prima, solitamente entro un anno, ma resta poco utilizzata nonostante la gravità clinica.",
+        "mainFact": "Un report su BJPsych Open descrive un paziente con disturbo schizoaffettivo resistente al trattamento in cui il pattern di Brugada tipo 1 è comparso durante il titolaggio di clozapina e litio, insieme a una crisi epilettica; l'interruzione del litio, la riduzione della clozapina e l'avvio di brivaracetam hanno portato alla risoluzione dell'anomalia ECG in una settimana.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Uno studio giapponese su oltre 3.200 pazienti mostra che la clozapina viene avviata più spesso dopo l'elettroconvulsivoterapia che prima, solitamente entro un anno, ma resta poco utilizzata nonostante la gravità clinica."
+          "Un report su BJPsych Open descrive un paziente con disturbo schizoaffettivo resistente al trattamento in cui il pattern di Brugada tipo 1 è comparso durante il titolaggio di clozapina e litio, insieme a una crisi epilettica; l'interruzione del litio, la riduzione della clozapina e l'avvio di brivaracetam hanno portato alla risoluzione dell'anomalia ECG in una settimana."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "3.200"
+          "1"
         ]
       }
     },
     {
-      "id": "story-aa0cb70b1ad589b1",
-      "title": "CBT efficace per il disturbo di dismorfia corporea in età evolutiva",
-      "summary": "Una revisione sistematica e meta-analisi pubblicata su BJPsych Open conferma l'efficacia della terapia cognitivo-comportamentale adattata per bambini e adolescenti con disturbo di dismorfia corporea, con riduzione marcata dei sintomi e mantenimento dei risultati a sei mesi.",
-      "content": "Una revisione sistematica e meta-analisi pubblicata su BJPsych Open ha analizzato l'efficacia della terapia cognitivo-comportamentale adattata per bambini e adolescenti con disturbo di dismorfia corporea. Gli autori hanno esaminato otto studi, sei dei quali inclusi nell'analisi quantitativa, seguendo le linee guida Prisma e consultando PubMed, Scopus ed Embase. I risultati mostrano una riduzione ampia e statisticamente significativa della gravità del disturbo dopo il trattamento, con un indice di effetto di meno 1,69 e un intervallo di confidenza tra meno 2,11 e meno 1,27, con p inferiore a 0,001. Miglioramenti significativi sono stati osservati anche per i sintomi depressivi, l'ansia legata all'aspetto, la gravità globale, il funzionamento globale e la consapevolezza della malattia, tutti con p inferiore a 0,001. I guadagni ottenuti sono stati mantenuti nel tempo: la gravità del disturbo non è cambiata significativamente tra il post-trattamento e i tre mesi di follow-up ed è diminuita ulteriormente a sei mesi. Gli autori attribuiscono questi risultati alla terapia cognitivo-comportamentale che incorpora esposizione e prevenzione della risposta, indicandola come intervento di prima linea. Tuttavia, segnalano eterogeneità tra gli studi e progetti non controllati, sottolineando la necessità di trial randomizzati più ampi. La revisione è registrata su Prospero con il numero CRD420251075872.",
-      "spokenText": "Una revisione sistematica e meta-analisi pubblicata su BJPsych Open ha analizzato l'efficacia della terapia cognitivo-comportamentale adattata per bambini e adolescenti con disturbo di dismorfia corporea. Gli autori hanno esaminato otto studi, sei dei quali inclusi nell'analisi quantitativa, seguendo le linee guida Prisma e consultando PubMed, Scopus ed Embase. I risultati mostrano una riduzione ampia e statisticamente significativa della gravità del disturbo dopo il trattamento, con un indice di effetto di meno 1,69 e un intervallo di confidenza tra meno 2,11 e meno 1,27, con p inferiore a 0,001. Miglioramenti significativi sono stati osservati anche per i sintomi depressivi, l'ansia legata all'aspetto, la gravità globale, il funzionamento globale e la consapevolezza della malattia, tutti con p inferiore a 0,001. I guadagni ottenuti sono stati mantenuti nel tempo: la gravità del disturbo non è cambiata significativamente tra il post-trattamento e i tre mesi di follow-up ed è diminuita ulteriormente a sei mesi. Gli autori attribuiscono questi risultati alla terapia cognitivo-comportamentale che incorpora esposizione e prevenzione della risposta, indicandola come intervento di prima linea. Tuttavia, segnalano eterogeneità tra gli studi e progetti non controllati, sottolineando la necessità di trial randomizzati più ampi. La revisione è registrata su Prospero con il numero CRD420251075872.",
-      "category": "tecnologia",
+      "id": "story-541ede519580f329",
+      "title": "Comportamenti ripetitivi focalizzati sul corpo: comuni e spesso sottovalutati negli adolescenti",
+      "summary": "Uno studio trasversale britannico su un ampio campione scolastico mostra che la maggior parte degli adolescenti manifesta almeno un comportamento ripetitivo focalizzato sul corpo, ma circa uno su dieci lo vive con disagio significativo, associato a sintomi internalizzanti e bullismo.",
+      "content": "Uno studio trasversale pubblicato su BMJ Mental Health, basato sull'OxWell Student Survey, indaga i comportamenti ripetitivi focalizzati sul corpo negli adolescenti, come strapparsi i capelli o staccarsi la pelle. I ricercatori sottolineano che questi comportamenti sono stati finora studiati soprattutto come disturbi separati nelle popolazioni adulte, con poche informazioni sulla loro co-occorsa, sul disagio associato e sul rapporto con la salute mentale più ampia in campioni della popolazione. Dalla survey scolastica emerge che la maggior parte degli adolescenti riferisce almeno un comportamento di questo tipo e che la maggior parte non prova o prova poco disagio. Tuttavia, circa un adolescente su dieci riferisce comportamenti ripetitivi focalizzati sul corpo fonte di disagio. Questi casi sono fortemente associati a sintomi internalizzanti e al bullismo. Gli autori precisano che tali comportamenti non sono di per sé patologici, ma che una minoranza sostanziale di giovani li vive come una fonte significativa di sofferenza, in gran parte trascurata o sottovalutata. Una maggiore attenzione in ambito di ricerca, sanità e istruzione potrebbe permettere di identificare bisogni insoddisfatti e offrire supporto, anche se lo studio non fornisce stime precise sull'impatto clinico a lungo termine.",
+      "spokenText": "Uno studio trasversale pubblicato su BMJ Mental Health, basato sull'OxWell Student Survey, indaga i comportamenti ripetitivi focalizzati sul corpo negli adolescenti, come strapparsi i capelli o staccarsi la pelle. I ricercatori sottolineano che questi comportamenti sono stati finora studiati soprattutto come disturbi separati nelle popolazioni adulte, con poche informazioni sulla loro co-occorsa, sul disagio associato e sul rapporto con la salute mentale più ampia in campioni della popolazione. Dalla survey scolastica emerge che la maggior parte degli adolescenti riferisce almeno un comportamento di questo tipo e che la maggior parte non prova o prova poco disagio. Tuttavia, circa un adolescente su dieci riferisce comportamenti ripetitivi focalizzati sul corpo fonte di disagio. Questi casi sono fortemente associati a sintomi internalizzanti e al bullismo. Gli autori precisano che tali comportamenti non sono di per sé patologici, ma che una minoranza sostanziale di giovani li vive come una fonte significativa di sofferenza, in gran parte trascurata o sottovalutata. Una maggiore attenzione in ambito di ricerca, sanità e istruzione potrebbe permettere di identificare bisogni insoddisfatti e offrire supporto, anche se lo studio non fornisce stime precise sull'impatto clinico a lungo termine.",
+      "category": "altro",
       "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "publishedAt": "2026-11-20T07:01:27.000Z",
       "tags": [
-        "tecnologia"
+        "altro"
       ],
-      "importance": 55,
+      "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 80,
+      "estimatedSeconds": 75,
       "source": {
-        "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12147?rft_dat=source%3Ddrss"
+        "name": "BMJ Mental Health",
+        "url": "http://mentalhealth.bmj.com/cgi/content/short/29/1/e302871?rss=1"
       },
       "analysis": {
-        "mainFact": "Una revisione sistematica e meta-analisi pubblicata su BJPsych Open conferma l'efficacia della terapia cognitivo-comportamentale adattata per bambini e adolescenti con disturbo di dismorfia corporea, con riduzione marcata dei sintomi e mantenimento dei risultati a sei mesi.",
+        "mainFact": "Uno studio trasversale britannico su un ampio campione scolastico mostra che la maggior parte degli adolescenti manifesta almeno un comportamento ripetitivo focalizzato sul corpo, ma circa uno su dieci lo vive con disagio significativo, associato a sintomi internalizzanti e bullismo.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Una revisione sistematica e meta-analisi pubblicata su BJPsych Open conferma l'efficacia della terapia cognitivo-comportamentale adattata per bambini e adolescenti con disturbo di dismorfia corporea, con riduzione marcata dei sintomi e mantenimento dei risultati a sei mesi."
+          "Uno studio trasversale britannico su un ampio campione scolastico mostra che la maggior parte degli adolescenti manifesta almeno un comportamento ripetitivo focalizzato sul corpo, ma circa uno su dieci lo vive con disagio significativo, associato a sintomi internalizzanti e bullismo."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
@@ -100,29 +98,29 @@
       }
     },
     {
-      "id": "story-c3c68372b5cb7cbb",
-      "title": "Tumori, ancora troppi interventi in ospedali con bassi volumi",
-      "summary": "Il Programma Nazionale Esiti di Agenas mostra progressi nella concentrazione degli interventi oncologici, ma persistono criticità per pancreas e retto, dove molti pazienti vengono operati in centri con pochi casi annui, nonostante la maggiore mortalità documentata.",
-      "content": "Secondo il Programma Nazionale Esiti di Agenas, elaborato sui dati del 2025, cresce la concentrazione degli interventi oncologici negli ospedali che rispettano gli standard nazionali, ma permangono criticità a macchia di leopardo, in particolare per i tumori gastrointestinali. Per le resezioni del pancreas, nonostante il raddoppio delle strutture che effettuano almeno cinquanta interventi annui rispetto al 2019, un paziente su cinque viene ancora operato in centri con non più di venti interventi all'anno. La frammentazione è ancora più evidente nella chirurgia del tumore del retto: solo quaranta strutture su circa cinquecento raggiungono la soglia di riferimento di trentatré interventi annui, mentre il quarantuno per cento dei pazienti viene trattato in strutture con volumi non superiori a venti interventi, sebbene sia noto che nei centri a bassi volumi la mortalità è più alta. I progressi più evidenti riguardano seno, prostata e polmone. Per il tumore della mammella, l'ottantanove per cento degli interventi viene effettuato in strutture con almeno centocinquanta operazioni annue, rispetto all'ottantacinque per cento del 2024 e al settantasei per cento del 2019. Per il tumore del polmone, la concentrazione nelle strutture con volumi adeguati passa dal settantadue per cento all'ottantuno per cento.",
-      "spokenText": "Secondo il Programma Nazionale Esiti di Agenas, elaborato sui dati del 2025, cresce la concentrazione degli interventi oncologici negli ospedali che rispettano gli standard nazionali, ma permangono criticità a macchia di leopardo, in particolare per i tumori gastrointestinali. Per le resezioni del pancreas, nonostante il raddoppio delle strutture che effettuano almeno cinquanta interventi annui rispetto al 2019, un paziente su cinque viene ancora operato in centri con non più di venti interventi all'anno. La frammentazione è ancora più evidente nella chirurgia del tumore del retto: solo quaranta strutture su circa cinquecento raggiungono la soglia di riferimento di trentatré interventi annui, mentre il quarantuno per cento dei pazienti viene trattato in strutture con volumi non superiori a venti interventi, sebbene sia noto che nei centri a bassi volumi la mortalità è più alta. I progressi più evidenti riguardano seno, prostata e polmone. Per il tumore della mammella, l'ottantanove per cento degli interventi viene effettuato in strutture con almeno centocinquanta operazioni annue, rispetto all'ottantacinque per cento del 2024 e al settantasei per cento del 2019. Per il tumore del polmone, la concentrazione nelle strutture con volumi adeguati passa dal settantadue per cento all'ottantuno per cento.",
+      "id": "story-c357608e9152aeff",
+      "title": "Rocca: salute e prevenzione, serve unità contro le fake news",
+      "summary": "Il presidente della Regione Lazio Francesco Rocca, agli Stati generali della prevenzione a Roma, ha chiesto impegno comune su riforme e contrasto alla disinformazione su vaccini e salute, citando screening esauriti e il progetto Longevity Valley.",
+      "content": "Il presidente della Regione Lazio, Francesco Rocca, ha parlato agli Stati generali della prevenzione a Roma, richiamando le parole del ministro Schillaci sulla necessità di marciare uniti in materia di salute. Secondo Rocca, oltre a una polarizzazione politica che rallenta le riforme essenziali, esiste una valanga senza precedenti di fake news su vaccini e altri temi sanitari, contro cui servono strumenti adeguati. Ha ringraziato il personale della Asl Roma 2 impegnato nel villaggio della prevenzione allestito fuori dal ministero, dove gli screening disponibili sono tutti esauriti. Per la Regione Lazio, ha spiegato, l'impegno sulla prevenzione riguarda molti fronti, non solo gli screening ma anche lo sport per avviare i giovani a uno stile di vita sano. Inoltre, ha annunciato l'attrazione di nuovi investimenti privati come la Longevity Valley, che sposa la filosofia portata avanti dalla Regione. I dati sugli esiti clinici o sull'impatto sanitario di queste iniziative non sono riportati nella fonte.",
+      "spokenText": "Il presidente della Regione Lazio, Francesco Rocca, ha parlato agli Stati generali della prevenzione a Roma, richiamando le parole del ministro Schillaci sulla necessità di marciare uniti in materia di salute. Secondo Rocca, oltre a una polarizzazione politica che rallenta le riforme essenziali, esiste una valanga senza precedenti di fake news su vaccini e altri temi sanitari, contro cui servono strumenti adeguati. Ha ringraziato il personale della Asl Roma 2 impegnato nel villaggio della prevenzione allestito fuori dal ministero, dove gli screening disponibili sono tutti esauriti. Per la Regione Lazio, ha spiegato, l'impegno sulla prevenzione riguarda molti fronti, non solo gli screening ma anche lo sport per avviare i giovani a uno stile di vita sano. Inoltre, ha annunciato l'attrazione di nuovi investimenti privati come la Longevity Valley, che sposa la filosofia portata avanti dalla Regione. I dati sugli esiti clinici o sull'impatto sanitario di queste iniziative non sono riportati nella fonte.",
       "category": "salute",
       "editorialGroup": "salute",
-      "publishedAt": "2026-12-02T14:54:21.000Z",
+      "publishedAt": "2026-12-04T12:56:00.000Z",
       "tags": [
         "salute"
       ],
       "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 78,
+      "estimatedSeconds": 61,
       "source": {
         "name": "ANSA Salute",
-        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/02/tumore-agenas-ancora-pazienti-operati-in-ospedali-che-fanno-pochi-interventi_de9ca323-5a3e-40d6-9afa-0e9b5a7c02a0.html"
+        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/04/rocca-sulla-salute-e-importante-marciare-compatti_27f2d814-27b1-4f2c-b25f-43c1a86bbe10.html"
       },
       "analysis": {
-        "mainFact": "Il Programma Nazionale Esiti di Agenas mostra progressi nella concentrazione degli interventi oncologici, ma persistono criticità per pancreas e retto, dove molti pazienti vengono operati in centri con pochi casi annui, nonostante la maggiore mortalità documentata.",
+        "mainFact": "Il presidente della Regione Lazio Francesco Rocca, agli Stati generali della prevenzione a Roma, ha chiesto impegno comune su riforme e contrasto alla disinformazione su vaccini e salute, citando screening esauriti e il progetto Longevity Valley.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Il Programma Nazionale Esiti di Agenas mostra progressi nella concentrazione degli interventi oncologici, ma persistono criticità per pancreas e retto, dove molti pazienti vengono operati in centri con pochi casi annui, nonostante la maggiore mortalità documentata."
+          "Il presidente della Regione Lazio Francesco Rocca, agli Stati generali della prevenzione a Roma, ha chiesto impegno comune su riforme e contrasto alla disinformazione su vaccini e salute, citando screening esauriti e il progetto Longevity Valley."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
@@ -130,129 +128,139 @@
       }
     },
     {
-      "id": "story-47724b0314c70e60",
-      "title": "Ospedali: eccellenze concentrate al Nord, mezzo milione rinuncia alle cure",
-      "summary": "Un'analisi Agenas segnala 21 ospedali di eccellenza, tutti al Centro-Nord, mentre 514.655 italiani in povertà sanitaria hanno rinunciato a farmaci e cure nel 2026.",
-      "content": "Secondo l'analisi della Fondazione Poliambulanza sui dati del Programma Nazionale Esiti 2026 pubblicati da Agenas, in Italia ci sono 21 ospedali con voti eccellenti in tutte le aree cliniche. Dieci si trovano in Veneto, quattro in Lombardia, tre in Emilia-Romagna, due in Piemonte, uno in Toscana e uno nella Provincia autonoma di Trento. Nessuna struttura eccellente è al Sud. La valutazione sintetica riguarda otto aree cliniche e trenta indicatori principali. Tra i migliori si conferma l'Humanitas di Rozzano e compare il Policlinico Santo Stefano di Prato. Parallelamente, il tredicesimo rapporto dell'Osservatorio Povertà Sanitaria Banco Farmaceutico stima che nel 2026 mezzo milione di italiani, precisamente 514.655 persone, abbia rinunciato a farmaci e cure per difficoltà economiche, con un aumento del 2,5 per cento rispetto al 2025. Di questi, 117.855 sono minori. Il rapporto evidenzia anche disuguaglianze nella prevenzione: tra i redditi più bassi solo il 13 per cento ha effettuato un esame alla prostata contro il 27,7 per cento, e solo il 15,2 per cento ha fatto un controllo dei nei contro il 31,6 per cento. Infine, Agenas segnala che tra 1.066 ospedali valutati nel 2025, 848 presentano lacune negli standard di qualità, mentre 18 strutture, prevalentemente piccole, hanno livelli bassi o molto bassi in tutti gli ambiti analizzati.",
-      "spokenText": "Secondo l'analisi della Fondazione Poliambulanza sui dati del Programma Nazionale Esiti 2026 pubblicati da Agenas, in Italia ci sono 21 ospedali con voti eccellenti in tutte le aree cliniche. Dieci si trovano in Veneto, quattro in Lombardia, tre in Emilia-Romagna, due in Piemonte, uno in Toscana e uno nella Provincia autonoma di Trento. Nessuna struttura eccellente è al Sud. La valutazione sintetica riguarda otto aree cliniche e trenta indicatori principali. Tra i migliori si conferma l'Humanitas di Rozzano e compare il Policlinico Santo Stefano di Prato. Parallelamente, il tredicesimo rapporto dell'Osservatorio Povertà Sanitaria Banco Farmaceutico stima che nel 2026 mezzo milione di italiani, precisamente 514.655 persone, abbia rinunciato a farmaci e cure per difficoltà economiche, con un aumento del 2,5 per cento rispetto al 2025. Di questi, 117.855 sono minori. Il rapporto evidenzia anche disuguaglianze nella prevenzione: tra i redditi più bassi solo il 13 per cento ha effettuato un esame alla prostata contro il 27,7 per cento, e solo il 15,2 per cento ha fatto un controllo dei nei contro il 31,6 per cento. Infine, Agenas segnala che tra 1.066 ospedali valutati nel 2025, 848 presentano lacune negli standard di qualità, mentre 18 strutture, prevalentemente piccole, hanno livelli bassi o molto bassi in tutti gli ambiti analizzati.",
-      "category": "altro",
+      "id": "story-1be073e9f8342d1b",
+      "title": "Tumore al rene, l'IA individua i casi dalla Tac senza contrasto",
+      "summary": "Uno studio dell'Università di Cambridge, pubblicato su Nature Health, mostra che lo strumento Radar ha identificato tutti i 13 tumori renali in uno screening su quasi 4.000 persone, aprendo a possibili screening su larga scala.",
+      "content": "Un nuovo strumento di intelligenza artificiale potrebbe rendere più semplice la diagnosi precoce del tumore al rene. Lo sviluppo, firmato dall'Università di Cambridge con il contributo di Evis Sala dell'Università Cattolica e del Policlinico Gemelli di Roma, è stato pubblicato sulla rivista Nature Health. Il sistema, chiamato Radar, è in grado di individuare i tumori renali a partire da Tac eseguite senza mezzo di contrasto, un esame più rapido e meno costoso rispetto a quello con contrasto, attualmente necessario per confermare i sospetti. I ricercatori hanno addestrato lo strumento con 1.300 coppie di scansioni, con e senza mezzo di contrasto. Successivamente, lo hanno testato su quasi 4.000 persone coinvolte nello Yorkshire Kidney Screening Trial, uno studio reale che utilizzava scansioni effettuate per lo screening del tumore al polmone. Tra i partecipanti, a 13 è stato confermato un tumore al rene. Radar ha identificato correttamente tutti i casi, distinguendo tra forme benigne e maligne, e ha inoltre rilevato una massa di 2,3 centimetri sfuggita all'analisi iniziale. Secondo i ricercatori, quasi nove casi su dieci di tumore al rene in fase iniziale sono asintomatici, rendendo difficile la diagnosi precoce. Questi risultati aprono la possibilità di estendere lo screening su larga scala, anche se servono ulteriori verifiche prima di un eventuale impiego clinico diffuso.",
+      "spokenText": "Un nuovo strumento di intelligenza artificiale potrebbe rendere più semplice la diagnosi precoce del tumore al rene. Lo sviluppo, firmato dall'Università di Cambridge con il contributo di Evis Sala dell'Università Cattolica e del Policlinico Gemelli di Roma, è stato pubblicato sulla rivista Nature Health. Il sistema, chiamato Radar, è in grado di individuare i tumori renali a partire da Tac eseguite senza mezzo di contrasto, un esame più rapido e meno costoso rispetto a quello con contrasto, attualmente necessario per confermare i sospetti. I ricercatori hanno addestrato lo strumento con 1.300 coppie di scansioni, con e senza mezzo di contrasto. Successivamente, lo hanno testato su quasi 4.000 persone coinvolte nello Yorkshire Kidney Screening Trial, uno studio reale che utilizzava scansioni effettuate per lo screening del tumore al polmone. Tra i partecipanti, a 13 è stato confermato un tumore al rene. Radar ha identificato correttamente tutti i casi, distinguendo tra forme benigne e maligne, e ha inoltre rilevato una massa di 2,3 centimetri sfuggita all'analisi iniziale. Secondo i ricercatori, quasi nove casi su dieci di tumore al rene in fase iniziale sono asintomatici, rendendo difficile la diagnosi precoce. Questi risultati aprono la possibilità di estendere lo screening su larga scala, anche se servono ulteriori verifiche prima di un eventuale impiego clinico diffuso.",
+      "category": "salute",
       "editorialGroup": "salute",
-      "publishedAt": "2026-12-02T16:59:38.000Z",
+      "publishedAt": "2026-12-04T12:45:02.000Z",
       "tags": [
-        "altro"
-      ],
-      "importance": 55,
-      "mustInclude": false,
-      "estimatedSeconds": 84,
-      "source": {
-        "name": "ANSA Salute",
-        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/02/agenas-848-ospedali-con-lacune-in-standard-qualita-18-a-livelli-piu-bassi_29a11547-a2ae-465f-b0a2-abc7eb358295.html"
-      },
-      "analysis": {
-        "mainFact": "Un'analisi Agenas segnala 21 ospedali di eccellenza, tutti al Centro-Nord, mentre 514.655 italiani in povertà sanitaria hanno rinunciato a farmaci e cure nel 2026.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Un'analisi Agenas segnala 21 ospedali di eccellenza, tutti al Centro-Nord, mentre 514.655 italiani in povertà sanitaria hanno rinunciato a farmaci e cure nel 2026."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "21",
-          "514.655",
-          "2026"
-        ]
-      }
-    },
-    {
-      "id": "story-99ab4d561022a029",
-      "title": "Sostenibilità medievale: il passato insegna l'economia circolare",
-      "summary": "La storica Annette Kehnel mostra come nel Medioevo ridurre, riutilizzare e riciclare fosse normale per preservare i mezzi di sussistenza, offrendo spunti per affrontare le crisi ambientali attuali.",
-      "content": "Secondo la storica Annette Kehnel, professoressa all'Università di Mannheim, l'economia circolare non è un'invenzione moderna. Nel suo libro L'Età verde, pubblicato in Italia da Il Saggiatore, spiega che nel Medioevo ridurre, riutilizzare e riciclare era la normalità. L'obiettivo non era difendere l'ambiente in senso attuale, ma preservare i mezzi di sussistenza, con risultati paragonabili agli obiettivi di sostenibilità odierni. Kehnel osserva che l'esaltazione del progresso è iniziata solo nel Settecento, mentre nella seconda metà del Novecento sembra essersi dimenticato il valore del riuso. Tra gli esempi citati, i terreni lasciati a maggese, il trasporto dei tronchi lungo i fiumi e il dominio del mercato della seconda mano per tessili e arredi fino all'Ottocento. Tra il Quattrocento e il Cinquecento, il microcredito era una pratica quotidiana nelle città europee, mentre nel Tredicesimo secolo sorsero i beghinaggi, comunità di donne autonome basate su mutualismo e autoproduzione, simili agli attuali cohousing. L'autrice invita a riconsiderare il Medioevo non come un'epoca primitiva, ma come una fonte di ispirazione per modelli economici alternativi e non lineari, capaci di guardare al lungo termine e alle generazioni future.",
-      "spokenText": "Secondo la storica Annette Kehnel, professoressa all'Università di Mannheim, l'economia circolare non è un'invenzione moderna. Nel suo libro L'Età verde, pubblicato in Italia da Il Saggiatore, spiega che nel Medioevo ridurre, riutilizzare e riciclare era la normalità. L'obiettivo non era difendere l'ambiente in senso attuale, ma preservare i mezzi di sussistenza, con risultati paragonabili agli obiettivi di sostenibilità odierni. Kehnel osserva che l'esaltazione del progresso è iniziata solo nel Settecento, mentre nella seconda metà del Novecento sembra essersi dimenticato il valore del riuso. Tra gli esempi citati, i terreni lasciati a maggese, il trasporto dei tronchi lungo i fiumi e il dominio del mercato della seconda mano per tessili e arredi fino all'Ottocento. Tra il Quattrocento e il Cinquecento, il microcredito era una pratica quotidiana nelle città europee, mentre nel Tredicesimo secolo sorsero i beghinaggi, comunità di donne autonome basate su mutualismo e autoproduzione, simili agli attuali cohousing. L'autrice invita a riconsiderare il Medioevo non come un'epoca primitiva, ma come una fonte di ispirazione per modelli economici alternativi e non lineari, capaci di guardare al lungo termine e alle generazioni future.",
-      "category": "scienza",
-      "editorialGroup": "scienza",
-      "publishedAt": "2026-11-27T07:00:00.000Z",
-      "tags": [
-        "scienza"
-      ],
-      "importance": 100,
-      "mustInclude": false,
-      "estimatedSeconds": 73,
-      "source": {
-        "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it/articoli/eta-verde-kehnel-sostenibilita-medioevo/"
-      },
-      "analysis": {
-        "mainFact": "La storica Annette Kehnel mostra come nel Medioevo ridurre, riutilizzare e riciclare fosse normale per preservare i mezzi di sussistenza, offrendo spunti per affrontare le crisi ambientali attuali.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "La storica Annette Kehnel mostra come nel Medioevo ridurre, riutilizzare e riciclare fosse normale per preservare i mezzi di sussistenza, offrendo spunti per affrontare le crisi ambientali attuali."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": []
-      }
-    },
-    {
-      "id": "story-7783d44894960b49",
-      "title": "Ibridi tra specie: l’impatto umano sulla biodiversità",
-      "summary": "Una revisione su Mammal Review documenta 289 casi di ibridazione antropogenica in circa cento specie di mammiferi, un fenomeno che gli esperti ritengono ancora sottovalutato per la conservazione della biodiversità.",
-      "content": "Un articolo pubblicato nell’ottobre del 2026 sulla rivista Mammal Review ha documentato 289 casi di studio relativi all’ibridazione antropogenica, ovvero l’incrocio tra specie causato direttamente o indirettamente dall’attività umana, in circa cento specie di mammiferi. Secondo alcuni ricercatori, tra cui Paolo Ciucci della Sapienza Università di Roma, coautore della revisione, l’impatto di questo fenomeno sulla biodiversità è ancora sottovalutato. Le cause principali includono la frammentazione degli habitat, il cambiamento climatico, la traslocazione di specie, la mortalità causata dall’uomo e l’introduzione di specie aliene. Un esempio concreto è quello del lupo orientale nell’Algonquin Provincial Park, in Ontario, che si ibrida con il coyote. Gli esperti spiegano che la riduzione della densità dei lupi, dovuta anche a trappole e armi da fuoco al di fuori delle aree protette, rende più probabile l’accoppiamento con i coyote e gli ibridi. Questo ha conseguenze ecologiche: gli animali più simili al coyote predano meno prede di grandi dimensioni, come alci e cervi, alterando gli equilibri dell’ecosistema. I ricercatori sottolineano che, sebbene esistano tecniche per contenere il problema, i dati sulla loro efficacia sono limitati e la gestione della conservazione è spesso sporadica e poco basata sull’evidenza scientifica.",
-      "spokenText": "Un articolo pubblicato nell’ottobre del 2026 sulla rivista Mammal Review ha documentato 289 casi di studio relativi all’ibridazione antropogenica, ovvero l’incrocio tra specie causato direttamente o indirettamente dall’attività umana, in circa cento specie di mammiferi. Secondo alcuni ricercatori, tra cui Paolo Ciucci della Sapienza Università di Roma, coautore della revisione, l’impatto di questo fenomeno sulla biodiversità è ancora sottovalutato. Le cause principali includono la frammentazione degli habitat, il cambiamento climatico, la traslocazione di specie, la mortalità causata dall’uomo e l’introduzione di specie aliene. Un esempio concreto è quello del lupo orientale nell’Algonquin Provincial Park, in Ontario, che si ibrida con il coyote. Gli esperti spiegano che la riduzione della densità dei lupi, dovuta anche a trappole e armi da fuoco al di fuori delle aree protette, rende più probabile l’accoppiamento con i coyote e gli ibridi. Questo ha conseguenze ecologiche: gli animali più simili al coyote predano meno prede di grandi dimensioni, come alci e cervi, alterando gli equilibri dell’ecosistema. I ricercatori sottolineano che, sebbene esistano tecniche per contenere il problema, i dati sulla loro efficacia sono limitati e la gestione della conservazione è spesso sporadica e poco basata sull’evidenza scientifica.",
-      "category": "scienza",
-      "editorialGroup": "scienza",
-      "publishedAt": "2026-12-02T07:00:00.000Z",
-      "tags": [
-        "scienza"
+        "salute"
       ],
       "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 77,
+      "estimatedSeconds": 85,
       "source": {
-        "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it/articoli/ibridazione-antropogenica-biodiversita/"
+        "name": "ANSA Salute",
+        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/04/tumore-rene-possibile-la-diagnosi-precoce-dalla-tac-con-laiuto-dellia_2780ceeb-0766-4848-8789-371b0dde2d34.html"
       },
       "analysis": {
-        "mainFact": "Una revisione su Mammal Review documenta 289 casi di ibridazione antropogenica in circa cento specie di mammiferi, un fenomeno che gli esperti ritengono ancora sottovalutato per la conservazione della biodiversità.",
+        "mainFact": "Uno studio dell'Università di Cambridge, pubblicato su Nature Health, mostra che lo strumento Radar ha identificato tutti i 13 tumori renali in uno screening su quasi 4.000 persone, aprendo a possibili screening su larga scala.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Una revisione su Mammal Review documenta 289 casi di ibridazione antropogenica in circa cento specie di mammiferi, un fenomeno che gli esperti ritengono ancora sottovalutato per la conservazione della biodiversità."
+          "Uno studio dell'Università di Cambridge, pubblicato su Nature Health, mostra che lo strumento Radar ha identificato tutti i 13 tumori renali in uno screening su quasi 4.000 persone, aprendo a possibili screening su larga scala."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "289"
+          "13",
+          "4.000"
         ]
       }
     },
     {
-      "id": "story-041d644218d9ac53",
-      "title": "Huang alla Camera: Nvidia e i chip verso la Cina",
-      "summary": "Il CEO di Nvidia Jensen Huang è atteso a un'udienza pubblica al Senato dopo che i parlamentari hanno rilevato contraddizioni tra le sue dichiarazioni e quelle del legale aziendale. Al centro ci sono i presunti trasferimenti di chip avanzati verso la Cina e le relazioni con una donna sospettata di spionaggio.",
-      "content": "Il capo di Nvidia Jensen Huang sarà interrogato giovedì in un'udienza pubblica e in diretta davanti a una commissione del Senato, dopo un colloquio a porte chiuse durato quasi dodici ore. I parlamentari hanno riferito di contraddizioni tra le sue risposte e quelle del consigliere generale Tim Teter, definito più diretto. Al centro dell'attenzione ci sono i sospetti che chip avanzati di Nvidia, tra cui i modelli Blackwell, siano finiti in Cina nonostante il divieto vigente dal 2022 per timore che possano rafforzare le capacità militari e tecnologiche di Pechino. Huang dovrà anche chiarire la sua relazione con una donna sospettata di spionaggio per la Cina, già dirigente di MegaSpeed, società singaporese sotto indagine dal 2014 per presunti trasferimenti di chip. Nvidia ha negato di aver venduto chip soggetti a restrizioni a clienti ritenuti in grado di deviarli verso la Cina. Il CEO ha inoltre annunciato nuove strutture interne per il controllo delle esportazioni e la sicurezza nazionale. La Cina ha smentito ogni accusa di spionaggio. L'udienza potrebbe avere conseguenze significative per Huang e per l'azienda, mentre restano aperte domande sul ruolo dell'amministrazione Trump nel suo reintegro come amministratore delegato dopo le dimissioni.",
-      "spokenText": "Il capo di Nvidia Jensen Huang sarà interrogato giovedì in un'udienza pubblica e in diretta davanti a una commissione del Senato, dopo un colloquio a porte chiuse durato quasi dodici ore. I parlamentari hanno riferito di contraddizioni tra le sue risposte e quelle del consigliere generale Tim Teter, definito più diretto. Al centro dell'attenzione ci sono i sospetti che chip avanzati di Nvidia, tra cui i modelli Blackwell, siano finiti in Cina nonostante il divieto vigente dal 2022 per timore che possano rafforzare le capacità militari e tecnologiche di Pechino. Huang dovrà anche chiarire la sua relazione con una donna sospettata di spionaggio per la Cina, già dirigente di MegaSpeed, società singaporese sotto indagine dal 2014 per presunti trasferimenti di chip. Nvidia ha negato di aver venduto chip soggetti a restrizioni a clienti ritenuti in grado di deviarli verso la Cina. Il CEO ha inoltre annunciato nuove strutture interne per il controllo delle esportazioni e la sicurezza nazionale. La Cina ha smentito ogni accusa di spionaggio. L'udienza potrebbe avere conseguenze significative per Huang e per l'azienda, mentre restano aperte domande sul ruolo dell'amministrazione Trump nel suo reintegro come amministratore delegato dopo le dimissioni.",
-      "category": "tecnologia",
-      "editorialGroup": "finanza",
-      "publishedAt": "2026-12-03T05:14:35.000Z",
+      "id": "story-b0bb660dd7209949",
+      "title": "Crollo delle iscrizioni ai dottorati negli Stati Uniti",
+      "summary": "Nel 2025 le nuove iscrizioni a tempo pieno ai dottorati USA sono calate del 10%, circa 5.100 unità in meno, per effetto della riduzione degli studenti internazionali e dei tagli ai finanziamenti; per il 2026 si prevede un ulteriore calo del 15% nelle principali università di ricerca.",
+      "content": "Negli Stati Uniti la ricerca universitaria sta attraversando una fase di forte contrazione. Secondo i dati del National Center for Science and Engineering Statistics, tra il 2024 e il 2025 le nuove iscrizioni a tempo pieno ai programmi di dottorato sono diminuite del 10 per cento, pari a circa 5.100 studenti in meno. Il calo ha riguardato tutti i settori scientifici, con punte più marcate, ad esempio nell'ingegneria biologica e biomedica, dove la flessione ha raggiunto il 21,5 per cento. Le cause principali sono il crollo delle iscrizioni degli studenti internazionali, scoraggiati dalle politiche dell'amministrazione Trump, e la sfiducia degli studenti americani verso carriere rese incerte dai tagli ai finanziamenti federali. Circa tre quarti del calo sono attribuibili all'assenza di studenti stranieri. La situazione non sembra destinata a migliorare: secondo l'Association of American Universities, che ha monitorato oltre cinquanta tra le principali università di ricerca, le ammissioni ai dottorati per l'autunno 2026 sono previste in ulteriore calo del 15 per cento rispetto all'anno precedente. Sebbene l'amministrazione definisca questa tendenza l'inizio di una nuova età dell'oro per la scienza statunitense, gli esperti segnalano un'erosione della fiducia nel sistema accademico, con un futuro sempre più incerto per interi settori della ricerca.",
+      "spokenText": "Negli Stati Uniti la ricerca universitaria sta attraversando una fase di forte contrazione. Secondo i dati del National Center for Science and Engineering Statistics, tra il 2024 e il 2025 le nuove iscrizioni a tempo pieno ai programmi di dottorato sono diminuite del 10 per cento, pari a circa 5.100 studenti in meno. Il calo ha riguardato tutti i settori scientifici, con punte più marcate, ad esempio nell'ingegneria biologica e biomedica, dove la flessione ha raggiunto il 21,5 per cento. Le cause principali sono il crollo delle iscrizioni degli studenti internazionali, scoraggiati dalle politiche dell'amministrazione Trump, e la sfiducia degli studenti americani verso carriere rese incerte dai tagli ai finanziamenti federali. Circa tre quarti del calo sono attribuibili all'assenza di studenti stranieri. La situazione non sembra destinata a migliorare: secondo l'Association of American Universities, che ha monitorato oltre cinquanta tra le principali università di ricerca, le ammissioni ai dottorati per l'autunno 2026 sono previste in ulteriore calo del 15 per cento rispetto all'anno precedente. Sebbene l'amministrazione definisca questa tendenza l'inizio di una nuova età dell'oro per la scienza statunitense, gli esperti segnalano un'erosione della fiducia nel sistema accademico, con un futuro sempre più incerto per interi settori della ricerca.",
+      "category": "mondo",
+      "editorialGroup": "scienza",
+      "publishedAt": "2026-11-26T15:00:00.000Z",
       "tags": [
-        "tecnologia"
+        "mondo"
       ],
-      "importance": 55,
+      "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 78,
+      "estimatedSeconds": 80,
       "source": {
-        "name": "BBC News - Business",
-        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+        "name": "Scienza in rete",
+        "url": "https://www.scienzainrete.it/articoli/dottorandi-usa-calo-trump/"
       },
       "analysis": {
-        "mainFact": "Il CEO di Nvidia Jensen Huang è atteso a un'udienza pubblica al Senato dopo che i parlamentari hanno rilevato contraddizioni tra le sue dichiarazioni e quelle del legale aziendale. Al centro ci sono i presunti trasferimenti di chip avanzati verso la Cina e le relazioni con una donna sospettata di spionaggio.",
+        "mainFact": "Nel 2025 le nuove iscrizioni a tempo pieno ai dottorati USA sono calate del 10%, circa 5.100 unità in meno, per effetto della riduzione degli studenti internazionali e dei tagli ai finanziamenti; per il 2026 si prevede un ulteriore calo del 15% nelle principali università di ricerca.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Il CEO di Nvidia Jensen Huang è atteso a un'udienza pubblica al Senato dopo che i parlamentari hanno rilevato contraddizioni tra le sue dichiarazioni e quelle del legale aziendale. Al centro ci sono i presunti trasferimenti di chip avanzati verso la Cina e le relazioni con una donna sospettata di spionaggio."
+          "Nel 2025 le nuove iscrizioni a tempo pieno ai dottorati USA sono calate del 10%, circa 5.100 unità in meno, per effetto della riduzione degli studenti internazionali e dei tagli ai finanziamenti; per il 2026 si prevede un ulteriore calo del 15% nelle principali università di ricerca."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
-        "numbersAndDates": []
+        "numbersAndDates": [
+          "2025",
+          "10",
+          "5.100",
+          "2026",
+          "15"
+        ]
+      }
+    },
+    {
+      "id": "story-abfecf05a1a28602",
+      "title": "Lane (BCE): la curva dei rendimenti euro è cambiata rispetto al 2019",
+      "summary": "Philip R. Lane della BCE confronta la curva dei rendimenti dell'area euro del 2026 con quella del 2019, spiegando che i tassi a lungo termine sono saliti di circa 65 punti base rispetto alla media del 2024 e che le decisioni di politica monetaria dipendono ora dai driver sottostanti dell'aumento dei rendimenti.",
+      "content": "Philip R. Lane, membro del Comitato esecutivo della Banca centrale europea, ha tenuto una lezione alla Frankfurt School of Finance & Management il due dicembre duemilaventisei, confrontando la curva dei rendimenti dell'area euro del duemilaventisei con quella del duemiladiciannove. Nel duemiladiciannove l'area euro affrontava pressioni disinflazionistiche persistenti e domanda debole, con i tassi di politica vincolati dal limite effettivo inferiore, cosicché la BCE dovette combinare tassi negativi, forward guidance e acquisti di asset per influenzare l'intera curva. Oggi l'ambiente è molto diverso, segnato da shock globali dell'offerta avversi, alcuni dei quali ampi e persistenti. I tassi di politica sono tornati lo strumento attivo principale per orientare la posizione di politica monetaria, mentre l'influenza diretta della BCE sulla curva è più marcata alle scadenze brevi e medie. La normalizzazione del bilancio continua a influenzare i rendimenti a lungo termine, ma forze oltre la politica monetaria domestica sono attualmente più importanti. Lane osserva che i rendimenti a lungo termine sono aumentati costantemente dal duemilaventiquattro, in quella che sembra una tendenza globale: il tasso OIS a dieci anni dell'area euro è ora circa sessantacinque punti base sopra la media del duemilaventiquattro. Un aumento dei rendimenti stringe, tutto il resto uguale, le condizioni finanziarie e di finanziamento, ma le implicazioni per la politica monetaria dipendono da ciò che li sta guidando: aspettative sul percorso futuro dei tassi di politica, un aumento del tasso naturale di interesse o una maggiore compensazione per il rischio. La BCE deve quindi guardare oltre il livello dei rendimenti ai loro driver sottostanti, poiché componenti diversi hanno implicazioni diverse per la politica.",
+      "spokenText": "Philip R. Lane, membro del Comitato esecutivo della Banca centrale europea, ha tenuto una lezione alla Frankfurt School of Finance & Management il due dicembre duemilaventisei, confrontando la curva dei rendimenti dell'area euro del duemilaventisei con quella del duemiladiciannove. Nel duemiladiciannove l'area euro affrontava pressioni disinflazionistiche persistenti e domanda debole, con i tassi di politica vincolati dal limite effettivo inferiore, cosicché la BCE dovette combinare tassi negativi, forward guidance e acquisti di asset per influenzare l'intera curva. Oggi l'ambiente è molto diverso, segnato da shock globali dell'offerta avversi, alcuni dei quali ampi e persistenti. I tassi di politica sono tornati lo strumento attivo principale per orientare la posizione di politica monetaria, mentre l'influenza diretta della BCE sulla curva è più marcata alle scadenze brevi e medie. La normalizzazione del bilancio continua a influenzare i rendimenti a lungo termine, ma forze oltre la politica monetaria domestica sono attualmente più importanti. Lane osserva che i rendimenti a lungo termine sono aumentati costantemente dal duemilaventiquattro, in quella che sembra una tendenza globale: il tasso OIS a dieci anni dell'area euro è ora circa sessantacinque punti base sopra la media del duemilaventiquattro. Un aumento dei rendimenti stringe, tutto il resto uguale, le condizioni finanziarie e di finanziamento, ma le implicazioni per la politica monetaria dipendono da ciò che li sta guidando: aspettative sul percorso futuro dei tassi di politica, un aumento del tasso naturale di interesse o una maggiore compensazione per il rischio. La BCE deve quindi guardare oltre il livello dei rendimenti ai loro driver sottostanti, poiché componenti diversi hanno implicazioni diverse per la politica.",
+      "category": "attualita",
+      "editorialGroup": "finanza",
+      "publishedAt": "2026-12-02T15:00:00.000Z",
+      "tags": [
+        "attualita"
+      ],
+      "importance": 85,
+      "mustInclude": false,
+      "estimatedSeconds": 105,
+      "source": {
+        "name": "Banca Centrale Europea",
+        "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"
+      },
+      "analysis": {
+        "mainFact": "Philip R. Lane della BCE confronta la curva dei rendimenti dell'area euro del 2026 con quella del 2019, spiegando che i tassi a lungo termine sono saliti di circa 65 punti base rispetto alla media del 2024 e che le decisioni di politica monetaria dipendono ora dai driver sottostanti dell'aumento dei rendimenti.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Philip R. Lane della BCE confronta la curva dei rendimenti dell'area euro del 2026 con quella del 2019, spiegando che i tassi a lungo termine sono saliti di circa 65 punti base rispetto alla media del 2024 e che le decisioni di politica monetaria dipendono ora dai driver sottostanti dell'aumento dei rendimenti."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "2026",
+          "2019",
+          "65",
+          "2024"
+        ]
+      }
+    },
+    {
+      "id": "story-49ec3d7af1487b30",
+      "title": "Ambienta chiude il quinto fondo oltre quota 2,5 miliardi",
+      "summary": "Ambienta ha completato in sei mesi la raccolta di Ambienta V, superando i 2,5 miliardi di euro di impegni di sottoscrizione grazie a investitori istituzionali europei, nordamericani e asiatici.",
+      "content": "Ambienta ha chiuso la raccolta del quinto fondo, Ambienta V, superando i 2,5 miliardi di euro di impegni di sottoscrizione. L’obiettivo è stato raggiunto in sei mesi, a partire dal secondo trimestre del 2026, grazie al sostegno di investitori già presenti nei fondi precedenti e all’ingresso di nuovi sottoscrittori provenienti da Europa, Nord America e Asia. Tra questi figurano fondi pensione, assicurazioni, fondi sovrani, fondazioni, fondi di fondi e family office. La società, fondata nel 2007 da Nino Tronchetti Provera, investe in imprese di media capitalizzazione la cui crescita è legata alla sostenibilità ambientale, puntando a trasformare le performance ambientali in vantaggi competitivi e rendimenti finanziari. Ambienta V proseguirà questa strategia sostenendo la crescita internazionale delle partecipate e generando un impatto ambientale misurabile attraverso l’Environmental Impact Analysis, una metodologia proprietaria basata su 11 indicatori, e il programma ESG in Action. Secondo i dati comunicati dalla società, le partecipate nei private markets hanno già contribuito a ridurre le emissioni di CO₂ di 10,8 milioni di tonnellate, pari alle emissioni annuali di circa 9 milioni di automobili. Laurent Donin de Rosière, partner e head of investor relations and strategic partnerships, ha ringraziato gli investitori per la fiducia e ha espresso l’auspicio di accogliere presto anche le istituzioni che non hanno potuto partecipare a questo quinto programma.",
+      "spokenText": "Ambienta ha chiuso la raccolta del quinto fondo, Ambienta V, superando i 2,5 miliardi di euro di impegni di sottoscrizione. L’obiettivo è stato raggiunto in sei mesi, a partire dal secondo trimestre del 2026, grazie al sostegno di investitori già presenti nei fondi precedenti e all’ingresso di nuovi sottoscrittori provenienti da Europa, Nord America e Asia. Tra questi figurano fondi pensione, assicurazioni, fondi sovrani, fondazioni, fondi di fondi e family office. La società, fondata nel 2007 da Nino Tronchetti Provera, investe in imprese di media capitalizzazione la cui crescita è legata alla sostenibilità ambientale, puntando a trasformare le performance ambientali in vantaggi competitivi e rendimenti finanziari. Ambienta V proseguirà questa strategia sostenendo la crescita internazionale delle partecipate e generando un impatto ambientale misurabile attraverso l’Environmental Impact Analysis, una metodologia proprietaria basata su 11 indicatori, e il programma ESG in Action. Secondo i dati comunicati dalla società, le partecipate nei private markets hanno già contribuito a ridurre le emissioni di CO₂ di 10,8 milioni di tonnellate, pari alle emissioni annuali di circa 9 milioni di automobili. Laurent Donin de Rosière, partner e head of investor relations and strategic partnerships, ha ringraziato gli investitori per la fiducia e ha espresso l’auspicio di accogliere presto anche le istituzioni che non hanno potuto partecipare a questo quinto programma.",
+      "category": "attualita",
+      "editorialGroup": "finanza",
+      "publishedAt": "2026-12-02T09:22:00.000Z",
+      "tags": [
+        "attualita"
+      ],
+      "importance": 85,
+      "mustInclude": false,
+      "estimatedSeconds": 86,
+      "source": {
+        "name": "Il Sole 24 Ore - Finanza",
+        "url": "https://www.ilsole24ore.com/art/ambienta-chiude-raccolta-quinto-fondo-oltre-25-miliardi-AJp6lMZC"
+      },
+      "analysis": {
+        "mainFact": "Ambienta ha completato in sei mesi la raccolta di Ambienta V, superando i 2,5 miliardi di euro di impegni di sottoscrizione grazie a investitori istituzionali europei, nordamericani e asiatici.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Ambienta ha completato in sei mesi la raccolta di Ambienta V, superando i 2,5 miliardi di euro di impegni di sottoscrizione grazie a investitori istituzionali europei, nordamericani e asiatici."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "2,5"
+        ]
       }
     }
   ]
