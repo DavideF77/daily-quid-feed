@@ -1,265 +1,268 @@
 {
   "schemaVersion": 1,
-  "catalogId": "daily-quid-2026-12-04-dc76410fae0e",
-  "generatedAt": "2026-12-04T14:14:55.993Z",
+  "catalogId": "daily-quid-2026-12-05-7a3f020bce3b",
+  "generatedAt": "2026-12-05T15:05:34.599Z",
   "edition": "manual",
   "language": "it-IT",
   "stories": [
     {
-      "id": "story-98154299d83f10df",
-      "title": "Epidemiologia popolare: imparziale ma non neutrale",
-      "summary": "Il nuovo libro di Fabrizio Bianchi propone un approccio all'epidemiologia ambientale che unisce rigore scientifico e impegno per la giustizia, distinguendo tra soglia di dimostrazione scientifica e soglia di intervento per la salute pubblica.",
-      "content": "Nel suo nuovo libro, Epidemiologia popolare in zone di sacrificio, l'epidemiologo Fabrizio Bianchi raccoglie quarant'anni di studi condotti nei territori più inquinati d'Italia, da Taranto alla Terra dei Fuochi, fino alla Val d'Agri e al Veneto dei PFAS. L'opera, pubblicata da Edizioni ETS, si rivolge a cittadini, medici e amministratori per offrire uno strumento capace di orientarsi nell'incertezza scientifica. Il punto centrale del saggio è la distinzione tra la soglia necessaria per dimostrare un nesso causale e quella per agire in termini di prevenzione. Bianchi sostiene che un ricercatore possa essere imparziale nel metodo, ma non neutrale di fronte alle disuguaglianze sanitarie. Il libro analizza come esposizioni ambientali e svantaggio sociale si sommino nelle cosiddette zone di sacrificio, spostando il focus dall'entità dell'inquinamento a chi ne sopporta effettivamente gli effetti sulla salute.",
-      "spokenText": "Nel suo nuovo libro, Epidemiologia popolare in zone di sacrificio, l'epidemiologo Fabrizio Bianchi raccoglie quarant'anni di studi condotti nei territori più inquinati d'Italia, da Taranto alla Terra dei Fuochi, fino alla Val d'Agri e al Veneto dei PFAS. L'opera, pubblicata da Edizioni ETS, si rivolge a cittadini, medici e amministratori per offrire uno strumento capace di orientarsi nell'incertezza scientifica. Il punto centrale del saggio è la distinzione tra la soglia necessaria per dimostrare un nesso causale e quella per agire in termini di prevenzione. Bianchi sostiene che un ricercatore possa essere imparziale nel metodo, ma non neutrale di fronte alle disuguaglianze sanitarie. Il libro analizza come esposizioni ambientali e svantaggio sociale si sommino nelle cosiddette zone di sacrificio, spostando il focus dall'entità dell'inquinamento a chi ne sopporta effettivamente gli effetti sulla salute.",
-      "category": "cultura",
-      "editorialGroup": "scienza",
-      "publishedAt": "2026-11-25T07:00:00.000Z",
-      "tags": [
-        "cultura"
-      ],
-      "importance": 52,
-      "mustInclude": false,
-      "estimatedSeconds": 53,
-      "source": {
-        "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it/articoli/epidemiologia-popolare-imparziale-non-neutrale/"
-      },
-      "analysis": {
-        "mainFact": "Il nuovo libro di Fabrizio Bianchi propone un approccio all'epidemiologia ambientale che unisce rigore scientifico e impegno per la giustizia, distinguendo tra soglia di dimostrazione scientifica e soglia di intervento per la salute pubblica.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Il nuovo libro di Fabrizio Bianchi propone un approccio all'epidemiologia ambientale che unisce rigore scientifico e impegno per la giustizia, distinguendo tra soglia di dimostrazione scientifica e soglia di intervento per la salute pubblica."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": []
-      }
-    },
-    {
-      "id": "story-d0faf2fce66e54bd",
-      "title": "Clozapina e pattern di Brugada: un caso di risoluzione in sette giorni",
-      "summary": "Un report su BJPsych Open descrive un paziente con disturbo schizoaffettivo resistente al trattamento in cui il pattern di Brugada tipo 1 è comparso durante il titolaggio di clozapina e litio, insieme a una crisi epilettica; l'interruzione del litio, la riduzione della clozapina e l'avvio di brivaracetam hanno portato alla risoluzione dell'anomalia ECG in una settimana.",
-      "content": "Un caso pubblicato su BJPsych Open getta luce sulla gestione clinica del pattern di Brugada tipo 1 in pazienti trattati con clozapina. Il paziente, un uomo di 35 anni con disturbo schizoaffettivo, tipo bipolare, resistente al trattamento, ha mostrato l'anomalia elettrocardiografica durante il titolaggio di clozapina a 325 milligrammi al giorno e litio a 450 milligrammi al giorno. Nello stesso giorno ha avuto una crisi epilettica generalizzata. Di fronte a questo quadro, cardiologia, neurologia, psichiatria e farmacia hanno tenuto una riunione multidisciplinare per definire il piano terapeutico. Il litio è stato sospeso, la clozapina ridotta a 100 milligrammi al giorno e il paziente ha iniziato brivaracetam come antiepilettico. Sette giorni dopo, un elettrocardiogramma di controllo ha mostrato la risoluzione del pattern di Brugada tipo 1 e il paziente si è stabilizzato. Gli autori sottolineano che il caso offre spunti per la gestione di pazienti con pattern di Brugada in trattamento con clozapina, ma si tratta di un'osservazione singola, quindi i risultati non possono essere generalizzati a tutti i pazienti.",
-      "spokenText": "Un caso pubblicato su BJPsych Open getta luce sulla gestione clinica del pattern di Brugada tipo 1 in pazienti trattati con clozapina. Il paziente, un uomo di 35 anni con disturbo schizoaffettivo, tipo bipolare, resistente al trattamento, ha mostrato l'anomalia elettrocardiografica durante il titolaggio di clozapina a 325 milligrammi al giorno e litio a 450 milligrammi al giorno. Nello stesso giorno ha avuto una crisi epilettica generalizzata. Di fronte a questo quadro, cardiologia, neurologia, psichiatria e farmacia hanno tenuto una riunione multidisciplinare per definire il piano terapeutico. Il litio è stato sospeso, la clozapina ridotta a 100 milligrammi al giorno e il paziente ha iniziato brivaracetam come antiepilettico. Sette giorni dopo, un elettrocardiogramma di controllo ha mostrato la risoluzione del pattern di Brugada tipo 1 e il paziente si è stabilizzato. Gli autori sottolineano che il caso offre spunti per la gestione di pazienti con pattern di Brugada in trattamento con clozapina, ma si tratta di un'osservazione singola, quindi i risultati non possono essere generalizzati a tutti i pazienti.",
+      "id": "story-11eed9d19098a7b5",
+      "title": "Gravità della malattia mentale da sola non spiega la recidiva carceraria",
+      "summary": "Uno studio su 2884 persone con disturbi mentali gravi mostra che l'uso di stimolanti e la condizione di senza dimora aumentano il rischio di reincarcerazione, mentre la gravità psichiatrica da sola non è un predittore indipendente.",
+      "content": "Una ricerca pubblicata su BJPsych Open ha analizzato 2884 persone con disturbi mentali gravi seguite da un servizio di salute mentale forense all'interno di strutture carcerarie. Il 45% del campione è stato reincarcerato almeno una volta, per un totale di 4831 eventi di reincarcerazione. Secondo gli autori, la gravità della malattia mentale da sola non è risultata indipendentemente associata al rischio di tornare in carcere, con un hazard ratio di 1,07 e un p-value di 0,449. Il rischio aumenta invece in modo indipendente con l'uso di stimolanti, hazard ratio 1,38, p uguale a 0,007, e con la condizione di senza dimora, hazard ratio 1,79, p inferiore a 0,001. È emersa inoltre un'interazione significativa tra alta gravità della malattia e uso di stimolanti, con un termine di interazione di 1,38 e p uguale a 0,021, che indica un rischio maggiore quando i due fattori coesistono. Gli autori concludono che intervenire solo sui sintomi psichiatrici non basta per ridurre le recidive carcerarie e che serve un trattamento integrato che affronti insieme sintomi psichiatrici e uso di stimolanti. La condizione di senza dimora richiede inoltre risposte basate su evidenze come fattore di rischio indipendente.",
+      "spokenText": "Una ricerca pubblicata su BJPsych Open ha analizzato 2884 persone con disturbi mentali gravi seguite da un servizio di salute mentale forense all'interno di strutture carcerarie. Il 45% del campione è stato reincarcerato almeno una volta, per un totale di 4831 eventi di reincarcerazione. Secondo gli autori, la gravità della malattia mentale da sola non è risultata indipendentemente associata al rischio di tornare in carcere, con un hazard ratio di 1,07 e un p-value di 0,449. Il rischio aumenta invece in modo indipendente con l'uso di stimolanti, hazard ratio 1,38, p uguale a 0,007, e con la condizione di senza dimora, hazard ratio 1,79, p inferiore a 0,001. È emersa inoltre un'interazione significativa tra alta gravità della malattia e uso di stimolanti, con un termine di interazione di 1,38 e p uguale a 0,021, che indica un rischio maggiore quando i due fattori coesistono. Gli autori concludono che intervenire solo sui sintomi psichiatrici non basta per ridurre le recidive carcerarie e che serve un trattamento integrato che affronti insieme sintomi psichiatrici e uso di stimolanti. La condizione di senza dimora richiede inoltre risposte basate su evidenze come fattore di rischio indipendente.",
       "category": "altro",
       "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
       "tags": [
         "altro"
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 68,
+      "estimatedSeconds": 77,
       "source": {
         "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12164?rft_dat=source%3Ddrss"
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12150?rft_dat=source%3Ddrss"
       },
       "analysis": {
-        "mainFact": "Un report su BJPsych Open descrive un paziente con disturbo schizoaffettivo resistente al trattamento in cui il pattern di Brugada tipo 1 è comparso durante il titolaggio di clozapina e litio, insieme a una crisi epilettica; l'interruzione del litio, la riduzione della clozapina e l'avvio di brivaracetam hanno portato alla risoluzione dell'anomalia ECG in una settimana.",
+        "mainFact": "Uno studio su 2884 persone con disturbi mentali gravi mostra che l'uso di stimolanti e la condizione di senza dimora aumentano il rischio di reincarcerazione, mentre la gravità psichiatrica da sola non è un predittore indipendente.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Un report su BJPsych Open descrive un paziente con disturbo schizoaffettivo resistente al trattamento in cui il pattern di Brugada tipo 1 è comparso durante il titolaggio di clozapina e litio, insieme a una crisi epilettica; l'interruzione del litio, la riduzione della clozapina e l'avvio di brivaracetam hanno portato alla risoluzione dell'anomalia ECG in una settimana."
+          "Uno studio su 2884 persone con disturbi mentali gravi mostra che l'uso di stimolanti e la condizione di senza dimora aumentano il rischio di reincarcerazione, mentre la gravità psichiatrica da sola non è un predittore indipendente."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "1"
+          "2884"
         ]
       }
     },
     {
-      "id": "story-541ede519580f329",
-      "title": "Comportamenti ripetitivi focalizzati sul corpo: comuni e spesso sottovalutati negli adolescenti",
-      "summary": "Uno studio trasversale britannico su un ampio campione scolastico mostra che la maggior parte degli adolescenti manifesta almeno un comportamento ripetitivo focalizzato sul corpo, ma circa uno su dieci lo vive con disagio significativo, associato a sintomi internalizzanti e bullismo.",
-      "content": "Uno studio trasversale pubblicato su BMJ Mental Health, basato sull'OxWell Student Survey, indaga i comportamenti ripetitivi focalizzati sul corpo negli adolescenti, come strapparsi i capelli o staccarsi la pelle. I ricercatori sottolineano che questi comportamenti sono stati finora studiati soprattutto come disturbi separati nelle popolazioni adulte, con poche informazioni sulla loro co-occorsa, sul disagio associato e sul rapporto con la salute mentale più ampia in campioni della popolazione. Dalla survey scolastica emerge che la maggior parte degli adolescenti riferisce almeno un comportamento di questo tipo e che la maggior parte non prova o prova poco disagio. Tuttavia, circa un adolescente su dieci riferisce comportamenti ripetitivi focalizzati sul corpo fonte di disagio. Questi casi sono fortemente associati a sintomi internalizzanti e al bullismo. Gli autori precisano che tali comportamenti non sono di per sé patologici, ma che una minoranza sostanziale di giovani li vive come una fonte significativa di sofferenza, in gran parte trascurata o sottovalutata. Una maggiore attenzione in ambito di ricerca, sanità e istruzione potrebbe permettere di identificare bisogni insoddisfatti e offrire supporto, anche se lo studio non fornisce stime precise sull'impatto clinico a lungo termine.",
-      "spokenText": "Uno studio trasversale pubblicato su BMJ Mental Health, basato sull'OxWell Student Survey, indaga i comportamenti ripetitivi focalizzati sul corpo negli adolescenti, come strapparsi i capelli o staccarsi la pelle. I ricercatori sottolineano che questi comportamenti sono stati finora studiati soprattutto come disturbi separati nelle popolazioni adulte, con poche informazioni sulla loro co-occorsa, sul disagio associato e sul rapporto con la salute mentale più ampia in campioni della popolazione. Dalla survey scolastica emerge che la maggior parte degli adolescenti riferisce almeno un comportamento di questo tipo e che la maggior parte non prova o prova poco disagio. Tuttavia, circa un adolescente su dieci riferisce comportamenti ripetitivi focalizzati sul corpo fonte di disagio. Questi casi sono fortemente associati a sintomi internalizzanti e al bullismo. Gli autori precisano che tali comportamenti non sono di per sé patologici, ma che una minoranza sostanziale di giovani li vive come una fonte significativa di sofferenza, in gran parte trascurata o sottovalutata. Una maggiore attenzione in ambito di ricerca, sanità e istruzione potrebbe permettere di identificare bisogni insoddisfatti e offrire supporto, anche se lo studio non fornisce stime precise sull'impatto clinico a lungo termine.",
+      "id": "story-d555e6513eac7cb2",
+      "title": "Resilienza nel disturbo bipolare: mancano strumenti di valutazione specifici",
+      "summary": "Una revisione sistematica pubblicata su BMJ Mental Health evidenzia che il 93% degli studi sulla resilienza nel disturbo bipolare utilizza scale per la popolazione generale, senza strumenti validati o definizioni cliniche specifiche per questa patologia.",
+      "content": "Una revisione sistematica pubblicata su BMJ Mental Health ha analizzato la valutazione clinica della resilienza nel disturbo bipolare. Il disturbo è caratterizzato da episodi ricorrenti di mania, ipomania e depressione, intervallati da periodi di eutimia o sintomi sub-soglia. I risultati mostrano un gap metodologico critico: il 93% degli studi inclusi si affida a scale sviluppate per la popolazione generale, anziché a strumenti validati per chi soffre di disturbo bipolare. Inoltre, nessuno degli studi analizzati utilizza una definizione di resilienza adattata alle specifiche realtà cliniche di questa patologia. Gli autori attribuiscono a questi limiti la difficoltà di comprendere il ruolo della resilienza nella malattia. Secondo la revisione, questi risultati potrebbero orientare la futura ricerca verso un approccio più inclusivo, che tenga conto della natura fluttuante ed episodica del disturbo bipolare.",
+      "spokenText": "Una revisione sistematica pubblicata su BMJ Mental Health ha analizzato la valutazione clinica della resilienza nel disturbo bipolare. Il disturbo è caratterizzato da episodi ricorrenti di mania, ipomania e depressione, intervallati da periodi di eutimia o sintomi sub-soglia. I risultati mostrano un gap metodologico critico: il 93% degli studi inclusi si affida a scale sviluppate per la popolazione generale, anziché a strumenti validati per chi soffre di disturbo bipolare. Inoltre, nessuno degli studi analizzati utilizza una definizione di resilienza adattata alle specifiche realtà cliniche di questa patologia. Gli autori attribuiscono a questi limiti la difficoltà di comprendere il ruolo della resilienza nella malattia. Secondo la revisione, questi risultati potrebbero orientare la futura ricerca verso un approccio più inclusivo, che tenga conto della natura fluttuante ed episodica del disturbo bipolare.",
       "category": "altro",
       "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-11-20T07:01:27.000Z",
+      "publishedAt": "2026-11-18T09:59:10.000Z",
       "tags": [
         "altro"
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 75,
+      "estimatedSeconds": 52,
       "source": {
         "name": "BMJ Mental Health",
-        "url": "http://mentalhealth.bmj.com/cgi/content/short/29/1/e302871?rss=1"
+        "url": "http://mentalhealth.bmj.com/cgi/content/short/29/1/e303066?rss=1"
       },
       "analysis": {
-        "mainFact": "Uno studio trasversale britannico su un ampio campione scolastico mostra che la maggior parte degli adolescenti manifesta almeno un comportamento ripetitivo focalizzato sul corpo, ma circa uno su dieci lo vive con disagio significativo, associato a sintomi internalizzanti e bullismo.",
+        "mainFact": "Una revisione sistematica pubblicata su BMJ Mental Health evidenzia che il 93% degli studi sulla resilienza nel disturbo bipolare utilizza scale per la popolazione generale, senza strumenti validati o definizioni cliniche specifiche per questa patologia.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Uno studio trasversale britannico su un ampio campione scolastico mostra che la maggior parte degli adolescenti manifesta almeno un comportamento ripetitivo focalizzato sul corpo, ma circa uno su dieci lo vive con disagio significativo, associato a sintomi internalizzanti e bullismo."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": []
-      }
-    },
-    {
-      "id": "story-c357608e9152aeff",
-      "title": "Rocca: salute e prevenzione, serve unità contro le fake news",
-      "summary": "Il presidente della Regione Lazio Francesco Rocca, agli Stati generali della prevenzione a Roma, ha chiesto impegno comune su riforme e contrasto alla disinformazione su vaccini e salute, citando screening esauriti e il progetto Longevity Valley.",
-      "content": "Il presidente della Regione Lazio, Francesco Rocca, ha parlato agli Stati generali della prevenzione a Roma, richiamando le parole del ministro Schillaci sulla necessità di marciare uniti in materia di salute. Secondo Rocca, oltre a una polarizzazione politica che rallenta le riforme essenziali, esiste una valanga senza precedenti di fake news su vaccini e altri temi sanitari, contro cui servono strumenti adeguati. Ha ringraziato il personale della Asl Roma 2 impegnato nel villaggio della prevenzione allestito fuori dal ministero, dove gli screening disponibili sono tutti esauriti. Per la Regione Lazio, ha spiegato, l'impegno sulla prevenzione riguarda molti fronti, non solo gli screening ma anche lo sport per avviare i giovani a uno stile di vita sano. Inoltre, ha annunciato l'attrazione di nuovi investimenti privati come la Longevity Valley, che sposa la filosofia portata avanti dalla Regione. I dati sugli esiti clinici o sull'impatto sanitario di queste iniziative non sono riportati nella fonte.",
-      "spokenText": "Il presidente della Regione Lazio, Francesco Rocca, ha parlato agli Stati generali della prevenzione a Roma, richiamando le parole del ministro Schillaci sulla necessità di marciare uniti in materia di salute. Secondo Rocca, oltre a una polarizzazione politica che rallenta le riforme essenziali, esiste una valanga senza precedenti di fake news su vaccini e altri temi sanitari, contro cui servono strumenti adeguati. Ha ringraziato il personale della Asl Roma 2 impegnato nel villaggio della prevenzione allestito fuori dal ministero, dove gli screening disponibili sono tutti esauriti. Per la Regione Lazio, ha spiegato, l'impegno sulla prevenzione riguarda molti fronti, non solo gli screening ma anche lo sport per avviare i giovani a uno stile di vita sano. Inoltre, ha annunciato l'attrazione di nuovi investimenti privati come la Longevity Valley, che sposa la filosofia portata avanti dalla Regione. I dati sugli esiti clinici o sull'impatto sanitario di queste iniziative non sono riportati nella fonte.",
-      "category": "salute",
-      "editorialGroup": "salute",
-      "publishedAt": "2026-12-04T12:56:00.000Z",
-      "tags": [
-        "salute"
-      ],
-      "importance": 82,
-      "mustInclude": false,
-      "estimatedSeconds": 61,
-      "source": {
-        "name": "ANSA Salute",
-        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/04/rocca-sulla-salute-e-importante-marciare-compatti_27f2d814-27b1-4f2c-b25f-43c1a86bbe10.html"
-      },
-      "analysis": {
-        "mainFact": "Il presidente della Regione Lazio Francesco Rocca, agli Stati generali della prevenzione a Roma, ha chiesto impegno comune su riforme e contrasto alla disinformazione su vaccini e salute, citando screening esauriti e il progetto Longevity Valley.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Il presidente della Regione Lazio Francesco Rocca, agli Stati generali della prevenzione a Roma, ha chiesto impegno comune su riforme e contrasto alla disinformazione su vaccini e salute, citando screening esauriti e il progetto Longevity Valley."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": []
-      }
-    },
-    {
-      "id": "story-1be073e9f8342d1b",
-      "title": "Tumore al rene, l'IA individua i casi dalla Tac senza contrasto",
-      "summary": "Uno studio dell'Università di Cambridge, pubblicato su Nature Health, mostra che lo strumento Radar ha identificato tutti i 13 tumori renali in uno screening su quasi 4.000 persone, aprendo a possibili screening su larga scala.",
-      "content": "Un nuovo strumento di intelligenza artificiale potrebbe rendere più semplice la diagnosi precoce del tumore al rene. Lo sviluppo, firmato dall'Università di Cambridge con il contributo di Evis Sala dell'Università Cattolica e del Policlinico Gemelli di Roma, è stato pubblicato sulla rivista Nature Health. Il sistema, chiamato Radar, è in grado di individuare i tumori renali a partire da Tac eseguite senza mezzo di contrasto, un esame più rapido e meno costoso rispetto a quello con contrasto, attualmente necessario per confermare i sospetti. I ricercatori hanno addestrato lo strumento con 1.300 coppie di scansioni, con e senza mezzo di contrasto. Successivamente, lo hanno testato su quasi 4.000 persone coinvolte nello Yorkshire Kidney Screening Trial, uno studio reale che utilizzava scansioni effettuate per lo screening del tumore al polmone. Tra i partecipanti, a 13 è stato confermato un tumore al rene. Radar ha identificato correttamente tutti i casi, distinguendo tra forme benigne e maligne, e ha inoltre rilevato una massa di 2,3 centimetri sfuggita all'analisi iniziale. Secondo i ricercatori, quasi nove casi su dieci di tumore al rene in fase iniziale sono asintomatici, rendendo difficile la diagnosi precoce. Questi risultati aprono la possibilità di estendere lo screening su larga scala, anche se servono ulteriori verifiche prima di un eventuale impiego clinico diffuso.",
-      "spokenText": "Un nuovo strumento di intelligenza artificiale potrebbe rendere più semplice la diagnosi precoce del tumore al rene. Lo sviluppo, firmato dall'Università di Cambridge con il contributo di Evis Sala dell'Università Cattolica e del Policlinico Gemelli di Roma, è stato pubblicato sulla rivista Nature Health. Il sistema, chiamato Radar, è in grado di individuare i tumori renali a partire da Tac eseguite senza mezzo di contrasto, un esame più rapido e meno costoso rispetto a quello con contrasto, attualmente necessario per confermare i sospetti. I ricercatori hanno addestrato lo strumento con 1.300 coppie di scansioni, con e senza mezzo di contrasto. Successivamente, lo hanno testato su quasi 4.000 persone coinvolte nello Yorkshire Kidney Screening Trial, uno studio reale che utilizzava scansioni effettuate per lo screening del tumore al polmone. Tra i partecipanti, a 13 è stato confermato un tumore al rene. Radar ha identificato correttamente tutti i casi, distinguendo tra forme benigne e maligne, e ha inoltre rilevato una massa di 2,3 centimetri sfuggita all'analisi iniziale. Secondo i ricercatori, quasi nove casi su dieci di tumore al rene in fase iniziale sono asintomatici, rendendo difficile la diagnosi precoce. Questi risultati aprono la possibilità di estendere lo screening su larga scala, anche se servono ulteriori verifiche prima di un eventuale impiego clinico diffuso.",
-      "category": "salute",
-      "editorialGroup": "salute",
-      "publishedAt": "2026-12-04T12:45:02.000Z",
-      "tags": [
-        "salute"
-      ],
-      "importance": 82,
-      "mustInclude": false,
-      "estimatedSeconds": 85,
-      "source": {
-        "name": "ANSA Salute",
-        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/04/tumore-rene-possibile-la-diagnosi-precoce-dalla-tac-con-laiuto-dellia_2780ceeb-0766-4848-8789-371b0dde2d34.html"
-      },
-      "analysis": {
-        "mainFact": "Uno studio dell'Università di Cambridge, pubblicato su Nature Health, mostra che lo strumento Radar ha identificato tutti i 13 tumori renali in uno screening su quasi 4.000 persone, aprendo a possibili screening su larga scala.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Uno studio dell'Università di Cambridge, pubblicato su Nature Health, mostra che lo strumento Radar ha identificato tutti i 13 tumori renali in uno screening su quasi 4.000 persone, aprendo a possibili screening su larga scala."
+          "Una revisione sistematica pubblicata su BMJ Mental Health evidenzia che il 93% degli studi sulla resilienza nel disturbo bipolare utilizza scale per la popolazione generale, senza strumenti validati o definizioni cliniche specifiche per questa patologia."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "13",
-          "4.000"
+          "93"
         ]
       }
     },
     {
-      "id": "story-b0bb660dd7209949",
-      "title": "Crollo delle iscrizioni ai dottorati negli Stati Uniti",
-      "summary": "Nel 2025 le nuove iscrizioni a tempo pieno ai dottorati USA sono calate del 10%, circa 5.100 unità in meno, per effetto della riduzione degli studenti internazionali e dei tagli ai finanziamenti; per il 2026 si prevede un ulteriore calo del 15% nelle principali università di ricerca.",
-      "content": "Negli Stati Uniti la ricerca universitaria sta attraversando una fase di forte contrazione. Secondo i dati del National Center for Science and Engineering Statistics, tra il 2024 e il 2025 le nuove iscrizioni a tempo pieno ai programmi di dottorato sono diminuite del 10 per cento, pari a circa 5.100 studenti in meno. Il calo ha riguardato tutti i settori scientifici, con punte più marcate, ad esempio nell'ingegneria biologica e biomedica, dove la flessione ha raggiunto il 21,5 per cento. Le cause principali sono il crollo delle iscrizioni degli studenti internazionali, scoraggiati dalle politiche dell'amministrazione Trump, e la sfiducia degli studenti americani verso carriere rese incerte dai tagli ai finanziamenti federali. Circa tre quarti del calo sono attribuibili all'assenza di studenti stranieri. La situazione non sembra destinata a migliorare: secondo l'Association of American Universities, che ha monitorato oltre cinquanta tra le principali università di ricerca, le ammissioni ai dottorati per l'autunno 2026 sono previste in ulteriore calo del 15 per cento rispetto all'anno precedente. Sebbene l'amministrazione definisca questa tendenza l'inizio di una nuova età dell'oro per la scienza statunitense, gli esperti segnalano un'erosione della fiducia nel sistema accademico, con un futuro sempre più incerto per interi settori della ricerca.",
-      "spokenText": "Negli Stati Uniti la ricerca universitaria sta attraversando una fase di forte contrazione. Secondo i dati del National Center for Science and Engineering Statistics, tra il 2024 e il 2025 le nuove iscrizioni a tempo pieno ai programmi di dottorato sono diminuite del 10 per cento, pari a circa 5.100 studenti in meno. Il calo ha riguardato tutti i settori scientifici, con punte più marcate, ad esempio nell'ingegneria biologica e biomedica, dove la flessione ha raggiunto il 21,5 per cento. Le cause principali sono il crollo delle iscrizioni degli studenti internazionali, scoraggiati dalle politiche dell'amministrazione Trump, e la sfiducia degli studenti americani verso carriere rese incerte dai tagli ai finanziamenti federali. Circa tre quarti del calo sono attribuibili all'assenza di studenti stranieri. La situazione non sembra destinata a migliorare: secondo l'Association of American Universities, che ha monitorato oltre cinquanta tra le principali università di ricerca, le ammissioni ai dottorati per l'autunno 2026 sono previste in ulteriore calo del 15 per cento rispetto all'anno precedente. Sebbene l'amministrazione definisca questa tendenza l'inizio di una nuova età dell'oro per la scienza statunitense, gli esperti segnalano un'erosione della fiducia nel sistema accademico, con un futuro sempre più incerto per interi settori della ricerca.",
-      "category": "mondo",
-      "editorialGroup": "scienza",
-      "publishedAt": "2026-11-26T15:00:00.000Z",
+      "id": "story-a1003f96d5857309",
+      "title": "Ebola, focolaio in Africa: oltre 12mila casi in RDC",
+      "summary": "Da maggio 2026 un'epidemia di malattia da virus Ebola causata dal virus Bundibugyo è in corso nella Repubblica Democratica del Congo, con casi segnalati anche in Kenya, Nigeria e Uganda. L'ECDC valuta il rischio per l'Unione Europea come molto basso.",
+      "content": "Da maggio 2026 è in corso nella Repubblica Democratica del Congo un focolaio di malattia da virus Ebola causato dal virus Bundibugyo. Al 2 dicembre 2026, secondo i dati aggiornati al 1 dicembre, il Paese ha registrato 12.484 casi confermati e 6.162 decessi correlati. L'epidemia ha coinvolto otto province: Ituri, Nord-Kivu, Sud-Kivu, Tshopo, Haut-Uélé, Bas-Uélé, Sud Ubangi e Nord Ubangi. Fuori dalla Repubblica Democratica del Congo, sono stati segnalati venti casi in Uganda, nove in Kenya e uno in Nigeria, con quest'ultimo paziente trasferito in Svizzera. La trasmissione secondaria legata a casi importati è stata documentata in Uganda e Kenya. Quattro casi collegati all'epidemia sono stati evacuati o importati nell'Unione Europea e nello Spazio Economico Europeo: tre pazienti sono stati trasferiti per cure specializzate, due in Germania e uno nei Paesi Bassi, mentre un quarto caso è stato segnalato in Francia a luglio. Un residente del Regno Unito è stato evacuato nel suo Paese dopo una potenziale esposizione, e un operatore sanitario britannico è stato trasferito nel Regno Unito il 5 novembre. Il Centro europeo per la prevenzione e il controllo delle malattie stima che la probabilità di infezione per le persone che vivono o viaggiano nelle aree colpite sia bassa, e molto bassa per chi risiede nell'Unione Europea, data la scarsa probabilità di importazione e trasmissione secondaria. La valutazione sarà aggiornata in base all'evoluzione dei dati disponibili.",
+      "spokenText": "Da maggio 2026 è in corso nella Repubblica Democratica del Congo un focolaio di malattia da virus Ebola causato dal virus Bundibugyo. Al 2 dicembre 2026, secondo i dati aggiornati al 1 dicembre, il Paese ha registrato 12.484 casi confermati e 6.162 decessi correlati. L'epidemia ha coinvolto otto province: Ituri, Nord-Kivu, Sud-Kivu, Tshopo, Haut-Uélé, Bas-Uélé, Sud Ubangi e Nord Ubangi. Fuori dalla Repubblica Democratica del Congo, sono stati segnalati venti casi in Uganda, nove in Kenya e uno in Nigeria, con quest'ultimo paziente trasferito in Svizzera. La trasmissione secondaria legata a casi importati è stata documentata in Uganda e Kenya. Quattro casi collegati all'epidemia sono stati evacuati o importati nell'Unione Europea e nello Spazio Economico Europeo: tre pazienti sono stati trasferiti per cure specializzate, due in Germania e uno nei Paesi Bassi, mentre un quarto caso è stato segnalato in Francia a luglio. Un residente del Regno Unito è stato evacuato nel suo Paese dopo una potenziale esposizione, e un operatore sanitario britannico è stato trasferito nel Regno Unito il 5 novembre. Il Centro europeo per la prevenzione e il controllo delle malattie stima che la probabilità di infezione per le persone che vivono o viaggiano nelle aree colpite sia bassa, e molto bassa per chi risiede nell'Unione Europea, data la scarsa probabilità di importazione e trasmissione secondaria. La valutazione sarà aggiornata in base all'evoluzione dei dati disponibili.",
+      "category": "salute",
+      "editorialGroup": "salute",
+      "publishedAt": "2026-12-04T16:36:21.000Z",
       "tags": [
-        "mondo"
+        "salute"
       ],
-      "importance": 52,
+      "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 80,
+      "estimatedSeconds": 92,
+      "source": {
+        "name": "ECDC News",
+        "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026"
+      },
+      "analysis": {
+        "mainFact": "Da maggio 2026 un'epidemia di malattia da virus Ebola causata dal virus Bundibugyo è in corso nella Repubblica Democratica del Congo, con casi segnalati anche in Kenya, Nigeria e Uganda. L'ECDC valuta il rischio per l'Unione Europea come molto basso.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Da maggio 2026 un'epidemia di malattia da virus Ebola causata dal virus Bundibugyo è in corso nella Repubblica Democratica del Congo, con casi segnalati anche in Kenya, Nigeria e Uganda. L'ECDC valuta il rischio per l'Unione Europea come molto basso."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "2026"
+        ]
+      }
+    },
+    {
+      "id": "story-2580fab956731a57",
+      "title": "Iss, 566mila infezioni respiratorie in una settimana",
+      "summary": "Secondo l'Istituto Superiore di Sanità, tra il 23 e il 29 novembre sono state stimate circa 566mila infezioni respiratorie acute, con un'incidenza di 10,1 casi per mille assistiti, in lieve calo rispetto all'anno precedente.",
+      "content": "Tra il 23 e il 29 novembre, la sorveglianza RespiVirNet dell'Istituto Superiore di Sanità ha stimato circa 566mila infezioni respiratorie acute, attribuibili a diversi virus circolanti, dal comune raffreddore al Sars-CoV-2 fino all'influenza vera e propria. Dall'inizio della sorveglianza, i casi totali sono circa 3,4 milioni. L'incidenza totale nella comunità è di 10,1 casi per mille assistiti, un valore leggermente più basso rispetto ai 10,4 registrati nello stesso periodo dello scorso anno. L'incidenza più elevata si osserva nella fascia di età 0-4 anni, con circa 33 casi per mille assistiti. Sul fronte virologico, il 9,9% dei campioni analizzati è risultato positivo ai virus influenzali, in aumento rispetto all'8,4% del bollettino precedente. Le percentuali di positività più alte tra gli altri virus respiratori sono state attribuite ai Rhinovirus, al 17,1%, e al Sars-CoV-2, al 13,8%. Stabile, invece, la sorveglianza degli accessi al pronto soccorso. L'Istituto ricorda che è attiva la campagna di vaccinazione contro Covid-19 e influenza per le categorie a maggior rischio, incluse le persone sopra i 60 anni. Per il coronavirus, si registra una predominanza di sequenze attribuibili a Xfg, pari al 67%, mentre è in crescita la variante PJ. 2.1, al 13%.",
+      "spokenText": "Tra il 23 e il 29 novembre, la sorveglianza RespiVirNet dell'Istituto Superiore di Sanità ha stimato circa 566mila infezioni respiratorie acute, attribuibili a diversi virus circolanti, dal comune raffreddore al Sars-CoV-2 fino all'influenza vera e propria. Dall'inizio della sorveglianza, i casi totali sono circa 3,4 milioni. L'incidenza totale nella comunità è di 10,1 casi per mille assistiti, un valore leggermente più basso rispetto ai 10,4 registrati nello stesso periodo dello scorso anno. L'incidenza più elevata si osserva nella fascia di età 0-4 anni, con circa 33 casi per mille assistiti. Sul fronte virologico, il 9,9% dei campioni analizzati è risultato positivo ai virus influenzali, in aumento rispetto all'8,4% del bollettino precedente. Le percentuali di positività più alte tra gli altri virus respiratori sono state attribuite ai Rhinovirus, al 17,1%, e al Sars-CoV-2, al 13,8%. Stabile, invece, la sorveglianza degli accessi al pronto soccorso. L'Istituto ricorda che è attiva la campagna di vaccinazione contro Covid-19 e influenza per le categorie a maggior rischio, incluse le persone sopra i 60 anni. Per il coronavirus, si registra una predominanza di sequenze attribuibili a Xfg, pari al 67%, mentre è in crescita la variante PJ. 2.1, al 13%.",
+      "category": "salute",
+      "editorialGroup": "salute",
+      "publishedAt": "2026-12-04T17:25:54.000Z",
+      "tags": [
+        "salute"
+      ],
+      "importance": 82,
+      "mustInclude": false,
+      "estimatedSeconds": 78,
+      "source": {
+        "name": "ANSA Salute",
+        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/04/iss-566mila-infezioni-respiratorie-acute-in-una-settimana_badf50e4-b30d-4d5b-bdec-f0baa0ac03d7.html"
+      },
+      "analysis": {
+        "mainFact": "Secondo l'Istituto Superiore di Sanità, tra il 23 e il 29 novembre sono state stimate circa 566mila infezioni respiratorie acute, con un'incidenza di 10,1 casi per mille assistiti, in lieve calo rispetto all'anno precedente.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Secondo l'Istituto Superiore di Sanità, tra il 23 e il 29 novembre sono state stimate circa 566mila infezioni respiratorie acute, con un'incidenza di 10,1 casi per mille assistiti, in lieve calo rispetto all'anno precedente."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "23",
+          "29",
+          "10,1"
+        ]
+      }
+    },
+    {
+      "id": "story-354fe561b5ae7e6e",
+      "title": "Daraxonrasib raddoppia la sopravvivenza nel tumore del pancreas metastatico",
+      "summary": "Il farmaco daraxonrasib, primo a colpire le proteine RAS, ha portato la sopravvivenza mediana da 6,7 a 13,2 mesi nello studio RASolute 302, ma presenta limiti metodologici e costi elevati. Dal 3 dicembre è disponibile a carico del Servizio sanitario nazionale in tutte le Regioni.",
+      "content": "Il daraxonrasib, sviluppato da Revolution Medicines, è il primo farmaco in grado di colpire in modo ampio le proteine RAS, mutate in oltre il 90% degli adenocarcinomi del pancreas e considerate per decenni un bersaglio irraggiungibile. Dopo l'approvazione della FDA a fine agosto e l'autorizzazione europea a metà novembre, il 3 dicembre l'AIFA ha reso il farmaco disponibile a carico del Servizio sanitario nazionale per tutti i pazienti eleggibili, in qualunque Regione vivano. I dati provengono dallo studio di fase 3 RASolute 302, pubblicato sul New England Journal of Medicine. Cinquecento pazienti con malattia metastatica in progressione dopo una prima linea sono stati assegnati a caso al daraxonrasib o a una chemioterapia scelta dal medico. La sopravvivenza mediana è passata da 6,7 a 13,2 mesi, con una riduzione del rischio di morte del 60%. A un anno era vivo il 53% dei pazienti trattati con il nuovo farmaco contro il 17% del gruppo di controllo, e il tumore si è ridotto in un paziente su tre, contro uno su nove con la chemioterapia. La tossicità non è assente: quasi nove pazienti su dieci hanno avuto eruzioni cutanee, ma solo l'1,2% ha interrotto la cura per effetti collaterali, contro l'11,2% del gruppo chemioterapico. Resta però la prudenza. Si tratta di un solo studio, non in doppio cieco, e il confronto è avvenuto con un avversario debole: il 15% dei pazienti del gruppo di controllo non ha ricevuto nessuna chemioterapia e per due terzi dei pazienti le terapie di controllo non erano basate su evidenze di elevata qualità. Come sottolineano Michele Reni e Giulia Orsi del San Raffaele, il farmaco ritarda la progressione della malattia ma non la impedisce e non deve essere interpretato come una cura definitiva.",
+      "spokenText": "Il daraxonrasib, sviluppato da Revolution Medicines, è il primo farmaco in grado di colpire in modo ampio le proteine RAS, mutate in oltre il 90% degli adenocarcinomi del pancreas e considerate per decenni un bersaglio irraggiungibile. Dopo l'approvazione della FDA a fine agosto e l'autorizzazione europea a metà novembre, il 3 dicembre l'AIFA ha reso il farmaco disponibile a carico del Servizio sanitario nazionale per tutti i pazienti eleggibili, in qualunque Regione vivano. I dati provengono dallo studio di fase 3 RASolute 302, pubblicato sul New England Journal of Medicine. Cinquecento pazienti con malattia metastatica in progressione dopo una prima linea sono stati assegnati a caso al daraxonrasib o a una chemioterapia scelta dal medico. La sopravvivenza mediana è passata da 6,7 a 13,2 mesi, con una riduzione del rischio di morte del 60%. A un anno era vivo il 53% dei pazienti trattati con il nuovo farmaco contro il 17% del gruppo di controllo, e il tumore si è ridotto in un paziente su tre, contro uno su nove con la chemioterapia. La tossicità non è assente: quasi nove pazienti su dieci hanno avuto eruzioni cutanee, ma solo l'1,2% ha interrotto la cura per effetti collaterali, contro l'11,2% del gruppo chemioterapico. Resta però la prudenza. Si tratta di un solo studio, non in doppio cieco, e il confronto è avvenuto con un avversario debole: il 15% dei pazienti del gruppo di controllo non ha ricevuto nessuna chemioterapia e per due terzi dei pazienti le terapie di controllo non erano basate su evidenze di elevata qualità. Come sottolineano Michele Reni e Giulia Orsi del San Raffaele, il farmaco ritarda la progressione della malattia ma non la impedisce e non deve essere interpretato come una cura definitiva.",
+      "category": "salute",
+      "editorialGroup": "scienza",
+      "publishedAt": "2026-12-03T11:00:00.000Z",
+      "tags": [
+        "salute"
+      ],
+      "importance": 82,
+      "mustInclude": false,
+      "estimatedSeconds": 115,
       "source": {
         "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it/articoli/dottorandi-usa-calo-trump/"
+        "url": "https://www.scienzainrete.it/articoli/daraxonrasib-tumore-pancreas/"
       },
       "analysis": {
-        "mainFact": "Nel 2025 le nuove iscrizioni a tempo pieno ai dottorati USA sono calate del 10%, circa 5.100 unità in meno, per effetto della riduzione degli studenti internazionali e dei tagli ai finanziamenti; per il 2026 si prevede un ulteriore calo del 15% nelle principali università di ricerca.",
+        "mainFact": "Il farmaco daraxonrasib, primo a colpire le proteine RAS, ha portato la sopravvivenza mediana da 6,7 a 13,2 mesi nello studio RASolute 302, ma presenta limiti metodologici e costi elevati. Dal 3 dicembre è disponibile a carico del Servizio sanitario nazionale in tutte le Regioni.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Nel 2025 le nuove iscrizioni a tempo pieno ai dottorati USA sono calate del 10%, circa 5.100 unità in meno, per effetto della riduzione degli studenti internazionali e dei tagli ai finanziamenti; per il 2026 si prevede un ulteriore calo del 15% nelle principali università di ricerca."
+          "Il farmaco daraxonrasib, primo a colpire le proteine RAS, ha portato la sopravvivenza mediana da 6,7 a 13,2 mesi nello studio RASolute 302, ma presenta limiti metodologici e costi elevati. Dal 3 dicembre è disponibile a carico del Servizio sanitario nazionale in tutte le Regioni."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "2025",
-          "10",
-          "5.100",
-          "2026",
-          "15"
+          "6,7",
+          "13,2",
+          "302",
+          "3"
         ]
       }
     },
     {
-      "id": "story-abfecf05a1a28602",
-      "title": "Lane (BCE): la curva dei rendimenti euro è cambiata rispetto al 2019",
-      "summary": "Philip R. Lane della BCE confronta la curva dei rendimenti dell'area euro del 2026 con quella del 2019, spiegando che i tassi a lungo termine sono saliti di circa 65 punti base rispetto alla media del 2024 e che le decisioni di politica monetaria dipendono ora dai driver sottostanti dell'aumento dei rendimenti.",
-      "content": "Philip R. Lane, membro del Comitato esecutivo della Banca centrale europea, ha tenuto una lezione alla Frankfurt School of Finance & Management il due dicembre duemilaventisei, confrontando la curva dei rendimenti dell'area euro del duemilaventisei con quella del duemiladiciannove. Nel duemiladiciannove l'area euro affrontava pressioni disinflazionistiche persistenti e domanda debole, con i tassi di politica vincolati dal limite effettivo inferiore, cosicché la BCE dovette combinare tassi negativi, forward guidance e acquisti di asset per influenzare l'intera curva. Oggi l'ambiente è molto diverso, segnato da shock globali dell'offerta avversi, alcuni dei quali ampi e persistenti. I tassi di politica sono tornati lo strumento attivo principale per orientare la posizione di politica monetaria, mentre l'influenza diretta della BCE sulla curva è più marcata alle scadenze brevi e medie. La normalizzazione del bilancio continua a influenzare i rendimenti a lungo termine, ma forze oltre la politica monetaria domestica sono attualmente più importanti. Lane osserva che i rendimenti a lungo termine sono aumentati costantemente dal duemilaventiquattro, in quella che sembra una tendenza globale: il tasso OIS a dieci anni dell'area euro è ora circa sessantacinque punti base sopra la media del duemilaventiquattro. Un aumento dei rendimenti stringe, tutto il resto uguale, le condizioni finanziarie e di finanziamento, ma le implicazioni per la politica monetaria dipendono da ciò che li sta guidando: aspettative sul percorso futuro dei tassi di politica, un aumento del tasso naturale di interesse o una maggiore compensazione per il rischio. La BCE deve quindi guardare oltre il livello dei rendimenti ai loro driver sottostanti, poiché componenti diversi hanno implicazioni diverse per la politica.",
-      "spokenText": "Philip R. Lane, membro del Comitato esecutivo della Banca centrale europea, ha tenuto una lezione alla Frankfurt School of Finance & Management il due dicembre duemilaventisei, confrontando la curva dei rendimenti dell'area euro del duemilaventisei con quella del duemiladiciannove. Nel duemiladiciannove l'area euro affrontava pressioni disinflazionistiche persistenti e domanda debole, con i tassi di politica vincolati dal limite effettivo inferiore, cosicché la BCE dovette combinare tassi negativi, forward guidance e acquisti di asset per influenzare l'intera curva. Oggi l'ambiente è molto diverso, segnato da shock globali dell'offerta avversi, alcuni dei quali ampi e persistenti. I tassi di politica sono tornati lo strumento attivo principale per orientare la posizione di politica monetaria, mentre l'influenza diretta della BCE sulla curva è più marcata alle scadenze brevi e medie. La normalizzazione del bilancio continua a influenzare i rendimenti a lungo termine, ma forze oltre la politica monetaria domestica sono attualmente più importanti. Lane osserva che i rendimenti a lungo termine sono aumentati costantemente dal duemilaventiquattro, in quella che sembra una tendenza globale: il tasso OIS a dieci anni dell'area euro è ora circa sessantacinque punti base sopra la media del duemilaventiquattro. Un aumento dei rendimenti stringe, tutto il resto uguale, le condizioni finanziarie e di finanziamento, ma le implicazioni per la politica monetaria dipendono da ciò che li sta guidando: aspettative sul percorso futuro dei tassi di politica, un aumento del tasso naturale di interesse o una maggiore compensazione per il rischio. La BCE deve quindi guardare oltre il livello dei rendimenti ai loro driver sottostanti, poiché componenti diversi hanno implicazioni diverse per la politica.",
-      "category": "attualita",
-      "editorialGroup": "finanza",
-      "publishedAt": "2026-12-02T15:00:00.000Z",
+      "id": "story-50f04d490844260c",
+      "title": "Cluster di malattia: quando l’evidenza basta per agire o rassicurare",
+      "summary": "L’epidemiologo Fabrizio Bianchi riflette sui criteri di sufficienza dell’evidenza scientifica per gestire gli addensamenti di casi di malattia, distinguendo tra rischi consolidati da prevenire e situazioni incerte da comunicare con cautela.",
+      "content": "Quando un gruppo di casi di malattia colpisce una comunità, scatta l’allarme. Ma un addensamento di casi non è automaticamente una prova di rischio ambientale, né tantomeno di una causa certa. Lo spiega l’epidemiologo Fabrizio Bianchi, rispondendo a una recensione del suo libro sull’epidemiologia popolare. Bianchi distingue due situazioni. In alcuni casi le conoscenze sui rischi per la salute sono già consolidate: qui le evidenze bastano per agire con misure di prevenzione, senza perdere tempo in studi ripetuti che aggiungono poco. In altre situazioni, invece, i dati sono frammentari, le incertezze elevate e le risposte difficili da formulare. È il terreno più insidioso dei cosiddetti cluster di malattia, aggregati spesso di pochi casi dove la statistica è instabile e i confini spazio-temporali possono essere disegnati a posteriori intorno ai casi osservati, creando eccessi apparenti. Bianchi ricorda un’esperienza dei primi anni novanta sui presunti cluster di anoftalmia e microftalmia in Gran Bretagna, collegati al fungicida benomyl. Uno studio italiano su oltre novecentoquarantamila nati non trovò sostegno all’ipotesi di associazione, pur nei limiti metodologici dell’indagine. Il messaggio è che la significatività statistica da sola non basta a sostenere né a ridimensionare un’ipotesi di rischio. Servono ricerca, istituzioni e società in dialogo, con un rapporto di fiducia costruito nel tempo, per decidere quando intervenire e quando è opportuno rassicurare.",
+      "spokenText": "Quando un gruppo di casi di malattia colpisce una comunità, scatta l’allarme. Ma un addensamento di casi non è automaticamente una prova di rischio ambientale, né tantomeno di una causa certa. Lo spiega l’epidemiologo Fabrizio Bianchi, rispondendo a una recensione del suo libro sull’epidemiologia popolare. Bianchi distingue due situazioni. In alcuni casi le conoscenze sui rischi per la salute sono già consolidate: qui le evidenze bastano per agire con misure di prevenzione, senza perdere tempo in studi ripetuti che aggiungono poco. In altre situazioni, invece, i dati sono frammentari, le incertezze elevate e le risposte difficili da formulare. È il terreno più insidioso dei cosiddetti cluster di malattia, aggregati spesso di pochi casi dove la statistica è instabile e i confini spazio-temporali possono essere disegnati a posteriori intorno ai casi osservati, creando eccessi apparenti. Bianchi ricorda un’esperienza dei primi anni novanta sui presunti cluster di anoftalmia e microftalmia in Gran Bretagna, collegati al fungicida benomyl. Uno studio italiano su oltre novecentoquarantamila nati non trovò sostegno all’ipotesi di associazione, pur nei limiti metodologici dell’indagine. Il messaggio è che la significatività statistica da sola non basta a sostenere né a ridimensionare un’ipotesi di rischio. Servono ricerca, istituzioni e società in dialogo, con un rapporto di fiducia costruito nel tempo, per decidere quando intervenire e quando è opportuno rassicurare.",
+      "category": "salute",
+      "editorialGroup": "scienza",
+      "publishedAt": "2026-11-27T13:50:15.000Z",
       "tags": [
-        "attualita"
+        "salute"
       ],
-      "importance": 85,
+      "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 105,
+      "estimatedSeconds": 87,
       "source": {
-        "name": "Banca Centrale Europea",
-        "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"
+        "name": "Scienza in rete",
+        "url": "https://www.scienzainrete.it/articoli/torniamo-epidemiologia-popolare-quando-evidenza-sufficiente/"
       },
       "analysis": {
-        "mainFact": "Philip R. Lane della BCE confronta la curva dei rendimenti dell'area euro del 2026 con quella del 2019, spiegando che i tassi a lungo termine sono saliti di circa 65 punti base rispetto alla media del 2024 e che le decisioni di politica monetaria dipendono ora dai driver sottostanti dell'aumento dei rendimenti.",
+        "mainFact": "L’epidemiologo Fabrizio Bianchi riflette sui criteri di sufficienza dell’evidenza scientifica per gestire gli addensamenti di casi di malattia, distinguendo tra rischi consolidati da prevenire e situazioni incerte da comunicare con cautela.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Philip R. Lane della BCE confronta la curva dei rendimenti dell'area euro del 2026 con quella del 2019, spiegando che i tassi a lungo termine sono saliti di circa 65 punti base rispetto alla media del 2024 e che le decisioni di politica monetaria dipendono ora dai driver sottostanti dell'aumento dei rendimenti."
+          "L’epidemiologo Fabrizio Bianchi riflette sui criteri di sufficienza dell’evidenza scientifica per gestire gli addensamenti di casi di malattia, distinguendo tra rischi consolidati da prevenire e situazioni incerte da comunicare con cautela."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "2026",
-          "2019",
-          "65",
-          "2024"
-        ]
+        "numbersAndDates": []
       }
     },
     {
-      "id": "story-49ec3d7af1487b30",
-      "title": "Ambienta chiude il quinto fondo oltre quota 2,5 miliardi",
-      "summary": "Ambienta ha completato in sei mesi la raccolta di Ambienta V, superando i 2,5 miliardi di euro di impegni di sottoscrizione grazie a investitori istituzionali europei, nordamericani e asiatici.",
-      "content": "Ambienta ha chiuso la raccolta del quinto fondo, Ambienta V, superando i 2,5 miliardi di euro di impegni di sottoscrizione. L’obiettivo è stato raggiunto in sei mesi, a partire dal secondo trimestre del 2026, grazie al sostegno di investitori già presenti nei fondi precedenti e all’ingresso di nuovi sottoscrittori provenienti da Europa, Nord America e Asia. Tra questi figurano fondi pensione, assicurazioni, fondi sovrani, fondazioni, fondi di fondi e family office. La società, fondata nel 2007 da Nino Tronchetti Provera, investe in imprese di media capitalizzazione la cui crescita è legata alla sostenibilità ambientale, puntando a trasformare le performance ambientali in vantaggi competitivi e rendimenti finanziari. Ambienta V proseguirà questa strategia sostenendo la crescita internazionale delle partecipate e generando un impatto ambientale misurabile attraverso l’Environmental Impact Analysis, una metodologia proprietaria basata su 11 indicatori, e il programma ESG in Action. Secondo i dati comunicati dalla società, le partecipate nei private markets hanno già contribuito a ridurre le emissioni di CO₂ di 10,8 milioni di tonnellate, pari alle emissioni annuali di circa 9 milioni di automobili. Laurent Donin de Rosière, partner e head of investor relations and strategic partnerships, ha ringraziato gli investitori per la fiducia e ha espresso l’auspicio di accogliere presto anche le istituzioni che non hanno potuto partecipare a questo quinto programma.",
-      "spokenText": "Ambienta ha chiuso la raccolta del quinto fondo, Ambienta V, superando i 2,5 miliardi di euro di impegni di sottoscrizione. L’obiettivo è stato raggiunto in sei mesi, a partire dal secondo trimestre del 2026, grazie al sostegno di investitori già presenti nei fondi precedenti e all’ingresso di nuovi sottoscrittori provenienti da Europa, Nord America e Asia. Tra questi figurano fondi pensione, assicurazioni, fondi sovrani, fondazioni, fondi di fondi e family office. La società, fondata nel 2007 da Nino Tronchetti Provera, investe in imprese di media capitalizzazione la cui crescita è legata alla sostenibilità ambientale, puntando a trasformare le performance ambientali in vantaggi competitivi e rendimenti finanziari. Ambienta V proseguirà questa strategia sostenendo la crescita internazionale delle partecipate e generando un impatto ambientale misurabile attraverso l’Environmental Impact Analysis, una metodologia proprietaria basata su 11 indicatori, e il programma ESG in Action. Secondo i dati comunicati dalla società, le partecipate nei private markets hanno già contribuito a ridurre le emissioni di CO₂ di 10,8 milioni di tonnellate, pari alle emissioni annuali di circa 9 milioni di automobili. Laurent Donin de Rosière, partner e head of investor relations and strategic partnerships, ha ringraziato gli investitori per la fiducia e ha espresso l’auspicio di accogliere presto anche le istituzioni che non hanno potuto partecipare a questo quinto programma.",
+      "id": "story-633aa995cb26b50c",
+      "title": "Usa, calo inatteso dell'occupazione a novembre prima della decisione della Fed",
+      "summary": "Gli Stati Uniti hanno perso 6.000 posti di lavoro a novembre, contro le attese di 90.000 nuovi impieghi, mentre il tasso di disoccupazione è sceso al 4%. I dati complicano le previsioni sul prossimo rialzo dei tassi di interesse della Federal Reserve.",
+      "content": "Gli Stati Uniti hanno inaspettatamente perso 6.000 posti di lavoro a novembre, secondo i nuovi dati del Bureau of Labor Statistics. Gli economisti interpellati da Bloomberg e Reuters si aspettavano invece un aumento di 90.000 unità. Il tasso di disoccupazione è sceso al 4% dal 4,1% di ottobre, ma gli esperti segnalano una revisione al ribasso di 78.000 posti di lavoro per i mesi di settembre e ottobre, suggerendo che il mercato del lavoro potrebbe essere più debole di quanto pensato. I posti sono aumentati nel settore sanitario e manifatturiero, mentre sono diminuiti nei trasporti, nella logistica e nel commercio al dettaglio. Questi dati arrivano pochi giorni prima della riunione della Federal Reserve, che secondo le attese dovrebbe alzare i tassi di interesse dopo averli tenuti fermi a ottobre nonostante l'inflazione elevata. Kit Rees, investment strategist di Quilter, ritiene che la Fed procederà comunque con il rialzo, ma che i dati offuschino un quadro già complesso e inducano alcuni membri a riflettere. Michael Field di Morningstar avverte che l'economia statunitense non è infallibile e che eventuali aumenti dei tassi dovranno essere effettuati con cautela. Infine, negli ultimi dodici mesi i guadagni orari medi sono cresciuti del 3%, mentre l'inflazione è al 3,7%, il che significa che i salari non tengono il passo con l'aumento dei prezzi.",
+      "spokenText": "Gli Stati Uniti hanno inaspettatamente perso 6.000 posti di lavoro a novembre, secondo i nuovi dati del Bureau of Labor Statistics. Gli economisti interpellati da Bloomberg e Reuters si aspettavano invece un aumento di 90.000 unità. Il tasso di disoccupazione è sceso al 4% dal 4,1% di ottobre, ma gli esperti segnalano una revisione al ribasso di 78.000 posti di lavoro per i mesi di settembre e ottobre, suggerendo che il mercato del lavoro potrebbe essere più debole di quanto pensato. I posti sono aumentati nel settore sanitario e manifatturiero, mentre sono diminuiti nei trasporti, nella logistica e nel commercio al dettaglio. Questi dati arrivano pochi giorni prima della riunione della Federal Reserve, che secondo le attese dovrebbe alzare i tassi di interesse dopo averli tenuti fermi a ottobre nonostante l'inflazione elevata. Kit Rees, investment strategist di Quilter, ritiene che la Fed procederà comunque con il rialzo, ma che i dati offuschino un quadro già complesso e inducano alcuni membri a riflettere. Michael Field di Morningstar avverte che l'economia statunitense non è infallibile e che eventuali aumenti dei tassi dovranno essere effettuati con cautela. Infine, negli ultimi dodici mesi i guadagni orari medi sono cresciuti del 3%, mentre l'inflazione è al 3,7%, il che significa che i salari non tengono il passo con l'aumento dei prezzi.",
       "category": "attualita",
       "editorialGroup": "finanza",
-      "publishedAt": "2026-12-02T09:22:00.000Z",
+      "publishedAt": "2026-12-04T14:59:42.000Z",
       "tags": [
         "attualita"
       ],
       "importance": 85,
       "mustInclude": false,
-      "estimatedSeconds": 86,
+      "estimatedSeconds": 87,
+      "source": {
+        "name": "BBC News - Business",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+      },
+      "analysis": {
+        "mainFact": "Gli Stati Uniti hanno perso 6.000 posti di lavoro a novembre, contro le attese di 90.000 nuovi impieghi, mentre il tasso di disoccupazione è sceso al 4%. I dati complicano le previsioni sul prossimo rialzo dei tassi di interesse della Federal Reserve.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Gli Stati Uniti hanno perso 6.000 posti di lavoro a novembre, contro le attese di 90.000 nuovi impieghi, mentre il tasso di disoccupazione è sceso al 4%. I dati complicano le previsioni sul prossimo rialzo dei tassi di interesse della Federal Reserve."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "6.000",
+          "90.000",
+          "4"
+        ]
+      }
+    },
+    {
+      "id": "story-1ceb63a3473c829b",
+      "title": "Antitrust autorizza Intesa su Mps con paletti su filiali e Generali",
+      "summary": "L'Autorità garante della concorrenza e del mercato ha dato il via libera all'acquisizione di Banca Monte dei Paschi di Siena da parte di Intesa Sanpaolo, imponendo la cessione di 635 sportelli e vincoli sulla governance di Generali. Mancano solo l'ok del Comitato per il Golden Power e il completamento dell'Opas in corso sul mercato.",
+      "content": "L'Autorità garante della concorrenza e del mercato ha autorizzato Intesa Sanpaolo all'acquisizione del controllo di Banca Monte dei Paschi di Siena, con una serie di condizioni. Si tratta del tassello regolamentare più atteso del lungo iter relativo all'Opas su Mps, ancora in corso sul mercato. Manca ormai solo il via libera del Comitato per il Golden Power da parte del Governo, il cui esito favorevole è dato per scontato. L'Authority ha esaminato i potenziali rischi concorrenziali nei mercati bancari, del risparmio gestito e assicurativi, in particolare per via dell'acquisizione indiretta del 13,32 per cento di Generali detenuto da Mediobanca, a sua volta controllata da Mps. Per evitare ostacoli significativi alla concorrenza, Intesa dovrà cedere 635 filiali Mps, principalmente a Unipol e in parte a operatori terzi indipendenti, con criticità individuate in 170 bacini locali. Sul fronte Generali, Intesa non potrà designare più di tre candidati amministratori, esclusi dalla presidenza e dall'amministratore delegato, e dovrà rispettare barriere sulla circolazione delle informazioni sensibili. L'efficacia dei rimedi sarà vigilata da un monitoring trustee indipendente, approvato dall'Antitrust su proposta di Intesa entro 60 giorni dal regolamento dell'Opas.",
+      "spokenText": "L'Autorità garante della concorrenza e del mercato ha autorizzato Intesa Sanpaolo all'acquisizione del controllo di Banca Monte dei Paschi di Siena, con una serie di condizioni. Si tratta del tassello regolamentare più atteso del lungo iter relativo all'Opas su Mps, ancora in corso sul mercato. Manca ormai solo il via libera del Comitato per il Golden Power da parte del Governo, il cui esito favorevole è dato per scontato. L'Authority ha esaminato i potenziali rischi concorrenziali nei mercati bancari, del risparmio gestito e assicurativi, in particolare per via dell'acquisizione indiretta del 13,32 per cento di Generali detenuto da Mediobanca, a sua volta controllata da Mps. Per evitare ostacoli significativi alla concorrenza, Intesa dovrà cedere 635 filiali Mps, principalmente a Unipol e in parte a operatori terzi indipendenti, con criticità individuate in 170 bacini locali. Sul fronte Generali, Intesa non potrà designare più di tre candidati amministratori, esclusi dalla presidenza e dall'amministratore delegato, e dovrà rispettare barriere sulla circolazione delle informazioni sensibili. L'efficacia dei rimedi sarà vigilata da un monitoring trustee indipendente, approvato dall'Antitrust su proposta di Intesa entro 60 giorni dal regolamento dell'Opas.",
+      "category": "attualita",
+      "editorialGroup": "finanza",
+      "publishedAt": "2026-12-02T07:18:00.000Z",
+      "tags": [
+        "attualita"
+      ],
+      "importance": 85,
+      "mustInclude": false,
+      "estimatedSeconds": 74,
       "source": {
         "name": "Il Sole 24 Ore - Finanza",
-        "url": "https://www.ilsole24ore.com/art/ambienta-chiude-raccolta-quinto-fondo-oltre-25-miliardi-AJp6lMZC"
+        "url": "https://www.ilsole24ore.com/art/l-antitrust-autorizza-condizioni-intesa-all-acquisizione-mps-AJGTAJZC"
       },
       "analysis": {
-        "mainFact": "Ambienta ha completato in sei mesi la raccolta di Ambienta V, superando i 2,5 miliardi di euro di impegni di sottoscrizione grazie a investitori istituzionali europei, nordamericani e asiatici.",
+        "mainFact": "L'Autorità garante della concorrenza e del mercato ha dato il via libera all'acquisizione di Banca Monte dei Paschi di Siena da parte di Intesa Sanpaolo, imponendo la cessione di 635 sportelli e vincoli sulla governance di Generali. Mancano solo l'ok del Comitato per il Golden Power e il completamento dell'Opas in corso sul mercato.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Ambienta ha completato in sei mesi la raccolta di Ambienta V, superando i 2,5 miliardi di euro di impegni di sottoscrizione grazie a investitori istituzionali europei, nordamericani e asiatici."
+          "L'Autorità garante della concorrenza e del mercato ha dato il via libera all'acquisizione di Banca Monte dei Paschi di Siena da parte di Intesa Sanpaolo, imponendo la cessione di 635 sportelli e vincoli sulla governance di Generali. Mancano solo l'ok del Comitato per il Golden Power e il completamento dell'Opas in corso sul mercato."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "2,5"
+          "635"
         ]
       }
     }
