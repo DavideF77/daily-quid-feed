@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "catalogId": "daily-quid-2026-12-05-7a3f020bce3b",
-  "generatedAt": "2026-12-05T15:05:34.599Z",
+  "catalogId": "daily-quid-2026-12-10-29e46b26a5fd",
+  "generatedAt": "2026-12-10T21:52:18.939Z",
   "edition": "manual",
   "language": "it-IT",
   "stories": [
     {
-      "id": "story-11eed9d19098a7b5",
-      "title": "Gravità della malattia mentale da sola non spiega la recidiva carceraria",
-      "summary": "Uno studio su 2884 persone con disturbi mentali gravi mostra che l'uso di stimolanti e la condizione di senza dimora aumentano il rischio di reincarcerazione, mentre la gravità psichiatrica da sola non è un predittore indipendente.",
-      "content": "Una ricerca pubblicata su BJPsych Open ha analizzato 2884 persone con disturbi mentali gravi seguite da un servizio di salute mentale forense all'interno di strutture carcerarie. Il 45% del campione è stato reincarcerato almeno una volta, per un totale di 4831 eventi di reincarcerazione. Secondo gli autori, la gravità della malattia mentale da sola non è risultata indipendentemente associata al rischio di tornare in carcere, con un hazard ratio di 1,07 e un p-value di 0,449. Il rischio aumenta invece in modo indipendente con l'uso di stimolanti, hazard ratio 1,38, p uguale a 0,007, e con la condizione di senza dimora, hazard ratio 1,79, p inferiore a 0,001. È emersa inoltre un'interazione significativa tra alta gravità della malattia e uso di stimolanti, con un termine di interazione di 1,38 e p uguale a 0,021, che indica un rischio maggiore quando i due fattori coesistono. Gli autori concludono che intervenire solo sui sintomi psichiatrici non basta per ridurre le recidive carcerarie e che serve un trattamento integrato che affronti insieme sintomi psichiatrici e uso di stimolanti. La condizione di senza dimora richiede inoltre risposte basate su evidenze come fattore di rischio indipendente.",
-      "spokenText": "Una ricerca pubblicata su BJPsych Open ha analizzato 2884 persone con disturbi mentali gravi seguite da un servizio di salute mentale forense all'interno di strutture carcerarie. Il 45% del campione è stato reincarcerato almeno una volta, per un totale di 4831 eventi di reincarcerazione. Secondo gli autori, la gravità della malattia mentale da sola non è risultata indipendentemente associata al rischio di tornare in carcere, con un hazard ratio di 1,07 e un p-value di 0,449. Il rischio aumenta invece in modo indipendente con l'uso di stimolanti, hazard ratio 1,38, p uguale a 0,007, e con la condizione di senza dimora, hazard ratio 1,79, p inferiore a 0,001. È emersa inoltre un'interazione significativa tra alta gravità della malattia e uso di stimolanti, con un termine di interazione di 1,38 e p uguale a 0,021, che indica un rischio maggiore quando i due fattori coesistono. Gli autori concludono che intervenire solo sui sintomi psichiatrici non basta per ridurre le recidive carcerarie e che serve un trattamento integrato che affronti insieme sintomi psichiatrici e uso di stimolanti. La condizione di senza dimora richiede inoltre risposte basate su evidenze come fattore di rischio indipendente.",
+      "id": "story-bd0fe54f435b4243",
+      "title": "ECT e clozapina: sequenza terapeutica nella schizofrenia",
+      "summary": "Uno studio giapponese su oltre 3.200 pazienti con disturbi dello spettro schizofrenico mostra che la clozapina viene avviata più spesso dopo l'elettroshock che prima, ma resta poco utilizzata nonostante la gravità della malattia.",
+      "content": "Uno studio pubblicato su BJPsych Open ha analizzato i percorsi terapeutici reali di 3.213 pazienti con disturbi dello spettro schizofrenico che hanno ricevuto elettroshock in Giappone tra l'aprile 2008 e il marzo 2025. I ricercatori hanno confrontato il momento dell'avvio della clozapina rispetto alla prima seduta di elettroshock. Solo 131 pazienti, pari al 4,1 per cento, hanno iniziato la clozapina durante il periodo osservato. Di questi, 78, ovvero il 2,4 per cento, l'hanno avviata dopo l'elettroshock, contro 52 pazienti, il 1,6 per cento, che l'avevano iniziata prima. Tra chi ha iniziato la clozapina durante o dopo l'elettroshock, il 65,8 per cento lo ha fatto entro un anno dalla prima seduta. Gli autori attribuiscono il dato al fatto che i due trattamenti talvolta fanno parte di un percorso sequenziale nella pratica clinica ordinaria. Tuttavia, sottolineano che la clozapina resta poco utilizzata nonostante la gravità della malattia implicata dal ricorso all'elettroshock. Lo studio è osservazionale e si basa su dati di rimborso ospedaliero, quindi non dimostra un nesso di causalità tra i due trattamenti.",
+      "spokenText": "Uno studio pubblicato su BJPsych Open ha analizzato i percorsi terapeutici reali di 3.213 pazienti con disturbi dello spettro schizofrenico che hanno ricevuto elettroshock in Giappone tra l'aprile 2008 e il marzo 2025. I ricercatori hanno confrontato il momento dell'avvio della clozapina rispetto alla prima seduta di elettroshock. Solo 131 pazienti, pari al 4,1 per cento, hanno iniziato la clozapina durante il periodo osservato. Di questi, 78, ovvero il 2,4 per cento, l'hanno avviata dopo l'elettroshock, contro 52 pazienti, il 1,6 per cento, che l'avevano iniziata prima. Tra chi ha iniziato la clozapina durante o dopo l'elettroshock, il 65,8 per cento lo ha fatto entro un anno dalla prima seduta. Gli autori attribuiscono il dato al fatto che i due trattamenti talvolta fanno parte di un percorso sequenziale nella pratica clinica ordinaria. Tuttavia, sottolineano che la clozapina resta poco utilizzata nonostante la gravità della malattia implicata dal ricorso all'elettroshock. Lo studio è osservazionale e si basa su dati di rimborso ospedaliero, quindi non dimostra un nesso di causalità tra i due trattamenti.",
       "category": "altro",
       "editorialGroup": "psicoterapia",
       "publishedAt": "2026-11-30T00:00:00.000Z",
@@ -19,62 +19,62 @@
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 77,
+      "estimatedSeconds": 69,
       "source": {
         "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12150?rft_dat=source%3Ddrss"
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12151?rft_dat=source%3Ddrss"
       },
       "analysis": {
-        "mainFact": "Uno studio su 2884 persone con disturbi mentali gravi mostra che l'uso di stimolanti e la condizione di senza dimora aumentano il rischio di reincarcerazione, mentre la gravità psichiatrica da sola non è un predittore indipendente.",
+        "mainFact": "Uno studio giapponese su oltre 3.200 pazienti con disturbi dello spettro schizofrenico mostra che la clozapina viene avviata più spesso dopo l'elettroshock che prima, ma resta poco utilizzata nonostante la gravità della malattia.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Uno studio su 2884 persone con disturbi mentali gravi mostra che l'uso di stimolanti e la condizione di senza dimora aumentano il rischio di reincarcerazione, mentre la gravità psichiatrica da sola non è un predittore indipendente."
+          "Uno studio giapponese su oltre 3.200 pazienti con disturbi dello spettro schizofrenico mostra che la clozapina viene avviata più spesso dopo l'elettroshock che prima, ma resta poco utilizzata nonostante la gravità della malattia."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "2884"
+          "3.200"
         ]
       }
     },
     {
-      "id": "story-d555e6513eac7cb2",
-      "title": "Resilienza nel disturbo bipolare: mancano strumenti di valutazione specifici",
-      "summary": "Una revisione sistematica pubblicata su BMJ Mental Health evidenzia che il 93% degli studi sulla resilienza nel disturbo bipolare utilizza scale per la popolazione generale, senza strumenti validati o definizioni cliniche specifiche per questa patologia.",
-      "content": "Una revisione sistematica pubblicata su BMJ Mental Health ha analizzato la valutazione clinica della resilienza nel disturbo bipolare. Il disturbo è caratterizzato da episodi ricorrenti di mania, ipomania e depressione, intervallati da periodi di eutimia o sintomi sub-soglia. I risultati mostrano un gap metodologico critico: il 93% degli studi inclusi si affida a scale sviluppate per la popolazione generale, anziché a strumenti validati per chi soffre di disturbo bipolare. Inoltre, nessuno degli studi analizzati utilizza una definizione di resilienza adattata alle specifiche realtà cliniche di questa patologia. Gli autori attribuiscono a questi limiti la difficoltà di comprendere il ruolo della resilienza nella malattia. Secondo la revisione, questi risultati potrebbero orientare la futura ricerca verso un approccio più inclusivo, che tenga conto della natura fluttuante ed episodica del disturbo bipolare.",
-      "spokenText": "Una revisione sistematica pubblicata su BMJ Mental Health ha analizzato la valutazione clinica della resilienza nel disturbo bipolare. Il disturbo è caratterizzato da episodi ricorrenti di mania, ipomania e depressione, intervallati da periodi di eutimia o sintomi sub-soglia. I risultati mostrano un gap metodologico critico: il 93% degli studi inclusi si affida a scale sviluppate per la popolazione generale, anziché a strumenti validati per chi soffre di disturbo bipolare. Inoltre, nessuno degli studi analizzati utilizza una definizione di resilienza adattata alle specifiche realtà cliniche di questa patologia. Gli autori attribuiscono a questi limiti la difficoltà di comprendere il ruolo della resilienza nella malattia. Secondo la revisione, questi risultati potrebbero orientare la futura ricerca verso un approccio più inclusivo, che tenga conto della natura fluttuante ed episodica del disturbo bipolare.",
+      "id": "story-d0faf2fce66e54bd",
+      "title": "Clozapina e pattern di Brugada: un caso clinico",
+      "summary": "Un report su BJPsych Open descrive un paziente con disturbo schizoaffettivo resistente al trattamento in cui il pattern di Brugada tipo 1 è comparso durante il titolaggio di clozapina e litio, risolvendosi dopo intervento multidisciplinare e riduzione del farmaco.",
+      "content": "Un caso pubblicato su BJPsych Open getta luce sulla gestione della clozapina in pazienti con pattern di Brugada tipo 1, un’alterazione elettrocardiografica associata a potenziali aritmie ventricolari letali. Il paziente, un uomo di 35 anni con disturbo schizoaffettivo, sottotipo bipolare, resistente al trattamento, sviluppò il pattern durante il titolaggio di clozapina a 325 milligrammi al giorno e litio a 450 milligrammi al giorno. Nello stesso giorno ebbe una crisi epilettica generalizzata. Un’équipe multidisciplinare di cardiologia, neurologia, psichiatria e farmacia decise di sospendere il litio, ridurre la clozapina a 100 milligrammi giornalieri e avviare brivaracetam come antiepilettico. Il paziente si stabilizzò e il pattern di Brugada tipo 1 scomparve nell’elettrocardiogramma ripetuto sette giorni dopo. Gli autori sottolineano che si tratta di un singolo caso clinico, quindi i risultati non sono generalizzabili e non costituiscono evidenza sufficiente per stabilire protocolli standard. La notizia riguarda esclusivamente la pratica psicoterapeutica e psicofarmacologica, senza implicazioni di benessere generico o indicazioni terapeutiche dirette per il lettore.",
+      "spokenText": "Un caso pubblicato su BJPsych Open getta luce sulla gestione della clozapina in pazienti con pattern di Brugada tipo 1, un’alterazione elettrocardiografica associata a potenziali aritmie ventricolari letali. Il paziente, un uomo di 35 anni con disturbo schizoaffettivo, sottotipo bipolare, resistente al trattamento, sviluppò il pattern durante il titolaggio di clozapina a 325 milligrammi al giorno e litio a 450 milligrammi al giorno. Nello stesso giorno ebbe una crisi epilettica generalizzata. Un’équipe multidisciplinare di cardiologia, neurologia, psichiatria e farmacia decise di sospendere il litio, ridurre la clozapina a 100 milligrammi giornalieri e avviare brivaracetam come antiepilettico. Il paziente si stabilizzò e il pattern di Brugada tipo 1 scomparve nell’elettrocardiogramma ripetuto sette giorni dopo. Gli autori sottolineano che si tratta di un singolo caso clinico, quindi i risultati non sono generalizzabili e non costituiscono evidenza sufficiente per stabilire protocolli standard. La notizia riguarda esclusivamente la pratica psicoterapeutica e psicofarmacologica, senza implicazioni di benessere generico o indicazioni terapeutiche dirette per il lettore.",
       "category": "altro",
       "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-11-18T09:59:10.000Z",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
       "tags": [
         "altro"
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 52,
+      "estimatedSeconds": 64,
       "source": {
-        "name": "BMJ Mental Health",
-        "url": "http://mentalhealth.bmj.com/cgi/content/short/29/1/e303066?rss=1"
+        "name": "BJPsych Open",
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12164?rft_dat=source%3Ddrss"
       },
       "analysis": {
-        "mainFact": "Una revisione sistematica pubblicata su BMJ Mental Health evidenzia che il 93% degli studi sulla resilienza nel disturbo bipolare utilizza scale per la popolazione generale, senza strumenti validati o definizioni cliniche specifiche per questa patologia.",
+        "mainFact": "Un report su BJPsych Open descrive un paziente con disturbo schizoaffettivo resistente al trattamento in cui il pattern di Brugada tipo 1 è comparso durante il titolaggio di clozapina e litio, risolvendosi dopo intervento multidisciplinare e riduzione del farmaco.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Una revisione sistematica pubblicata su BMJ Mental Health evidenzia che il 93% degli studi sulla resilienza nel disturbo bipolare utilizza scale per la popolazione generale, senza strumenti validati o definizioni cliniche specifiche per questa patologia."
+          "Un report su BJPsych Open descrive un paziente con disturbo schizoaffettivo resistente al trattamento in cui il pattern di Brugada tipo 1 è comparso durante il titolaggio di clozapina e litio, risolvendosi dopo intervento multidisciplinare e riduzione del farmaco."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "93"
+          "1"
         ]
       }
     },
     {
       "id": "story-a1003f96d5857309",
       "title": "Ebola, focolaio in Africa: oltre 12mila casi in RDC",
-      "summary": "Da maggio 2026 un'epidemia di malattia da virus Ebola causata dal virus Bundibugyo è in corso nella Repubblica Democratica del Congo, con casi segnalati anche in Kenya, Nigeria e Uganda. L'ECDC valuta il rischio per l'Unione Europea come molto basso.",
-      "content": "Da maggio 2026 è in corso nella Repubblica Democratica del Congo un focolaio di malattia da virus Ebola causato dal virus Bundibugyo. Al 2 dicembre 2026, secondo i dati aggiornati al 1 dicembre, il Paese ha registrato 12.484 casi confermati e 6.162 decessi correlati. L'epidemia ha coinvolto otto province: Ituri, Nord-Kivu, Sud-Kivu, Tshopo, Haut-Uélé, Bas-Uélé, Sud Ubangi e Nord Ubangi. Fuori dalla Repubblica Democratica del Congo, sono stati segnalati venti casi in Uganda, nove in Kenya e uno in Nigeria, con quest'ultimo paziente trasferito in Svizzera. La trasmissione secondaria legata a casi importati è stata documentata in Uganda e Kenya. Quattro casi collegati all'epidemia sono stati evacuati o importati nell'Unione Europea e nello Spazio Economico Europeo: tre pazienti sono stati trasferiti per cure specializzate, due in Germania e uno nei Paesi Bassi, mentre un quarto caso è stato segnalato in Francia a luglio. Un residente del Regno Unito è stato evacuato nel suo Paese dopo una potenziale esposizione, e un operatore sanitario britannico è stato trasferito nel Regno Unito il 5 novembre. Il Centro europeo per la prevenzione e il controllo delle malattie stima che la probabilità di infezione per le persone che vivono o viaggiano nelle aree colpite sia bassa, e molto bassa per chi risiede nell'Unione Europea, data la scarsa probabilità di importazione e trasmissione secondaria. La valutazione sarà aggiornata in base all'evoluzione dei dati disponibili.",
-      "spokenText": "Da maggio 2026 è in corso nella Repubblica Democratica del Congo un focolaio di malattia da virus Ebola causato dal virus Bundibugyo. Al 2 dicembre 2026, secondo i dati aggiornati al 1 dicembre, il Paese ha registrato 12.484 casi confermati e 6.162 decessi correlati. L'epidemia ha coinvolto otto province: Ituri, Nord-Kivu, Sud-Kivu, Tshopo, Haut-Uélé, Bas-Uélé, Sud Ubangi e Nord Ubangi. Fuori dalla Repubblica Democratica del Congo, sono stati segnalati venti casi in Uganda, nove in Kenya e uno in Nigeria, con quest'ultimo paziente trasferito in Svizzera. La trasmissione secondaria legata a casi importati è stata documentata in Uganda e Kenya. Quattro casi collegati all'epidemia sono stati evacuati o importati nell'Unione Europea e nello Spazio Economico Europeo: tre pazienti sono stati trasferiti per cure specializzate, due in Germania e uno nei Paesi Bassi, mentre un quarto caso è stato segnalato in Francia a luglio. Un residente del Regno Unito è stato evacuato nel suo Paese dopo una potenziale esposizione, e un operatore sanitario britannico è stato trasferito nel Regno Unito il 5 novembre. Il Centro europeo per la prevenzione e il controllo delle malattie stima che la probabilità di infezione per le persone che vivono o viaggiano nelle aree colpite sia bassa, e molto bassa per chi risiede nell'Unione Europea, data la scarsa probabilità di importazione e trasmissione secondaria. La valutazione sarà aggiornata in base all'evoluzione dei dati disponibili.",
+      "summary": "Da maggio 2026 un'epidemia di Ebola causata dal virus Bundibugyo interessa la Repubblica Democratica del Congo e altri paesi africani. Il rischio per i residenti nell'UE/SEE resta molto basso, secondo l'ECDC.",
+      "content": "Da maggio 2026 è in corso un'epidemia di malattia da virus Ebola causata dal virus Bundibugyo nella Repubblica Democratica del Congo. Al 2 dicembre 2026, il paese ha registrato 12.484 casi confermati e 6.162 decessi correlati, con dati aggiornati al primo dicembre. Otto province sono state coinvolte, tra cui Ituri, Nord-Kivu e Sud-Kivu, e la trasmissione comunitaria è ancora attiva. Il virus si è diffuso anche oltre i confini: venti casi sono stati segnalati in Uganda, nove in Kenya e uno in Nigeria, quest'ultimo trasferito in Svizzera. In Uganda e Kenya è stata documentata trasmissione secondaria legata a casi importati, mentre l'epidemia in Uganda è dichiarata conclusa. Quattro casi collegati allo scoppio sono stati evacuati o importati nell'Unione Europea e nello Spazio Economico Europeo, tre per cure specializzate in Germania e nei Paesi Bassi e uno in Francia. Un residente del Regno Unito è stato evacuato a Londra dopo una potenziale esposizione. L'ECDC stima che la probabilità di infezione per chi vive o viaggia nelle aree colpite sia bassa, e molto bassa per chi risiede nell'UE/SEE, data la scarsa probabilità di importazione e trasmissione secondaria. La valutazione sarà aggiornata man mano che arriveranno nuove informazioni.",
+      "spokenText": "Da maggio 2026 è in corso un'epidemia di malattia da virus Ebola causata dal virus Bundibugyo nella Repubblica Democratica del Congo. Al 2 dicembre 2026, il paese ha registrato 12.484 casi confermati e 6.162 decessi correlati, con dati aggiornati al primo dicembre. Otto province sono state coinvolte, tra cui Ituri, Nord-Kivu e Sud-Kivu, e la trasmissione comunitaria è ancora attiva. Il virus si è diffuso anche oltre i confini: venti casi sono stati segnalati in Uganda, nove in Kenya e uno in Nigeria, quest'ultimo trasferito in Svizzera. In Uganda e Kenya è stata documentata trasmissione secondaria legata a casi importati, mentre l'epidemia in Uganda è dichiarata conclusa. Quattro casi collegati allo scoppio sono stati evacuati o importati nell'Unione Europea e nello Spazio Economico Europeo, tre per cure specializzate in Germania e nei Paesi Bassi e uno in Francia. Un residente del Regno Unito è stato evacuato a Londra dopo una potenziale esposizione. L'ECDC stima che la probabilità di infezione per chi vive o viaggia nelle aree colpite sia bassa, e molto bassa per chi risiede nell'UE/SEE, data la scarsa probabilità di importazione e trasmissione secondaria. La valutazione sarà aggiornata man mano che arriveranno nuove informazioni.",
       "category": "salute",
       "editorialGroup": "salute",
       "publishedAt": "2026-12-04T16:36:21.000Z",
@@ -83,16 +83,16 @@
       ],
       "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 92,
+      "estimatedSeconds": 78,
       "source": {
         "name": "ECDC News",
         "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026"
       },
       "analysis": {
-        "mainFact": "Da maggio 2026 un'epidemia di malattia da virus Ebola causata dal virus Bundibugyo è in corso nella Repubblica Democratica del Congo, con casi segnalati anche in Kenya, Nigeria e Uganda. L'ECDC valuta il rischio per l'Unione Europea come molto basso.",
+        "mainFact": "Da maggio 2026 un'epidemia di Ebola causata dal virus Bundibugyo interessa la Repubblica Democratica del Congo e altri paesi africani. Il rischio per i residenti nell'UE/SEE resta molto basso, secondo l'ECDC.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Da maggio 2026 un'epidemia di malattia da virus Ebola causata dal virus Bundibugyo è in corso nella Repubblica Democratica del Congo, con casi segnalati anche in Kenya, Nigeria e Uganda. L'ECDC valuta il rischio per l'Unione Europea come molto basso."
+          "Da maggio 2026 un'epidemia di Ebola causata dal virus Bundibugyo interessa la Repubblica Democratica del Congo e altri paesi africani. Il rischio per i residenti nell'UE/SEE resta molto basso, secondo l'ECDC."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
@@ -102,98 +102,29 @@
       }
     },
     {
-      "id": "story-2580fab956731a57",
-      "title": "Iss, 566mila infezioni respiratorie in una settimana",
-      "summary": "Secondo l'Istituto Superiore di Sanità, tra il 23 e il 29 novembre sono state stimate circa 566mila infezioni respiratorie acute, con un'incidenza di 10,1 casi per mille assistiti, in lieve calo rispetto all'anno precedente.",
-      "content": "Tra il 23 e il 29 novembre, la sorveglianza RespiVirNet dell'Istituto Superiore di Sanità ha stimato circa 566mila infezioni respiratorie acute, attribuibili a diversi virus circolanti, dal comune raffreddore al Sars-CoV-2 fino all'influenza vera e propria. Dall'inizio della sorveglianza, i casi totali sono circa 3,4 milioni. L'incidenza totale nella comunità è di 10,1 casi per mille assistiti, un valore leggermente più basso rispetto ai 10,4 registrati nello stesso periodo dello scorso anno. L'incidenza più elevata si osserva nella fascia di età 0-4 anni, con circa 33 casi per mille assistiti. Sul fronte virologico, il 9,9% dei campioni analizzati è risultato positivo ai virus influenzali, in aumento rispetto all'8,4% del bollettino precedente. Le percentuali di positività più alte tra gli altri virus respiratori sono state attribuite ai Rhinovirus, al 17,1%, e al Sars-CoV-2, al 13,8%. Stabile, invece, la sorveglianza degli accessi al pronto soccorso. L'Istituto ricorda che è attiva la campagna di vaccinazione contro Covid-19 e influenza per le categorie a maggior rischio, incluse le persone sopra i 60 anni. Per il coronavirus, si registra una predominanza di sequenze attribuibili a Xfg, pari al 67%, mentre è in crescita la variante PJ. 2.1, al 13%.",
-      "spokenText": "Tra il 23 e il 29 novembre, la sorveglianza RespiVirNet dell'Istituto Superiore di Sanità ha stimato circa 566mila infezioni respiratorie acute, attribuibili a diversi virus circolanti, dal comune raffreddore al Sars-CoV-2 fino all'influenza vera e propria. Dall'inizio della sorveglianza, i casi totali sono circa 3,4 milioni. L'incidenza totale nella comunità è di 10,1 casi per mille assistiti, un valore leggermente più basso rispetto ai 10,4 registrati nello stesso periodo dello scorso anno. L'incidenza più elevata si osserva nella fascia di età 0-4 anni, con circa 33 casi per mille assistiti. Sul fronte virologico, il 9,9% dei campioni analizzati è risultato positivo ai virus influenzali, in aumento rispetto all'8,4% del bollettino precedente. Le percentuali di positività più alte tra gli altri virus respiratori sono state attribuite ai Rhinovirus, al 17,1%, e al Sars-CoV-2, al 13,8%. Stabile, invece, la sorveglianza degli accessi al pronto soccorso. L'Istituto ricorda che è attiva la campagna di vaccinazione contro Covid-19 e influenza per le categorie a maggior rischio, incluse le persone sopra i 60 anni. Per il coronavirus, si registra una predominanza di sequenze attribuibili a Xfg, pari al 67%, mentre è in crescita la variante PJ. 2.1, al 13%.",
+      "id": "story-72dd67d3851b6744",
+      "title": "Ribociclib, benefici a sei anni nel tumore al seno iniziale",
+      "summary": "Nuovi dati a sei anni dello studio di Fase III Natalee mostrano che ribociclib associato alla terapia ormonale mantiene nel tempo i benefici nella sopravvivenza libera da malattia nelle donne con tumore al seno HR+/HER2- in fase iniziale ad alto rischio di recidiva, indipendentemente dallo stato linfonodale.",
+      "content": "Nuovi risultati a sei anni dello studio di Fase III Natalee, presentati al San Antonio Breast Cancer Symposium, confermano i benefici duraturi di ribociclib associato alla terapia ormonale nelle donne con tumore al seno in fase iniziale ma ad alto rischio di recidiva, indipendentemente dall'interessamento dei linfonodi. Il farmaco, un inibitore di CDK4/6, si è dimostrato efficace nel mantenere nel tempo la sopravvivenza libera da malattia invasiva, quella libera da malattia a distanza e quella libera da recidiva a distanza, a tre anni dal termine del trattamento. Giuseppe Curigliano, ordinario di Oncologia Medica all'Università degli Studi di Milano e presidente eletto di Esmo, sottolinea che il rischio di recidiva non può essere definito sulla base di un singolo parametro, ma richiede una valutazione complessiva delle caratteristiche della malattia. Marco Rago di Novartis Italia evidenzia che questi risultati consolidano le evidenze di lungo periodo sul valore della prevenzione terziaria per un'ampia popolazione di pazienti eleggibili con tumore della mammella HR+/HER2-, sia con coinvolgimento linfonodale sia senza, in presenza di specifiche caratteristiche cliniche e biologiche di rischio.",
+      "spokenText": "Nuovi risultati a sei anni dello studio di Fase III Natalee, presentati al San Antonio Breast Cancer Symposium, confermano i benefici duraturi di ribociclib associato alla terapia ormonale nelle donne con tumore al seno in fase iniziale ma ad alto rischio di recidiva, indipendentemente dall'interessamento dei linfonodi. Il farmaco, un inibitore di CDK4/6, si è dimostrato efficace nel mantenere nel tempo la sopravvivenza libera da malattia invasiva, quella libera da malattia a distanza e quella libera da recidiva a distanza, a tre anni dal termine del trattamento. Giuseppe Curigliano, ordinario di Oncologia Medica all'Università degli Studi di Milano e presidente eletto di Esmo, sottolinea che il rischio di recidiva non può essere definito sulla base di un singolo parametro, ma richiede una valutazione complessiva delle caratteristiche della malattia. Marco Rago di Novartis Italia evidenzia che questi risultati consolidano le evidenze di lungo periodo sul valore della prevenzione terziaria per un'ampia popolazione di pazienti eleggibili con tumore della mammella HR+/HER2-, sia con coinvolgimento linfonodale sia senza, in presenza di specifiche caratteristiche cliniche e biologiche di rischio.",
       "category": "salute",
       "editorialGroup": "salute",
-      "publishedAt": "2026-12-04T17:25:54.000Z",
+      "publishedAt": "2026-12-10T16:12:16.000Z",
       "tags": [
         "salute"
       ],
       "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 78,
+      "estimatedSeconds": 70,
       "source": {
         "name": "ANSA Salute",
-        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/04/iss-566mila-infezioni-respiratorie-acute-in-una-settimana_badf50e4-b30d-4d5b-bdec-f0baa0ac03d7.html"
+        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/10/tumore-al-seno-in-fase-iniziale-benefici-duraturi-a-sei-anni-da-terapia-mirata_13a6850d-c959-4c8d-95cf-fe3af938c470.html"
       },
       "analysis": {
-        "mainFact": "Secondo l'Istituto Superiore di Sanità, tra il 23 e il 29 novembre sono state stimate circa 566mila infezioni respiratorie acute, con un'incidenza di 10,1 casi per mille assistiti, in lieve calo rispetto all'anno precedente.",
+        "mainFact": "Nuovi dati a sei anni dello studio di Fase III Natalee mostrano che ribociclib associato alla terapia ormonale mantiene nel tempo i benefici nella sopravvivenza libera da malattia nelle donne con tumore al seno HR+/HER2- in fase iniziale ad alto rischio di recidiva, indipendentemente dallo stato linfonodale.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Secondo l'Istituto Superiore di Sanità, tra il 23 e il 29 novembre sono state stimate circa 566mila infezioni respiratorie acute, con un'incidenza di 10,1 casi per mille assistiti, in lieve calo rispetto all'anno precedente."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "23",
-          "29",
-          "10,1"
-        ]
-      }
-    },
-    {
-      "id": "story-354fe561b5ae7e6e",
-      "title": "Daraxonrasib raddoppia la sopravvivenza nel tumore del pancreas metastatico",
-      "summary": "Il farmaco daraxonrasib, primo a colpire le proteine RAS, ha portato la sopravvivenza mediana da 6,7 a 13,2 mesi nello studio RASolute 302, ma presenta limiti metodologici e costi elevati. Dal 3 dicembre è disponibile a carico del Servizio sanitario nazionale in tutte le Regioni.",
-      "content": "Il daraxonrasib, sviluppato da Revolution Medicines, è il primo farmaco in grado di colpire in modo ampio le proteine RAS, mutate in oltre il 90% degli adenocarcinomi del pancreas e considerate per decenni un bersaglio irraggiungibile. Dopo l'approvazione della FDA a fine agosto e l'autorizzazione europea a metà novembre, il 3 dicembre l'AIFA ha reso il farmaco disponibile a carico del Servizio sanitario nazionale per tutti i pazienti eleggibili, in qualunque Regione vivano. I dati provengono dallo studio di fase 3 RASolute 302, pubblicato sul New England Journal of Medicine. Cinquecento pazienti con malattia metastatica in progressione dopo una prima linea sono stati assegnati a caso al daraxonrasib o a una chemioterapia scelta dal medico. La sopravvivenza mediana è passata da 6,7 a 13,2 mesi, con una riduzione del rischio di morte del 60%. A un anno era vivo il 53% dei pazienti trattati con il nuovo farmaco contro il 17% del gruppo di controllo, e il tumore si è ridotto in un paziente su tre, contro uno su nove con la chemioterapia. La tossicità non è assente: quasi nove pazienti su dieci hanno avuto eruzioni cutanee, ma solo l'1,2% ha interrotto la cura per effetti collaterali, contro l'11,2% del gruppo chemioterapico. Resta però la prudenza. Si tratta di un solo studio, non in doppio cieco, e il confronto è avvenuto con un avversario debole: il 15% dei pazienti del gruppo di controllo non ha ricevuto nessuna chemioterapia e per due terzi dei pazienti le terapie di controllo non erano basate su evidenze di elevata qualità. Come sottolineano Michele Reni e Giulia Orsi del San Raffaele, il farmaco ritarda la progressione della malattia ma non la impedisce e non deve essere interpretato come una cura definitiva.",
-      "spokenText": "Il daraxonrasib, sviluppato da Revolution Medicines, è il primo farmaco in grado di colpire in modo ampio le proteine RAS, mutate in oltre il 90% degli adenocarcinomi del pancreas e considerate per decenni un bersaglio irraggiungibile. Dopo l'approvazione della FDA a fine agosto e l'autorizzazione europea a metà novembre, il 3 dicembre l'AIFA ha reso il farmaco disponibile a carico del Servizio sanitario nazionale per tutti i pazienti eleggibili, in qualunque Regione vivano. I dati provengono dallo studio di fase 3 RASolute 302, pubblicato sul New England Journal of Medicine. Cinquecento pazienti con malattia metastatica in progressione dopo una prima linea sono stati assegnati a caso al daraxonrasib o a una chemioterapia scelta dal medico. La sopravvivenza mediana è passata da 6,7 a 13,2 mesi, con una riduzione del rischio di morte del 60%. A un anno era vivo il 53% dei pazienti trattati con il nuovo farmaco contro il 17% del gruppo di controllo, e il tumore si è ridotto in un paziente su tre, contro uno su nove con la chemioterapia. La tossicità non è assente: quasi nove pazienti su dieci hanno avuto eruzioni cutanee, ma solo l'1,2% ha interrotto la cura per effetti collaterali, contro l'11,2% del gruppo chemioterapico. Resta però la prudenza. Si tratta di un solo studio, non in doppio cieco, e il confronto è avvenuto con un avversario debole: il 15% dei pazienti del gruppo di controllo non ha ricevuto nessuna chemioterapia e per due terzi dei pazienti le terapie di controllo non erano basate su evidenze di elevata qualità. Come sottolineano Michele Reni e Giulia Orsi del San Raffaele, il farmaco ritarda la progressione della malattia ma non la impedisce e non deve essere interpretato come una cura definitiva.",
-      "category": "salute",
-      "editorialGroup": "scienza",
-      "publishedAt": "2026-12-03T11:00:00.000Z",
-      "tags": [
-        "salute"
-      ],
-      "importance": 82,
-      "mustInclude": false,
-      "estimatedSeconds": 115,
-      "source": {
-        "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it/articoli/daraxonrasib-tumore-pancreas/"
-      },
-      "analysis": {
-        "mainFact": "Il farmaco daraxonrasib, primo a colpire le proteine RAS, ha portato la sopravvivenza mediana da 6,7 a 13,2 mesi nello studio RASolute 302, ma presenta limiti metodologici e costi elevati. Dal 3 dicembre è disponibile a carico del Servizio sanitario nazionale in tutte le Regioni.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Il farmaco daraxonrasib, primo a colpire le proteine RAS, ha portato la sopravvivenza mediana da 6,7 a 13,2 mesi nello studio RASolute 302, ma presenta limiti metodologici e costi elevati. Dal 3 dicembre è disponibile a carico del Servizio sanitario nazionale in tutte le Regioni."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "6,7",
-          "13,2",
-          "302",
-          "3"
-        ]
-      }
-    },
-    {
-      "id": "story-50f04d490844260c",
-      "title": "Cluster di malattia: quando l’evidenza basta per agire o rassicurare",
-      "summary": "L’epidemiologo Fabrizio Bianchi riflette sui criteri di sufficienza dell’evidenza scientifica per gestire gli addensamenti di casi di malattia, distinguendo tra rischi consolidati da prevenire e situazioni incerte da comunicare con cautela.",
-      "content": "Quando un gruppo di casi di malattia colpisce una comunità, scatta l’allarme. Ma un addensamento di casi non è automaticamente una prova di rischio ambientale, né tantomeno di una causa certa. Lo spiega l’epidemiologo Fabrizio Bianchi, rispondendo a una recensione del suo libro sull’epidemiologia popolare. Bianchi distingue due situazioni. In alcuni casi le conoscenze sui rischi per la salute sono già consolidate: qui le evidenze bastano per agire con misure di prevenzione, senza perdere tempo in studi ripetuti che aggiungono poco. In altre situazioni, invece, i dati sono frammentari, le incertezze elevate e le risposte difficili da formulare. È il terreno più insidioso dei cosiddetti cluster di malattia, aggregati spesso di pochi casi dove la statistica è instabile e i confini spazio-temporali possono essere disegnati a posteriori intorno ai casi osservati, creando eccessi apparenti. Bianchi ricorda un’esperienza dei primi anni novanta sui presunti cluster di anoftalmia e microftalmia in Gran Bretagna, collegati al fungicida benomyl. Uno studio italiano su oltre novecentoquarantamila nati non trovò sostegno all’ipotesi di associazione, pur nei limiti metodologici dell’indagine. Il messaggio è che la significatività statistica da sola non basta a sostenere né a ridimensionare un’ipotesi di rischio. Servono ricerca, istituzioni e società in dialogo, con un rapporto di fiducia costruito nel tempo, per decidere quando intervenire e quando è opportuno rassicurare.",
-      "spokenText": "Quando un gruppo di casi di malattia colpisce una comunità, scatta l’allarme. Ma un addensamento di casi non è automaticamente una prova di rischio ambientale, né tantomeno di una causa certa. Lo spiega l’epidemiologo Fabrizio Bianchi, rispondendo a una recensione del suo libro sull’epidemiologia popolare. Bianchi distingue due situazioni. In alcuni casi le conoscenze sui rischi per la salute sono già consolidate: qui le evidenze bastano per agire con misure di prevenzione, senza perdere tempo in studi ripetuti che aggiungono poco. In altre situazioni, invece, i dati sono frammentari, le incertezze elevate e le risposte difficili da formulare. È il terreno più insidioso dei cosiddetti cluster di malattia, aggregati spesso di pochi casi dove la statistica è instabile e i confini spazio-temporali possono essere disegnati a posteriori intorno ai casi osservati, creando eccessi apparenti. Bianchi ricorda un’esperienza dei primi anni novanta sui presunti cluster di anoftalmia e microftalmia in Gran Bretagna, collegati al fungicida benomyl. Uno studio italiano su oltre novecentoquarantamila nati non trovò sostegno all’ipotesi di associazione, pur nei limiti metodologici dell’indagine. Il messaggio è che la significatività statistica da sola non basta a sostenere né a ridimensionare un’ipotesi di rischio. Servono ricerca, istituzioni e società in dialogo, con un rapporto di fiducia costruito nel tempo, per decidere quando intervenire e quando è opportuno rassicurare.",
-      "category": "salute",
-      "editorialGroup": "scienza",
-      "publishedAt": "2026-11-27T13:50:15.000Z",
-      "tags": [
-        "salute"
-      ],
-      "importance": 82,
-      "mustInclude": false,
-      "estimatedSeconds": 87,
-      "source": {
-        "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it/articoli/torniamo-epidemiologia-popolare-quando-evidenza-sufficiente/"
-      },
-      "analysis": {
-        "mainFact": "L’epidemiologo Fabrizio Bianchi riflette sui criteri di sufficienza dell’evidenza scientifica per gestire gli addensamenti di casi di malattia, distinguendo tra rischi consolidati da prevenire e situazioni incerte da comunicare con cautela.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "L’epidemiologo Fabrizio Bianchi riflette sui criteri di sufficienza dell’evidenza scientifica per gestire gli addensamenti di casi di malattia, distinguendo tra rischi consolidati da prevenire e situazioni incerte da comunicare con cautela."
+          "Nuovi dati a sei anni dello studio di Fase III Natalee mostrano che ribociclib associato alla terapia ormonale mantiene nel tempo i benefici nella sopravvivenza libera da malattia nelle donne con tumore al seno HR+/HER2- in fase iniziale ad alto rischio di recidiva, indipendentemente dallo stato linfonodale."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
@@ -201,48 +132,106 @@
       }
     },
     {
-      "id": "story-633aa995cb26b50c",
-      "title": "Usa, calo inatteso dell'occupazione a novembre prima della decisione della Fed",
-      "summary": "Gli Stati Uniti hanno perso 6.000 posti di lavoro a novembre, contro le attese di 90.000 nuovi impieghi, mentre il tasso di disoccupazione è sceso al 4%. I dati complicano le previsioni sul prossimo rialzo dei tassi di interesse della Federal Reserve.",
-      "content": "Gli Stati Uniti hanno inaspettatamente perso 6.000 posti di lavoro a novembre, secondo i nuovi dati del Bureau of Labor Statistics. Gli economisti interpellati da Bloomberg e Reuters si aspettavano invece un aumento di 90.000 unità. Il tasso di disoccupazione è sceso al 4% dal 4,1% di ottobre, ma gli esperti segnalano una revisione al ribasso di 78.000 posti di lavoro per i mesi di settembre e ottobre, suggerendo che il mercato del lavoro potrebbe essere più debole di quanto pensato. I posti sono aumentati nel settore sanitario e manifatturiero, mentre sono diminuiti nei trasporti, nella logistica e nel commercio al dettaglio. Questi dati arrivano pochi giorni prima della riunione della Federal Reserve, che secondo le attese dovrebbe alzare i tassi di interesse dopo averli tenuti fermi a ottobre nonostante l'inflazione elevata. Kit Rees, investment strategist di Quilter, ritiene che la Fed procederà comunque con il rialzo, ma che i dati offuschino un quadro già complesso e inducano alcuni membri a riflettere. Michael Field di Morningstar avverte che l'economia statunitense non è infallibile e che eventuali aumenti dei tassi dovranno essere effettuati con cautela. Infine, negli ultimi dodici mesi i guadagni orari medi sono cresciuti del 3%, mentre l'inflazione è al 3,7%, il che significa che i salari non tengono il passo con l'aumento dei prezzi.",
-      "spokenText": "Gli Stati Uniti hanno inaspettatamente perso 6.000 posti di lavoro a novembre, secondo i nuovi dati del Bureau of Labor Statistics. Gli economisti interpellati da Bloomberg e Reuters si aspettavano invece un aumento di 90.000 unità. Il tasso di disoccupazione è sceso al 4% dal 4,1% di ottobre, ma gli esperti segnalano una revisione al ribasso di 78.000 posti di lavoro per i mesi di settembre e ottobre, suggerendo che il mercato del lavoro potrebbe essere più debole di quanto pensato. I posti sono aumentati nel settore sanitario e manifatturiero, mentre sono diminuiti nei trasporti, nella logistica e nel commercio al dettaglio. Questi dati arrivano pochi giorni prima della riunione della Federal Reserve, che secondo le attese dovrebbe alzare i tassi di interesse dopo averli tenuti fermi a ottobre nonostante l'inflazione elevata. Kit Rees, investment strategist di Quilter, ritiene che la Fed procederà comunque con il rialzo, ma che i dati offuschino un quadro già complesso e inducano alcuni membri a riflettere. Michael Field di Morningstar avverte che l'economia statunitense non è infallibile e che eventuali aumenti dei tassi dovranno essere effettuati con cautela. Infine, negli ultimi dodici mesi i guadagni orari medi sono cresciuti del 3%, mentre l'inflazione è al 3,7%, il che significa che i salari non tengono il passo con l'aumento dei prezzi.",
-      "category": "attualita",
-      "editorialGroup": "finanza",
-      "publishedAt": "2026-12-04T14:59:42.000Z",
+      "id": "story-0f394f2ace956de5",
+      "title": "Il buco di dati nell’Artico dopo l’esclusione delle stazioni russe",
+      "summary": "Uno studio pubblicato su Nature Climate Change mostra che senza i dati delle 17 stazioni russe di INTERACT le stime sulla biomassa artica si discostano quanto il cambiamento previsto in ottant’anni, con incertezza sul carbonio siberiano e sul futuro del permafrost.",
+      "content": "C’è un buco nell’Artico, ma non nel ghiaccio: è nella mappa della ricerca. Dal 2022, dopo l’invasione russa dell’Ucraina, le 17 stazioni di ricerca russe della rete internazionale INTERACT sono diventate inaccessibili ai ricercatori stranieri e ai loro dati. Un gruppo guidato da Efrén López-Blanco, dell’Università di Aarhus, ha confrontato le osservazioni con tutte e sessanta le stazioni artiche e poi senza quelle russe. I risultati, pubblicati nel 2024 su Nature Climate Change, mostrano che l’esclusione della Siberia crea distorsioni rilevanti. Per la biomassa vegetale, lo scarto cresce fino a diventare grande quanto il cambiamento che i modelli prevedono in quasi ottant’anni, in uno scenario ad alte emissioni. Il problema è concentrato dove si trova gran parte del carbonio artico: il terreno siberiano. Quando il permafrost si disgelia, parte di quel carbonio può tornare nell’atmosfera come anidride carbonica o metano, ma senza osservazioni sul posto è più difficile stimare quanto ne verrà rilasciato e quanto contribuirà a riscaldare il pianeta. Lo studio avverte anche che la cooperazione scientifica può interrompersi rapidamente per conflitti lontani dall’Artico, mettendo a rischio il monitoraggio di un’area cruciale per il clima globale.",
+      "spokenText": "C’è un buco nell’Artico, ma non nel ghiaccio: è nella mappa della ricerca. Dal 2022, dopo l’invasione russa dell’Ucraina, le 17 stazioni di ricerca russe della rete internazionale INTERACT sono diventate inaccessibili ai ricercatori stranieri e ai loro dati. Un gruppo guidato da Efrén López-Blanco, dell’Università di Aarhus, ha confrontato le osservazioni con tutte e sessanta le stazioni artiche e poi senza quelle russe. I risultati, pubblicati nel 2024 su Nature Climate Change, mostrano che l’esclusione della Siberia crea distorsioni rilevanti. Per la biomassa vegetale, lo scarto cresce fino a diventare grande quanto il cambiamento che i modelli prevedono in quasi ottant’anni, in uno scenario ad alte emissioni. Il problema è concentrato dove si trova gran parte del carbonio artico: il terreno siberiano. Quando il permafrost si disgelia, parte di quel carbonio può tornare nell’atmosfera come anidride carbonica o metano, ma senza osservazioni sul posto è più difficile stimare quanto ne verrà rilasciato e quanto contribuirà a riscaldare il pianeta. Lo studio avverte anche che la cooperazione scientifica può interrompersi rapidamente per conflitti lontani dall’Artico, mettendo a rischio il monitoraggio di un’area cruciale per il clima globale.",
+      "category": "scienza",
+      "editorialGroup": "scienza",
+      "publishedAt": "2026-12-10T07:00:00.000Z",
       "tags": [
-        "attualita"
+        "scienza"
       ],
-      "importance": 85,
+      "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 87,
+      "estimatedSeconds": 75,
       "source": {
-        "name": "BBC News - Business",
-        "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+        "name": "Scienza in rete",
+        "url": "https://www.scienzainrete.it/articoli/buco-artico-stazioni-ricerca-russe/"
       },
       "analysis": {
-        "mainFact": "Gli Stati Uniti hanno perso 6.000 posti di lavoro a novembre, contro le attese di 90.000 nuovi impieghi, mentre il tasso di disoccupazione è sceso al 4%. I dati complicano le previsioni sul prossimo rialzo dei tassi di interesse della Federal Reserve.",
+        "mainFact": "Uno studio pubblicato su Nature Climate Change mostra che senza i dati delle 17 stazioni russe di INTERACT le stime sulla biomassa artica si discostano quanto il cambiamento previsto in ottant’anni, con incertezza sul carbonio siberiano e sul futuro del permafrost.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Gli Stati Uniti hanno perso 6.000 posti di lavoro a novembre, contro le attese di 90.000 nuovi impieghi, mentre il tasso di disoccupazione è sceso al 4%. I dati complicano le previsioni sul prossimo rialzo dei tassi di interesse della Federal Reserve."
+          "Uno studio pubblicato su Nature Climate Change mostra che senza i dati delle 17 stazioni russe di INTERACT le stime sulla biomassa artica si discostano quanto il cambiamento previsto in ottant’anni, con incertezza sul carbonio siberiano e sul futuro del permafrost."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "6.000",
-          "90.000",
-          "4"
+          "17"
         ]
       }
     },
     {
-      "id": "story-1ceb63a3473c829b",
-      "title": "Antitrust autorizza Intesa su Mps con paletti su filiali e Generali",
-      "summary": "L'Autorità garante della concorrenza e del mercato ha dato il via libera all'acquisizione di Banca Monte dei Paschi di Siena da parte di Intesa Sanpaolo, imponendo la cessione di 635 sportelli e vincoli sulla governance di Generali. Mancano solo l'ok del Comitato per il Golden Power e il completamento dell'Opas in corso sul mercato.",
-      "content": "L'Autorità garante della concorrenza e del mercato ha autorizzato Intesa Sanpaolo all'acquisizione del controllo di Banca Monte dei Paschi di Siena, con una serie di condizioni. Si tratta del tassello regolamentare più atteso del lungo iter relativo all'Opas su Mps, ancora in corso sul mercato. Manca ormai solo il via libera del Comitato per il Golden Power da parte del Governo, il cui esito favorevole è dato per scontato. L'Authority ha esaminato i potenziali rischi concorrenziali nei mercati bancari, del risparmio gestito e assicurativi, in particolare per via dell'acquisizione indiretta del 13,32 per cento di Generali detenuto da Mediobanca, a sua volta controllata da Mps. Per evitare ostacoli significativi alla concorrenza, Intesa dovrà cedere 635 filiali Mps, principalmente a Unipol e in parte a operatori terzi indipendenti, con criticità individuate in 170 bacini locali. Sul fronte Generali, Intesa non potrà designare più di tre candidati amministratori, esclusi dalla presidenza e dall'amministratore delegato, e dovrà rispettare barriere sulla circolazione delle informazioni sensibili. L'efficacia dei rimedi sarà vigilata da un monitoring trustee indipendente, approvato dall'Antitrust su proposta di Intesa entro 60 giorni dal regolamento dell'Opas.",
-      "spokenText": "L'Autorità garante della concorrenza e del mercato ha autorizzato Intesa Sanpaolo all'acquisizione del controllo di Banca Monte dei Paschi di Siena, con una serie di condizioni. Si tratta del tassello regolamentare più atteso del lungo iter relativo all'Opas su Mps, ancora in corso sul mercato. Manca ormai solo il via libera del Comitato per il Golden Power da parte del Governo, il cui esito favorevole è dato per scontato. L'Authority ha esaminato i potenziali rischi concorrenziali nei mercati bancari, del risparmio gestito e assicurativi, in particolare per via dell'acquisizione indiretta del 13,32 per cento di Generali detenuto da Mediobanca, a sua volta controllata da Mps. Per evitare ostacoli significativi alla concorrenza, Intesa dovrà cedere 635 filiali Mps, principalmente a Unipol e in parte a operatori terzi indipendenti, con criticità individuate in 170 bacini locali. Sul fronte Generali, Intesa non potrà designare più di tre candidati amministratori, esclusi dalla presidenza e dall'amministratore delegato, e dovrà rispettare barriere sulla circolazione delle informazioni sensibili. L'efficacia dei rimedi sarà vigilata da un monitoring trustee indipendente, approvato dall'Antitrust su proposta di Intesa entro 60 giorni dal regolamento dell'Opas.",
+      "id": "story-50f0e24d43d55356",
+      "title": "AIDS, la scienza ha gli strumenti ma manca la volontà",
+      "summary": "Il giornalista scientifico Davide Montesarchio spiega che, nonostante i progressi della ricerca, l'HIV non è stato sconfitto per mancanza di volontà istituzionale e sociale, con diagnosi spesso tardive e contagi in aumento tra i giovani.",
+      "content": "Secondo il giornalista scientifico Davide Montesarchio, autore del podcast Avevamo intenzione di sconfiggerlo, la scienza ha già messo a disposizione strumenti straordinari per fermare l'HIV, ma non è bastato a sconfiggere l'AIDS. Il problema, spiega Montesarchio, non è di natura scientifica, ma riguarda la volontà delle istituzioni e della società, che avrebbero abbassato la guardia. Il contesto è quello di un'epidemia che, stando alle stime dell'OMS, ha causato circa 45 milioni di morti dall'inizio della diffusione del virus. Oggi, l'attenzione è calata, ma i dati restano critici: in Italia, più della metà delle diagnosi avviene in ritardo, quando il paziente è già alla soglia dell'AIDS, riducendo l'efficacia delle terapie. Inoltre, si registra un aumento delle malattie sessualmente trasmissibili tra i giovanissimi, condizioni che facilitano l'ingresso del virus HIV. Montesarchio sottolinea che circa il 90 per cento delle nuove diagnosi è legato a contagi sessuali, trasmissione che risulta facilmente controllabile attraverso l'uso del preservativo e test regolari. Sebbene non esista ancora un vaccino e alcune soluzioni siano ancora in fase di trial clinico, l'autore ritiene che una soluzione quasi definitiva sia già a portata di mano, purché si torni a combattere attivamente la malattia.",
+      "spokenText": "Secondo il giornalista scientifico Davide Montesarchio, autore del podcast Avevamo intenzione di sconfiggerlo, la scienza ha già messo a disposizione strumenti straordinari per fermare l'HIV, ma non è bastato a sconfiggere l'AIDS. Il problema, spiega Montesarchio, non è di natura scientifica, ma riguarda la volontà delle istituzioni e della società, che avrebbero abbassato la guardia. Il contesto è quello di un'epidemia che, stando alle stime dell'OMS, ha causato circa 45 milioni di morti dall'inizio della diffusione del virus. Oggi, l'attenzione è calata, ma i dati restano critici: in Italia, più della metà delle diagnosi avviene in ritardo, quando il paziente è già alla soglia dell'AIDS, riducendo l'efficacia delle terapie. Inoltre, si registra un aumento delle malattie sessualmente trasmissibili tra i giovanissimi, condizioni che facilitano l'ingresso del virus HIV. Montesarchio sottolinea che circa il 90 per cento delle nuove diagnosi è legato a contagi sessuali, trasmissione che risulta facilmente controllabile attraverso l'uso del preservativo e test regolari. Sebbene non esista ancora un vaccino e alcune soluzioni siano ancora in fase di trial clinico, l'autore ritiene che una soluzione quasi definitiva sia già a portata di mano, purché si torni a combattere attivamente la malattia.",
+      "category": "salute",
+      "editorialGroup": "scienza",
+      "publishedAt": "2026-12-01T07:00:00.000Z",
+      "tags": [
+        "salute"
+      ],
+      "importance": 100,
+      "mustInclude": false,
+      "estimatedSeconds": 78,
+      "source": {
+        "name": "Scienza in rete",
+        "url": "https://www.scienzainrete.it/articoli/aids-podcast-montesarchio-sconfiggerlo/"
+      },
+      "analysis": {
+        "mainFact": "Il giornalista scientifico Davide Montesarchio spiega che, nonostante i progressi della ricerca, l'HIV non è stato sconfitto per mancanza di volontà istituzionale e sociale, con diagnosi spesso tardive e contagi in aumento tra i giovani.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Il giornalista scientifico Davide Montesarchio spiega che, nonostante i progressi della ricerca, l'HIV non è stato sconfitto per mancanza di volontà istituzionale e sociale, con diagnosi spesso tardive e contagi in aumento tra i giovani."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": []
+      }
+    },
+    {
+      "id": "story-9f4093a306f5dc16",
+      "title": "Attacco hacker blocca parzialmente LG Energy Solution",
+      "summary": "Un attacco informatico ha fermato i siti produttivi di LG Energy Solution, fornitore di batterie per Tesla e GM; sette impianti negli Stati Uniti sono ripartiti, mentre otto restano fermi tra America, Canada, Polonia, Indonesia, Cina e Corea del Sud.",
+      "content": "Un attacco informatico ha colpito LG Energy Solution, la divisione del gruppo coreano LG che produce batterie per grandi gruppi automobilistici come General Motors, Hyundai e Tesla. L'intrusione è stata rilevata nelle prime ore di domenica e l'azienda ha spento in via preventiva le proprie reti per evitare danni maggiori. Nelle prime ore di lunedì 7 dicembre, la produzione è stata parzialmente riavviata. Attualmente, i sette impianti riaperti si trovano tutti negli Stati Uniti, mentre otto restano fermi, distribuiti tra altri siti americani, Canada, Polonia, Indonesia, Cina e Corea del Sud. L'azienda collabora con le autorità per capire come sia avvenuto l'attacco e quanto sia esteso, con squadre di emergenza al lavoro ventiquattr'ore su ventiquattro. Il caso potrebbe allargarsi: LG CNS, la società che gestisce i servizi informatici del gruppo, ha individuato segnali di possibili intrusioni nei PC in cloud amministrati per conto di diverse aziende di LG. I sistemi coinvolti sono stati spenti e l'accesso dei dipendenti alle postazioni virtuali è stato sospeso precauzionalmente. Finora non risultano fughe di dati personali o di informazioni sui clienti. LG Electronics ha lasciato il cloud e fatto tornare i dipendenti su computer locali mentre esegue i controlli, senza poter dire per ora se sia stata colpita. LG CNS non ha chiarito quali società siano coinvolte né se le intrusioni abbiano un legame con l'attacco a LG Energy Solution. LG è il quarto conglomerato della Corea del Sud per attivi e a maggio contava 63 società nel Paese, secondo la Fair Trade Commission di Seul.",
+      "spokenText": "Un attacco informatico ha colpito LG Energy Solution, la divisione del gruppo coreano LG che produce batterie per grandi gruppi automobilistici come General Motors, Hyundai e Tesla. L'intrusione è stata rilevata nelle prime ore di domenica e l'azienda ha spento in via preventiva le proprie reti per evitare danni maggiori. Nelle prime ore di lunedì 7 dicembre, la produzione è stata parzialmente riavviata. Attualmente, i sette impianti riaperti si trovano tutti negli Stati Uniti, mentre otto restano fermi, distribuiti tra altri siti americani, Canada, Polonia, Indonesia, Cina e Corea del Sud. L'azienda collabora con le autorità per capire come sia avvenuto l'attacco e quanto sia esteso, con squadre di emergenza al lavoro ventiquattr'ore su ventiquattro. Il caso potrebbe allargarsi: LG CNS, la società che gestisce i servizi informatici del gruppo, ha individuato segnali di possibili intrusioni nei PC in cloud amministrati per conto di diverse aziende di LG. I sistemi coinvolti sono stati spenti e l'accesso dei dipendenti alle postazioni virtuali è stato sospeso precauzionalmente. Finora non risultano fughe di dati personali o di informazioni sui clienti. LG Electronics ha lasciato il cloud e fatto tornare i dipendenti su computer locali mentre esegue i controlli, senza poter dire per ora se sia stata colpita. LG CNS non ha chiarito quali società siano coinvolte né se le intrusioni abbiano un legame con l'attacco a LG Energy Solution. LG è il quarto conglomerato della Corea del Sud per attivi e a maggio contava 63 società nel Paese, secondo la Fair Trade Commission di Seul.",
+      "category": "tecnologia",
+      "editorialGroup": "finanza",
+      "publishedAt": "2026-12-07T08:39:00.000Z",
+      "tags": [
+        "tecnologia"
+      ],
+      "importance": 55,
+      "mustInclude": false,
+      "estimatedSeconds": 101,
+      "source": {
+        "name": "Il Sole 24 Ore - Finanza",
+        "url": "https://www.ilsole24ore.com/art/lg-attacco-hacker-divisione-che-produce-batterie-tesla-e-gm-AJx6NGeC"
+      },
+      "analysis": {
+        "mainFact": "Un attacco informatico ha fermato i siti produttivi di LG Energy Solution, fornitore di batterie per Tesla e GM; sette impianti negli Stati Uniti sono ripartiti, mentre otto restano fermi tra America, Canada, Polonia, Indonesia, Cina e Corea del Sud.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Un attacco informatico ha fermato i siti produttivi di LG Energy Solution, fornitore di batterie per Tesla e GM; sette impianti negli Stati Uniti sono ripartiti, mentre otto restano fermi tra America, Canada, Polonia, Indonesia, Cina e Corea del Sud."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": []
+      }
+    },
+    {
+      "id": "story-3828ea290f234602",
+      "title": "Borse in rosso per inflazione USA e timori Fed",
+      "summary": "L'inflazione americana resta sopra l'obiettivo e le tensioni sul settore tech spingono i listini al ribasso, con Wall Street e le principali piazze europee, inclusa Milano, in calo.",
+      "content": "L'inflazione statunitense di novembre si è attestata al 3,7% su base annua, in linea con le attese ma ancora sopra l'obiettivo della Federal Reserve. Il dato, unito ai timori sul settore tecnologico e all'intelligenza artificiale e alle prospettive di nuovi rialzi dei tassi, ha spinto al ribasso i listini di entrambe le sponde dell'Atlantico. A Wall Street, il Dow Jones ha chiuso a -3,13%, il Nasdaq a -3,03% e lo S&P 500 a -2,91%. Nvidia ha perso il 5,4%, toccando i minimi dell'anno. In Europa, il Ftse Mib di Milano e il Cac di Parigi hanno ceduto l'1,3%, il Dax di Francoforte l'1,4% e l'Ibex di Madrid l'1,1%. A Piazza Affari, il comparto bancario ha sofferto, con Mediobanca, UniCredit e Intesa Sanpaolo tra i peggiori, mentre ha resistito il settore difesa con Leonardo e Fincantieri in rialzo. Sul fronte valutario, l'euro si è indebolito sul dollaro, scendendo a 1,0792. Gli analisti segnalano che le pressioni sui prezzi potrebbero non allentarsi significativamente prima della metà del 2027, lasciando la Fed in una posizione di incertezza tra le richieste di tagli dei tassi e le necessità dell'economia.",
+      "spokenText": "L'inflazione statunitense di novembre si è attestata al 3,7% su base annua, in linea con le attese ma ancora sopra l'obiettivo della Federal Reserve. Il dato, unito ai timori sul settore tecnologico e all'intelligenza artificiale e alle prospettive di nuovi rialzi dei tassi, ha spinto al ribasso i listini di entrambe le sponde dell'Atlantico. A Wall Street, il Dow Jones ha chiuso a -3,13%, il Nasdaq a -3,03% e lo S&P 500 a -2,91%. Nvidia ha perso il 5,4%, toccando i minimi dell'anno. In Europa, il Ftse Mib di Milano e il Cac di Parigi hanno ceduto l'1,3%, il Dax di Francoforte l'1,4% e l'Ibex di Madrid l'1,1%. A Piazza Affari, il comparto bancario ha sofferto, con Mediobanca, UniCredit e Intesa Sanpaolo tra i peggiori, mentre ha resistito il settore difesa con Leonardo e Fincantieri in rialzo. Sul fronte valutario, l'euro si è indebolito sul dollaro, scendendo a 1,0792. Gli analisti segnalano che le pressioni sui prezzi potrebbero non allentarsi significativamente prima della metà del 2027, lasciando la Fed in una posizione di incertezza tra le richieste di tagli dei tassi e le necessità dell'economia.",
       "category": "attualita",
       "editorialGroup": "finanza",
-      "publishedAt": "2026-12-02T07:18:00.000Z",
+      "publishedAt": "2026-12-10T06:34:00.000Z",
       "tags": [
         "attualita"
       ],
@@ -251,19 +240,17 @@
       "estimatedSeconds": 74,
       "source": {
         "name": "Il Sole 24 Ore - Finanza",
-        "url": "https://www.ilsole24ore.com/art/l-antitrust-autorizza-condizioni-intesa-all-acquisizione-mps-AJGTAJZC"
+        "url": "https://www.ilsole24ore.com/art/borse-asia-rialzo-l-aumento-tassi-fed-settore-tech-volatile-AJpWoThC"
       },
       "analysis": {
-        "mainFact": "L'Autorità garante della concorrenza e del mercato ha dato il via libera all'acquisizione di Banca Monte dei Paschi di Siena da parte di Intesa Sanpaolo, imponendo la cessione di 635 sportelli e vincoli sulla governance di Generali. Mancano solo l'ok del Comitato per il Golden Power e il completamento dell'Opas in corso sul mercato.",
+        "mainFact": "L'inflazione americana resta sopra l'obiettivo e le tensioni sul settore tech spingono i listini al ribasso, con Wall Street e le principali piazze europee, inclusa Milano, in calo.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "L'Autorità garante della concorrenza e del mercato ha dato il via libera all'acquisizione di Banca Monte dei Paschi di Siena da parte di Intesa Sanpaolo, imponendo la cessione di 635 sportelli e vincoli sulla governance di Generali. Mancano solo l'ok del Comitato per il Golden Power e il completamento dell'Opas in corso sul mercato."
+          "L'inflazione americana resta sopra l'obiettivo e le tensioni sul settore tech spingono i listini al ribasso, con Wall Street e le principali piazze europee, inclusa Milano, in calo."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "635"
-        ]
+        "numbersAndDates": []
       }
     }
   ]
