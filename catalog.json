@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "catalogId": "daily-quid-2026-12-10-29e46b26a5fd",
-  "generatedAt": "2026-12-10T21:52:18.939Z",
+  "catalogId": "daily-quid-2026-12-12-0d46e78a203c",
+  "generatedAt": "2026-12-12T21:27:59.616Z",
   "edition": "manual",
   "language": "it-IT",
   "stories": [
     {
-      "id": "story-bd0fe54f435b4243",
-      "title": "ECT e clozapina: sequenza terapeutica nella schizofrenia",
-      "summary": "Uno studio giapponese su oltre 3.200 pazienti con disturbi dello spettro schizofrenico mostra che la clozapina viene avviata più spesso dopo l'elettroshock che prima, ma resta poco utilizzata nonostante la gravità della malattia.",
-      "content": "Uno studio pubblicato su BJPsych Open ha analizzato i percorsi terapeutici reali di 3.213 pazienti con disturbi dello spettro schizofrenico che hanno ricevuto elettroshock in Giappone tra l'aprile 2008 e il marzo 2025. I ricercatori hanno confrontato il momento dell'avvio della clozapina rispetto alla prima seduta di elettroshock. Solo 131 pazienti, pari al 4,1 per cento, hanno iniziato la clozapina durante il periodo osservato. Di questi, 78, ovvero il 2,4 per cento, l'hanno avviata dopo l'elettroshock, contro 52 pazienti, il 1,6 per cento, che l'avevano iniziata prima. Tra chi ha iniziato la clozapina durante o dopo l'elettroshock, il 65,8 per cento lo ha fatto entro un anno dalla prima seduta. Gli autori attribuiscono il dato al fatto che i due trattamenti talvolta fanno parte di un percorso sequenziale nella pratica clinica ordinaria. Tuttavia, sottolineano che la clozapina resta poco utilizzata nonostante la gravità della malattia implicata dal ricorso all'elettroshock. Lo studio è osservazionale e si basa su dati di rimborso ospedaliero, quindi non dimostra un nesso di causalità tra i due trattamenti.",
-      "spokenText": "Uno studio pubblicato su BJPsych Open ha analizzato i percorsi terapeutici reali di 3.213 pazienti con disturbi dello spettro schizofrenico che hanno ricevuto elettroshock in Giappone tra l'aprile 2008 e il marzo 2025. I ricercatori hanno confrontato il momento dell'avvio della clozapina rispetto alla prima seduta di elettroshock. Solo 131 pazienti, pari al 4,1 per cento, hanno iniziato la clozapina durante il periodo osservato. Di questi, 78, ovvero il 2,4 per cento, l'hanno avviata dopo l'elettroshock, contro 52 pazienti, il 1,6 per cento, che l'avevano iniziata prima. Tra chi ha iniziato la clozapina durante o dopo l'elettroshock, il 65,8 per cento lo ha fatto entro un anno dalla prima seduta. Gli autori attribuiscono il dato al fatto che i due trattamenti talvolta fanno parte di un percorso sequenziale nella pratica clinica ordinaria. Tuttavia, sottolineano che la clozapina resta poco utilizzata nonostante la gravità della malattia implicata dal ricorso all'elettroshock. Lo studio è osservazionale e si basa su dati di rimborso ospedaliero, quindi non dimostra un nesso di causalità tra i due trattamenti.",
+      "id": "story-50bb93512b9434fb",
+      "title": "Disastri naturali e salute mentale: lo studio coreano su quasi tremila persone",
+      "summary": "Un'analisi di BJPsych Open su 2956 persone esposte a sette disastri naturali in Corea tra il 2020 e il 2022 mostra che chi ha subito danni psicologici presenta livelli significativamente più alti di depressione, ansia e disturbo da stress post-traumatico, insieme a isolamento sociale e difficoltà relazionali.",
+      "content": "Un'analisi pubblicata su BJPsych Open esamina l'impatto dei disastri naturali sulla salute mentale, utilizzando i dati del Disaster Harm Recovery Level Survey condotto in Corea dal 2020 al 2022. Lo studio, una rianalisi secondaria, ha coinvolto 2956 persone esposte a sette eventi naturali, valutate con strumenti validati per depressione, ansia e disturbo da stress post-traumatico. I risultati indicano che il gruppo che ha riportato danni psicologici a causa dei disastri presenta livelli significativamente più alti di depressione, ansia e PTSD rispetto a chi non li ha subiti. Gli autori evidenziano anche differenze significative nelle diagnosi psichiatriche pregresse e negli indicatori di salute mentale, con molti partecipanti che descrivono isolamento sociale, disagio nelle attività sociali e difficoltà nelle relazioni interpersonali. Secondo le conclusioni, i disastri naturali possono generare problemi di salute mentale seri e di lungo periodo, e non solo il trauma psicologico, ma anche l'isolamento sociale può compromettere significativamente il benessere psicologico degli esposti.",
+      "spokenText": "Un'analisi pubblicata su BJPsych Open esamina l'impatto dei disastri naturali sulla salute mentale, utilizzando i dati del Disaster Harm Recovery Level Survey condotto in Corea dal 2020 al 2022. Lo studio, una rianalisi secondaria, ha coinvolto 2956 persone esposte a sette eventi naturali, valutate con strumenti validati per depressione, ansia e disturbo da stress post-traumatico. I risultati indicano che il gruppo che ha riportato danni psicologici a causa dei disastri presenta livelli significativamente più alti di depressione, ansia e PTSD rispetto a chi non li ha subiti. Gli autori evidenziano anche differenze significative nelle diagnosi psichiatriche pregresse e negli indicatori di salute mentale, con molti partecipanti che descrivono isolamento sociale, disagio nelle attività sociali e difficoltà nelle relazioni interpersonali. Secondo le conclusioni, i disastri naturali possono generare problemi di salute mentale seri e di lungo periodo, e non solo il trauma psicologico, ma anche l'isolamento sociale può compromettere significativamente il benessere psicologico degli esposti.",
       "category": "altro",
       "editorialGroup": "psicoterapia",
       "publishedAt": "2026-11-30T00:00:00.000Z",
@@ -19,112 +19,50 @@
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 69,
+      "estimatedSeconds": 62,
       "source": {
         "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12151?rft_dat=source%3Ddrss"
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12160?rft_dat=source%3Ddrss"
       },
       "analysis": {
-        "mainFact": "Uno studio giapponese su oltre 3.200 pazienti con disturbi dello spettro schizofrenico mostra che la clozapina viene avviata più spesso dopo l'elettroshock che prima, ma resta poco utilizzata nonostante la gravità della malattia.",
+        "mainFact": "Un'analisi di BJPsych Open su 2956 persone esposte a sette disastri naturali in Corea tra il 2020 e il 2022 mostra che chi ha subito danni psicologici presenta livelli significativamente più alti di depressione, ansia e disturbo da stress post-traumatico, insieme a isolamento sociale e difficoltà relazionali.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Uno studio giapponese su oltre 3.200 pazienti con disturbi dello spettro schizofrenico mostra che la clozapina viene avviata più spesso dopo l'elettroshock che prima, ma resta poco utilizzata nonostante la gravità della malattia."
+          "Un'analisi di BJPsych Open su 2956 persone esposte a sette disastri naturali in Corea tra il 2020 e il 2022 mostra che chi ha subito danni psicologici presenta livelli significativamente più alti di depressione, ansia e disturbo da stress post-traumatico, insieme a isolamento sociale e difficoltà relazionali."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "3.200"
+          "2956",
+          "2020",
+          "2022"
         ]
       }
     },
     {
-      "id": "story-d0faf2fce66e54bd",
-      "title": "Clozapina e pattern di Brugada: un caso clinico",
-      "summary": "Un report su BJPsych Open descrive un paziente con disturbo schizoaffettivo resistente al trattamento in cui il pattern di Brugada tipo 1 è comparso durante il titolaggio di clozapina e litio, risolvendosi dopo intervento multidisciplinare e riduzione del farmaco.",
-      "content": "Un caso pubblicato su BJPsych Open getta luce sulla gestione della clozapina in pazienti con pattern di Brugada tipo 1, un’alterazione elettrocardiografica associata a potenziali aritmie ventricolari letali. Il paziente, un uomo di 35 anni con disturbo schizoaffettivo, sottotipo bipolare, resistente al trattamento, sviluppò il pattern durante il titolaggio di clozapina a 325 milligrammi al giorno e litio a 450 milligrammi al giorno. Nello stesso giorno ebbe una crisi epilettica generalizzata. Un’équipe multidisciplinare di cardiologia, neurologia, psichiatria e farmacia decise di sospendere il litio, ridurre la clozapina a 100 milligrammi giornalieri e avviare brivaracetam come antiepilettico. Il paziente si stabilizzò e il pattern di Brugada tipo 1 scomparve nell’elettrocardiogramma ripetuto sette giorni dopo. Gli autori sottolineano che si tratta di un singolo caso clinico, quindi i risultati non sono generalizzabili e non costituiscono evidenza sufficiente per stabilire protocolli standard. La notizia riguarda esclusivamente la pratica psicoterapeutica e psicofarmacologica, senza implicazioni di benessere generico o indicazioni terapeutiche dirette per il lettore.",
-      "spokenText": "Un caso pubblicato su BJPsych Open getta luce sulla gestione della clozapina in pazienti con pattern di Brugada tipo 1, un’alterazione elettrocardiografica associata a potenziali aritmie ventricolari letali. Il paziente, un uomo di 35 anni con disturbo schizoaffettivo, sottotipo bipolare, resistente al trattamento, sviluppò il pattern durante il titolaggio di clozapina a 325 milligrammi al giorno e litio a 450 milligrammi al giorno. Nello stesso giorno ebbe una crisi epilettica generalizzata. Un’équipe multidisciplinare di cardiologia, neurologia, psichiatria e farmacia decise di sospendere il litio, ridurre la clozapina a 100 milligrammi giornalieri e avviare brivaracetam come antiepilettico. Il paziente si stabilizzò e il pattern di Brugada tipo 1 scomparve nell’elettrocardiogramma ripetuto sette giorni dopo. Gli autori sottolineano che si tratta di un singolo caso clinico, quindi i risultati non sono generalizzabili e non costituiscono evidenza sufficiente per stabilire protocolli standard. La notizia riguarda esclusivamente la pratica psicoterapeutica e psicofarmacologica, senza implicazioni di benessere generico o indicazioni terapeutiche dirette per il lettore.",
+      "id": "story-2051915c59faff87",
+      "title": "DBS per il disturbo ossessivo-compulsivo: il ruolo dei collegamenti sottocorticali",
+      "summary": "Uno studio esplorativo su BMJ Mental Health analizza perché la stimolazione cerebrale profonda ha avuto successo in pazienti con disturbo ossessivo-compulsivo resistente ai trattamenti dopo un fallimento della capsulotomia, evidenziando l'importanza di connessioni sottocorticali spesso trascurate.",
+      "content": "Uno studio pubblicato su BMJ Mental Health ha indagato la base neurale del successo della stimolazione cerebrale profonda, o DBS, nel disturbo ossessivo-compulsivo resistente ai trattamenti, dopo il fallimento di una capsulotomia. La ricerca ha coinvolto tre pazienti, identificati come Cap-DBS1, 2 e 3, ai quali la capsulotomia non aveva funzionato, mentre la DBS ha avuto esito positivo. Gli autori hanno utilizzato la risonanza magnetica con diffusione e la trattografia per confrontare le connessioni cerebrali interrotte dalla capsulotomia con quelle modulate dalla stimolazione. L'analisi è stata condotta su un gruppo di controllo di dodici pazienti con disturbo ossessivo-compulsivo resistente ai trattamenti e su due dei pazienti sottoposti a entrambi gli interventi. I risultati mostrano che le aree della capsulotomia si collegano a diverse regioni della corteccia prefrontale e sottocorticali. Al contrario, i volumi di tessuto attivato dalla DBS e i tratti potenzialmente necessari hanno mostrato una connettività prefrontale limitata e incoerente, ma una connettività sottocorticale sostanziale. In particolare, sono stati implicati tratti talamici, ipotalamici, del basal forebrain e del nucleo accumbens. Gli autori concludono che il profilo di connettività dei tratti necessari per il successo della DBS dopo un fallimento della capsulotomia rivela una sorprendente prevalenza di regioni sottocorticali e un coinvolgimento incoerente della corteccia prefrontale. Si tratta di un'indagine esplorativa, quindi i risultati non sono definitivi. L'implicazione clinica documentata è l'invito a considerare maggiormente le regioni sottocorticali, utilizzando atlanti più dettagliati, come potenziali driver dell'effetto terapeutico della neuromodulazione nel disturbo ossessivo-compulsivo resistente ai trattamenti.",
+      "spokenText": "Uno studio pubblicato su BMJ Mental Health ha indagato la base neurale del successo della stimolazione cerebrale profonda, o DBS, nel disturbo ossessivo-compulsivo resistente ai trattamenti, dopo il fallimento di una capsulotomia. La ricerca ha coinvolto tre pazienti, identificati come Cap-DBS1, 2 e 3, ai quali la capsulotomia non aveva funzionato, mentre la DBS ha avuto esito positivo. Gli autori hanno utilizzato la risonanza magnetica con diffusione e la trattografia per confrontare le connessioni cerebrali interrotte dalla capsulotomia con quelle modulate dalla stimolazione. L'analisi è stata condotta su un gruppo di controllo di dodici pazienti con disturbo ossessivo-compulsivo resistente ai trattamenti e su due dei pazienti sottoposti a entrambi gli interventi. I risultati mostrano che le aree della capsulotomia si collegano a diverse regioni della corteccia prefrontale e sottocorticali. Al contrario, i volumi di tessuto attivato dalla DBS e i tratti potenzialmente necessari hanno mostrato una connettività prefrontale limitata e incoerente, ma una connettività sottocorticale sostanziale. In particolare, sono stati implicati tratti talamici, ipotalamici, del basal forebrain e del nucleo accumbens. Gli autori concludono che il profilo di connettività dei tratti necessari per il successo della DBS dopo un fallimento della capsulotomia rivela una sorprendente prevalenza di regioni sottocorticali e un coinvolgimento incoerente della corteccia prefrontale. Si tratta di un'indagine esplorativa, quindi i risultati non sono definitivi. L'implicazione clinica documentata è l'invito a considerare maggiormente le regioni sottocorticali, utilizzando atlanti più dettagliati, come potenziali driver dell'effetto terapeutico della neuromodulazione nel disturbo ossessivo-compulsivo resistente ai trattamenti.",
       "category": "altro",
       "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "publishedAt": "2026-12-08T15:19:21.000Z",
       "tags": [
         "altro"
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 64,
+      "estimatedSeconds": 98,
       "source": {
-        "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12164?rft_dat=source%3Ddrss"
+        "name": "BMJ Mental Health",
+        "url": "http://mentalhealth.bmj.com/cgi/content/short/29/1/e302909?rss=1"
       },
       "analysis": {
-        "mainFact": "Un report su BJPsych Open descrive un paziente con disturbo schizoaffettivo resistente al trattamento in cui il pattern di Brugada tipo 1 è comparso durante il titolaggio di clozapina e litio, risolvendosi dopo intervento multidisciplinare e riduzione del farmaco.",
+        "mainFact": "Uno studio esplorativo su BMJ Mental Health analizza perché la stimolazione cerebrale profonda ha avuto successo in pazienti con disturbo ossessivo-compulsivo resistente ai trattamenti dopo un fallimento della capsulotomia, evidenziando l'importanza di connessioni sottocorticali spesso trascurate.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Un report su BJPsych Open descrive un paziente con disturbo schizoaffettivo resistente al trattamento in cui il pattern di Brugada tipo 1 è comparso durante il titolaggio di clozapina e litio, risolvendosi dopo intervento multidisciplinare e riduzione del farmaco."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "1"
-        ]
-      }
-    },
-    {
-      "id": "story-a1003f96d5857309",
-      "title": "Ebola, focolaio in Africa: oltre 12mila casi in RDC",
-      "summary": "Da maggio 2026 un'epidemia di Ebola causata dal virus Bundibugyo interessa la Repubblica Democratica del Congo e altri paesi africani. Il rischio per i residenti nell'UE/SEE resta molto basso, secondo l'ECDC.",
-      "content": "Da maggio 2026 è in corso un'epidemia di malattia da virus Ebola causata dal virus Bundibugyo nella Repubblica Democratica del Congo. Al 2 dicembre 2026, il paese ha registrato 12.484 casi confermati e 6.162 decessi correlati, con dati aggiornati al primo dicembre. Otto province sono state coinvolte, tra cui Ituri, Nord-Kivu e Sud-Kivu, e la trasmissione comunitaria è ancora attiva. Il virus si è diffuso anche oltre i confini: venti casi sono stati segnalati in Uganda, nove in Kenya e uno in Nigeria, quest'ultimo trasferito in Svizzera. In Uganda e Kenya è stata documentata trasmissione secondaria legata a casi importati, mentre l'epidemia in Uganda è dichiarata conclusa. Quattro casi collegati allo scoppio sono stati evacuati o importati nell'Unione Europea e nello Spazio Economico Europeo, tre per cure specializzate in Germania e nei Paesi Bassi e uno in Francia. Un residente del Regno Unito è stato evacuato a Londra dopo una potenziale esposizione. L'ECDC stima che la probabilità di infezione per chi vive o viaggia nelle aree colpite sia bassa, e molto bassa per chi risiede nell'UE/SEE, data la scarsa probabilità di importazione e trasmissione secondaria. La valutazione sarà aggiornata man mano che arriveranno nuove informazioni.",
-      "spokenText": "Da maggio 2026 è in corso un'epidemia di malattia da virus Ebola causata dal virus Bundibugyo nella Repubblica Democratica del Congo. Al 2 dicembre 2026, il paese ha registrato 12.484 casi confermati e 6.162 decessi correlati, con dati aggiornati al primo dicembre. Otto province sono state coinvolte, tra cui Ituri, Nord-Kivu e Sud-Kivu, e la trasmissione comunitaria è ancora attiva. Il virus si è diffuso anche oltre i confini: venti casi sono stati segnalati in Uganda, nove in Kenya e uno in Nigeria, quest'ultimo trasferito in Svizzera. In Uganda e Kenya è stata documentata trasmissione secondaria legata a casi importati, mentre l'epidemia in Uganda è dichiarata conclusa. Quattro casi collegati allo scoppio sono stati evacuati o importati nell'Unione Europea e nello Spazio Economico Europeo, tre per cure specializzate in Germania e nei Paesi Bassi e uno in Francia. Un residente del Regno Unito è stato evacuato a Londra dopo una potenziale esposizione. L'ECDC stima che la probabilità di infezione per chi vive o viaggia nelle aree colpite sia bassa, e molto bassa per chi risiede nell'UE/SEE, data la scarsa probabilità di importazione e trasmissione secondaria. La valutazione sarà aggiornata man mano che arriveranno nuove informazioni.",
-      "category": "salute",
-      "editorialGroup": "salute",
-      "publishedAt": "2026-12-04T16:36:21.000Z",
-      "tags": [
-        "salute"
-      ],
-      "importance": 82,
-      "mustInclude": false,
-      "estimatedSeconds": 78,
-      "source": {
-        "name": "ECDC News",
-        "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026"
-      },
-      "analysis": {
-        "mainFact": "Da maggio 2026 un'epidemia di Ebola causata dal virus Bundibugyo interessa la Repubblica Democratica del Congo e altri paesi africani. Il rischio per i residenti nell'UE/SEE resta molto basso, secondo l'ECDC.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Da maggio 2026 un'epidemia di Ebola causata dal virus Bundibugyo interessa la Repubblica Democratica del Congo e altri paesi africani. Il rischio per i residenti nell'UE/SEE resta molto basso, secondo l'ECDC."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "2026"
-        ]
-      }
-    },
-    {
-      "id": "story-72dd67d3851b6744",
-      "title": "Ribociclib, benefici a sei anni nel tumore al seno iniziale",
-      "summary": "Nuovi dati a sei anni dello studio di Fase III Natalee mostrano che ribociclib associato alla terapia ormonale mantiene nel tempo i benefici nella sopravvivenza libera da malattia nelle donne con tumore al seno HR+/HER2- in fase iniziale ad alto rischio di recidiva, indipendentemente dallo stato linfonodale.",
-      "content": "Nuovi risultati a sei anni dello studio di Fase III Natalee, presentati al San Antonio Breast Cancer Symposium, confermano i benefici duraturi di ribociclib associato alla terapia ormonale nelle donne con tumore al seno in fase iniziale ma ad alto rischio di recidiva, indipendentemente dall'interessamento dei linfonodi. Il farmaco, un inibitore di CDK4/6, si è dimostrato efficace nel mantenere nel tempo la sopravvivenza libera da malattia invasiva, quella libera da malattia a distanza e quella libera da recidiva a distanza, a tre anni dal termine del trattamento. Giuseppe Curigliano, ordinario di Oncologia Medica all'Università degli Studi di Milano e presidente eletto di Esmo, sottolinea che il rischio di recidiva non può essere definito sulla base di un singolo parametro, ma richiede una valutazione complessiva delle caratteristiche della malattia. Marco Rago di Novartis Italia evidenzia che questi risultati consolidano le evidenze di lungo periodo sul valore della prevenzione terziaria per un'ampia popolazione di pazienti eleggibili con tumore della mammella HR+/HER2-, sia con coinvolgimento linfonodale sia senza, in presenza di specifiche caratteristiche cliniche e biologiche di rischio.",
-      "spokenText": "Nuovi risultati a sei anni dello studio di Fase III Natalee, presentati al San Antonio Breast Cancer Symposium, confermano i benefici duraturi di ribociclib associato alla terapia ormonale nelle donne con tumore al seno in fase iniziale ma ad alto rischio di recidiva, indipendentemente dall'interessamento dei linfonodi. Il farmaco, un inibitore di CDK4/6, si è dimostrato efficace nel mantenere nel tempo la sopravvivenza libera da malattia invasiva, quella libera da malattia a distanza e quella libera da recidiva a distanza, a tre anni dal termine del trattamento. Giuseppe Curigliano, ordinario di Oncologia Medica all'Università degli Studi di Milano e presidente eletto di Esmo, sottolinea che il rischio di recidiva non può essere definito sulla base di un singolo parametro, ma richiede una valutazione complessiva delle caratteristiche della malattia. Marco Rago di Novartis Italia evidenzia che questi risultati consolidano le evidenze di lungo periodo sul valore della prevenzione terziaria per un'ampia popolazione di pazienti eleggibili con tumore della mammella HR+/HER2-, sia con coinvolgimento linfonodale sia senza, in presenza di specifiche caratteristiche cliniche e biologiche di rischio.",
-      "category": "salute",
-      "editorialGroup": "salute",
-      "publishedAt": "2026-12-10T16:12:16.000Z",
-      "tags": [
-        "salute"
-      ],
-      "importance": 82,
-      "mustInclude": false,
-      "estimatedSeconds": 70,
-      "source": {
-        "name": "ANSA Salute",
-        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/10/tumore-al-seno-in-fase-iniziale-benefici-duraturi-a-sei-anni-da-terapia-mirata_13a6850d-c959-4c8d-95cf-fe3af938c470.html"
-      },
-      "analysis": {
-        "mainFact": "Nuovi dati a sei anni dello studio di Fase III Natalee mostrano che ribociclib associato alla terapia ormonale mantiene nel tempo i benefici nella sopravvivenza libera da malattia nelle donne con tumore al seno HR+/HER2- in fase iniziale ad alto rischio di recidiva, indipendentemente dallo stato linfonodale.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Nuovi dati a sei anni dello studio di Fase III Natalee mostrano che ribociclib associato alla terapia ormonale mantiene nel tempo i benefici nella sopravvivenza libera da malattia nelle donne con tumore al seno HR+/HER2- in fase iniziale ad alto rischio di recidiva, indipendentemente dallo stato linfonodale."
+          "Uno studio esplorativo su BMJ Mental Health analizza perché la stimolazione cerebrale profonda ha avuto successo in pazienti con disturbo ossessivo-compulsivo resistente ai trattamenti dopo un fallimento della capsulotomia, evidenziando l'importanza di connessioni sottocorticali spesso trascurate."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
@@ -132,125 +70,196 @@
       }
     },
     {
-      "id": "story-0f394f2ace956de5",
-      "title": "Il buco di dati nell’Artico dopo l’esclusione delle stazioni russe",
-      "summary": "Uno studio pubblicato su Nature Climate Change mostra che senza i dati delle 17 stazioni russe di INTERACT le stime sulla biomassa artica si discostano quanto il cambiamento previsto in ottant’anni, con incertezza sul carbonio siberiano e sul futuro del permafrost.",
-      "content": "C’è un buco nell’Artico, ma non nel ghiaccio: è nella mappa della ricerca. Dal 2022, dopo l’invasione russa dell’Ucraina, le 17 stazioni di ricerca russe della rete internazionale INTERACT sono diventate inaccessibili ai ricercatori stranieri e ai loro dati. Un gruppo guidato da Efrén López-Blanco, dell’Università di Aarhus, ha confrontato le osservazioni con tutte e sessanta le stazioni artiche e poi senza quelle russe. I risultati, pubblicati nel 2024 su Nature Climate Change, mostrano che l’esclusione della Siberia crea distorsioni rilevanti. Per la biomassa vegetale, lo scarto cresce fino a diventare grande quanto il cambiamento che i modelli prevedono in quasi ottant’anni, in uno scenario ad alte emissioni. Il problema è concentrato dove si trova gran parte del carbonio artico: il terreno siberiano. Quando il permafrost si disgelia, parte di quel carbonio può tornare nell’atmosfera come anidride carbonica o metano, ma senza osservazioni sul posto è più difficile stimare quanto ne verrà rilasciato e quanto contribuirà a riscaldare il pianeta. Lo studio avverte anche che la cooperazione scientifica può interrompersi rapidamente per conflitti lontani dall’Artico, mettendo a rischio il monitoraggio di un’area cruciale per il clima globale.",
-      "spokenText": "C’è un buco nell’Artico, ma non nel ghiaccio: è nella mappa della ricerca. Dal 2022, dopo l’invasione russa dell’Ucraina, le 17 stazioni di ricerca russe della rete internazionale INTERACT sono diventate inaccessibili ai ricercatori stranieri e ai loro dati. Un gruppo guidato da Efrén López-Blanco, dell’Università di Aarhus, ha confrontato le osservazioni con tutte e sessanta le stazioni artiche e poi senza quelle russe. I risultati, pubblicati nel 2024 su Nature Climate Change, mostrano che l’esclusione della Siberia crea distorsioni rilevanti. Per la biomassa vegetale, lo scarto cresce fino a diventare grande quanto il cambiamento che i modelli prevedono in quasi ottant’anni, in uno scenario ad alte emissioni. Il problema è concentrato dove si trova gran parte del carbonio artico: il terreno siberiano. Quando il permafrost si disgelia, parte di quel carbonio può tornare nell’atmosfera come anidride carbonica o metano, ma senza osservazioni sul posto è più difficile stimare quanto ne verrà rilasciato e quanto contribuirà a riscaldare il pianeta. Lo studio avverte anche che la cooperazione scientifica può interrompersi rapidamente per conflitti lontani dall’Artico, mettendo a rischio il monitoraggio di un’area cruciale per il clima globale.",
+      "id": "story-963b63b77b0f7528",
+      "title": "HematoWellness: studio triennale sull'attività fisica nei tumori del sangue",
+      "summary": "Ail avvia uno studio clinico di tre anni in tre centri italiani per valutare programmi di esercizio fisico personalizzati e supervisionati in 75 pazienti con leucemie, linfomi e mielomi, con l'obiettivo di integrare l'attività fisica nei percorsi di cura ematologici.",
+      "content": "L'Associazione italiana contro leucemie, linfomi e mieloma ha avviato HematoWellness, uno studio clinico che durerà tre anni e coinvolgerà 75 pazienti adulti tra i 18 e i 75 anni, affetti da leucemia acuta, sindrome mielodisplastica ad alto rischio, mieloma multiplo o linfoma. La ricerca si svolgerà in tre centri ematologici italiani: il Policlinico Tor Vergata di Roma, l'Irccs Giovanni Paolo II di Bari e l'Azienda Ospedaliera Integrata di Verona. I partecipanti, in trattamento di prima linea o nella fase immediatamente successiva a una cura intensiva, saranno divisi in due gruppi: metà seguirà un programma di attività fisica personalizzata e supervisionata da medici e chinesiologi, mentre l'altra metà riceverà le cure standard come gruppo di controllo. L'obiettivo è verificare la fattibilità e la sicurezza dell'esercizio fisico durante e subito dopo i trattamenti ematologici, valutando l'impatto sulla qualità della vita, sulla capacità fisica e sul livello di attività motoria. Le moderne terapie antitumorali, sebbene sempre più efficaci, possono infatti causare stanchezza e decondizionamento fisico, riducendo forza muscolare e autonomia. Al termine dei tre anni, i risultati saranno condivisi con la comunità scientifica e i cittadini per favorire una maggiore integrazione dell'attività fisica nei percorsi di cura.",
+      "spokenText": "L'Associazione italiana contro leucemie, linfomi e mieloma ha avviato HematoWellness, uno studio clinico che durerà tre anni e coinvolgerà 75 pazienti adulti tra i 18 e i 75 anni, affetti da leucemia acuta, sindrome mielodisplastica ad alto rischio, mieloma multiplo o linfoma. La ricerca si svolgerà in tre centri ematologici italiani: il Policlinico Tor Vergata di Roma, l'Irccs Giovanni Paolo II di Bari e l'Azienda Ospedaliera Integrata di Verona. I partecipanti, in trattamento di prima linea o nella fase immediatamente successiva a una cura intensiva, saranno divisi in due gruppi: metà seguirà un programma di attività fisica personalizzata e supervisionata da medici e chinesiologi, mentre l'altra metà riceverà le cure standard come gruppo di controllo. L'obiettivo è verificare la fattibilità e la sicurezza dell'esercizio fisico durante e subito dopo i trattamenti ematologici, valutando l'impatto sulla qualità della vita, sulla capacità fisica e sul livello di attività motoria. Le moderne terapie antitumorali, sebbene sempre più efficaci, possono infatti causare stanchezza e decondizionamento fisico, riducendo forza muscolare e autonomia. Al termine dei tre anni, i risultati saranno condivisi con la comunità scientifica e i cittadini per favorire una maggiore integrazione dell'attività fisica nei percorsi di cura.",
       "category": "scienza",
-      "editorialGroup": "scienza",
-      "publishedAt": "2026-12-10T07:00:00.000Z",
+      "editorialGroup": "salute",
+      "publishedAt": "2026-12-11T15:32:00.000Z",
       "tags": [
         "scienza"
       ],
       "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 75,
+      "estimatedSeconds": 78,
       "source": {
-        "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it/articoli/buco-artico-stazioni-ricerca-russe/"
+        "name": "ANSA Salute",
+        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/11/ail-il-ruolo-dellattivita-fisica-nella-cura-dei-tumori-del-sangue_7d1730b2-7b7f-4c5d-8fa2-8186a22a2fe0.html"
       },
       "analysis": {
-        "mainFact": "Uno studio pubblicato su Nature Climate Change mostra che senza i dati delle 17 stazioni russe di INTERACT le stime sulla biomassa artica si discostano quanto il cambiamento previsto in ottant’anni, con incertezza sul carbonio siberiano e sul futuro del permafrost.",
+        "mainFact": "Ail avvia uno studio clinico di tre anni in tre centri italiani per valutare programmi di esercizio fisico personalizzati e supervisionati in 75 pazienti con leucemie, linfomi e mielomi, con l'obiettivo di integrare l'attività fisica nei percorsi di cura ematologici.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Uno studio pubblicato su Nature Climate Change mostra che senza i dati delle 17 stazioni russe di INTERACT le stime sulla biomassa artica si discostano quanto il cambiamento previsto in ottant’anni, con incertezza sul carbonio siberiano e sul futuro del permafrost."
+          "Ail avvia uno studio clinico di tre anni in tre centri italiani per valutare programmi di esercizio fisico personalizzati e supervisionati in 75 pazienti con leucemie, linfomi e mielomi, con l'obiettivo di integrare l'attività fisica nei percorsi di cura ematologici."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "17"
+          "75"
         ]
       }
     },
     {
-      "id": "story-50f0e24d43d55356",
-      "title": "AIDS, la scienza ha gli strumenti ma manca la volontà",
-      "summary": "Il giornalista scientifico Davide Montesarchio spiega che, nonostante i progressi della ricerca, l'HIV non è stato sconfitto per mancanza di volontà istituzionale e sociale, con diagnosi spesso tardive e contagi in aumento tra i giovani.",
-      "content": "Secondo il giornalista scientifico Davide Montesarchio, autore del podcast Avevamo intenzione di sconfiggerlo, la scienza ha già messo a disposizione strumenti straordinari per fermare l'HIV, ma non è bastato a sconfiggere l'AIDS. Il problema, spiega Montesarchio, non è di natura scientifica, ma riguarda la volontà delle istituzioni e della società, che avrebbero abbassato la guardia. Il contesto è quello di un'epidemia che, stando alle stime dell'OMS, ha causato circa 45 milioni di morti dall'inizio della diffusione del virus. Oggi, l'attenzione è calata, ma i dati restano critici: in Italia, più della metà delle diagnosi avviene in ritardo, quando il paziente è già alla soglia dell'AIDS, riducendo l'efficacia delle terapie. Inoltre, si registra un aumento delle malattie sessualmente trasmissibili tra i giovanissimi, condizioni che facilitano l'ingresso del virus HIV. Montesarchio sottolinea che circa il 90 per cento delle nuove diagnosi è legato a contagi sessuali, trasmissione che risulta facilmente controllabile attraverso l'uso del preservativo e test regolari. Sebbene non esista ancora un vaccino e alcune soluzioni siano ancora in fase di trial clinico, l'autore ritiene che una soluzione quasi definitiva sia già a portata di mano, purché si torni a combattere attivamente la malattia.",
-      "spokenText": "Secondo il giornalista scientifico Davide Montesarchio, autore del podcast Avevamo intenzione di sconfiggerlo, la scienza ha già messo a disposizione strumenti straordinari per fermare l'HIV, ma non è bastato a sconfiggere l'AIDS. Il problema, spiega Montesarchio, non è di natura scientifica, ma riguarda la volontà delle istituzioni e della società, che avrebbero abbassato la guardia. Il contesto è quello di un'epidemia che, stando alle stime dell'OMS, ha causato circa 45 milioni di morti dall'inizio della diffusione del virus. Oggi, l'attenzione è calata, ma i dati restano critici: in Italia, più della metà delle diagnosi avviene in ritardo, quando il paziente è già alla soglia dell'AIDS, riducendo l'efficacia delle terapie. Inoltre, si registra un aumento delle malattie sessualmente trasmissibili tra i giovanissimi, condizioni che facilitano l'ingresso del virus HIV. Montesarchio sottolinea che circa il 90 per cento delle nuove diagnosi è legato a contagi sessuali, trasmissione che risulta facilmente controllabile attraverso l'uso del preservativo e test regolari. Sebbene non esista ancora un vaccino e alcune soluzioni siano ancora in fase di trial clinico, l'autore ritiene che una soluzione quasi definitiva sia già a portata di mano, purché si torni a combattere attivamente la malattia.",
+      "id": "story-44aea8eb506c867f",
+      "title": "Torino lancia il master in Space Biomedicine per studiare i rischi della salute nello spazio",
+      "summary": "L'Università di Torino attiva il primo master in Space Biomedicine per analizzare gli effetti di microgravità, radiazioni e ambienti confinati su ossa, vista e altri organi degli astronauti, con lezioni al San Luigi Gonzaga di Orbassano e inizio il 26 gennaio 2027.",
+      "content": "Dalla microgravità alle radiazioni, fino alla permanenza prolungata in ambienti confinati: sono le condizioni che possono incidere sulla salute degli astronauti durante le missioni spaziali. Per creare competenze in questo ambito innovativo della medicina, l'Università di Torino lancia il master in Space Biomedicine, afferente al Dipartimento di Scienze Cliniche e Biologiche e parte del progetto Aeerospace@UniTo. Il percorso si terrà al Polo didattico dell'Ospedale San Luigi Gonzaga di Orbassano e sarà inaugurato martedì 26 gennaio 2027 all'Auditorium Aldo Moro di Torino, con un dialogo tra la direttrice Silvia De Francia e l'astrofisico Luca Perri. Le lezioni analizzeranno come organi e apparati si adattano al volo, affrontando nutrizione, esercizio fisico, supporto psicologico e l'uso di biosensori e dispositivi biomedici. Le domande di ammissione scadono venerdì 8 gennaio 2027. Il contesto è clinico: in assenza di carico gravitazionale si perde densità ossea a un ritmo circa dieci volte superiore all'osteoporosi senile terrestre, con una perdita tra l'1% e l'1,5% di massa ossea al mese. Inoltre, lo spostamento dei fluidi corporei verso la testa aumenta la pressione intracranica e deforma il bulbo oculare, causando problemi visivi nella cosiddetta sindrome Sans nel 60-70% degli astronauti impegnati in missioni di lunga durata. Il master punta a individuare misure per ridurre questi rischi, coinvolgendo imprese, startup e istituzioni del settore aerospaziale.",
+      "spokenText": "Dalla microgravità alle radiazioni, fino alla permanenza prolungata in ambienti confinati: sono le condizioni che possono incidere sulla salute degli astronauti durante le missioni spaziali. Per creare competenze in questo ambito innovativo della medicina, l'Università di Torino lancia il master in Space Biomedicine, afferente al Dipartimento di Scienze Cliniche e Biologiche e parte del progetto Aeerospace@UniTo. Il percorso si terrà al Polo didattico dell'Ospedale San Luigi Gonzaga di Orbassano e sarà inaugurato martedì 26 gennaio 2027 all'Auditorium Aldo Moro di Torino, con un dialogo tra la direttrice Silvia De Francia e l'astrofisico Luca Perri. Le lezioni analizzeranno come organi e apparati si adattano al volo, affrontando nutrizione, esercizio fisico, supporto psicologico e l'uso di biosensori e dispositivi biomedici. Le domande di ammissione scadono venerdì 8 gennaio 2027. Il contesto è clinico: in assenza di carico gravitazionale si perde densità ossea a un ritmo circa dieci volte superiore all'osteoporosi senile terrestre, con una perdita tra l'1% e l'1,5% di massa ossea al mese. Inoltre, lo spostamento dei fluidi corporei verso la testa aumenta la pressione intracranica e deforma il bulbo oculare, causando problemi visivi nella cosiddetta sindrome Sans nel 60-70% degli astronauti impegnati in missioni di lunga durata. Il master punta a individuare misure per ridurre questi rischi, coinvolgendo imprese, startup e istituzioni del settore aerospaziale.",
       "category": "salute",
-      "editorialGroup": "scienza",
-      "publishedAt": "2026-12-01T07:00:00.000Z",
+      "editorialGroup": "salute",
+      "publishedAt": "2026-12-11T17:48:15.000Z",
       "tags": [
         "salute"
       ],
+      "importance": 82,
+      "mustInclude": false,
+      "estimatedSeconds": 86,
+      "source": {
+        "name": "ANSA Salute",
+        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/11/da-osteoporosi-a-problemi-oculari-tante-le-insidie-per-la-salute-degli-astronauti_98d774ff-4f66-4cc5-9a2d-68112a7411d2.html"
+      },
+      "analysis": {
+        "mainFact": "L'Università di Torino attiva il primo master in Space Biomedicine per analizzare gli effetti di microgravità, radiazioni e ambienti confinati su ossa, vista e altri organi degli astronauti, con lezioni al San Luigi Gonzaga di Orbassano e inizio il 26 gennaio 2027.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "L'Università di Torino attiva il primo master in Space Biomedicine per analizzare gli effetti di microgravità, radiazioni e ambienti confinati su ossa, vista e altri organi degli astronauti, con lezioni al San Luigi Gonzaga di Orbassano e inizio il 26 gennaio 2027."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "26",
+          "2027"
+        ]
+      }
+    },
+    {
+      "id": "story-69e820076c7303e4",
+      "title": "I serpenti a sonagli hanno personalità individuali",
+      "summary": "Uno studio dell'Università di Loma Linda pubblicato su Frontiers in Ethology mostra che i serpenti a sonaglio del Pacifico meridionale mantengono nel tempo attitudini individuali diverse sia nella tendenza a mordere sia nella quantità di veleno dosata, indipendentemente dalla taglia.",
+      "content": "Uno studio dell'Università di Loma Linda, pubblicato sulla rivista Frontiers in Ethology, indica che anche i serpenti a sonagli possiedono personalità individuali. I ricercatori hanno testato 48 esemplari di serpente a sonaglio del Pacifico meridionale, 35 adulti catturati in natura e 13 giovani nati in cattività, sottoponendoli a tre prove a distanza di due settimane l'una dall'altra. In ogni sessione, gli animali venivano inseriti in un tubo e indotti a mordere un contenitore per raccogliere il veleno. Gli studiosi hanno registrato quanti attacchi tentavano, se mordevano, quanti schizzi di veleno emettevano e la quantità totale rilasciata. I risultati mostrano che tutti i comportamenti osservati sono moderatamente ripetibili: ogni serpente tende a comportarsi in modo coerente da una prova all'altra. Il sesso non ha influenzato significativamente i dati, mentre la taglia incide sulla quantità di veleno immagazzinata, ma le differenze individuali restano visibili anche tenendo conto di questo fattore. Secondo gli autori, la probabilità di mordere e la quantità di veleno dosata dipenderebbero almeno in parte da attitudini comportamentali stabili, suggerendo che la personalità possa essere plasmata dalla selezione naturale. I ricercatori collegano il fenomeno al concetto di fenotipo esteso di Richard Dawkins, ipotizzando che il veleno agisca come un effetto del genotipo sull'ambiente, con possibili conseguenze sulla capacità di sopravvivere e riprodursi dell'individuo. Gli studiosi avvertono però che il contesto di laboratorio, artificiale e stressante, potrebbe non riflettere pienamente i comportamenti osservabili in natura.",
+      "spokenText": "Uno studio dell'Università di Loma Linda, pubblicato sulla rivista Frontiers in Ethology, indica che anche i serpenti a sonagli possiedono personalità individuali. I ricercatori hanno testato 48 esemplari di serpente a sonaglio del Pacifico meridionale, 35 adulti catturati in natura e 13 giovani nati in cattività, sottoponendoli a tre prove a distanza di due settimane l'una dall'altra. In ogni sessione, gli animali venivano inseriti in un tubo e indotti a mordere un contenitore per raccogliere il veleno. Gli studiosi hanno registrato quanti attacchi tentavano, se mordevano, quanti schizzi di veleno emettevano e la quantità totale rilasciata. I risultati mostrano che tutti i comportamenti osservati sono moderatamente ripetibili: ogni serpente tende a comportarsi in modo coerente da una prova all'altra. Il sesso non ha influenzato significativamente i dati, mentre la taglia incide sulla quantità di veleno immagazzinata, ma le differenze individuali restano visibili anche tenendo conto di questo fattore. Secondo gli autori, la probabilità di mordere e la quantità di veleno dosata dipenderebbero almeno in parte da attitudini comportamentali stabili, suggerendo che la personalità possa essere plasmata dalla selezione naturale. I ricercatori collegano il fenomeno al concetto di fenotipo esteso di Richard Dawkins, ipotizzando che il veleno agisca come un effetto del genotipo sull'ambiente, con possibili conseguenze sulla capacità di sopravvivere e riprodursi dell'individuo. Gli studiosi avvertono però che il contesto di laboratorio, artificiale e stressante, potrebbe non riflettere pienamente i comportamenti osservabili in natura.",
+      "category": "scienza",
+      "editorialGroup": "scienza",
+      "publishedAt": "2026-12-06T15:54:06.000Z",
+      "tags": [
+        "scienza"
+      ],
       "importance": 100,
       "mustInclude": false,
-      "estimatedSeconds": 78,
+      "estimatedSeconds": 94,
+      "source": {
+        "name": "Il Bo Live",
+        "url": "https://ilbolive.unipd.it/it/news/scienza-ricerca/serpenti-a-sonagli-personalita-individuali-veleno-studio-etologia"
+      },
+      "analysis": {
+        "mainFact": "Uno studio dell'Università di Loma Linda pubblicato su Frontiers in Ethology mostra che i serpenti a sonaglio del Pacifico meridionale mantengono nel tempo attitudini individuali diverse sia nella tendenza a mordere sia nella quantità di veleno dosata, indipendentemente dalla taglia.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Uno studio dell'Università di Loma Linda pubblicato su Frontiers in Ethology mostra che i serpenti a sonaglio del Pacifico meridionale mantengono nel tempo attitudini individuali diverse sia nella tendenza a mordere sia nella quantità di veleno dosata, indipendentemente dalla taglia."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": []
+      }
+    },
+    {
+      "id": "story-354fe561b5ae7e6e",
+      "title": "Daraxonrasib raddoppia la sopravvivenza nel tumore del pancreas metastatico",
+      "summary": "Il farmaco daraxonrasib, primo a colpire le proteine RAS, ha portato la sopravvivenza mediana da 6,7 a 13,2 mesi nello studio RASolute 302. Dal 3 dicembre è erogabile dal Servizio sanitario nazionale, ma i ricercatori invitano alla prudenza per i limiti dello studio e il costo elevato.",
+      "content": "Il daraxonrasib, sviluppato da Revolution Medicines, è il primo farmaco in grado di colpire in modo ampio le proteine RAS, mutate in oltre il 90% degli adenocarcinomi del pancreas e considerate per decenni un bersaglio irraggiungibile. Dopo l'approvazione della FDA a fine agosto e l'autorizzazione europea a metà novembre, il 3 dicembre l'AIFA ha reso il farmaco disponibile a carico del Servizio sanitario nazionale in tutte le Regioni. I dati provengono dallo studio di fase 3 RASolute 302, pubblicato sul New England Journal of Medicine. Cinquecento pazienti con tumore del pancreas metastatico in progressione dopo una prima linea sono stati assegnati a caso al daraxonrasib o a una chemioterapia scelta dal medico. La sopravvivenza mediana è passata da 6,7 a 13,2 mesi, con una riduzione del rischio di morte del 60%. A un anno era vivo il 53% dei pazienti trattati con il nuovo farmaco contro il 17% del gruppo di controllo, e il tumore si è ridotto in un paziente su tre, contro uno su nove con la chemioterapia. La tossicità non è assente: quasi nove pazienti su dieci hanno avuto eruzioni cutanee, ma solo l'1,2% ha interrotto la cura per effetti collaterali, contro l'11,2% del gruppo chemioterapico. Michele Reni e Giulia Orsi, in un editoriale sulla rivista Med, sottolineano che il farmaco ritarda la progressione della malattia, ma non la impedisce e non è una cura definitiva. Lo studio RASolute 302 non è in doppio cieco e presenta limiti di solidità delle prove, come l'uscita anticipata di alcuni pazienti dal gruppo di controllo e l'uso di chemioterapie di confronto non sempre basate su evidenze di elevata qualità. Per questo, pur essendo un progresso reale, il beneficio potrebbe essere sovrastimato e richiede cautela nell'interpretazione.",
+      "spokenText": "Il daraxonrasib, sviluppato da Revolution Medicines, è il primo farmaco in grado di colpire in modo ampio le proteine RAS, mutate in oltre il 90% degli adenocarcinomi del pancreas e considerate per decenni un bersaglio irraggiungibile. Dopo l'approvazione della FDA a fine agosto e l'autorizzazione europea a metà novembre, il 3 dicembre l'AIFA ha reso il farmaco disponibile a carico del Servizio sanitario nazionale in tutte le Regioni. I dati provengono dallo studio di fase 3 RASolute 302, pubblicato sul New England Journal of Medicine. Cinquecento pazienti con tumore del pancreas metastatico in progressione dopo una prima linea sono stati assegnati a caso al daraxonrasib o a una chemioterapia scelta dal medico. La sopravvivenza mediana è passata da 6,7 a 13,2 mesi, con una riduzione del rischio di morte del 60%. A un anno era vivo il 53% dei pazienti trattati con il nuovo farmaco contro il 17% del gruppo di controllo, e il tumore si è ridotto in un paziente su tre, contro uno su nove con la chemioterapia. La tossicità non è assente: quasi nove pazienti su dieci hanno avuto eruzioni cutanee, ma solo l'1,2% ha interrotto la cura per effetti collaterali, contro l'11,2% del gruppo chemioterapico. Michele Reni e Giulia Orsi, in un editoriale sulla rivista Med, sottolineano che il farmaco ritarda la progressione della malattia, ma non la impedisce e non è una cura definitiva. Lo studio RASolute 302 non è in doppio cieco e presenta limiti di solidità delle prove, come l'uscita anticipata di alcuni pazienti dal gruppo di controllo e l'uso di chemioterapie di confronto non sempre basate su evidenze di elevata qualità. Per questo, pur essendo un progresso reale, il beneficio potrebbe essere sovrastimato e richiede cautela nell'interpretazione.",
+      "category": "salute",
+      "editorialGroup": "scienza",
+      "publishedAt": "2026-12-03T11:00:00.000Z",
+      "tags": [
+        "salute"
+      ],
+      "importance": 82,
+      "mustInclude": false,
+      "estimatedSeconds": 114,
       "source": {
         "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it/articoli/aids-podcast-montesarchio-sconfiggerlo/"
+        "url": "https://www.scienzainrete.it/articoli/daraxonrasib-tumore-pancreas/"
       },
       "analysis": {
-        "mainFact": "Il giornalista scientifico Davide Montesarchio spiega che, nonostante i progressi della ricerca, l'HIV non è stato sconfitto per mancanza di volontà istituzionale e sociale, con diagnosi spesso tardive e contagi in aumento tra i giovani.",
+        "mainFact": "Il farmaco daraxonrasib, primo a colpire le proteine RAS, ha portato la sopravvivenza mediana da 6,7 a 13,2 mesi nello studio RASolute 302. Dal 3 dicembre è erogabile dal Servizio sanitario nazionale, ma i ricercatori invitano alla prudenza per i limiti dello studio e il costo elevato.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Il giornalista scientifico Davide Montesarchio spiega che, nonostante i progressi della ricerca, l'HIV non è stato sconfitto per mancanza di volontà istituzionale e sociale, con diagnosi spesso tardive e contagi in aumento tra i giovani."
+          "Il farmaco daraxonrasib, primo a colpire le proteine RAS, ha portato la sopravvivenza mediana da 6,7 a 13,2 mesi nello studio RASolute 302. Dal 3 dicembre è erogabile dal Servizio sanitario nazionale, ma i ricercatori invitano alla prudenza per i limiti dello studio e il costo elevato."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
-        "numbersAndDates": []
+        "numbersAndDates": [
+          "6,7",
+          "13,2",
+          "302",
+          "3"
+        ]
       }
     },
     {
-      "id": "story-9f4093a306f5dc16",
-      "title": "Attacco hacker blocca parzialmente LG Energy Solution",
-      "summary": "Un attacco informatico ha fermato i siti produttivi di LG Energy Solution, fornitore di batterie per Tesla e GM; sette impianti negli Stati Uniti sono ripartiti, mentre otto restano fermi tra America, Canada, Polonia, Indonesia, Cina e Corea del Sud.",
-      "content": "Un attacco informatico ha colpito LG Energy Solution, la divisione del gruppo coreano LG che produce batterie per grandi gruppi automobilistici come General Motors, Hyundai e Tesla. L'intrusione è stata rilevata nelle prime ore di domenica e l'azienda ha spento in via preventiva le proprie reti per evitare danni maggiori. Nelle prime ore di lunedì 7 dicembre, la produzione è stata parzialmente riavviata. Attualmente, i sette impianti riaperti si trovano tutti negli Stati Uniti, mentre otto restano fermi, distribuiti tra altri siti americani, Canada, Polonia, Indonesia, Cina e Corea del Sud. L'azienda collabora con le autorità per capire come sia avvenuto l'attacco e quanto sia esteso, con squadre di emergenza al lavoro ventiquattr'ore su ventiquattro. Il caso potrebbe allargarsi: LG CNS, la società che gestisce i servizi informatici del gruppo, ha individuato segnali di possibili intrusioni nei PC in cloud amministrati per conto di diverse aziende di LG. I sistemi coinvolti sono stati spenti e l'accesso dei dipendenti alle postazioni virtuali è stato sospeso precauzionalmente. Finora non risultano fughe di dati personali o di informazioni sui clienti. LG Electronics ha lasciato il cloud e fatto tornare i dipendenti su computer locali mentre esegue i controlli, senza poter dire per ora se sia stata colpita. LG CNS non ha chiarito quali società siano coinvolte né se le intrusioni abbiano un legame con l'attacco a LG Energy Solution. LG è il quarto conglomerato della Corea del Sud per attivi e a maggio contava 63 società nel Paese, secondo la Fair Trade Commission di Seul.",
-      "spokenText": "Un attacco informatico ha colpito LG Energy Solution, la divisione del gruppo coreano LG che produce batterie per grandi gruppi automobilistici come General Motors, Hyundai e Tesla. L'intrusione è stata rilevata nelle prime ore di domenica e l'azienda ha spento in via preventiva le proprie reti per evitare danni maggiori. Nelle prime ore di lunedì 7 dicembre, la produzione è stata parzialmente riavviata. Attualmente, i sette impianti riaperti si trovano tutti negli Stati Uniti, mentre otto restano fermi, distribuiti tra altri siti americani, Canada, Polonia, Indonesia, Cina e Corea del Sud. L'azienda collabora con le autorità per capire come sia avvenuto l'attacco e quanto sia esteso, con squadre di emergenza al lavoro ventiquattr'ore su ventiquattro. Il caso potrebbe allargarsi: LG CNS, la società che gestisce i servizi informatici del gruppo, ha individuato segnali di possibili intrusioni nei PC in cloud amministrati per conto di diverse aziende di LG. I sistemi coinvolti sono stati spenti e l'accesso dei dipendenti alle postazioni virtuali è stato sospeso precauzionalmente. Finora non risultano fughe di dati personali o di informazioni sui clienti. LG Electronics ha lasciato il cloud e fatto tornare i dipendenti su computer locali mentre esegue i controlli, senza poter dire per ora se sia stata colpita. LG CNS non ha chiarito quali società siano coinvolte né se le intrusioni abbiano un legame con l'attacco a LG Energy Solution. LG è il quarto conglomerato della Corea del Sud per attivi e a maggio contava 63 società nel Paese, secondo la Fair Trade Commission di Seul.",
-      "category": "tecnologia",
-      "editorialGroup": "finanza",
-      "publishedAt": "2026-12-07T08:39:00.000Z",
-      "tags": [
-        "tecnologia"
-      ],
-      "importance": 55,
-      "mustInclude": false,
-      "estimatedSeconds": 101,
-      "source": {
-        "name": "Il Sole 24 Ore - Finanza",
-        "url": "https://www.ilsole24ore.com/art/lg-attacco-hacker-divisione-che-produce-batterie-tesla-e-gm-AJx6NGeC"
-      },
-      "analysis": {
-        "mainFact": "Un attacco informatico ha fermato i siti produttivi di LG Energy Solution, fornitore di batterie per Tesla e GM; sette impianti negli Stati Uniti sono ripartiti, mentre otto restano fermi tra America, Canada, Polonia, Indonesia, Cina e Corea del Sud.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Un attacco informatico ha fermato i siti produttivi di LG Energy Solution, fornitore di batterie per Tesla e GM; sette impianti negli Stati Uniti sono ripartiti, mentre otto restano fermi tra America, Canada, Polonia, Indonesia, Cina e Corea del Sud."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": []
-      }
-    },
-    {
-      "id": "story-3828ea290f234602",
-      "title": "Borse in rosso per inflazione USA e timori Fed",
-      "summary": "L'inflazione americana resta sopra l'obiettivo e le tensioni sul settore tech spingono i listini al ribasso, con Wall Street e le principali piazze europee, inclusa Milano, in calo.",
-      "content": "L'inflazione statunitense di novembre si è attestata al 3,7% su base annua, in linea con le attese ma ancora sopra l'obiettivo della Federal Reserve. Il dato, unito ai timori sul settore tecnologico e all'intelligenza artificiale e alle prospettive di nuovi rialzi dei tassi, ha spinto al ribasso i listini di entrambe le sponde dell'Atlantico. A Wall Street, il Dow Jones ha chiuso a -3,13%, il Nasdaq a -3,03% e lo S&P 500 a -2,91%. Nvidia ha perso il 5,4%, toccando i minimi dell'anno. In Europa, il Ftse Mib di Milano e il Cac di Parigi hanno ceduto l'1,3%, il Dax di Francoforte l'1,4% e l'Ibex di Madrid l'1,1%. A Piazza Affari, il comparto bancario ha sofferto, con Mediobanca, UniCredit e Intesa Sanpaolo tra i peggiori, mentre ha resistito il settore difesa con Leonardo e Fincantieri in rialzo. Sul fronte valutario, l'euro si è indebolito sul dollaro, scendendo a 1,0792. Gli analisti segnalano che le pressioni sui prezzi potrebbero non allentarsi significativamente prima della metà del 2027, lasciando la Fed in una posizione di incertezza tra le richieste di tagli dei tassi e le necessità dell'economia.",
-      "spokenText": "L'inflazione statunitense di novembre si è attestata al 3,7% su base annua, in linea con le attese ma ancora sopra l'obiettivo della Federal Reserve. Il dato, unito ai timori sul settore tecnologico e all'intelligenza artificiale e alle prospettive di nuovi rialzi dei tassi, ha spinto al ribasso i listini di entrambe le sponde dell'Atlantico. A Wall Street, il Dow Jones ha chiuso a -3,13%, il Nasdaq a -3,03% e lo S&P 500 a -2,91%. Nvidia ha perso il 5,4%, toccando i minimi dell'anno. In Europa, il Ftse Mib di Milano e il Cac di Parigi hanno ceduto l'1,3%, il Dax di Francoforte l'1,4% e l'Ibex di Madrid l'1,1%. A Piazza Affari, il comparto bancario ha sofferto, con Mediobanca, UniCredit e Intesa Sanpaolo tra i peggiori, mentre ha resistito il settore difesa con Leonardo e Fincantieri in rialzo. Sul fronte valutario, l'euro si è indebolito sul dollaro, scendendo a 1,0792. Gli analisti segnalano che le pressioni sui prezzi potrebbero non allentarsi significativamente prima della metà del 2027, lasciando la Fed in una posizione di incertezza tra le richieste di tagli dei tassi e le necessità dell'economia.",
+      "id": "story-00e3fecb089fc816",
+      "title": "Elderson (BCE): banche europee solide ma esposte a rischi cibernetici e AI",
+      "summary": "Frank Elderson della BCE segnala che il sistema bancario europeo è ben capitalizzato, ma resta vulnerabile a tensioni geopolitiche, credito, operatività e dipendenza da fornitori tecnologici extra-UE, con quasi metà delle banche in ritardo sull'attuazione di DORA.",
+      "content": "Frank Elderson, componente del comitato esecutivo della Banca Centrale Europea, ha dichiarato a Milano Finanza il 2 dicembre 2026 che il sistema bancario europeo è ben capitalizzato, altamente liquido e redditizio, ma che resilienza non significa immunità dal rischio. L'ambiente resta molto incerto: le tensioni geopolitiche possono colpire le banche attraverso una crescita più debole, interruzioni commerciali e volatilità dei mercati. Sul fronte del credito, la BCE monitora i portafogli vulnerabili all'aumento dei costi di finanziamento, il settore immobiliare commerciale e i mutuatari fortemente indebitati. Elderson ha poi richiamato l'attenzione sui rischi operativi e tecnologici, sull'uso crescente dell'intelligenza artificiale e sulla dipendenza da un numero limitato di fornitori non europei, ad esempio per i servizi cloud. Secondo le valutazioni annuali del processo di revisione e valutazione prudenziale, i rischi operativi e ICT restano tra le principali debolezze delle banche e rappresentano la seconda categoria più significativa dopo il rischio di credito. Il Digital Operational Resilience Act dell'Unione Europea ha spinto le banche a migliorare la gestione del rischio tecnologico, ma quasi la metà ha compiuto progressi insufficienti nell'attuazione, in particolare per quanto riguarda la dipendenza da fornitori terzi e la continuità operativa. Elderson ha avvertito che non esiste un sistema finanziario in grado di azzerare il rischio informatico e che incidenti potrebbero causare interruzioni temporanee all'accesso ai servizi bancari in Europa. Le banche stanno investendo molto, ma le minacce si sviluppano rapidamente, anche a causa dei modelli di intelligenza artificiale di frontiera. Per quanto riguarda l'esposizione al finanziamento delle aziende di AI, le banche dell'area dell'euro presentano esposizioni complessivamente modeste, anche se la BCE vuole comprendere l'evoluzione del settore. Elderson ha infine ricordato che le banche devono disporre di strategie di emergenza e di uscita credibili, dato che una interruzione potrebbe colpire più banche contemporaneamente.",
+      "spokenText": "Frank Elderson, componente del comitato esecutivo della Banca Centrale Europea, ha dichiarato a Milano Finanza il 2 dicembre 2026 che il sistema bancario europeo è ben capitalizzato, altamente liquido e redditizio, ma che resilienza non significa immunità dal rischio. L'ambiente resta molto incerto: le tensioni geopolitiche possono colpire le banche attraverso una crescita più debole, interruzioni commerciali e volatilità dei mercati. Sul fronte del credito, la BCE monitora i portafogli vulnerabili all'aumento dei costi di finanziamento, il settore immobiliare commerciale e i mutuatari fortemente indebitati. Elderson ha poi richiamato l'attenzione sui rischi operativi e tecnologici, sull'uso crescente dell'intelligenza artificiale e sulla dipendenza da un numero limitato di fornitori non europei, ad esempio per i servizi cloud. Secondo le valutazioni annuali del processo di revisione e valutazione prudenziale, i rischi operativi e ICT restano tra le principali debolezze delle banche e rappresentano la seconda categoria più significativa dopo il rischio di credito. Il Digital Operational Resilience Act dell'Unione Europea ha spinto le banche a migliorare la gestione del rischio tecnologico, ma quasi la metà ha compiuto progressi insufficienti nell'attuazione, in particolare per quanto riguarda la dipendenza da fornitori terzi e la continuità operativa. Elderson ha avvertito che non esiste un sistema finanziario in grado di azzerare il rischio informatico e che incidenti potrebbero causare interruzioni temporanee all'accesso ai servizi bancari in Europa. Le banche stanno investendo molto, ma le minacce si sviluppano rapidamente, anche a causa dei modelli di intelligenza artificiale di frontiera. Per quanto riguarda l'esposizione al finanziamento delle aziende di AI, le banche dell'area dell'euro presentano esposizioni complessivamente modeste, anche se la BCE vuole comprendere l'evoluzione del settore. Elderson ha infine ricordato che le banche devono disporre di strategie di emergenza e di uscita credibili, dato che una interruzione potrebbe colpire più banche contemporaneamente.",
       "category": "attualita",
       "editorialGroup": "finanza",
-      "publishedAt": "2026-12-10T06:34:00.000Z",
+      "publishedAt": "2026-12-10T07:00:00.000Z",
       "tags": [
         "attualita"
       ],
       "importance": 85,
       "mustInclude": false,
-      "estimatedSeconds": 74,
+      "estimatedSeconds": 118,
       "source": {
-        "name": "Il Sole 24 Ore - Finanza",
-        "url": "https://www.ilsole24ore.com/art/borse-asia-rialzo-l-aumento-tassi-fed-settore-tech-volatile-AJpWoThC"
+        "name": "Banca Centrale Europea",
+        "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
       },
       "analysis": {
-        "mainFact": "L'inflazione americana resta sopra l'obiettivo e le tensioni sul settore tech spingono i listini al ribasso, con Wall Street e le principali piazze europee, inclusa Milano, in calo.",
+        "mainFact": "Frank Elderson della BCE segnala che il sistema bancario europeo è ben capitalizzato, ma resta vulnerabile a tensioni geopolitiche, credito, operatività e dipendenza da fornitori tecnologici extra-UE, con quasi metà delle banche in ritardo sull'attuazione di DORA.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "L'inflazione americana resta sopra l'obiettivo e le tensioni sul settore tech spingono i listini al ribasso, con Wall Street e le principali piazze europee, inclusa Milano, in calo."
+          "Frank Elderson della BCE segnala che il sistema bancario europeo è ben capitalizzato, ma resta vulnerabile a tensioni geopolitiche, credito, operatività e dipendenza da fornitori tecnologici extra-UE, con quasi metà delle banche in ritardo sull'attuazione di DORA."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": []
+      }
+    },
+    {
+      "id": "story-6db20397f5f2ef9e",
+      "title": "Niel rafforza l'esposizione su Vodafone con opzioni",
+      "summary": "Atlas Investissement Bis, veicolo della famiglia Xavier Niel, ha stipulato opzioni cash-settled su azioni Vodafone per circa il 2,3% dei diritti di voto, portando l'esposizione economica potenziale fino al 22% in attesa delle approvazioni normative.",
+      "content": "Vodafone sale alla Borsa di Londra dopo l'annuncio di un rafforzamento dell'esposizione economica della famiglia di Xavier Niel nella compagnia di tlc. Atlas Investissement Bis, veicolo di acquisizione controllato dalla famiglia dell'investitore francese, ha stipulato transazioni di opzioni con regolamento in contanti relative ad azioni di Vodafone. Il valore nozionale totale corrisponde a circa il 2,3 per cento dei diritti di voto totali della società. Le opzioni hanno scadenze scaglionate tra nove e quindici mesi e forniscono solo un'esposizione economica, senza diritti di voto né la possibilità di acquisire azioni. Tenendo conto della prevista acquisizione di circa il 18,8 per cento del capitale sociale e il 19,7 per cento dei diritti di voto, annunciata a luglio e soggetta alle approvazioni normative, l'esposizione economica complessiva del gruppo Niel su Vodafone potrebbe salire fino a un massimo di circa il 22 per cento dei diritti di voto totali. Il gruppo precisa che questa cifra è puramente economica e che solo gli strumenti di luglio potrebbero comportare la consegna di azioni. Secondo alcuni operatori, il maggiore impegno su Vodafone e l'investimento per l'acquisizione di una parte delle attività di Sfr in Francia potrebbero indurre Niel a rivedere la presenza geografica del suo gruppo, che conta 139 milioni di abbonati, 45 mila dipendenti, 24 miliardi di euro di fatturato annuo e oltre 9 miliardi di ebitda.",
+      "spokenText": "Vodafone sale alla Borsa di Londra dopo l'annuncio di un rafforzamento dell'esposizione economica della famiglia di Xavier Niel nella compagnia di tlc. Atlas Investissement Bis, veicolo di acquisizione controllato dalla famiglia dell'investitore francese, ha stipulato transazioni di opzioni con regolamento in contanti relative ad azioni di Vodafone. Il valore nozionale totale corrisponde a circa il 2,3 per cento dei diritti di voto totali della società. Le opzioni hanno scadenze scaglionate tra nove e quindici mesi e forniscono solo un'esposizione economica, senza diritti di voto né la possibilità di acquisire azioni. Tenendo conto della prevista acquisizione di circa il 18,8 per cento del capitale sociale e il 19,7 per cento dei diritti di voto, annunciata a luglio e soggetta alle approvazioni normative, l'esposizione economica complessiva del gruppo Niel su Vodafone potrebbe salire fino a un massimo di circa il 22 per cento dei diritti di voto totali. Il gruppo precisa che questa cifra è puramente economica e che solo gli strumenti di luglio potrebbero comportare la consegna di azioni. Secondo alcuni operatori, il maggiore impegno su Vodafone e l'investimento per l'acquisizione di una parte delle attività di Sfr in Francia potrebbero indurre Niel a rivedere la presenza geografica del suo gruppo, che conta 139 milioni di abbonati, 45 mila dipendenti, 24 miliardi di euro di fatturato annuo e oltre 9 miliardi di ebitda.",
+      "category": "attualita",
+      "editorialGroup": "finanza",
+      "publishedAt": "2026-12-11T10:05:22.000Z",
+      "tags": [
+        "attualita"
+      ],
+      "importance": 85,
+      "mustInclude": false,
+      "estimatedSeconds": 89,
+      "source": {
+        "name": "Il Sole 24 Ore - Finanza",
+        "url": "https://www.ilsole24ore.com/art/il-rafforzamento-xavier-niel-lancia-vodafone-borsa-londra-AJ2HquiC"
+      },
+      "analysis": {
+        "mainFact": "Atlas Investissement Bis, veicolo della famiglia Xavier Niel, ha stipulato opzioni cash-settled su azioni Vodafone per circa il 2,3% dei diritti di voto, portando l'esposizione economica potenziale fino al 22% in attesa delle approvazioni normative.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Atlas Investissement Bis, veicolo della famiglia Xavier Niel, ha stipulato opzioni cash-settled su azioni Vodafone per circa il 2,3% dei diritti di voto, portando l'esposizione economica potenziale fino al 22% in attesa delle approvazioni normative."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "2,3",
+          "22"
+        ]
       }
     }
   ]
