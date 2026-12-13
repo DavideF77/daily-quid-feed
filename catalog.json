@@ -1,19 +1,49 @@
 {
   "schemaVersion": 1,
-  "catalogId": "daily-quid-2026-12-12-0d46e78a203c",
-  "generatedAt": "2026-12-12T21:27:59.616Z",
+  "catalogId": "daily-quid-2026-12-13-b1e6d28064cc",
+  "generatedAt": "2026-12-13T20:48:12.782Z",
   "edition": "manual",
   "language": "it-IT",
   "stories": [
     {
-      "id": "story-50bb93512b9434fb",
-      "title": "Disastri naturali e salute mentale: lo studio coreano su quasi tremila persone",
-      "summary": "Un'analisi di BJPsych Open su 2956 persone esposte a sette disastri naturali in Corea tra il 2020 e il 2022 mostra che chi ha subito danni psicologici presenta livelli significativamente più alti di depressione, ansia e disturbo da stress post-traumatico, insieme a isolamento sociale e difficoltà relazionali.",
-      "content": "Un'analisi pubblicata su BJPsych Open esamina l'impatto dei disastri naturali sulla salute mentale, utilizzando i dati del Disaster Harm Recovery Level Survey condotto in Corea dal 2020 al 2022. Lo studio, una rianalisi secondaria, ha coinvolto 2956 persone esposte a sette eventi naturali, valutate con strumenti validati per depressione, ansia e disturbo da stress post-traumatico. I risultati indicano che il gruppo che ha riportato danni psicologici a causa dei disastri presenta livelli significativamente più alti di depressione, ansia e PTSD rispetto a chi non li ha subiti. Gli autori evidenziano anche differenze significative nelle diagnosi psichiatriche pregresse e negli indicatori di salute mentale, con molti partecipanti che descrivono isolamento sociale, disagio nelle attività sociali e difficoltà nelle relazioni interpersonali. Secondo le conclusioni, i disastri naturali possono generare problemi di salute mentale seri e di lungo periodo, e non solo il trauma psicologico, ma anche l'isolamento sociale può compromettere significativamente il benessere psicologico degli esposti.",
-      "spokenText": "Un'analisi pubblicata su BJPsych Open esamina l'impatto dei disastri naturali sulla salute mentale, utilizzando i dati del Disaster Harm Recovery Level Survey condotto in Corea dal 2020 al 2022. Lo studio, una rianalisi secondaria, ha coinvolto 2956 persone esposte a sette eventi naturali, valutate con strumenti validati per depressione, ansia e disturbo da stress post-traumatico. I risultati indicano che il gruppo che ha riportato danni psicologici a causa dei disastri presenta livelli significativamente più alti di depressione, ansia e PTSD rispetto a chi non li ha subiti. Gli autori evidenziano anche differenze significative nelle diagnosi psichiatriche pregresse e negli indicatori di salute mentale, con molti partecipanti che descrivono isolamento sociale, disagio nelle attività sociali e difficoltà nelle relazioni interpersonali. Secondo le conclusioni, i disastri naturali possono generare problemi di salute mentale seri e di lungo periodo, e non solo il trauma psicologico, ma anche l'isolamento sociale può compromettere significativamente il benessere psicologico degli esposti.",
+      "id": "story-aa0cb70b1ad589b1",
+      "title": "CBT efficace per il disturbo di dismorfia corporea nei giovani",
+      "summary": "Una revisione sistematica pubblicata su BJPsych Open indica che la terapia cognitivo-comportamentale adattata all’età riduce in modo marcato i sintomi del disturbo di dismorfia corporea in bambini e adolescenti, con benefici mantenuti fino a sei mesi, ma gli autori chiedono studi controllati più ampi.",
+      "content": "Una revisione sistematica pubblicata su BJPsych Open esamina l’efficacia della terapia cognitivo-comportamentale adattata all’età per il disturbo di dismorfia corporea in bambini e adolescenti. Gli autori hanno analizzato otto studi, sei dei quali inclusi in una meta-analisi secondo le linee guida Prisma, con dati raccolti da PubMed, Scopus ed Embase. I risultati mostrano una riduzione ampia e statisticamente significativa della gravità del disturbo dopo il trattamento, con un indice di effetto di meno 1,69, intervallo di confidenza tra meno 2,11 e meno 1,27, p inferiore a 0,001. Si registrano miglioramenti significativi anche per i sintomi depressivi, l’ansia legata all’aspetto, la gravità globale, il funzionamento globale e l’intuizione della malattia, tutti con p inferiore a 0,001. I benefici si mantengono nel tempo: tra il post-trattamento e i tre mesi la gravità non cambia in modo significativo, mentre a sei mesi si osserva un ulteriore lieve calo. Gli autori attribuiscono i risultati a protocolli che includono esposizione e prevenzione della risposta e suggeriscono di considerare questo intervento come opzione di prima linea. Tuttavia, segnalano eterogeneità tra gli studi e progetti non controllati, indicando la necessità di trial randomizzati più ampi per confermare le stime.",
+      "spokenText": "Una revisione sistematica pubblicata su BJPsych Open esamina l’efficacia della terapia cognitivo-comportamentale adattata all’età per il disturbo di dismorfia corporea in bambini e adolescenti. Gli autori hanno analizzato otto studi, sei dei quali inclusi in una meta-analisi secondo le linee guida Prisma, con dati raccolti da PubMed, Scopus ed Embase. I risultati mostrano una riduzione ampia e statisticamente significativa della gravità del disturbo dopo il trattamento, con un indice di effetto di meno 1,69, intervallo di confidenza tra meno 2,11 e meno 1,27, p inferiore a 0,001. Si registrano miglioramenti significativi anche per i sintomi depressivi, l’ansia legata all’aspetto, la gravità globale, il funzionamento globale e l’intuizione della malattia, tutti con p inferiore a 0,001. I benefici si mantengono nel tempo: tra il post-trattamento e i tre mesi la gravità non cambia in modo significativo, mentre a sei mesi si osserva un ulteriore lieve calo. Gli autori attribuiscono i risultati a protocolli che includono esposizione e prevenzione della risposta e suggeriscono di considerare questo intervento come opzione di prima linea. Tuttavia, segnalano eterogeneità tra gli studi e progetti non controllati, indicando la necessità di trial randomizzati più ampi per confermare le stime.",
+      "category": "tecnologia",
+      "editorialGroup": "psicoterapia",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "tags": [
+        "tecnologia"
+      ],
+      "importance": 55,
+      "mustInclude": false,
+      "estimatedSeconds": 77,
+      "source": {
+        "name": "BJPsych Open",
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12147?rft_dat=source%3Ddrss"
+      },
+      "analysis": {
+        "mainFact": "Una revisione sistematica pubblicata su BJPsych Open indica che la terapia cognitivo-comportamentale adattata all’età riduce in modo marcato i sintomi del disturbo di dismorfia corporea in bambini e adolescenti, con benefici mantenuti fino a sei mesi, ma gli autori chiedono studi controllati più ampi.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Una revisione sistematica pubblicata su BJPsych Open indica che la terapia cognitivo-comportamentale adattata all’età riduce in modo marcato i sintomi del disturbo di dismorfia corporea in bambini e adolescenti, con benefici mantenuti fino a sei mesi, ma gli autori chiedono studi controllati più ampi."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": []
+      }
+    },
+    {
+      "id": "story-bb678fcda46b26c9",
+      "title": "Trichotillomania e autolesioni: associazione significativa in studio nazionale",
+      "summary": "Uno studio nazionale longitudinale su dati oggettivi documenta per la prima volta un'associazione significativa tra diagnosi ICD-10 di disturbo da strappamento dei capelli ed eventi registrati di autolesione, suggerendo la necessità di indagare i fattori eziologici condivisi.",
+      "content": "Uno studio pubblicato su BMJ Mental Health documenta per la prima volta a livello nazionale un'associazione significativa tra il disturbo da strappamento dei capelli, noto anche come tricotillomania, e gli eventi di autolesione registrati. La ricerca si basa su dati longitudinali e oggettivamente raccolti in una popolazione intera, ed è la prima indagine di questo tipo sul tema. Gli autori hanno riscontrato un legame statisticamente significativo tra le diagnosi ICD-10 di tricotillomania e gli episodi documentati di autolesione. Secondo i ricercatori, il risultato sottolinea l'importanza di esaminare i fattori eziologici condivisi tra le due condizioni per chiarire perché alcune persone mettano in atto entrambi i comportamenti. La tricotillomania è caratterizzata dal tirare compulsivamente i propri capelli, con conseguente perdita di capelli, disagio e compromissione del funzionamento. Gli autori non forniscono stime numeriche sull'entità dell'associazione né indicano previsioni sull'impatto clinico, limitandosi a segnalare la necessità di ulteriori ricerche per comprendere il nesso tra i due disturbi.",
+      "spokenText": "Uno studio pubblicato su BMJ Mental Health documenta per la prima volta a livello nazionale un'associazione significativa tra il disturbo da strappamento dei capelli, noto anche come tricotillomania, e gli eventi di autolesione registrati. La ricerca si basa su dati longitudinali e oggettivamente raccolti in una popolazione intera, ed è la prima indagine di questo tipo sul tema. Gli autori hanno riscontrato un legame statisticamente significativo tra le diagnosi ICD-10 di tricotillomania e gli episodi documentati di autolesione. Secondo i ricercatori, il risultato sottolinea l'importanza di esaminare i fattori eziologici condivisi tra le due condizioni per chiarire perché alcune persone mettano in atto entrambi i comportamenti. La tricotillomania è caratterizzata dal tirare compulsivamente i propri capelli, con conseguente perdita di capelli, disagio e compromissione del funzionamento. Gli autori non forniscono stime numeriche sull'entità dell'associazione né indicano previsioni sull'impatto clinico, limitandosi a segnalare la necessità di ulteriori ricerche per comprendere il nesso tra i due disturbi.",
       "category": "altro",
       "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "publishedAt": "2026-11-26T11:40:47.000Z",
       "tags": [
         "altro"
       ],
@@ -21,208 +51,109 @@
       "mustInclude": false,
       "estimatedSeconds": 62,
       "source": {
-        "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12160?rft_dat=source%3Ddrss"
+        "name": "BMJ Mental Health",
+        "url": "http://mentalhealth.bmj.com/cgi/content/short/29/1/e302712?rss=1"
       },
       "analysis": {
-        "mainFact": "Un'analisi di BJPsych Open su 2956 persone esposte a sette disastri naturali in Corea tra il 2020 e il 2022 mostra che chi ha subito danni psicologici presenta livelli significativamente più alti di depressione, ansia e disturbo da stress post-traumatico, insieme a isolamento sociale e difficoltà relazionali.",
+        "mainFact": "Uno studio nazionale longitudinale su dati oggettivi documenta per la prima volta un'associazione significativa tra diagnosi ICD-10 di disturbo da strappamento dei capelli ed eventi registrati di autolesione, suggerendo la necessità di indagare i fattori eziologici condivisi.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Un'analisi di BJPsych Open su 2956 persone esposte a sette disastri naturali in Corea tra il 2020 e il 2022 mostra che chi ha subito danni psicologici presenta livelli significativamente più alti di depressione, ansia e disturbo da stress post-traumatico, insieme a isolamento sociale e difficoltà relazionali."
+          "Uno studio nazionale longitudinale su dati oggettivi documenta per la prima volta un'associazione significativa tra diagnosi ICD-10 di disturbo da strappamento dei capelli ed eventi registrati di autolesione, suggerendo la necessità di indagare i fattori eziologici condivisi."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "2956",
-          "2020",
-          "2022"
+          "10"
         ]
       }
     },
     {
-      "id": "story-2051915c59faff87",
-      "title": "DBS per il disturbo ossessivo-compulsivo: il ruolo dei collegamenti sottocorticali",
-      "summary": "Uno studio esplorativo su BMJ Mental Health analizza perché la stimolazione cerebrale profonda ha avuto successo in pazienti con disturbo ossessivo-compulsivo resistente ai trattamenti dopo un fallimento della capsulotomia, evidenziando l'importanza di connessioni sottocorticali spesso trascurate.",
-      "content": "Uno studio pubblicato su BMJ Mental Health ha indagato la base neurale del successo della stimolazione cerebrale profonda, o DBS, nel disturbo ossessivo-compulsivo resistente ai trattamenti, dopo il fallimento di una capsulotomia. La ricerca ha coinvolto tre pazienti, identificati come Cap-DBS1, 2 e 3, ai quali la capsulotomia non aveva funzionato, mentre la DBS ha avuto esito positivo. Gli autori hanno utilizzato la risonanza magnetica con diffusione e la trattografia per confrontare le connessioni cerebrali interrotte dalla capsulotomia con quelle modulate dalla stimolazione. L'analisi è stata condotta su un gruppo di controllo di dodici pazienti con disturbo ossessivo-compulsivo resistente ai trattamenti e su due dei pazienti sottoposti a entrambi gli interventi. I risultati mostrano che le aree della capsulotomia si collegano a diverse regioni della corteccia prefrontale e sottocorticali. Al contrario, i volumi di tessuto attivato dalla DBS e i tratti potenzialmente necessari hanno mostrato una connettività prefrontale limitata e incoerente, ma una connettività sottocorticale sostanziale. In particolare, sono stati implicati tratti talamici, ipotalamici, del basal forebrain e del nucleo accumbens. Gli autori concludono che il profilo di connettività dei tratti necessari per il successo della DBS dopo un fallimento della capsulotomia rivela una sorprendente prevalenza di regioni sottocorticali e un coinvolgimento incoerente della corteccia prefrontale. Si tratta di un'indagine esplorativa, quindi i risultati non sono definitivi. L'implicazione clinica documentata è l'invito a considerare maggiormente le regioni sottocorticali, utilizzando atlanti più dettagliati, come potenziali driver dell'effetto terapeutico della neuromodulazione nel disturbo ossessivo-compulsivo resistente ai trattamenti.",
-      "spokenText": "Uno studio pubblicato su BMJ Mental Health ha indagato la base neurale del successo della stimolazione cerebrale profonda, o DBS, nel disturbo ossessivo-compulsivo resistente ai trattamenti, dopo il fallimento di una capsulotomia. La ricerca ha coinvolto tre pazienti, identificati come Cap-DBS1, 2 e 3, ai quali la capsulotomia non aveva funzionato, mentre la DBS ha avuto esito positivo. Gli autori hanno utilizzato la risonanza magnetica con diffusione e la trattografia per confrontare le connessioni cerebrali interrotte dalla capsulotomia con quelle modulate dalla stimolazione. L'analisi è stata condotta su un gruppo di controllo di dodici pazienti con disturbo ossessivo-compulsivo resistente ai trattamenti e su due dei pazienti sottoposti a entrambi gli interventi. I risultati mostrano che le aree della capsulotomia si collegano a diverse regioni della corteccia prefrontale e sottocorticali. Al contrario, i volumi di tessuto attivato dalla DBS e i tratti potenzialmente necessari hanno mostrato una connettività prefrontale limitata e incoerente, ma una connettività sottocorticale sostanziale. In particolare, sono stati implicati tratti talamici, ipotalamici, del basal forebrain e del nucleo accumbens. Gli autori concludono che il profilo di connettività dei tratti necessari per il successo della DBS dopo un fallimento della capsulotomia rivela una sorprendente prevalenza di regioni sottocorticali e un coinvolgimento incoerente della corteccia prefrontale. Si tratta di un'indagine esplorativa, quindi i risultati non sono definitivi. L'implicazione clinica documentata è l'invito a considerare maggiormente le regioni sottocorticali, utilizzando atlanti più dettagliati, come potenziali driver dell'effetto terapeutico della neuromodulazione nel disturbo ossessivo-compulsivo resistente ai trattamenti.",
+      "id": "story-f9cca392b07a7ca8",
+      "title": "Torino, raduno di Babbi Natale per l'emodinamica pediatrica",
+      "summary": "A Torino circa 40mila persone vestite da Babbo Natale hanno partecipato alla sedicesima edizione del raduno organizzato da Fondazione Forma per finanziare la nuova sala di emodinamica pediatrica dell'ospedale Regina Margherita, destinata alla diagnosi e al trattamento delle cardiopatie congenite.",
+      "content": "A Torino, circa 40mila persone vestite da Babbo Natale si sono riunite in piazza Polonia, ribattezzata per l'occasione piazza Lapponia, davanti all'ospedale infantile Regina Margherita. L'iniziativa, giunta alla sedicesima edizione e organizzata da Fondazione Forma, ha visto la partecipazione di migliaia di persone arrivate a piedi, in bicicletta e in moto, oltre a otto società remiere che hanno sfilato sul Po. L'intero ricavato dell'evento sarà destinato alla realizzazione della nuova sala di emodinamica pediatrica dell'ospedale, struttura dedicata alla diagnosi e al trattamento delle cardiopatie congenite. Secondo quanto illustrato dalla Fondazione Forma, la nuova sala consentirà di effettuare interventi più sicuri, riducendo significativamente la dose di radiazioni a cui sono esposti i piccoli pazienti. La raccolta fondi proseguirà per tutto il periodo natalizio attraverso la vendita di abiti e cappelli da Babbo Natale, panettoni e altri prodotti nelle casette di legno in piazza Polonia e nei negozi aderenti all'iniziativa.",
+      "spokenText": "A Torino, circa 40mila persone vestite da Babbo Natale si sono riunite in piazza Polonia, ribattezzata per l'occasione piazza Lapponia, davanti all'ospedale infantile Regina Margherita. L'iniziativa, giunta alla sedicesima edizione e organizzata da Fondazione Forma, ha visto la partecipazione di migliaia di persone arrivate a piedi, in bicicletta e in moto, oltre a otto società remiere che hanno sfilato sul Po. L'intero ricavato dell'evento sarà destinato alla realizzazione della nuova sala di emodinamica pediatrica dell'ospedale, struttura dedicata alla diagnosi e al trattamento delle cardiopatie congenite. Secondo quanto illustrato dalla Fondazione Forma, la nuova sala consentirà di effettuare interventi più sicuri, riducendo significativamente la dose di radiazioni a cui sono esposti i piccoli pazienti. La raccolta fondi proseguirà per tutto il periodo natalizio attraverso la vendita di abiti e cappelli da Babbo Natale, panettoni e altri prodotti nelle casette di legno in piazza Polonia e nei negozi aderenti all'iniziativa.",
+      "category": "salute",
+      "editorialGroup": "salute",
+      "publishedAt": "2026-12-13T18:38:32.000Z",
+      "tags": [
+        "salute"
+      ],
+      "importance": 82,
+      "mustInclude": false,
+      "estimatedSeconds": 60,
+      "source": {
+        "name": "ANSA Salute",
+        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/13/a-torino-40mila-babbi-natale-per-i-bambini-dellospedale-regina-margherita_5ed4fde0-440d-46aa-9999-c98ef1a37b22.html"
+      },
+      "analysis": {
+        "mainFact": "A Torino circa 40mila persone vestite da Babbo Natale hanno partecipato alla sedicesima edizione del raduno organizzato da Fondazione Forma per finanziare la nuova sala di emodinamica pediatrica dell'ospedale Regina Margherita, destinata alla diagnosi e al trattamento delle cardiopatie congenite.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "A Torino circa 40mila persone vestite da Babbo Natale hanno partecipato alla sedicesima edizione del raduno organizzato da Fondazione Forma per finanziare la nuova sala di emodinamica pediatrica dell'ospedale Regina Margherita, destinata alla diagnosi e al trattamento delle cardiopatie congenite."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": []
+      }
+    },
+    {
+      "id": "story-d73531f46dab77d1",
+      "title": "Salmonella nelle uova resta causa principale di focolai alimentari nell'UE",
+      "summary": "Secondo l'ultimo rapporto europeo One Health sulle zoonosi, nel 2025 Salmonella nelle uova e nei prodotti a base di uova ha causato il maggior numero di focolai e ricoveri, mentre i casi di salmonellosi sono stati circa 73.000.",
+      "content": "Secondo il rapporto europeo One Health sulle zoonosi, pubblicato dall'ECDC e dall'EFSA, nel 2025 Salmonella è stata la causa più comune di focolai alimentari nell'Unione Europea, con circa 1.200 focolai sui 6.500 totali segnalati. Tra i focolai in cui l'origine alimentare è stata identificata con elevata certezza, le uova e i prodotti a base di uova hanno causato il maggior numero di episodi, 83, e il maggior numero di ricoveri, coinvolgendo circa 200 persone. La salmonellosi è stata la seconda infezione alimentare più segnalata, con circa 73.000 casi, dopo la campilobatteriosi, che ne ha contati circa 178.000. Il rapporto segnala però segnali incoraggianti: 17 Stati membri dell'UE hanno raggiunto tutti gli obiettivi di riduzione di Salmonella nel pollame, contro 14 nel 2024 e 15 nel 2023. Le autorità sottolineano che la sorveglianza e il controllo lungo l'intera filiera alimentare restano essenziali per ridurre le infezioni nelle persone.",
+      "spokenText": "Secondo il rapporto europeo One Health sulle zoonosi, pubblicato dall'ECDC e dall'EFSA, nel 2025 Salmonella è stata la causa più comune di focolai alimentari nell'Unione Europea, con circa 1.200 focolai sui 6.500 totali segnalati. Tra i focolai in cui l'origine alimentare è stata identificata con elevata certezza, le uova e i prodotti a base di uova hanno causato il maggior numero di episodi, 83, e il maggior numero di ricoveri, coinvolgendo circa 200 persone. La salmonellosi è stata la seconda infezione alimentare più segnalata, con circa 73.000 casi, dopo la campilobatteriosi, che ne ha contati circa 178.000. Il rapporto segnala però segnali incoraggianti: 17 Stati membri dell'UE hanno raggiunto tutti gli obiettivi di riduzione di Salmonella nel pollame, contro 14 nel 2024 e 15 nel 2023. Le autorità sottolineano che la sorveglianza e il controllo lungo l'intera filiera alimentare restano essenziali per ridurre le infezioni nelle persone.",
       "category": "altro",
-      "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-12-08T15:19:21.000Z",
+      "editorialGroup": "salute",
+      "publishedAt": "2026-12-10T09:58:32.000Z",
       "tags": [
         "altro"
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 98,
+      "estimatedSeconds": 59,
       "source": {
-        "name": "BMJ Mental Health",
-        "url": "http://mentalhealth.bmj.com/cgi/content/short/29/1/e302909?rss=1"
+        "name": "ECDC News",
+        "url": "https://www.ecdc.europa.eu/en/news-events/salmonella-eggs-remains-leading-cause-foodborne-outbreaks-eu"
       },
       "analysis": {
-        "mainFact": "Uno studio esplorativo su BMJ Mental Health analizza perché la stimolazione cerebrale profonda ha avuto successo in pazienti con disturbo ossessivo-compulsivo resistente ai trattamenti dopo un fallimento della capsulotomia, evidenziando l'importanza di connessioni sottocorticali spesso trascurate.",
+        "mainFact": "Secondo l'ultimo rapporto europeo One Health sulle zoonosi, nel 2025 Salmonella nelle uova e nei prodotti a base di uova ha causato il maggior numero di focolai e ricoveri, mentre i casi di salmonellosi sono stati circa 73.000.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Uno studio esplorativo su BMJ Mental Health analizza perché la stimolazione cerebrale profonda ha avuto successo in pazienti con disturbo ossessivo-compulsivo resistente ai trattamenti dopo un fallimento della capsulotomia, evidenziando l'importanza di connessioni sottocorticali spesso trascurate."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": []
-      }
-    },
-    {
-      "id": "story-963b63b77b0f7528",
-      "title": "HematoWellness: studio triennale sull'attività fisica nei tumori del sangue",
-      "summary": "Ail avvia uno studio clinico di tre anni in tre centri italiani per valutare programmi di esercizio fisico personalizzati e supervisionati in 75 pazienti con leucemie, linfomi e mielomi, con l'obiettivo di integrare l'attività fisica nei percorsi di cura ematologici.",
-      "content": "L'Associazione italiana contro leucemie, linfomi e mieloma ha avviato HematoWellness, uno studio clinico che durerà tre anni e coinvolgerà 75 pazienti adulti tra i 18 e i 75 anni, affetti da leucemia acuta, sindrome mielodisplastica ad alto rischio, mieloma multiplo o linfoma. La ricerca si svolgerà in tre centri ematologici italiani: il Policlinico Tor Vergata di Roma, l'Irccs Giovanni Paolo II di Bari e l'Azienda Ospedaliera Integrata di Verona. I partecipanti, in trattamento di prima linea o nella fase immediatamente successiva a una cura intensiva, saranno divisi in due gruppi: metà seguirà un programma di attività fisica personalizzata e supervisionata da medici e chinesiologi, mentre l'altra metà riceverà le cure standard come gruppo di controllo. L'obiettivo è verificare la fattibilità e la sicurezza dell'esercizio fisico durante e subito dopo i trattamenti ematologici, valutando l'impatto sulla qualità della vita, sulla capacità fisica e sul livello di attività motoria. Le moderne terapie antitumorali, sebbene sempre più efficaci, possono infatti causare stanchezza e decondizionamento fisico, riducendo forza muscolare e autonomia. Al termine dei tre anni, i risultati saranno condivisi con la comunità scientifica e i cittadini per favorire una maggiore integrazione dell'attività fisica nei percorsi di cura.",
-      "spokenText": "L'Associazione italiana contro leucemie, linfomi e mieloma ha avviato HematoWellness, uno studio clinico che durerà tre anni e coinvolgerà 75 pazienti adulti tra i 18 e i 75 anni, affetti da leucemia acuta, sindrome mielodisplastica ad alto rischio, mieloma multiplo o linfoma. La ricerca si svolgerà in tre centri ematologici italiani: il Policlinico Tor Vergata di Roma, l'Irccs Giovanni Paolo II di Bari e l'Azienda Ospedaliera Integrata di Verona. I partecipanti, in trattamento di prima linea o nella fase immediatamente successiva a una cura intensiva, saranno divisi in due gruppi: metà seguirà un programma di attività fisica personalizzata e supervisionata da medici e chinesiologi, mentre l'altra metà riceverà le cure standard come gruppo di controllo. L'obiettivo è verificare la fattibilità e la sicurezza dell'esercizio fisico durante e subito dopo i trattamenti ematologici, valutando l'impatto sulla qualità della vita, sulla capacità fisica e sul livello di attività motoria. Le moderne terapie antitumorali, sebbene sempre più efficaci, possono infatti causare stanchezza e decondizionamento fisico, riducendo forza muscolare e autonomia. Al termine dei tre anni, i risultati saranno condivisi con la comunità scientifica e i cittadini per favorire una maggiore integrazione dell'attività fisica nei percorsi di cura.",
-      "category": "scienza",
-      "editorialGroup": "salute",
-      "publishedAt": "2026-12-11T15:32:00.000Z",
-      "tags": [
-        "scienza"
-      ],
-      "importance": 82,
-      "mustInclude": false,
-      "estimatedSeconds": 78,
-      "source": {
-        "name": "ANSA Salute",
-        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/11/ail-il-ruolo-dellattivita-fisica-nella-cura-dei-tumori-del-sangue_7d1730b2-7b7f-4c5d-8fa2-8186a22a2fe0.html"
-      },
-      "analysis": {
-        "mainFact": "Ail avvia uno studio clinico di tre anni in tre centri italiani per valutare programmi di esercizio fisico personalizzati e supervisionati in 75 pazienti con leucemie, linfomi e mielomi, con l'obiettivo di integrare l'attività fisica nei percorsi di cura ematologici.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Ail avvia uno studio clinico di tre anni in tre centri italiani per valutare programmi di esercizio fisico personalizzati e supervisionati in 75 pazienti con leucemie, linfomi e mielomi, con l'obiettivo di integrare l'attività fisica nei percorsi di cura ematologici."
+          "Secondo l'ultimo rapporto europeo One Health sulle zoonosi, nel 2025 Salmonella nelle uova e nei prodotti a base di uova ha causato il maggior numero di focolai e ricoveri, mentre i casi di salmonellosi sono stati circa 73.000."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "75"
+          "2025",
+          "73.000"
         ]
       }
     },
     {
-      "id": "story-44aea8eb506c867f",
-      "title": "Torino lancia il master in Space Biomedicine per studiare i rischi della salute nello spazio",
-      "summary": "L'Università di Torino attiva il primo master in Space Biomedicine per analizzare gli effetti di microgravità, radiazioni e ambienti confinati su ossa, vista e altri organi degli astronauti, con lezioni al San Luigi Gonzaga di Orbassano e inizio il 26 gennaio 2027.",
-      "content": "Dalla microgravità alle radiazioni, fino alla permanenza prolungata in ambienti confinati: sono le condizioni che possono incidere sulla salute degli astronauti durante le missioni spaziali. Per creare competenze in questo ambito innovativo della medicina, l'Università di Torino lancia il master in Space Biomedicine, afferente al Dipartimento di Scienze Cliniche e Biologiche e parte del progetto Aeerospace@UniTo. Il percorso si terrà al Polo didattico dell'Ospedale San Luigi Gonzaga di Orbassano e sarà inaugurato martedì 26 gennaio 2027 all'Auditorium Aldo Moro di Torino, con un dialogo tra la direttrice Silvia De Francia e l'astrofisico Luca Perri. Le lezioni analizzeranno come organi e apparati si adattano al volo, affrontando nutrizione, esercizio fisico, supporto psicologico e l'uso di biosensori e dispositivi biomedici. Le domande di ammissione scadono venerdì 8 gennaio 2027. Il contesto è clinico: in assenza di carico gravitazionale si perde densità ossea a un ritmo circa dieci volte superiore all'osteoporosi senile terrestre, con una perdita tra l'1% e l'1,5% di massa ossea al mese. Inoltre, lo spostamento dei fluidi corporei verso la testa aumenta la pressione intracranica e deforma il bulbo oculare, causando problemi visivi nella cosiddetta sindrome Sans nel 60-70% degli astronauti impegnati in missioni di lunga durata. Il master punta a individuare misure per ridurre questi rischi, coinvolgendo imprese, startup e istituzioni del settore aerospaziale.",
-      "spokenText": "Dalla microgravità alle radiazioni, fino alla permanenza prolungata in ambienti confinati: sono le condizioni che possono incidere sulla salute degli astronauti durante le missioni spaziali. Per creare competenze in questo ambito innovativo della medicina, l'Università di Torino lancia il master in Space Biomedicine, afferente al Dipartimento di Scienze Cliniche e Biologiche e parte del progetto Aeerospace@UniTo. Il percorso si terrà al Polo didattico dell'Ospedale San Luigi Gonzaga di Orbassano e sarà inaugurato martedì 26 gennaio 2027 all'Auditorium Aldo Moro di Torino, con un dialogo tra la direttrice Silvia De Francia e l'astrofisico Luca Perri. Le lezioni analizzeranno come organi e apparati si adattano al volo, affrontando nutrizione, esercizio fisico, supporto psicologico e l'uso di biosensori e dispositivi biomedici. Le domande di ammissione scadono venerdì 8 gennaio 2027. Il contesto è clinico: in assenza di carico gravitazionale si perde densità ossea a un ritmo circa dieci volte superiore all'osteoporosi senile terrestre, con una perdita tra l'1% e l'1,5% di massa ossea al mese. Inoltre, lo spostamento dei fluidi corporei verso la testa aumenta la pressione intracranica e deforma il bulbo oculare, causando problemi visivi nella cosiddetta sindrome Sans nel 60-70% degli astronauti impegnati in missioni di lunga durata. Il master punta a individuare misure per ridurre questi rischi, coinvolgendo imprese, startup e istituzioni del settore aerospaziale.",
-      "category": "salute",
-      "editorialGroup": "salute",
-      "publishedAt": "2026-12-11T17:48:15.000Z",
-      "tags": [
-        "salute"
-      ],
-      "importance": 82,
-      "mustInclude": false,
-      "estimatedSeconds": 86,
-      "source": {
-        "name": "ANSA Salute",
-        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/11/da-osteoporosi-a-problemi-oculari-tante-le-insidie-per-la-salute-degli-astronauti_98d774ff-4f66-4cc5-9a2d-68112a7411d2.html"
-      },
-      "analysis": {
-        "mainFact": "L'Università di Torino attiva il primo master in Space Biomedicine per analizzare gli effetti di microgravità, radiazioni e ambienti confinati su ossa, vista e altri organi degli astronauti, con lezioni al San Luigi Gonzaga di Orbassano e inizio il 26 gennaio 2027.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "L'Università di Torino attiva il primo master in Space Biomedicine per analizzare gli effetti di microgravità, radiazioni e ambienti confinati su ossa, vista e altri organi degli astronauti, con lezioni al San Luigi Gonzaga di Orbassano e inizio il 26 gennaio 2027."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "26",
-          "2027"
-        ]
-      }
-    },
-    {
-      "id": "story-69e820076c7303e4",
-      "title": "I serpenti a sonagli hanno personalità individuali",
-      "summary": "Uno studio dell'Università di Loma Linda pubblicato su Frontiers in Ethology mostra che i serpenti a sonaglio del Pacifico meridionale mantengono nel tempo attitudini individuali diverse sia nella tendenza a mordere sia nella quantità di veleno dosata, indipendentemente dalla taglia.",
-      "content": "Uno studio dell'Università di Loma Linda, pubblicato sulla rivista Frontiers in Ethology, indica che anche i serpenti a sonagli possiedono personalità individuali. I ricercatori hanno testato 48 esemplari di serpente a sonaglio del Pacifico meridionale, 35 adulti catturati in natura e 13 giovani nati in cattività, sottoponendoli a tre prove a distanza di due settimane l'una dall'altra. In ogni sessione, gli animali venivano inseriti in un tubo e indotti a mordere un contenitore per raccogliere il veleno. Gli studiosi hanno registrato quanti attacchi tentavano, se mordevano, quanti schizzi di veleno emettevano e la quantità totale rilasciata. I risultati mostrano che tutti i comportamenti osservati sono moderatamente ripetibili: ogni serpente tende a comportarsi in modo coerente da una prova all'altra. Il sesso non ha influenzato significativamente i dati, mentre la taglia incide sulla quantità di veleno immagazzinata, ma le differenze individuali restano visibili anche tenendo conto di questo fattore. Secondo gli autori, la probabilità di mordere e la quantità di veleno dosata dipenderebbero almeno in parte da attitudini comportamentali stabili, suggerendo che la personalità possa essere plasmata dalla selezione naturale. I ricercatori collegano il fenomeno al concetto di fenotipo esteso di Richard Dawkins, ipotizzando che il veleno agisca come un effetto del genotipo sull'ambiente, con possibili conseguenze sulla capacità di sopravvivere e riprodursi dell'individuo. Gli studiosi avvertono però che il contesto di laboratorio, artificiale e stressante, potrebbe non riflettere pienamente i comportamenti osservabili in natura.",
-      "spokenText": "Uno studio dell'Università di Loma Linda, pubblicato sulla rivista Frontiers in Ethology, indica che anche i serpenti a sonagli possiedono personalità individuali. I ricercatori hanno testato 48 esemplari di serpente a sonaglio del Pacifico meridionale, 35 adulti catturati in natura e 13 giovani nati in cattività, sottoponendoli a tre prove a distanza di due settimane l'una dall'altra. In ogni sessione, gli animali venivano inseriti in un tubo e indotti a mordere un contenitore per raccogliere il veleno. Gli studiosi hanno registrato quanti attacchi tentavano, se mordevano, quanti schizzi di veleno emettevano e la quantità totale rilasciata. I risultati mostrano che tutti i comportamenti osservati sono moderatamente ripetibili: ogni serpente tende a comportarsi in modo coerente da una prova all'altra. Il sesso non ha influenzato significativamente i dati, mentre la taglia incide sulla quantità di veleno immagazzinata, ma le differenze individuali restano visibili anche tenendo conto di questo fattore. Secondo gli autori, la probabilità di mordere e la quantità di veleno dosata dipenderebbero almeno in parte da attitudini comportamentali stabili, suggerendo che la personalità possa essere plasmata dalla selezione naturale. I ricercatori collegano il fenomeno al concetto di fenotipo esteso di Richard Dawkins, ipotizzando che il veleno agisca come un effetto del genotipo sull'ambiente, con possibili conseguenze sulla capacità di sopravvivere e riprodursi dell'individuo. Gli studiosi avvertono però che il contesto di laboratorio, artificiale e stressante, potrebbe non riflettere pienamente i comportamenti osservabili in natura.",
-      "category": "scienza",
+      "id": "story-8140f7afce24cdff",
+      "title": "Intelligenza artificiale e computer quantistici: due minacce distinte per la crittografia",
+      "summary": "Le autorità statunitensi hanno sollecitato l'adozione di sistemi crittografici resistenti ai computer quantistici, mentre OpenAI e Anthropic hanno annunciato debolezze scoperte tramite l'IA nella matematica di alcuni sistemi attualmente in uso.",
+      "content": "Nei primi giorni di dicembre, le autorità statunitensi hanno chiesto di accelerare il passaggio a sistemi crittografici progettati per resistere ai computer quantistici. Negli stessi giorni, i laboratori di intelligenza artificiale OpenAI e Anthropic hanno annunciato di aver scoperto, con l'aiuto dei loro modelli, nuove debolezze nella matematica su cui si basano alcuni sistemi crittografici oggi in uso. Molti commenti hanno trattato computer quantistici e intelligenza artificiale come se fossero la stessa minaccia, ma non lo sono. L'intelligenza artificiale può aiutare a scoprire un metodo di attacco, un'idea matematica che potrebbe già funzionare sui computer di oggi. Per eseguire attacchi come quello di Shor su chiavi delle dimensioni attuali servirebbe invece un computer quantistico più potente e affidabile di quelli disponibili. Le due strade hanno tempi e conseguenze diversi e vanno tenute distinte, così come va distinto ciò che è stato annunciato da ciò che resta, per ora, un'ipotesi. A legarle è una corsa contro il tempo: certi dati devono restare segreti per molti anni, e questo tempo può essere più lungo di quello per cui gli algoritmi in uso oggi resteranno sicuri. La sicurezza dei sistemi a chiave pubblica dipende da problemi matematici facili da impostare ma molto difficili da risolvere, come la fattorizzazione di grandi numeri o il calcolo del logaritmo discreto. Un nuovo metodo per risolvere questi problemi potrebbe indebolire tutti gli schemi che vi si basano. L'intelligenza artificiale può aiutare a trovare scorciatoie matematiche, mentre il computer quantistico renderebbe praticabile un attacco che oggi non è eseguibile su scala pratica.",
+      "spokenText": "Nei primi giorni di dicembre, le autorità statunitensi hanno chiesto di accelerare il passaggio a sistemi crittografici progettati per resistere ai computer quantistici. Negli stessi giorni, i laboratori di intelligenza artificiale OpenAI e Anthropic hanno annunciato di aver scoperto, con l'aiuto dei loro modelli, nuove debolezze nella matematica su cui si basano alcuni sistemi crittografici oggi in uso. Molti commenti hanno trattato computer quantistici e intelligenza artificiale come se fossero la stessa minaccia, ma non lo sono. L'intelligenza artificiale può aiutare a scoprire un metodo di attacco, un'idea matematica che potrebbe già funzionare sui computer di oggi. Per eseguire attacchi come quello di Shor su chiavi delle dimensioni attuali servirebbe invece un computer quantistico più potente e affidabile di quelli disponibili. Le due strade hanno tempi e conseguenze diversi e vanno tenute distinte, così come va distinto ciò che è stato annunciato da ciò che resta, per ora, un'ipotesi. A legarle è una corsa contro il tempo: certi dati devono restare segreti per molti anni, e questo tempo può essere più lungo di quello per cui gli algoritmi in uso oggi resteranno sicuri. La sicurezza dei sistemi a chiave pubblica dipende da problemi matematici facili da impostare ma molto difficili da risolvere, come la fattorizzazione di grandi numeri o il calcolo del logaritmo discreto. Un nuovo metodo per risolvere questi problemi potrebbe indebolire tutti gli schemi che vi si basano. L'intelligenza artificiale può aiutare a trovare scorciatoie matematiche, mentre il computer quantistico renderebbe praticabile un attacco che oggi non è eseguibile su scala pratica.",
+      "category": "tecnologia",
       "editorialGroup": "scienza",
-      "publishedAt": "2026-12-06T15:54:06.000Z",
+      "publishedAt": "2026-12-13T07:00:00.000Z",
       "tags": [
-        "scienza"
+        "tecnologia"
       ],
-      "importance": 100,
+      "importance": 55,
       "mustInclude": false,
-      "estimatedSeconds": 94,
-      "source": {
-        "name": "Il Bo Live",
-        "url": "https://ilbolive.unipd.it/it/news/scienza-ricerca/serpenti-a-sonagli-personalita-individuali-veleno-studio-etologia"
-      },
-      "analysis": {
-        "mainFact": "Uno studio dell'Università di Loma Linda pubblicato su Frontiers in Ethology mostra che i serpenti a sonaglio del Pacifico meridionale mantengono nel tempo attitudini individuali diverse sia nella tendenza a mordere sia nella quantità di veleno dosata, indipendentemente dalla taglia.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Uno studio dell'Università di Loma Linda pubblicato su Frontiers in Ethology mostra che i serpenti a sonaglio del Pacifico meridionale mantengono nel tempo attitudini individuali diverse sia nella tendenza a mordere sia nella quantità di veleno dosata, indipendentemente dalla taglia."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": []
-      }
-    },
-    {
-      "id": "story-354fe561b5ae7e6e",
-      "title": "Daraxonrasib raddoppia la sopravvivenza nel tumore del pancreas metastatico",
-      "summary": "Il farmaco daraxonrasib, primo a colpire le proteine RAS, ha portato la sopravvivenza mediana da 6,7 a 13,2 mesi nello studio RASolute 302. Dal 3 dicembre è erogabile dal Servizio sanitario nazionale, ma i ricercatori invitano alla prudenza per i limiti dello studio e il costo elevato.",
-      "content": "Il daraxonrasib, sviluppato da Revolution Medicines, è il primo farmaco in grado di colpire in modo ampio le proteine RAS, mutate in oltre il 90% degli adenocarcinomi del pancreas e considerate per decenni un bersaglio irraggiungibile. Dopo l'approvazione della FDA a fine agosto e l'autorizzazione europea a metà novembre, il 3 dicembre l'AIFA ha reso il farmaco disponibile a carico del Servizio sanitario nazionale in tutte le Regioni. I dati provengono dallo studio di fase 3 RASolute 302, pubblicato sul New England Journal of Medicine. Cinquecento pazienti con tumore del pancreas metastatico in progressione dopo una prima linea sono stati assegnati a caso al daraxonrasib o a una chemioterapia scelta dal medico. La sopravvivenza mediana è passata da 6,7 a 13,2 mesi, con una riduzione del rischio di morte del 60%. A un anno era vivo il 53% dei pazienti trattati con il nuovo farmaco contro il 17% del gruppo di controllo, e il tumore si è ridotto in un paziente su tre, contro uno su nove con la chemioterapia. La tossicità non è assente: quasi nove pazienti su dieci hanno avuto eruzioni cutanee, ma solo l'1,2% ha interrotto la cura per effetti collaterali, contro l'11,2% del gruppo chemioterapico. Michele Reni e Giulia Orsi, in un editoriale sulla rivista Med, sottolineano che il farmaco ritarda la progressione della malattia, ma non la impedisce e non è una cura definitiva. Lo studio RASolute 302 non è in doppio cieco e presenta limiti di solidità delle prove, come l'uscita anticipata di alcuni pazienti dal gruppo di controllo e l'uso di chemioterapie di confronto non sempre basate su evidenze di elevata qualità. Per questo, pur essendo un progresso reale, il beneficio potrebbe essere sovrastimato e richiede cautela nell'interpretazione.",
-      "spokenText": "Il daraxonrasib, sviluppato da Revolution Medicines, è il primo farmaco in grado di colpire in modo ampio le proteine RAS, mutate in oltre il 90% degli adenocarcinomi del pancreas e considerate per decenni un bersaglio irraggiungibile. Dopo l'approvazione della FDA a fine agosto e l'autorizzazione europea a metà novembre, il 3 dicembre l'AIFA ha reso il farmaco disponibile a carico del Servizio sanitario nazionale in tutte le Regioni. I dati provengono dallo studio di fase 3 RASolute 302, pubblicato sul New England Journal of Medicine. Cinquecento pazienti con tumore del pancreas metastatico in progressione dopo una prima linea sono stati assegnati a caso al daraxonrasib o a una chemioterapia scelta dal medico. La sopravvivenza mediana è passata da 6,7 a 13,2 mesi, con una riduzione del rischio di morte del 60%. A un anno era vivo il 53% dei pazienti trattati con il nuovo farmaco contro il 17% del gruppo di controllo, e il tumore si è ridotto in un paziente su tre, contro uno su nove con la chemioterapia. La tossicità non è assente: quasi nove pazienti su dieci hanno avuto eruzioni cutanee, ma solo l'1,2% ha interrotto la cura per effetti collaterali, contro l'11,2% del gruppo chemioterapico. Michele Reni e Giulia Orsi, in un editoriale sulla rivista Med, sottolineano che il farmaco ritarda la progressione della malattia, ma non la impedisce e non è una cura definitiva. Lo studio RASolute 302 non è in doppio cieco e presenta limiti di solidità delle prove, come l'uscita anticipata di alcuni pazienti dal gruppo di controllo e l'uso di chemioterapie di confronto non sempre basate su evidenze di elevata qualità. Per questo, pur essendo un progresso reale, il beneficio potrebbe essere sovrastimato e richiede cautela nell'interpretazione.",
-      "category": "salute",
-      "editorialGroup": "scienza",
-      "publishedAt": "2026-12-03T11:00:00.000Z",
-      "tags": [
-        "salute"
-      ],
-      "importance": 82,
-      "mustInclude": false,
-      "estimatedSeconds": 114,
+      "estimatedSeconds": 102,
       "source": {
         "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it/articoli/daraxonrasib-tumore-pancreas/"
+        "url": "https://www.scienzainrete.it/articoli/crittografia-intelligenza-artificiale-computer-quantistici/"
       },
       "analysis": {
-        "mainFact": "Il farmaco daraxonrasib, primo a colpire le proteine RAS, ha portato la sopravvivenza mediana da 6,7 a 13,2 mesi nello studio RASolute 302. Dal 3 dicembre è erogabile dal Servizio sanitario nazionale, ma i ricercatori invitano alla prudenza per i limiti dello studio e il costo elevato.",
+        "mainFact": "Le autorità statunitensi hanno sollecitato l'adozione di sistemi crittografici resistenti ai computer quantistici, mentre OpenAI e Anthropic hanno annunciato debolezze scoperte tramite l'IA nella matematica di alcuni sistemi attualmente in uso.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Il farmaco daraxonrasib, primo a colpire le proteine RAS, ha portato la sopravvivenza mediana da 6,7 a 13,2 mesi nello studio RASolute 302. Dal 3 dicembre è erogabile dal Servizio sanitario nazionale, ma i ricercatori invitano alla prudenza per i limiti dello studio e il costo elevato."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "6,7",
-          "13,2",
-          "302",
-          "3"
-        ]
-      }
-    },
-    {
-      "id": "story-00e3fecb089fc816",
-      "title": "Elderson (BCE): banche europee solide ma esposte a rischi cibernetici e AI",
-      "summary": "Frank Elderson della BCE segnala che il sistema bancario europeo è ben capitalizzato, ma resta vulnerabile a tensioni geopolitiche, credito, operatività e dipendenza da fornitori tecnologici extra-UE, con quasi metà delle banche in ritardo sull'attuazione di DORA.",
-      "content": "Frank Elderson, componente del comitato esecutivo della Banca Centrale Europea, ha dichiarato a Milano Finanza il 2 dicembre 2026 che il sistema bancario europeo è ben capitalizzato, altamente liquido e redditizio, ma che resilienza non significa immunità dal rischio. L'ambiente resta molto incerto: le tensioni geopolitiche possono colpire le banche attraverso una crescita più debole, interruzioni commerciali e volatilità dei mercati. Sul fronte del credito, la BCE monitora i portafogli vulnerabili all'aumento dei costi di finanziamento, il settore immobiliare commerciale e i mutuatari fortemente indebitati. Elderson ha poi richiamato l'attenzione sui rischi operativi e tecnologici, sull'uso crescente dell'intelligenza artificiale e sulla dipendenza da un numero limitato di fornitori non europei, ad esempio per i servizi cloud. Secondo le valutazioni annuali del processo di revisione e valutazione prudenziale, i rischi operativi e ICT restano tra le principali debolezze delle banche e rappresentano la seconda categoria più significativa dopo il rischio di credito. Il Digital Operational Resilience Act dell'Unione Europea ha spinto le banche a migliorare la gestione del rischio tecnologico, ma quasi la metà ha compiuto progressi insufficienti nell'attuazione, in particolare per quanto riguarda la dipendenza da fornitori terzi e la continuità operativa. Elderson ha avvertito che non esiste un sistema finanziario in grado di azzerare il rischio informatico e che incidenti potrebbero causare interruzioni temporanee all'accesso ai servizi bancari in Europa. Le banche stanno investendo molto, ma le minacce si sviluppano rapidamente, anche a causa dei modelli di intelligenza artificiale di frontiera. Per quanto riguarda l'esposizione al finanziamento delle aziende di AI, le banche dell'area dell'euro presentano esposizioni complessivamente modeste, anche se la BCE vuole comprendere l'evoluzione del settore. Elderson ha infine ricordato che le banche devono disporre di strategie di emergenza e di uscita credibili, dato che una interruzione potrebbe colpire più banche contemporaneamente.",
-      "spokenText": "Frank Elderson, componente del comitato esecutivo della Banca Centrale Europea, ha dichiarato a Milano Finanza il 2 dicembre 2026 che il sistema bancario europeo è ben capitalizzato, altamente liquido e redditizio, ma che resilienza non significa immunità dal rischio. L'ambiente resta molto incerto: le tensioni geopolitiche possono colpire le banche attraverso una crescita più debole, interruzioni commerciali e volatilità dei mercati. Sul fronte del credito, la BCE monitora i portafogli vulnerabili all'aumento dei costi di finanziamento, il settore immobiliare commerciale e i mutuatari fortemente indebitati. Elderson ha poi richiamato l'attenzione sui rischi operativi e tecnologici, sull'uso crescente dell'intelligenza artificiale e sulla dipendenza da un numero limitato di fornitori non europei, ad esempio per i servizi cloud. Secondo le valutazioni annuali del processo di revisione e valutazione prudenziale, i rischi operativi e ICT restano tra le principali debolezze delle banche e rappresentano la seconda categoria più significativa dopo il rischio di credito. Il Digital Operational Resilience Act dell'Unione Europea ha spinto le banche a migliorare la gestione del rischio tecnologico, ma quasi la metà ha compiuto progressi insufficienti nell'attuazione, in particolare per quanto riguarda la dipendenza da fornitori terzi e la continuità operativa. Elderson ha avvertito che non esiste un sistema finanziario in grado di azzerare il rischio informatico e che incidenti potrebbero causare interruzioni temporanee all'accesso ai servizi bancari in Europa. Le banche stanno investendo molto, ma le minacce si sviluppano rapidamente, anche a causa dei modelli di intelligenza artificiale di frontiera. Per quanto riguarda l'esposizione al finanziamento delle aziende di AI, le banche dell'area dell'euro presentano esposizioni complessivamente modeste, anche se la BCE vuole comprendere l'evoluzione del settore. Elderson ha infine ricordato che le banche devono disporre di strategie di emergenza e di uscita credibili, dato che una interruzione potrebbe colpire più banche contemporaneamente.",
-      "category": "attualita",
-      "editorialGroup": "finanza",
-      "publishedAt": "2026-12-10T07:00:00.000Z",
-      "tags": [
-        "attualita"
-      ],
-      "importance": 85,
-      "mustInclude": false,
-      "estimatedSeconds": 118,
-      "source": {
-        "name": "Banca Centrale Europea",
-        "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
-      },
-      "analysis": {
-        "mainFact": "Frank Elderson della BCE segnala che il sistema bancario europeo è ben capitalizzato, ma resta vulnerabile a tensioni geopolitiche, credito, operatività e dipendenza da fornitori tecnologici extra-UE, con quasi metà delle banche in ritardo sull'attuazione di DORA.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Frank Elderson della BCE segnala che il sistema bancario europeo è ben capitalizzato, ma resta vulnerabile a tensioni geopolitiche, credito, operatività e dipendenza da fornitori tecnologici extra-UE, con quasi metà delle banche in ritardo sull'attuazione di DORA."
+          "Le autorità statunitensi hanno sollecitato l'adozione di sistemi crittografici resistenti ai computer quantistici, mentre OpenAI e Anthropic hanno annunciato debolezze scoperte tramite l'IA nella matematica di alcuni sistemi attualmente in uso."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
@@ -230,35 +161,107 @@
       }
     },
     {
-      "id": "story-6db20397f5f2ef9e",
-      "title": "Niel rafforza l'esposizione su Vodafone con opzioni",
-      "summary": "Atlas Investissement Bis, veicolo della famiglia Xavier Niel, ha stipulato opzioni cash-settled su azioni Vodafone per circa il 2,3% dei diritti di voto, portando l'esposizione economica potenziale fino al 22% in attesa delle approvazioni normative.",
-      "content": "Vodafone sale alla Borsa di Londra dopo l'annuncio di un rafforzamento dell'esposizione economica della famiglia di Xavier Niel nella compagnia di tlc. Atlas Investissement Bis, veicolo di acquisizione controllato dalla famiglia dell'investitore francese, ha stipulato transazioni di opzioni con regolamento in contanti relative ad azioni di Vodafone. Il valore nozionale totale corrisponde a circa il 2,3 per cento dei diritti di voto totali della società. Le opzioni hanno scadenze scaglionate tra nove e quindici mesi e forniscono solo un'esposizione economica, senza diritti di voto né la possibilità di acquisire azioni. Tenendo conto della prevista acquisizione di circa il 18,8 per cento del capitale sociale e il 19,7 per cento dei diritti di voto, annunciata a luglio e soggetta alle approvazioni normative, l'esposizione economica complessiva del gruppo Niel su Vodafone potrebbe salire fino a un massimo di circa il 22 per cento dei diritti di voto totali. Il gruppo precisa che questa cifra è puramente economica e che solo gli strumenti di luglio potrebbero comportare la consegna di azioni. Secondo alcuni operatori, il maggiore impegno su Vodafone e l'investimento per l'acquisizione di una parte delle attività di Sfr in Francia potrebbero indurre Niel a rivedere la presenza geografica del suo gruppo, che conta 139 milioni di abbonati, 45 mila dipendenti, 24 miliardi di euro di fatturato annuo e oltre 9 miliardi di ebitda.",
-      "spokenText": "Vodafone sale alla Borsa di Londra dopo l'annuncio di un rafforzamento dell'esposizione economica della famiglia di Xavier Niel nella compagnia di tlc. Atlas Investissement Bis, veicolo di acquisizione controllato dalla famiglia dell'investitore francese, ha stipulato transazioni di opzioni con regolamento in contanti relative ad azioni di Vodafone. Il valore nozionale totale corrisponde a circa il 2,3 per cento dei diritti di voto totali della società. Le opzioni hanno scadenze scaglionate tra nove e quindici mesi e forniscono solo un'esposizione economica, senza diritti di voto né la possibilità di acquisire azioni. Tenendo conto della prevista acquisizione di circa il 18,8 per cento del capitale sociale e il 19,7 per cento dei diritti di voto, annunciata a luglio e soggetta alle approvazioni normative, l'esposizione economica complessiva del gruppo Niel su Vodafone potrebbe salire fino a un massimo di circa il 22 per cento dei diritti di voto totali. Il gruppo precisa che questa cifra è puramente economica e che solo gli strumenti di luglio potrebbero comportare la consegna di azioni. Secondo alcuni operatori, il maggiore impegno su Vodafone e l'investimento per l'acquisizione di una parte delle attività di Sfr in Francia potrebbero indurre Niel a rivedere la presenza geografica del suo gruppo, che conta 139 milioni di abbonati, 45 mila dipendenti, 24 miliardi di euro di fatturato annuo e oltre 9 miliardi di ebitda.",
+      "id": "story-ff38154b7bbd0a13",
+      "title": "Il Congresso Usa blocca la riforma della scienza federale",
+      "summary": "Il Congresso statunitense ha approvato l'11 dicembre una legge di spesa che prolunga fino al 19 marzo il blocco del piano della Casa Bianca per riformare i finanziamenti alla ricerca, evitando lo shutdown del governo.",
+      "content": "Il Congresso degli Stati Uniti ha approvato l'11 dicembre una legge di spesa che prolunga fino al 19 marzo il blocco di un controverso piano della Casa Bianca per riformare la scienza finanziata con fondi federali, evitando lo shutdown del governo. La proposta, avanzata a maggio dall'Ufficio per la Gestione e il Bilancio della Casa Bianca, avrebbe messo funzionari politici a capo della concessione dei finanziamenti, ridotto il peso della revisione paritaria nella scelta dei progetti da finanziare e limitato alcune collaborazioni internazionali. Secondo l'ufficio, le modifiche avrebbero migliorato trasparenza, responsabilità e controllo dei fondi pubblici. Scienziati e ricercatori hanno accolto con sollievo la decisione. Carole LaBonne, biologa dello sviluppo alla Northwestern University, ha dichiarato che i politici non dovrebbero decidere quali esperimenti siano scientificamente validi, quali ipotesi possano essere testate o quali conclusioni siano ammissibili. Joshua Weitz, biologo all'Università del Maryland, ha aggiunto che la leadership americana nella scienza richiede esperti, e non funzionari politici, nelle decisioni sui finanziamenti. La legge, approvata con sostegno bipartisan, mantiene i finanziamenti delle agenzie federali ai livelli dell'anno fiscale 2026, concluso il 30 settembre. Il presidente Donald Trump dovrebbe firmare il provvedimento. Entro il 19 marzo, quando il Congresso sarà controllato da una maggioranza democratica, si deciderà il bilancio definitivo per l'anno fiscale 2027. L'ufficio della Casa Bianca non ha risposto alla richiesta di commento prima della pubblicazione.",
+      "spokenText": "Il Congresso degli Stati Uniti ha approvato l'11 dicembre una legge di spesa che prolunga fino al 19 marzo il blocco di un controverso piano della Casa Bianca per riformare la scienza finanziata con fondi federali, evitando lo shutdown del governo. La proposta, avanzata a maggio dall'Ufficio per la Gestione e il Bilancio della Casa Bianca, avrebbe messo funzionari politici a capo della concessione dei finanziamenti, ridotto il peso della revisione paritaria nella scelta dei progetti da finanziare e limitato alcune collaborazioni internazionali. Secondo l'ufficio, le modifiche avrebbero migliorato trasparenza, responsabilità e controllo dei fondi pubblici. Scienziati e ricercatori hanno accolto con sollievo la decisione. Carole LaBonne, biologa dello sviluppo alla Northwestern University, ha dichiarato che i politici non dovrebbero decidere quali esperimenti siano scientificamente validi, quali ipotesi possano essere testate o quali conclusioni siano ammissibili. Joshua Weitz, biologo all'Università del Maryland, ha aggiunto che la leadership americana nella scienza richiede esperti, e non funzionari politici, nelle decisioni sui finanziamenti. La legge, approvata con sostegno bipartisan, mantiene i finanziamenti delle agenzie federali ai livelli dell'anno fiscale 2026, concluso il 30 settembre. Il presidente Donald Trump dovrebbe firmare il provvedimento. Entro il 19 marzo, quando il Congresso sarà controllato da una maggioranza democratica, si deciderà il bilancio definitivo per l'anno fiscale 2027. L'ufficio della Casa Bianca non ha risposto alla richiesta di commento prima della pubblicazione.",
+      "category": "altro",
+      "editorialGroup": "scienza",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "tags": [
+        "altro"
+      ],
+      "importance": 52,
+      "mustInclude": false,
+      "estimatedSeconds": 90,
+      "source": {
+        "name": "Nature",
+        "url": "https://www.nature.com/articles/d41586-026-04068-x"
+      },
+      "analysis": {
+        "mainFact": "Il Congresso statunitense ha approvato l'11 dicembre una legge di spesa che prolunga fino al 19 marzo il blocco del piano della Casa Bianca per riformare i finanziamenti alla ricerca, evitando lo shutdown del governo.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Il Congresso statunitense ha approvato l'11 dicembre una legge di spesa che prolunga fino al 19 marzo il blocco del piano della Casa Bianca per riformare i finanziamenti alla ricerca, evitando lo shutdown del governo."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "11",
+          "19"
+        ]
+      }
+    },
+    {
+      "id": "story-efb0853ddaf0f7ab",
+      "title": "Birkenstock crolla a Wall Street dopo stime prudenti per il 2027",
+      "summary": "Il titolo del gruppo tedesco di calzature perde oltre il 20% a New York dopo previsioni di crescita del fatturato del 5-6% per il 2027, in netto calo rispetto al 15% atteso per il 2026, a fronte di una domanda indebolita negli Stati Uniti.",
+      "content": "Birkenstock registra risultati solidi ma crolla a Wall Street, dove il titolo ha perso oltre il 20 per cento arrivando a 25,04 dollari per azione, il minimo delle ultime 52 settimane. Il gruppo tedesco di calzature ha chiuso l'esercizio con ricavi pari a 2,35 miliardi di euro, in aumento del 12 per cento, un Ebitda rettificato di 728 milioni di euro con un margine del 31 per cento e un utile netto di 327 milioni di euro, in calo del 6 per cento per effetto di maggiori oneri fiscali, valutari e dei dazi statunitensi. L'indebitamento è però salito del 57 per cento, arrivando a 1,57 miliardi di euro, trainato dal riacquisto di circa 19 milioni di azioni nel 2026. Il crollo in Borsa è legato alle previsioni per il 2027: il gruppo stima una crescita del fatturato del 5-6 per cento, in netto calo rispetto al 15 per cento del 2026, e un utile per azione compreso tra 2,15 e 2,30 euro, inferiore alla stima degli analisti di 2,46 euro. Il motivo principale è l'indebolimento della domanda negli Stati Uniti, dove i consumatori sono diventati più sensibili ai prezzi e il mercato delle calzature ricorre a forti sconti. Birkenstock, che mantiene una politica di prezzo pieno con calzature che possono raggiungere i 260 dollari, ha risentito di un avvio più debole nella stagione dello shopping natalizio e di un accumulo di scorte, in particolare del modello Boston Taupe, eccessivamente distribuito attraverso numerosi canali. Per affrontare il problema, il gruppo ha annunciato una riduzione della distribuzione e una diversificazione dell'offerta di prodotti negli Stati Uniti, per ridurre la dipendenza da un modello singolo.",
+      "spokenText": "Birkenstock registra risultati solidi ma crolla a Wall Street, dove il titolo ha perso oltre il 20 per cento arrivando a 25,04 dollari per azione, il minimo delle ultime 52 settimane. Il gruppo tedesco di calzature ha chiuso l'esercizio con ricavi pari a 2,35 miliardi di euro, in aumento del 12 per cento, un Ebitda rettificato di 728 milioni di euro con un margine del 31 per cento e un utile netto di 327 milioni di euro, in calo del 6 per cento per effetto di maggiori oneri fiscali, valutari e dei dazi statunitensi. L'indebitamento è però salito del 57 per cento, arrivando a 1,57 miliardi di euro, trainato dal riacquisto di circa 19 milioni di azioni nel 2026. Il crollo in Borsa è legato alle previsioni per il 2027: il gruppo stima una crescita del fatturato del 5-6 per cento, in netto calo rispetto al 15 per cento del 2026, e un utile per azione compreso tra 2,15 e 2,30 euro, inferiore alla stima degli analisti di 2,46 euro. Il motivo principale è l'indebolimento della domanda negli Stati Uniti, dove i consumatori sono diventati più sensibili ai prezzi e il mercato delle calzature ricorre a forti sconti. Birkenstock, che mantiene una politica di prezzo pieno con calzature che possono raggiungere i 260 dollari, ha risentito di un avvio più debole nella stagione dello shopping natalizio e di un accumulo di scorte, in particolare del modello Boston Taupe, eccessivamente distribuito attraverso numerosi canali. Per affrontare il problema, il gruppo ha annunciato una riduzione della distribuzione e una diversificazione dell'offerta di prodotti negli Stati Uniti, per ridurre la dipendenza da un modello singolo.",
+      "category": "altro",
+      "editorialGroup": "finanza",
+      "publishedAt": "2026-12-10T17:55:57.000Z",
+      "tags": [
+        "altro"
+      ],
+      "importance": 52,
+      "mustInclude": false,
+      "estimatedSeconds": 109,
+      "source": {
+        "name": "Il Sole 24 Ore - Finanza",
+        "url": "https://www.ilsole24ore.com/art/birkenstock-inciampa-stime-prudenti-soci-fuga-wall-street-20percento-AJhOdGiC"
+      },
+      "analysis": {
+        "mainFact": "Il titolo del gruppo tedesco di calzature perde oltre il 20% a New York dopo previsioni di crescita del fatturato del 5-6% per il 2027, in netto calo rispetto al 15% atteso per il 2026, a fronte di una domanda indebolita negli Stati Uniti.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Il titolo del gruppo tedesco di calzature perde oltre il 20% a New York dopo previsioni di crescita del fatturato del 5-6% per il 2027, in netto calo rispetto al 15% atteso per il 2026, a fronte di una domanda indebolita negli Stati Uniti."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "20",
+          "5",
+          "6",
+          "2027",
+          "15",
+          "2026"
+        ]
+      }
+    },
+    {
+      "id": "story-b5b34cc7db776493",
+      "title": "Borse europee in rosso, Milano limita le perdite",
+      "summary": "Le Borse europee chiudono la settimana in calo per le attese di una Fed restrittiva e i timori sul settore tech. Milano cede l'1,1% nella seduta dell'11 dicembre 2026, sostenuta dalla difesa, mentre il petrolio crolla sotto i 90 dollari al barile.",
+      "content": "Settimana in rosso per le Borse europee, appesantite dalle prospettive di una politica monetaria ancora restrittiva e dai timori sul comparto tecnologico e sull'intelligenza artificiale. L'Euro Stoxx 600 chiude con un calo del 2 per cento, Francoforte cede il 2,5 per cento e Madrid il 2,2 per cento. Piazza Affari limita i danni con un ribasso dell'1,3 per cento, sostenuta dagli acquisti sui titoli della difesa e dell'aerospazio. Nella seduta dell'11 dicembre 2026, il Ftse Mib chiude in calo dell'1,1 per cento, riagguantando i 49mila punti dopo aver dimezzato le perdite rispetto ai minimi di giornata. Sul fronte delle materie prime, il petrolio accelera al ribasso: il Brent scende sotto i 90 dollari al barile, in area 85 dollari, mentre il Wti si attesta in area 77 dollari. Il crollo del greggio pesa sui titoli oil, con Eni in calo del 5,3 per cento nell'ottava. Al contrario, si distinguono Fincantieri, Leonardo e Avio. Sullo sfondo, resta l'incertezza sulle decisioni della Federal Reserve, che dopo la stretta di politica monetaria potrebbe tornare ad alzare i tassi di interesse già a gennaio.",
+      "spokenText": "Settimana in rosso per le Borse europee, appesantite dalle prospettive di una politica monetaria ancora restrittiva e dai timori sul comparto tecnologico e sull'intelligenza artificiale. L'Euro Stoxx 600 chiude con un calo del 2 per cento, Francoforte cede il 2,5 per cento e Madrid il 2,2 per cento. Piazza Affari limita i danni con un ribasso dell'1,3 per cento, sostenuta dagli acquisti sui titoli della difesa e dell'aerospazio. Nella seduta dell'11 dicembre 2026, il Ftse Mib chiude in calo dell'1,1 per cento, riagguantando i 49mila punti dopo aver dimezzato le perdite rispetto ai minimi di giornata. Sul fronte delle materie prime, il petrolio accelera al ribasso: il Brent scende sotto i 90 dollari al barile, in area 85 dollari, mentre il Wti si attesta in area 77 dollari. Il crollo del greggio pesa sui titoli oil, con Eni in calo del 5,3 per cento nell'ottava. Al contrario, si distinguono Fincantieri, Leonardo e Avio. Sullo sfondo, resta l'incertezza sulle decisioni della Federal Reserve, che dopo la stretta di politica monetaria potrebbe tornare ad alzare i tassi di interesse già a gennaio.",
       "category": "attualita",
       "editorialGroup": "finanza",
-      "publishedAt": "2026-12-11T10:05:22.000Z",
+      "publishedAt": "2026-12-11T07:30:00.000Z",
       "tags": [
         "attualita"
       ],
       "importance": 85,
       "mustInclude": false,
-      "estimatedSeconds": 89,
+      "estimatedSeconds": 72,
       "source": {
         "name": "Il Sole 24 Ore - Finanza",
-        "url": "https://www.ilsole24ore.com/art/il-rafforzamento-xavier-niel-lancia-vodafone-borsa-londra-AJ2HquiC"
+        "url": "https://www.ilsole24ore.com/art/petrolio-crollano-prezzi-brent-scende-sotto-soglia-90-dollari-AJmCfmiC"
       },
       "analysis": {
-        "mainFact": "Atlas Investissement Bis, veicolo della famiglia Xavier Niel, ha stipulato opzioni cash-settled su azioni Vodafone per circa il 2,3% dei diritti di voto, portando l'esposizione economica potenziale fino al 22% in attesa delle approvazioni normative.",
+        "mainFact": "Le Borse europee chiudono la settimana in calo per le attese di una Fed restrittiva e i timori sul settore tech. Milano cede l'1,1% nella seduta dell'11 dicembre 2026, sostenuta dalla difesa, mentre il petrolio crolla sotto i 90 dollari al barile.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Atlas Investissement Bis, veicolo della famiglia Xavier Niel, ha stipulato opzioni cash-settled su azioni Vodafone per circa il 2,3% dei diritti di voto, portando l'esposizione economica potenziale fino al 22% in attesa delle approvazioni normative."
+          "Le Borse europee chiudono la settimana in calo per le attese di una Fed restrittiva e i timori sul settore tech. Milano cede l'1,1% nella seduta dell'11 dicembre 2026, sostenuta dalla difesa, mentre il petrolio crolla sotto i 90 dollari al barile."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "2,3",
-          "22"
+          "1,1",
+          "11",
+          "2026",
+          "90"
         ]
       }
     }
