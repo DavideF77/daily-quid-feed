@@ -1,159 +1,161 @@
 {
   "schemaVersion": 1,
-  "catalogId": "daily-quid-2026-12-13-b1e6d28064cc",
-  "generatedAt": "2026-12-13T20:48:12.782Z",
+  "catalogId": "daily-quid-2026-12-15-7a931460c40e",
+  "generatedAt": "2026-12-15T00:16:45.801Z",
   "edition": "manual",
   "language": "it-IT",
   "stories": [
     {
-      "id": "story-aa0cb70b1ad589b1",
-      "title": "CBT efficace per il disturbo di dismorfia corporea nei giovani",
-      "summary": "Una revisione sistematica pubblicata su BJPsych Open indica che la terapia cognitivo-comportamentale adattata all’età riduce in modo marcato i sintomi del disturbo di dismorfia corporea in bambini e adolescenti, con benefici mantenuti fino a sei mesi, ma gli autori chiedono studi controllati più ampi.",
-      "content": "Una revisione sistematica pubblicata su BJPsych Open esamina l’efficacia della terapia cognitivo-comportamentale adattata all’età per il disturbo di dismorfia corporea in bambini e adolescenti. Gli autori hanno analizzato otto studi, sei dei quali inclusi in una meta-analisi secondo le linee guida Prisma, con dati raccolti da PubMed, Scopus ed Embase. I risultati mostrano una riduzione ampia e statisticamente significativa della gravità del disturbo dopo il trattamento, con un indice di effetto di meno 1,69, intervallo di confidenza tra meno 2,11 e meno 1,27, p inferiore a 0,001. Si registrano miglioramenti significativi anche per i sintomi depressivi, l’ansia legata all’aspetto, la gravità globale, il funzionamento globale e l’intuizione della malattia, tutti con p inferiore a 0,001. I benefici si mantengono nel tempo: tra il post-trattamento e i tre mesi la gravità non cambia in modo significativo, mentre a sei mesi si osserva un ulteriore lieve calo. Gli autori attribuiscono i risultati a protocolli che includono esposizione e prevenzione della risposta e suggeriscono di considerare questo intervento come opzione di prima linea. Tuttavia, segnalano eterogeneità tra gli studi e progetti non controllati, indicando la necessità di trial randomizzati più ampi per confermare le stime.",
-      "spokenText": "Una revisione sistematica pubblicata su BJPsych Open esamina l’efficacia della terapia cognitivo-comportamentale adattata all’età per il disturbo di dismorfia corporea in bambini e adolescenti. Gli autori hanno analizzato otto studi, sei dei quali inclusi in una meta-analisi secondo le linee guida Prisma, con dati raccolti da PubMed, Scopus ed Embase. I risultati mostrano una riduzione ampia e statisticamente significativa della gravità del disturbo dopo il trattamento, con un indice di effetto di meno 1,69, intervallo di confidenza tra meno 2,11 e meno 1,27, p inferiore a 0,001. Si registrano miglioramenti significativi anche per i sintomi depressivi, l’ansia legata all’aspetto, la gravità globale, il funzionamento globale e l’intuizione della malattia, tutti con p inferiore a 0,001. I benefici si mantengono nel tempo: tra il post-trattamento e i tre mesi la gravità non cambia in modo significativo, mentre a sei mesi si osserva un ulteriore lieve calo. Gli autori attribuiscono i risultati a protocolli che includono esposizione e prevenzione della risposta e suggeriscono di considerare questo intervento come opzione di prima linea. Tuttavia, segnalano eterogeneità tra gli studi e progetti non controllati, indicando la necessità di trial randomizzati più ampi per confermare le stime.",
-      "category": "tecnologia",
+      "id": "story-11eed9d19098a7b5",
+      "title": "Gravità della malattia mentale non basta a prevedere il reinserimento in carcere",
+      "summary": "Uno studio su 2884 persone con disturbi mentali gravi mostra che la sola severità psichiatrica non predice il reinserimento, mentre l'uso di stimolanti e la condizione di senza dimora sì, con un rischio maggiore quando i due fattori si sovrappongono.",
+      "content": "Uno studio pubblicato su BJPsych Open ha analizzato 2884 persone con disturbi mentali gravi seguite da un servizio di salute mentale forense all'interno di strutture carcerarie. Il 45% del campione è stato reinserito in carcere almeno una volta, per un totale di 4831 eventi di reinserimento. Secondo i ricercatori, la gravità della malattia mentale da sola non è risultata indipendentemente associata al rischio di reinserimento, con un hazard ratio di 1,07 e un p di 0,449. Al contrario, l'uso di stimolanti ha aumentato il rischio in modo indipendente, con un hazard ratio di 1,38 e un p di 0,007, così come la condizione di senza dimora, con un hazard ratio di 1,79 e un p inferiore a 0,001. È emersa inoltre un'interazione significativa tra alta gravità della malattia e uso di stimolanti, con un termine di interazione di 1,38 e un p di 0,021, il che indica un rischio accresciuto quando i due fattori coesistono. Gli autori concludono che intervenire solo sui sintomi psichiatrici non è sufficiente per ridurre i reinserimenti ripetuti e che serve un trattamento integrato che affronti sia i sintomi mentali sia l'uso di stimolanti. La condizione di senza dimora, inoltre, rappresenta un fattore di rischio indipendente che richiede risposte basate su evidenze. I risultati non consentono di stabilire relazioni di causa ed effetto definitive e si riferiscono a un contesto specifico di servizi forensi correzionali.",
+      "spokenText": "Uno studio pubblicato su BJPsych Open ha analizzato 2884 persone con disturbi mentali gravi seguite da un servizio di salute mentale forense all'interno di strutture carcerarie. Il 45% del campione è stato reinserito in carcere almeno una volta, per un totale di 4831 eventi di reinserimento. Secondo i ricercatori, la gravità della malattia mentale da sola non è risultata indipendentemente associata al rischio di reinserimento, con un hazard ratio di 1,07 e un p di 0,449. Al contrario, l'uso di stimolanti ha aumentato il rischio in modo indipendente, con un hazard ratio di 1,38 e un p di 0,007, così come la condizione di senza dimora, con un hazard ratio di 1,79 e un p inferiore a 0,001. È emersa inoltre un'interazione significativa tra alta gravità della malattia e uso di stimolanti, con un termine di interazione di 1,38 e un p di 0,021, il che indica un rischio accresciuto quando i due fattori coesistono. Gli autori concludono che intervenire solo sui sintomi psichiatrici non è sufficiente per ridurre i reinserimenti ripetuti e che serve un trattamento integrato che affronti sia i sintomi mentali sia l'uso di stimolanti. La condizione di senza dimora, inoltre, rappresenta un fattore di rischio indipendente che richiede risposte basate su evidenze. I risultati non consentono di stabilire relazioni di causa ed effetto definitive e si riferiscono a un contesto specifico di servizi forensi correzionali.",
+      "category": "altro",
       "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
       "tags": [
-        "tecnologia"
+        "altro"
       ],
-      "importance": 55,
+      "importance": 52,
+      "mustInclude": false,
+      "estimatedSeconds": 92,
+      "source": {
+        "name": "BJPsych Open",
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12150?rft_dat=source%3Ddrss"
+      },
+      "analysis": {
+        "mainFact": "Uno studio su 2884 persone con disturbi mentali gravi mostra che la sola severità psichiatrica non predice il reinserimento, mentre l'uso di stimolanti e la condizione di senza dimora sì, con un rischio maggiore quando i due fattori si sovrappongono.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Uno studio su 2884 persone con disturbi mentali gravi mostra che la sola severità psichiatrica non predice il reinserimento, mentre l'uso di stimolanti e la condizione di senza dimora sì, con un rischio maggiore quando i due fattori si sovrappongono."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "2884"
+        ]
+      }
+    },
+    {
+      "id": "story-541ede519580f329",
+      "title": "Comportamenti ripetitivi focalizzati sul corpo: studio sugli adolescenti",
+      "summary": "Uno studio trasversale su larga scala mostra che i comportamenti ripetitivi focalizzati sul corpo sono comuni negli adolescenti, ma circa uno su dieci li vive con disagio, associato a sintomi internalizzanti e bullismo.",
+      "content": "Uno studio trasversale pubblicato su BMJ Mental Health, basato sull'OxWell Student Survey, ha esaminato i comportamenti ripetitivi focalizzati sul corpo negli adolescenti, come strapparsi i capelli o staccarsi la pelle. La ricerca indica che la maggior parte degli adolescenti riporta almeno uno di questi comportamenti e che, nella maggior parte dei casi, non generano disagio. Tuttavia, circa un adolescente su dieci li vive come fonte di sofferenza significativa. Questi casi sono stati fortemente associati a sintomi internalizzanti e a esperienze di bullismo. Gli autori sottolineano che tali comportamenti non sono intrinsecamente patologici, ma che una minoranza sostanziale di giovani vive un disagio spesso trascurato o sottovalutato. Secondo lo studio, un maggiore riconoscimento in ambito sanitario, educativo e di ricerca potrebbe aiutare a identificare bisogni insoddisfatti e a offrire un supporto più mirato.",
+      "spokenText": "Uno studio trasversale pubblicato su BMJ Mental Health, basato sull'OxWell Student Survey, ha esaminato i comportamenti ripetitivi focalizzati sul corpo negli adolescenti, come strapparsi i capelli o staccarsi la pelle. La ricerca indica che la maggior parte degli adolescenti riporta almeno uno di questi comportamenti e che, nella maggior parte dei casi, non generano disagio. Tuttavia, circa un adolescente su dieci li vive come fonte di sofferenza significativa. Questi casi sono stati fortemente associati a sintomi internalizzanti e a esperienze di bullismo. Gli autori sottolineano che tali comportamenti non sono intrinsecamente patologici, ma che una minoranza sostanziale di giovani vive un disagio spesso trascurato o sottovalutato. Secondo lo studio, un maggiore riconoscimento in ambito sanitario, educativo e di ricerca potrebbe aiutare a identificare bisogni insoddisfatti e a offrire un supporto più mirato.",
+      "category": "altro",
+      "editorialGroup": "psicoterapia",
+      "publishedAt": "2026-11-20T07:01:27.000Z",
+      "tags": [
+        "altro"
+      ],
+      "importance": 52,
+      "mustInclude": false,
+      "estimatedSeconds": 53,
+      "source": {
+        "name": "BMJ Mental Health",
+        "url": "http://mentalhealth.bmj.com/cgi/content/short/29/1/e302871?rss=1"
+      },
+      "analysis": {
+        "mainFact": "Uno studio trasversale su larga scala mostra che i comportamenti ripetitivi focalizzati sul corpo sono comuni negli adolescenti, ma circa uno su dieci li vive con disagio, associato a sintomi internalizzanti e bullismo.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Uno studio trasversale su larga scala mostra che i comportamenti ripetitivi focalizzati sul corpo sono comuni negli adolescenti, ma circa uno su dieci li vive con disagio, associato a sintomi internalizzanti e bullismo."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": []
+      }
+    },
+    {
+      "id": "story-16a70a844400dc95",
+      "title": "Mercati contadini negli ospedali per la prevenzione",
+      "summary": "Coldiretti porta i mercati di Campagna Amica in diverse strutture sanitarie italiane, a partire dal Policlinico Gemelli di Roma, per promuovere l'alleanza tra agricoltura e salute pubblica. Secondo un'indagine Ixè, il 46% degli italiani presta più attenzione al legame tra cibo e salute, mentre il 68% limiterà i cibi ultraformulati a Natale.",
+      "content": "Coldiretti ha avviato l'iniziativa Campagna Amica per la Salute, portando i mercati contadini all'interno di alcuni ospedali italiani. Il primo appuntamento si è svolto oggi al Policlinico Universitario Agostino Gemelli Irccs di Roma, dove è possibile acquistare prodotti delle aziende agricole italiane contrassegnati da un apposito bollino. Gli appuntamenti proseguiranno mercoledì 16 dicembre all'Ospedale Maggiore di Parma e all'Ospedale San Giovanni di Dio e Ruggi d'Aragona di Salerno, giovedì 17 al Mater Olbia con la sottoscrizione di un protocollo e l'avvio di un mercato stabile, e venerdì 18 all'Ospedale Carlo Poma di Mantova. Il progetto, promosso da Coldiretti insieme a Campagna Amica e alla Fondazione Aletheia, punta a costruire un'alleanza tra mondo agricolo e comunità medico-scientifica, riportando il cibo al centro delle politiche di prevenzione. Secondo un'indagine realizzata da Coldiretti e dall'istituto di ricerca Ixè sul Natale degli italiani, quest'anno il 46% della popolazione sarà più attento rispetto al passato al legame tra il cibo acquistato e gli effetti sulla propria salute, mentre il 68% limiterà durante le festività il consumo di cibi ultraformulati. Coldiretti definisce l'agricoltura un presidio di salute pubblica, senza fornire stime sull'impatto dell'iniziativa sulla salute dei pazienti.",
+      "spokenText": "Coldiretti ha avviato l'iniziativa Campagna Amica per la Salute, portando i mercati contadini all'interno di alcuni ospedali italiani. Il primo appuntamento si è svolto oggi al Policlinico Universitario Agostino Gemelli Irccs di Roma, dove è possibile acquistare prodotti delle aziende agricole italiane contrassegnati da un apposito bollino. Gli appuntamenti proseguiranno mercoledì 16 dicembre all'Ospedale Maggiore di Parma e all'Ospedale San Giovanni di Dio e Ruggi d'Aragona di Salerno, giovedì 17 al Mater Olbia con la sottoscrizione di un protocollo e l'avvio di un mercato stabile, e venerdì 18 all'Ospedale Carlo Poma di Mantova. Il progetto, promosso da Coldiretti insieme a Campagna Amica e alla Fondazione Aletheia, punta a costruire un'alleanza tra mondo agricolo e comunità medico-scientifica, riportando il cibo al centro delle politiche di prevenzione. Secondo un'indagine realizzata da Coldiretti e dall'istituto di ricerca Ixè sul Natale degli italiani, quest'anno il 46% della popolazione sarà più attento rispetto al passato al legame tra il cibo acquistato e gli effetti sulla propria salute, mentre il 68% limiterà durante le festività il consumo di cibi ultraformulati. Coldiretti definisce l'agricoltura un presidio di salute pubblica, senza fornire stime sull'impatto dell'iniziativa sulla salute dei pazienti.",
+      "category": "attualita",
+      "editorialGroup": "salute",
+      "publishedAt": "2026-12-14T13:22:13.000Z",
+      "tags": [
+        "attualita"
+      ],
+      "importance": 100,
       "mustInclude": false,
       "estimatedSeconds": 77,
       "source": {
-        "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12147?rft_dat=source%3Ddrss"
+        "name": "ANSA Salute",
+        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/14/coldiretti-1-italiano-su-2-piu-attento-alla-salute-a-tavola-durante-le-feste_8fdbffe1-c9a6-4881-aac3-9996baaacd5a.html"
       },
       "analysis": {
-        "mainFact": "Una revisione sistematica pubblicata su BJPsych Open indica che la terapia cognitivo-comportamentale adattata all’età riduce in modo marcato i sintomi del disturbo di dismorfia corporea in bambini e adolescenti, con benefici mantenuti fino a sei mesi, ma gli autori chiedono studi controllati più ampi.",
+        "mainFact": "Coldiretti porta i mercati di Campagna Amica in diverse strutture sanitarie italiane, a partire dal Policlinico Gemelli di Roma, per promuovere l'alleanza tra agricoltura e salute pubblica. Secondo un'indagine Ixè, il 46% degli italiani presta più attenzione al legame tra cibo e salute, mentre il 68% limiterà i cibi ultraformulati a Natale.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Una revisione sistematica pubblicata su BJPsych Open indica che la terapia cognitivo-comportamentale adattata all’età riduce in modo marcato i sintomi del disturbo di dismorfia corporea in bambini e adolescenti, con benefici mantenuti fino a sei mesi, ma gli autori chiedono studi controllati più ampi."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": []
-      }
-    },
-    {
-      "id": "story-bb678fcda46b26c9",
-      "title": "Trichotillomania e autolesioni: associazione significativa in studio nazionale",
-      "summary": "Uno studio nazionale longitudinale su dati oggettivi documenta per la prima volta un'associazione significativa tra diagnosi ICD-10 di disturbo da strappamento dei capelli ed eventi registrati di autolesione, suggerendo la necessità di indagare i fattori eziologici condivisi.",
-      "content": "Uno studio pubblicato su BMJ Mental Health documenta per la prima volta a livello nazionale un'associazione significativa tra il disturbo da strappamento dei capelli, noto anche come tricotillomania, e gli eventi di autolesione registrati. La ricerca si basa su dati longitudinali e oggettivamente raccolti in una popolazione intera, ed è la prima indagine di questo tipo sul tema. Gli autori hanno riscontrato un legame statisticamente significativo tra le diagnosi ICD-10 di tricotillomania e gli episodi documentati di autolesione. Secondo i ricercatori, il risultato sottolinea l'importanza di esaminare i fattori eziologici condivisi tra le due condizioni per chiarire perché alcune persone mettano in atto entrambi i comportamenti. La tricotillomania è caratterizzata dal tirare compulsivamente i propri capelli, con conseguente perdita di capelli, disagio e compromissione del funzionamento. Gli autori non forniscono stime numeriche sull'entità dell'associazione né indicano previsioni sull'impatto clinico, limitandosi a segnalare la necessità di ulteriori ricerche per comprendere il nesso tra i due disturbi.",
-      "spokenText": "Uno studio pubblicato su BMJ Mental Health documenta per la prima volta a livello nazionale un'associazione significativa tra il disturbo da strappamento dei capelli, noto anche come tricotillomania, e gli eventi di autolesione registrati. La ricerca si basa su dati longitudinali e oggettivamente raccolti in una popolazione intera, ed è la prima indagine di questo tipo sul tema. Gli autori hanno riscontrato un legame statisticamente significativo tra le diagnosi ICD-10 di tricotillomania e gli episodi documentati di autolesione. Secondo i ricercatori, il risultato sottolinea l'importanza di esaminare i fattori eziologici condivisi tra le due condizioni per chiarire perché alcune persone mettano in atto entrambi i comportamenti. La tricotillomania è caratterizzata dal tirare compulsivamente i propri capelli, con conseguente perdita di capelli, disagio e compromissione del funzionamento. Gli autori non forniscono stime numeriche sull'entità dell'associazione né indicano previsioni sull'impatto clinico, limitandosi a segnalare la necessità di ulteriori ricerche per comprendere il nesso tra i due disturbi.",
-      "category": "altro",
-      "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-11-26T11:40:47.000Z",
-      "tags": [
-        "altro"
-      ],
-      "importance": 52,
-      "mustInclude": false,
-      "estimatedSeconds": 62,
-      "source": {
-        "name": "BMJ Mental Health",
-        "url": "http://mentalhealth.bmj.com/cgi/content/short/29/1/e302712?rss=1"
-      },
-      "analysis": {
-        "mainFact": "Uno studio nazionale longitudinale su dati oggettivi documenta per la prima volta un'associazione significativa tra diagnosi ICD-10 di disturbo da strappamento dei capelli ed eventi registrati di autolesione, suggerendo la necessità di indagare i fattori eziologici condivisi.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Uno studio nazionale longitudinale su dati oggettivi documenta per la prima volta un'associazione significativa tra diagnosi ICD-10 di disturbo da strappamento dei capelli ed eventi registrati di autolesione, suggerendo la necessità di indagare i fattori eziologici condivisi."
+          "Coldiretti porta i mercati di Campagna Amica in diverse strutture sanitarie italiane, a partire dal Policlinico Gemelli di Roma, per promuovere l'alleanza tra agricoltura e salute pubblica. Secondo un'indagine Ixè, il 46% degli italiani presta più attenzione al legame tra cibo e salute, mentre il 68% limiterà i cibi ultraformulati a Natale."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "10"
+          "46",
+          "68"
         ]
       }
     },
     {
-      "id": "story-f9cca392b07a7ca8",
-      "title": "Torino, raduno di Babbi Natale per l'emodinamica pediatrica",
-      "summary": "A Torino circa 40mila persone vestite da Babbo Natale hanno partecipato alla sedicesima edizione del raduno organizzato da Fondazione Forma per finanziare la nuova sala di emodinamica pediatrica dell'ospedale Regina Margherita, destinata alla diagnosi e al trattamento delle cardiopatie congenite.",
-      "content": "A Torino, circa 40mila persone vestite da Babbo Natale si sono riunite in piazza Polonia, ribattezzata per l'occasione piazza Lapponia, davanti all'ospedale infantile Regina Margherita. L'iniziativa, giunta alla sedicesima edizione e organizzata da Fondazione Forma, ha visto la partecipazione di migliaia di persone arrivate a piedi, in bicicletta e in moto, oltre a otto società remiere che hanno sfilato sul Po. L'intero ricavato dell'evento sarà destinato alla realizzazione della nuova sala di emodinamica pediatrica dell'ospedale, struttura dedicata alla diagnosi e al trattamento delle cardiopatie congenite. Secondo quanto illustrato dalla Fondazione Forma, la nuova sala consentirà di effettuare interventi più sicuri, riducendo significativamente la dose di radiazioni a cui sono esposti i piccoli pazienti. La raccolta fondi proseguirà per tutto il periodo natalizio attraverso la vendita di abiti e cappelli da Babbo Natale, panettoni e altri prodotti nelle casette di legno in piazza Polonia e nei negozi aderenti all'iniziativa.",
-      "spokenText": "A Torino, circa 40mila persone vestite da Babbo Natale si sono riunite in piazza Polonia, ribattezzata per l'occasione piazza Lapponia, davanti all'ospedale infantile Regina Margherita. L'iniziativa, giunta alla sedicesima edizione e organizzata da Fondazione Forma, ha visto la partecipazione di migliaia di persone arrivate a piedi, in bicicletta e in moto, oltre a otto società remiere che hanno sfilato sul Po. L'intero ricavato dell'evento sarà destinato alla realizzazione della nuova sala di emodinamica pediatrica dell'ospedale, struttura dedicata alla diagnosi e al trattamento delle cardiopatie congenite. Secondo quanto illustrato dalla Fondazione Forma, la nuova sala consentirà di effettuare interventi più sicuri, riducendo significativamente la dose di radiazioni a cui sono esposti i piccoli pazienti. La raccolta fondi proseguirà per tutto il periodo natalizio attraverso la vendita di abiti e cappelli da Babbo Natale, panettoni e altri prodotti nelle casette di legno in piazza Polonia e nei negozi aderenti all'iniziativa.",
-      "category": "salute",
+      "id": "story-2c375cbd5148263e",
+      "title": "Nuova terapia riduce del 43% il rischio di progressione nel linfoma mantellare",
+      "summary": "Lo studio di Fase 3 Mangrove mostra che la combinazione zanubrutinib più rituximab riduce significativamente il rischio di progressione o morte rispetto alla chemioterapia nei pazienti con linfoma mantellare non trattati in precedenza.",
+      "content": "Una terapia senza chemioterapia riduce del 43 per cento il rischio di progressione di malattia o di morte nei pazienti con linfoma mantellare, una forma aggressiva di linfoma non-Hodgkin. Il risultato emerge dall'analisi primaria dello studio di Fase 3 Mangrove, pubblicato sul New England Journal of Medicine e presentato al congresso dell'American Society of Hematology a New Orleans. La ricerca ha confrontato il regime a base di zanubrutinib più rituximab con la combinazione di bendamustina e rituximab in pazienti adulti non trattati in precedenza e non idonei al trapianto di cellule staminali. Con un follow-up mediano di 44,1 mesi, la terapia senza chemioterapia ha migliorato significativamente la sopravvivenza libera da progressione in tutti i sottogruppi predefiniti, inclusi i casi ad alto rischio. La sopravvivenza globale stimata a 48 mesi è stata del 75,1 per cento con zanubrutinib e rituximab, contro il 67,6 per cento con bendamustina e rituximab. I dati sulla sopravvivenza globale non sono ancora maturi e il follow-up è in corso. Non sono emersi nuovi segnali di sicurezza. In Italia si stimano circa 800 nuovi casi all'anno di questa malattia, che rappresenta il 6 per cento dei linfomi non-Hodgkin.",
+      "spokenText": "Una terapia senza chemioterapia riduce del 43 per cento il rischio di progressione di malattia o di morte nei pazienti con linfoma mantellare, una forma aggressiva di linfoma non-Hodgkin. Il risultato emerge dall'analisi primaria dello studio di Fase 3 Mangrove, pubblicato sul New England Journal of Medicine e presentato al congresso dell'American Society of Hematology a New Orleans. La ricerca ha confrontato il regime a base di zanubrutinib più rituximab con la combinazione di bendamustina e rituximab in pazienti adulti non trattati in precedenza e non idonei al trapianto di cellule staminali. Con un follow-up mediano di 44,1 mesi, la terapia senza chemioterapia ha migliorato significativamente la sopravvivenza libera da progressione in tutti i sottogruppi predefiniti, inclusi i casi ad alto rischio. La sopravvivenza globale stimata a 48 mesi è stata del 75,1 per cento con zanubrutinib e rituximab, contro il 67,6 per cento con bendamustina e rituximab. I dati sulla sopravvivenza globale non sono ancora maturi e il follow-up è in corso. Non sono emersi nuovi segnali di sicurezza. In Italia si stimano circa 800 nuovi casi all'anno di questa malattia, che rappresenta il 6 per cento dei linfomi non-Hodgkin.",
+      "category": "scienza",
       "editorialGroup": "salute",
-      "publishedAt": "2026-12-13T18:38:32.000Z",
+      "publishedAt": "2026-12-14T14:25:44.000Z",
       "tags": [
-        "salute"
+        "scienza"
       ],
       "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 60,
+      "estimatedSeconds": 77,
       "source": {
         "name": "ANSA Salute",
-        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/13/a-torino-40mila-babbi-natale-per-i-bambini-dellospedale-regina-margherita_5ed4fde0-440d-46aa-9999-c98ef1a37b22.html"
+        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/14/tumori-terapia-per-linfoma-mantellare-riduce-rischio-progressione-o-morte-del_79df5f13-7e13-4ba0-bd4b-ade824c639a7.html"
       },
       "analysis": {
-        "mainFact": "A Torino circa 40mila persone vestite da Babbo Natale hanno partecipato alla sedicesima edizione del raduno organizzato da Fondazione Forma per finanziare la nuova sala di emodinamica pediatrica dell'ospedale Regina Margherita, destinata alla diagnosi e al trattamento delle cardiopatie congenite.",
+        "mainFact": "Lo studio di Fase 3 Mangrove mostra che la combinazione zanubrutinib più rituximab riduce significativamente il rischio di progressione o morte rispetto alla chemioterapia nei pazienti con linfoma mantellare non trattati in precedenza.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "A Torino circa 40mila persone vestite da Babbo Natale hanno partecipato alla sedicesima edizione del raduno organizzato da Fondazione Forma per finanziare la nuova sala di emodinamica pediatrica dell'ospedale Regina Margherita, destinata alla diagnosi e al trattamento delle cardiopatie congenite."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": []
-      }
-    },
-    {
-      "id": "story-d73531f46dab77d1",
-      "title": "Salmonella nelle uova resta causa principale di focolai alimentari nell'UE",
-      "summary": "Secondo l'ultimo rapporto europeo One Health sulle zoonosi, nel 2025 Salmonella nelle uova e nei prodotti a base di uova ha causato il maggior numero di focolai e ricoveri, mentre i casi di salmonellosi sono stati circa 73.000.",
-      "content": "Secondo il rapporto europeo One Health sulle zoonosi, pubblicato dall'ECDC e dall'EFSA, nel 2025 Salmonella è stata la causa più comune di focolai alimentari nell'Unione Europea, con circa 1.200 focolai sui 6.500 totali segnalati. Tra i focolai in cui l'origine alimentare è stata identificata con elevata certezza, le uova e i prodotti a base di uova hanno causato il maggior numero di episodi, 83, e il maggior numero di ricoveri, coinvolgendo circa 200 persone. La salmonellosi è stata la seconda infezione alimentare più segnalata, con circa 73.000 casi, dopo la campilobatteriosi, che ne ha contati circa 178.000. Il rapporto segnala però segnali incoraggianti: 17 Stati membri dell'UE hanno raggiunto tutti gli obiettivi di riduzione di Salmonella nel pollame, contro 14 nel 2024 e 15 nel 2023. Le autorità sottolineano che la sorveglianza e il controllo lungo l'intera filiera alimentare restano essenziali per ridurre le infezioni nelle persone.",
-      "spokenText": "Secondo il rapporto europeo One Health sulle zoonosi, pubblicato dall'ECDC e dall'EFSA, nel 2025 Salmonella è stata la causa più comune di focolai alimentari nell'Unione Europea, con circa 1.200 focolai sui 6.500 totali segnalati. Tra i focolai in cui l'origine alimentare è stata identificata con elevata certezza, le uova e i prodotti a base di uova hanno causato il maggior numero di episodi, 83, e il maggior numero di ricoveri, coinvolgendo circa 200 persone. La salmonellosi è stata la seconda infezione alimentare più segnalata, con circa 73.000 casi, dopo la campilobatteriosi, che ne ha contati circa 178.000. Il rapporto segnala però segnali incoraggianti: 17 Stati membri dell'UE hanno raggiunto tutti gli obiettivi di riduzione di Salmonella nel pollame, contro 14 nel 2024 e 15 nel 2023. Le autorità sottolineano che la sorveglianza e il controllo lungo l'intera filiera alimentare restano essenziali per ridurre le infezioni nelle persone.",
-      "category": "altro",
-      "editorialGroup": "salute",
-      "publishedAt": "2026-12-10T09:58:32.000Z",
-      "tags": [
-        "altro"
-      ],
-      "importance": 52,
-      "mustInclude": false,
-      "estimatedSeconds": 59,
-      "source": {
-        "name": "ECDC News",
-        "url": "https://www.ecdc.europa.eu/en/news-events/salmonella-eggs-remains-leading-cause-foodborne-outbreaks-eu"
-      },
-      "analysis": {
-        "mainFact": "Secondo l'ultimo rapporto europeo One Health sulle zoonosi, nel 2025 Salmonella nelle uova e nei prodotti a base di uova ha causato il maggior numero di focolai e ricoveri, mentre i casi di salmonellosi sono stati circa 73.000.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Secondo l'ultimo rapporto europeo One Health sulle zoonosi, nel 2025 Salmonella nelle uova e nei prodotti a base di uova ha causato il maggior numero di focolai e ricoveri, mentre i casi di salmonellosi sono stati circa 73.000."
+          "Lo studio di Fase 3 Mangrove mostra che la combinazione zanubrutinib più rituximab riduce significativamente il rischio di progressione o morte rispetto alla chemioterapia nei pazienti con linfoma mantellare non trattati in precedenza."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "2025",
-          "73.000"
+          "3"
         ]
       }
     },
     {
-      "id": "story-8140f7afce24cdff",
-      "title": "Intelligenza artificiale e computer quantistici: due minacce distinte per la crittografia",
-      "summary": "Le autorità statunitensi hanno sollecitato l'adozione di sistemi crittografici resistenti ai computer quantistici, mentre OpenAI e Anthropic hanno annunciato debolezze scoperte tramite l'IA nella matematica di alcuni sistemi attualmente in uso.",
-      "content": "Nei primi giorni di dicembre, le autorità statunitensi hanno chiesto di accelerare il passaggio a sistemi crittografici progettati per resistere ai computer quantistici. Negli stessi giorni, i laboratori di intelligenza artificiale OpenAI e Anthropic hanno annunciato di aver scoperto, con l'aiuto dei loro modelli, nuove debolezze nella matematica su cui si basano alcuni sistemi crittografici oggi in uso. Molti commenti hanno trattato computer quantistici e intelligenza artificiale come se fossero la stessa minaccia, ma non lo sono. L'intelligenza artificiale può aiutare a scoprire un metodo di attacco, un'idea matematica che potrebbe già funzionare sui computer di oggi. Per eseguire attacchi come quello di Shor su chiavi delle dimensioni attuali servirebbe invece un computer quantistico più potente e affidabile di quelli disponibili. Le due strade hanno tempi e conseguenze diversi e vanno tenute distinte, così come va distinto ciò che è stato annunciato da ciò che resta, per ora, un'ipotesi. A legarle è una corsa contro il tempo: certi dati devono restare segreti per molti anni, e questo tempo può essere più lungo di quello per cui gli algoritmi in uso oggi resteranno sicuri. La sicurezza dei sistemi a chiave pubblica dipende da problemi matematici facili da impostare ma molto difficili da risolvere, come la fattorizzazione di grandi numeri o il calcolo del logaritmo discreto. Un nuovo metodo per risolvere questi problemi potrebbe indebolire tutti gli schemi che vi si basano. L'intelligenza artificiale può aiutare a trovare scorciatoie matematiche, mentre il computer quantistico renderebbe praticabile un attacco che oggi non è eseguibile su scala pratica.",
-      "spokenText": "Nei primi giorni di dicembre, le autorità statunitensi hanno chiesto di accelerare il passaggio a sistemi crittografici progettati per resistere ai computer quantistici. Negli stessi giorni, i laboratori di intelligenza artificiale OpenAI e Anthropic hanno annunciato di aver scoperto, con l'aiuto dei loro modelli, nuove debolezze nella matematica su cui si basano alcuni sistemi crittografici oggi in uso. Molti commenti hanno trattato computer quantistici e intelligenza artificiale come se fossero la stessa minaccia, ma non lo sono. L'intelligenza artificiale può aiutare a scoprire un metodo di attacco, un'idea matematica che potrebbe già funzionare sui computer di oggi. Per eseguire attacchi come quello di Shor su chiavi delle dimensioni attuali servirebbe invece un computer quantistico più potente e affidabile di quelli disponibili. Le due strade hanno tempi e conseguenze diversi e vanno tenute distinte, così come va distinto ciò che è stato annunciato da ciò che resta, per ora, un'ipotesi. A legarle è una corsa contro il tempo: certi dati devono restare segreti per molti anni, e questo tempo può essere più lungo di quello per cui gli algoritmi in uso oggi resteranno sicuri. La sicurezza dei sistemi a chiave pubblica dipende da problemi matematici facili da impostare ma molto difficili da risolvere, come la fattorizzazione di grandi numeri o il calcolo del logaritmo discreto. Un nuovo metodo per risolvere questi problemi potrebbe indebolire tutti gli schemi che vi si basano. L'intelligenza artificiale può aiutare a trovare scorciatoie matematiche, mentre il computer quantistico renderebbe praticabile un attacco che oggi non è eseguibile su scala pratica.",
+      "id": "story-b7cae7a70b5d5bea",
+      "title": "L’IA entra nella scrittura scientifica, ma toglie la fatica utile",
+      "summary": "Strumenti come Prism di OpenAI integrano l’IA dentro il manoscritto scientifico, suggerendo frasi, figure e interpretazioni mentre la ricerca è in corso. Questo rischia di eliminare il lavoro cognitivo che aiuta a comprendere e organizzare la scoperta.",
+      "content": "Scrivere un articolo scientifico non è solo raccontare una scoperta, ma anche un modo per pensarci. Prima ancora di diventare un risultato pubblicato, una ricerca è un’idea incompleta, una contraddizione da risolvere, una frase difficile da formulare. La scrittura, quindi, fa parte del processo attraverso cui la scoperta viene interpretata e resa possibile. Fino a poco tempo fa, gli strumenti digitali aiutavano a esprimere il pensiero, ma il pensiero restava dell’autore. Oggi l’intelligenza artificiale sta cambiando questa distinzione. Non si limita più a correggere una frase, ma può proporne una che non era stata ancora scritta, suggerire quale figura costruire o chiedere se una sezione è coerente con la conclusione. Un esempio è Prism, l’ambiente di scrittura scientifica di OpenAI presentato il 27 gennaio 2026 e destinato alla chiusura il primo gennaio 2027. Prism portava l’IA direttamente dentro il manoscritto, integrando testo, equazioni e riferimenti in un unico contesto cognitivo condiviso tra autore e sistema. Il problema, secondo l’analisi, è che non tutto l’attrito della scrittura è un ostacolo da eliminare. Una frase che non riusciamo a formulare può essere il sintomo di un’idea non ancora compresa; un paragrafo confuso può indicare che il ragionamento non è solido. Ridurre questa fatica rischia di togliere proprio quel lavoro utile in cui si capisce. La competenza che conta, dunque, diventa scegliere cosa non delegare alla macchina.",
+      "spokenText": "Scrivere un articolo scientifico non è solo raccontare una scoperta, ma anche un modo per pensarci. Prima ancora di diventare un risultato pubblicato, una ricerca è un’idea incompleta, una contraddizione da risolvere, una frase difficile da formulare. La scrittura, quindi, fa parte del processo attraverso cui la scoperta viene interpretata e resa possibile. Fino a poco tempo fa, gli strumenti digitali aiutavano a esprimere il pensiero, ma il pensiero restava dell’autore. Oggi l’intelligenza artificiale sta cambiando questa distinzione. Non si limita più a correggere una frase, ma può proporne una che non era stata ancora scritta, suggerire quale figura costruire o chiedere se una sezione è coerente con la conclusione. Un esempio è Prism, l’ambiente di scrittura scientifica di OpenAI presentato il 27 gennaio 2026 e destinato alla chiusura il primo gennaio 2027. Prism portava l’IA direttamente dentro il manoscritto, integrando testo, equazioni e riferimenti in un unico contesto cognitivo condiviso tra autore e sistema. Il problema, secondo l’analisi, è che non tutto l’attrito della scrittura è un ostacolo da eliminare. Una frase che non riusciamo a formulare può essere il sintomo di un’idea non ancora compresa; un paragrafo confuso può indicare che il ragionamento non è solido. Ridurre questa fatica rischia di togliere proprio quel lavoro utile in cui si capisce. La competenza che conta, dunque, diventa scegliere cosa non delegare alla macchina.",
       "category": "tecnologia",
       "editorialGroup": "scienza",
-      "publishedAt": "2026-12-13T07:00:00.000Z",
+      "publishedAt": "2026-12-14T07:00:00.000Z",
       "tags": [
         "tecnologia"
       ],
-      "importance": 55,
+      "importance": 75,
       "mustInclude": false,
-      "estimatedSeconds": 102,
+      "estimatedSeconds": 90,
       "source": {
         "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it/articoli/crittografia-intelligenza-artificiale-computer-quantistici/"
+        "url": "https://www.scienzainrete.it/articoli/penna-algoritmo-scienza-ia/"
       },
       "analysis": {
-        "mainFact": "Le autorità statunitensi hanno sollecitato l'adozione di sistemi crittografici resistenti ai computer quantistici, mentre OpenAI e Anthropic hanno annunciato debolezze scoperte tramite l'IA nella matematica di alcuni sistemi attualmente in uso.",
+        "mainFact": "Strumenti come Prism di OpenAI integrano l’IA dentro il manoscritto scientifico, suggerendo frasi, figure e interpretazioni mentre la ricerca è in corso. Questo rischia di eliminare il lavoro cognitivo che aiuta a comprendere e organizzare la scoperta.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Le autorità statunitensi hanno sollecitato l'adozione di sistemi crittografici resistenti ai computer quantistici, mentre OpenAI e Anthropic hanno annunciato debolezze scoperte tramite l'IA nella matematica di alcuni sistemi attualmente in uso."
+          "Strumenti come Prism di OpenAI integrano l’IA dentro il manoscritto scientifico, suggerendo frasi, figure e interpretazioni mentre la ricerca è in corso. Questo rischia di eliminare il lavoro cognitivo che aiuta a comprendere e organizzare la scoperta."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
@@ -161,108 +163,99 @@
       }
     },
     {
-      "id": "story-ff38154b7bbd0a13",
-      "title": "Il Congresso Usa blocca la riforma della scienza federale",
-      "summary": "Il Congresso statunitense ha approvato l'11 dicembre una legge di spesa che prolunga fino al 19 marzo il blocco del piano della Casa Bianca per riformare i finanziamenti alla ricerca, evitando lo shutdown del governo.",
-      "content": "Il Congresso degli Stati Uniti ha approvato l'11 dicembre una legge di spesa che prolunga fino al 19 marzo il blocco di un controverso piano della Casa Bianca per riformare la scienza finanziata con fondi federali, evitando lo shutdown del governo. La proposta, avanzata a maggio dall'Ufficio per la Gestione e il Bilancio della Casa Bianca, avrebbe messo funzionari politici a capo della concessione dei finanziamenti, ridotto il peso della revisione paritaria nella scelta dei progetti da finanziare e limitato alcune collaborazioni internazionali. Secondo l'ufficio, le modifiche avrebbero migliorato trasparenza, responsabilità e controllo dei fondi pubblici. Scienziati e ricercatori hanno accolto con sollievo la decisione. Carole LaBonne, biologa dello sviluppo alla Northwestern University, ha dichiarato che i politici non dovrebbero decidere quali esperimenti siano scientificamente validi, quali ipotesi possano essere testate o quali conclusioni siano ammissibili. Joshua Weitz, biologo all'Università del Maryland, ha aggiunto che la leadership americana nella scienza richiede esperti, e non funzionari politici, nelle decisioni sui finanziamenti. La legge, approvata con sostegno bipartisan, mantiene i finanziamenti delle agenzie federali ai livelli dell'anno fiscale 2026, concluso il 30 settembre. Il presidente Donald Trump dovrebbe firmare il provvedimento. Entro il 19 marzo, quando il Congresso sarà controllato da una maggioranza democratica, si deciderà il bilancio definitivo per l'anno fiscale 2027. L'ufficio della Casa Bianca non ha risposto alla richiesta di commento prima della pubblicazione.",
-      "spokenText": "Il Congresso degli Stati Uniti ha approvato l'11 dicembre una legge di spesa che prolunga fino al 19 marzo il blocco di un controverso piano della Casa Bianca per riformare la scienza finanziata con fondi federali, evitando lo shutdown del governo. La proposta, avanzata a maggio dall'Ufficio per la Gestione e il Bilancio della Casa Bianca, avrebbe messo funzionari politici a capo della concessione dei finanziamenti, ridotto il peso della revisione paritaria nella scelta dei progetti da finanziare e limitato alcune collaborazioni internazionali. Secondo l'ufficio, le modifiche avrebbero migliorato trasparenza, responsabilità e controllo dei fondi pubblici. Scienziati e ricercatori hanno accolto con sollievo la decisione. Carole LaBonne, biologa dello sviluppo alla Northwestern University, ha dichiarato che i politici non dovrebbero decidere quali esperimenti siano scientificamente validi, quali ipotesi possano essere testate o quali conclusioni siano ammissibili. Joshua Weitz, biologo all'Università del Maryland, ha aggiunto che la leadership americana nella scienza richiede esperti, e non funzionari politici, nelle decisioni sui finanziamenti. La legge, approvata con sostegno bipartisan, mantiene i finanziamenti delle agenzie federali ai livelli dell'anno fiscale 2026, concluso il 30 settembre. Il presidente Donald Trump dovrebbe firmare il provvedimento. Entro il 19 marzo, quando il Congresso sarà controllato da una maggioranza democratica, si deciderà il bilancio definitivo per l'anno fiscale 2027. L'ufficio della Casa Bianca non ha risposto alla richiesta di commento prima della pubblicazione.",
+      "id": "story-63bfb7b97e732127",
+      "title": "Correzione su Nature per lo studio sull'origine mitocondriale del bisogno di sonno",
+      "summary": "Nature ha pubblicato una correzione allo studio \"Mitochondrial origins of the pressure to sleep\", risolvendo errori di copia-incolla in alcuni dati e grafici estesi senza alterare le conclusioni della ricerca.",
+      "content": "La rivista Nature ha pubblicato una correzione per l'articolo scientifico intitolato \"Mitochondrial origins of the pressure to sleep\", firmato da ricercatori del Centre for Neural Circuits and Behaviour dell'Università di Oxford, tra cui Gero Miesenböck. L'intervento riguarda tre errori di copia-incolla nei dati di supporto di alcune figure estese, che avevano causato imprecisioni nei grafici e nelle statistiche associate, oltre a un errore nella didascalia di una quarta figura. Secondo la correzione, pubblicata online il 16 luglio 2025, le figure estese numero 5 e 8 sono state sostituite e i testi, i dati e le informazioni supplementari sono stati aggiornati nelle versioni HTML e PDF. Gli autori precisano che queste modifiche non influenzano il significato statistico dei risultati né le conclusioni dello studio, che esplora il ruolo dei mitocondri nella regolazione della pressione del sonno.",
+      "spokenText": "La rivista Nature ha pubblicato una correzione per l'articolo scientifico intitolato \"Mitochondrial origins of the pressure to sleep\", firmato da ricercatori del Centre for Neural Circuits and Behaviour dell'Università di Oxford, tra cui Gero Miesenböck. L'intervento riguarda tre errori di copia-incolla nei dati di supporto di alcune figure estese, che avevano causato imprecisioni nei grafici e nelle statistiche associate, oltre a un errore nella didascalia di una quarta figura. Secondo la correzione, pubblicata online il 16 luglio 2025, le figure estese numero 5 e 8 sono state sostituite e i testi, i dati e le informazioni supplementari sono stati aggiornati nelle versioni HTML e PDF. Gli autori precisano che queste modifiche non influenzano il significato statistico dei risultati né le conclusioni dello studio, che esplora il ruolo dei mitocondri nella regolazione della pressione del sonno.",
       "category": "altro",
       "editorialGroup": "scienza",
-      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
       "tags": [
         "altro"
       ],
-      "importance": 52,
+      "importance": 55,
       "mustInclude": false,
-      "estimatedSeconds": 90,
+      "estimatedSeconds": 54,
       "source": {
         "name": "Nature",
-        "url": "https://www.nature.com/articles/d41586-026-04068-x"
+        "url": "https://www.nature.com/articles/s41586-026-11527-y"
       },
       "analysis": {
-        "mainFact": "Il Congresso statunitense ha approvato l'11 dicembre una legge di spesa che prolunga fino al 19 marzo il blocco del piano della Casa Bianca per riformare i finanziamenti alla ricerca, evitando lo shutdown del governo.",
+        "mainFact": "Nature ha pubblicato una correzione allo studio \"Mitochondrial origins of the pressure to sleep\", risolvendo errori di copia-incolla in alcuni dati e grafici estesi senza alterare le conclusioni della ricerca.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Il Congresso statunitense ha approvato l'11 dicembre una legge di spesa che prolunga fino al 19 marzo il blocco del piano della Casa Bianca per riformare i finanziamenti alla ricerca, evitando lo shutdown del governo."
+          "Nature ha pubblicato una correzione allo studio \"Mitochondrial origins of the pressure to sleep\", risolvendo errori di copia-incolla in alcuni dati e grafici estesi senza alterare le conclusioni della ricerca."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "11",
-          "19"
-        ]
+        "numbersAndDates": []
       }
     },
     {
-      "id": "story-efb0853ddaf0f7ab",
-      "title": "Birkenstock crolla a Wall Street dopo stime prudenti per il 2027",
-      "summary": "Il titolo del gruppo tedesco di calzature perde oltre il 20% a New York dopo previsioni di crescita del fatturato del 5-6% per il 2027, in netto calo rispetto al 15% atteso per il 2026, a fronte di una domanda indebolita negli Stati Uniti.",
-      "content": "Birkenstock registra risultati solidi ma crolla a Wall Street, dove il titolo ha perso oltre il 20 per cento arrivando a 25,04 dollari per azione, il minimo delle ultime 52 settimane. Il gruppo tedesco di calzature ha chiuso l'esercizio con ricavi pari a 2,35 miliardi di euro, in aumento del 12 per cento, un Ebitda rettificato di 728 milioni di euro con un margine del 31 per cento e un utile netto di 327 milioni di euro, in calo del 6 per cento per effetto di maggiori oneri fiscali, valutari e dei dazi statunitensi. L'indebitamento è però salito del 57 per cento, arrivando a 1,57 miliardi di euro, trainato dal riacquisto di circa 19 milioni di azioni nel 2026. Il crollo in Borsa è legato alle previsioni per il 2027: il gruppo stima una crescita del fatturato del 5-6 per cento, in netto calo rispetto al 15 per cento del 2026, e un utile per azione compreso tra 2,15 e 2,30 euro, inferiore alla stima degli analisti di 2,46 euro. Il motivo principale è l'indebolimento della domanda negli Stati Uniti, dove i consumatori sono diventati più sensibili ai prezzi e il mercato delle calzature ricorre a forti sconti. Birkenstock, che mantiene una politica di prezzo pieno con calzature che possono raggiungere i 260 dollari, ha risentito di un avvio più debole nella stagione dello shopping natalizio e di un accumulo di scorte, in particolare del modello Boston Taupe, eccessivamente distribuito attraverso numerosi canali. Per affrontare il problema, il gruppo ha annunciato una riduzione della distribuzione e una diversificazione dell'offerta di prodotti negli Stati Uniti, per ridurre la dipendenza da un modello singolo.",
-      "spokenText": "Birkenstock registra risultati solidi ma crolla a Wall Street, dove il titolo ha perso oltre il 20 per cento arrivando a 25,04 dollari per azione, il minimo delle ultime 52 settimane. Il gruppo tedesco di calzature ha chiuso l'esercizio con ricavi pari a 2,35 miliardi di euro, in aumento del 12 per cento, un Ebitda rettificato di 728 milioni di euro con un margine del 31 per cento e un utile netto di 327 milioni di euro, in calo del 6 per cento per effetto di maggiori oneri fiscali, valutari e dei dazi statunitensi. L'indebitamento è però salito del 57 per cento, arrivando a 1,57 miliardi di euro, trainato dal riacquisto di circa 19 milioni di azioni nel 2026. Il crollo in Borsa è legato alle previsioni per il 2027: il gruppo stima una crescita del fatturato del 5-6 per cento, in netto calo rispetto al 15 per cento del 2026, e un utile per azione compreso tra 2,15 e 2,30 euro, inferiore alla stima degli analisti di 2,46 euro. Il motivo principale è l'indebolimento della domanda negli Stati Uniti, dove i consumatori sono diventati più sensibili ai prezzi e il mercato delle calzature ricorre a forti sconti. Birkenstock, che mantiene una politica di prezzo pieno con calzature che possono raggiungere i 260 dollari, ha risentito di un avvio più debole nella stagione dello shopping natalizio e di un accumulo di scorte, in particolare del modello Boston Taupe, eccessivamente distribuito attraverso numerosi canali. Per affrontare il problema, il gruppo ha annunciato una riduzione della distribuzione e una diversificazione dell'offerta di prodotti negli Stati Uniti, per ridurre la dipendenza da un modello singolo.",
-      "category": "altro",
+      "id": "story-8fe4793faff4a8b2",
+      "title": "Snam aggiorna il piano di transizione: emissioni giù del 32% entro il 2028",
+      "summary": "Snam presenta l'aggiornamento del Transition Plan, confermando la neutralità carbonica al 2040 e fissando nuovi target intermedi per le emissioni Scope 1, 2 e 3, sostenuti da un piano strategico da 13,7 miliardi di euro.",
+      "content": "Snam ha presentato l'aggiornamento del proprio Transition Plan, chiamato The Energy Integration Journey, due anni dopo la prima versione del 2024. Il gruppo, guidato dall'amministratore delegato Agostino Scornajenchi, ribadisce l'obiettivo di neutralità carbonica al 2040 e di Net Zero lungo l'intera catena del valore al 2050. Il piano si basa sull'evidenza che il gas ha coperto circa il 37 per cento del consumo interno di energia in Italia nel 2025, confermandosi la principale fonte energetica del Paese. Secondo Snam, questo dato rende la domanda di gas più resiliente rispetto alle attese passate, specialmente per garantire la sicurezza del sistema nei momenti di picco, quando le rinnovabili intermittenti non bastano. Sul fronte operativo, le emissioni Scope 1 e 2 del perimetro regolato sono scese del 35 per cento nel 2025 rispetto al 2022, mentre le Scope 3 sono calate del 14 per cento. Per il futuro, Snam fissa nuovi traguardi intermedi al 2028: una riduzione del 32 per cento per le Scope 1 e 2 e del 15 per cento per le Scope 3. Vengono confermati gli obiettivi al 2032 e aggiornato al 60 per cento il taglio delle Scope 1 e 2 al 2035. Il piano è sostenuto dal Piano Strategico 2026-2030 da 13,7 miliardi di euro di investimenti, concentrati per il 97 per cento nelle attività regolate, e dal nuovo Sustainable Finance Framework 2026, che punta al 95 per cento di finanza sostenibile entro il 2030.",
+      "spokenText": "Snam ha presentato l'aggiornamento del proprio Transition Plan, chiamato The Energy Integration Journey, due anni dopo la prima versione del 2024. Il gruppo, guidato dall'amministratore delegato Agostino Scornajenchi, ribadisce l'obiettivo di neutralità carbonica al 2040 e di Net Zero lungo l'intera catena del valore al 2050. Il piano si basa sull'evidenza che il gas ha coperto circa il 37 per cento del consumo interno di energia in Italia nel 2025, confermandosi la principale fonte energetica del Paese. Secondo Snam, questo dato rende la domanda di gas più resiliente rispetto alle attese passate, specialmente per garantire la sicurezza del sistema nei momenti di picco, quando le rinnovabili intermittenti non bastano. Sul fronte operativo, le emissioni Scope 1 e 2 del perimetro regolato sono scese del 35 per cento nel 2025 rispetto al 2022, mentre le Scope 3 sono calate del 14 per cento. Per il futuro, Snam fissa nuovi traguardi intermedi al 2028: una riduzione del 32 per cento per le Scope 1 e 2 e del 15 per cento per le Scope 3. Vengono confermati gli obiettivi al 2032 e aggiornato al 60 per cento il taglio delle Scope 1 e 2 al 2035. Il piano è sostenuto dal Piano Strategico 2026-2030 da 13,7 miliardi di euro di investimenti, concentrati per il 97 per cento nelle attività regolate, e dal nuovo Sustainable Finance Framework 2026, che punta al 95 per cento di finanza sostenibile entro il 2030.",
+      "category": "scienza",
       "editorialGroup": "finanza",
-      "publishedAt": "2026-12-10T17:55:57.000Z",
+      "publishedAt": "2026-12-14T17:04:38.000Z",
       "tags": [
-        "altro"
+        "scienza"
       ],
-      "importance": 52,
+      "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 109,
+      "estimatedSeconds": 95,
       "source": {
         "name": "Il Sole 24 Ore - Finanza",
-        "url": "https://www.ilsole24ore.com/art/birkenstock-inciampa-stime-prudenti-soci-fuga-wall-street-20percento-AJhOdGiC"
+        "url": "https://www.ilsole24ore.com/art/snam-spinge-decarbonizzazione-emissioni-dirette-e-indirette-giu-32percento-2028-AJjf5rlC"
       },
       "analysis": {
-        "mainFact": "Il titolo del gruppo tedesco di calzature perde oltre il 20% a New York dopo previsioni di crescita del fatturato del 5-6% per il 2027, in netto calo rispetto al 15% atteso per il 2026, a fronte di una domanda indebolita negli Stati Uniti.",
+        "mainFact": "Snam presenta l'aggiornamento del Transition Plan, confermando la neutralità carbonica al 2040 e fissando nuovi target intermedi per le emissioni Scope 1, 2 e 3, sostenuti da un piano strategico da 13,7 miliardi di euro.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Il titolo del gruppo tedesco di calzature perde oltre il 20% a New York dopo previsioni di crescita del fatturato del 5-6% per il 2027, in netto calo rispetto al 15% atteso per il 2026, a fronte di una domanda indebolita negli Stati Uniti."
+          "Snam presenta l'aggiornamento del Transition Plan, confermando la neutralità carbonica al 2040 e fissando nuovi target intermedi per le emissioni Scope 1, 2 e 3, sostenuti da un piano strategico da 13,7 miliardi di euro."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "20",
-          "5",
-          "6",
-          "2027",
-          "15",
-          "2026"
+          "2040",
+          "1",
+          "2",
+          "3",
+          "13,7"
         ]
       }
     },
     {
-      "id": "story-b5b34cc7db776493",
-      "title": "Borse europee in rosso, Milano limita le perdite",
-      "summary": "Le Borse europee chiudono la settimana in calo per le attese di una Fed restrittiva e i timori sul settore tech. Milano cede l'1,1% nella seduta dell'11 dicembre 2026, sostenuta dalla difesa, mentre il petrolio crolla sotto i 90 dollari al barile.",
-      "content": "Settimana in rosso per le Borse europee, appesantite dalle prospettive di una politica monetaria ancora restrittiva e dai timori sul comparto tecnologico e sull'intelligenza artificiale. L'Euro Stoxx 600 chiude con un calo del 2 per cento, Francoforte cede il 2,5 per cento e Madrid il 2,2 per cento. Piazza Affari limita i danni con un ribasso dell'1,3 per cento, sostenuta dagli acquisti sui titoli della difesa e dell'aerospazio. Nella seduta dell'11 dicembre 2026, il Ftse Mib chiude in calo dell'1,1 per cento, riagguantando i 49mila punti dopo aver dimezzato le perdite rispetto ai minimi di giornata. Sul fronte delle materie prime, il petrolio accelera al ribasso: il Brent scende sotto i 90 dollari al barile, in area 85 dollari, mentre il Wti si attesta in area 77 dollari. Il crollo del greggio pesa sui titoli oil, con Eni in calo del 5,3 per cento nell'ottava. Al contrario, si distinguono Fincantieri, Leonardo e Avio. Sullo sfondo, resta l'incertezza sulle decisioni della Federal Reserve, che dopo la stretta di politica monetaria potrebbe tornare ad alzare i tassi di interesse già a gennaio.",
-      "spokenText": "Settimana in rosso per le Borse europee, appesantite dalle prospettive di una politica monetaria ancora restrittiva e dai timori sul comparto tecnologico e sull'intelligenza artificiale. L'Euro Stoxx 600 chiude con un calo del 2 per cento, Francoforte cede il 2,5 per cento e Madrid il 2,2 per cento. Piazza Affari limita i danni con un ribasso dell'1,3 per cento, sostenuta dagli acquisti sui titoli della difesa e dell'aerospazio. Nella seduta dell'11 dicembre 2026, il Ftse Mib chiude in calo dell'1,1 per cento, riagguantando i 49mila punti dopo aver dimezzato le perdite rispetto ai minimi di giornata. Sul fronte delle materie prime, il petrolio accelera al ribasso: il Brent scende sotto i 90 dollari al barile, in area 85 dollari, mentre il Wti si attesta in area 77 dollari. Il crollo del greggio pesa sui titoli oil, con Eni in calo del 5,3 per cento nell'ottava. Al contrario, si distinguono Fincantieri, Leonardo e Avio. Sullo sfondo, resta l'incertezza sulle decisioni della Federal Reserve, che dopo la stretta di politica monetaria potrebbe tornare ad alzare i tassi di interesse già a gennaio.",
+      "id": "story-97ddb2aba66b29fd",
+      "title": "BCE sceglie il design delle nuove banconote in euro",
+      "summary": "Il Consiglio direttivo della BCE ha selezionato il progetto “Rivers and birds: resilience in diversity” per la prossima serie di banconote in euro, dopo un concorso europeo e due indagini pubbliche. Le prime banconote dovrebbero entrare in circolazione all’inizio degli anni Trenta.",
+      "content": "La Banca centrale europea ha scelto il design della prossima serie di banconote in euro. Il progetto selezionato, basato sul tema “Rivers and birds: resilience in diversity”, è stato realizzato da Atelier Goppel-Toperngpong e ha ricevuto il maggior numero di pareri positivi in due indagini pubbliche, una delle quali ha raccolto quasi dieci milioni di risposte. Il Consiglio direttivo della BCE ha annunciato la decisione il quattordici dicembre duemilaventisei, tenendo conto anche del parere della giuria indipendente del concorso. Le nuove banconote avranno caratteristiche di sicurezza migliorate e saranno più sostenibili dal punto di vista ambientale. Le prime denominazioni dovrebbero entrare in circolazione all’inizio degli anni Trenta. Le banconote delle serie precedenti manterranno il loro valore e continueranno a circolare insieme alla nuova emissione. Secondo la BCE, l’obiettivo è garantire che il contante resti un mezzo di pagamento sicuro, accessibile ed efficiente.",
+      "spokenText": "La Banca centrale europea ha scelto il design della prossima serie di banconote in euro. Il progetto selezionato, basato sul tema “Rivers and birds: resilience in diversity”, è stato realizzato da Atelier Goppel-Toperngpong e ha ricevuto il maggior numero di pareri positivi in due indagini pubbliche, una delle quali ha raccolto quasi dieci milioni di risposte. Il Consiglio direttivo della BCE ha annunciato la decisione il quattordici dicembre duemilaventisei, tenendo conto anche del parere della giuria indipendente del concorso. Le nuove banconote avranno caratteristiche di sicurezza migliorate e saranno più sostenibili dal punto di vista ambientale. Le prime denominazioni dovrebbero entrare in circolazione all’inizio degli anni Trenta. Le banconote delle serie precedenti manterranno il loro valore e continueranno a circolare insieme alla nuova emissione. Secondo la BCE, l’obiettivo è garantire che il contante resti un mezzo di pagamento sicuro, accessibile ed efficiente.",
       "category": "attualita",
       "editorialGroup": "finanza",
-      "publishedAt": "2026-12-11T07:30:00.000Z",
+      "publishedAt": "2026-12-14T16:40:00.000Z",
       "tags": [
         "attualita"
       ],
       "importance": 85,
       "mustInclude": false,
-      "estimatedSeconds": 72,
+      "estimatedSeconds": 57,
       "source": {
-        "name": "Il Sole 24 Ore - Finanza",
-        "url": "https://www.ilsole24ore.com/art/petrolio-crollano-prezzi-brent-scende-sotto-soglia-90-dollari-AJmCfmiC"
+        "name": "Banca Centrale Europea",
+        "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
       },
       "analysis": {
-        "mainFact": "Le Borse europee chiudono la settimana in calo per le attese di una Fed restrittiva e i timori sul settore tech. Milano cede l'1,1% nella seduta dell'11 dicembre 2026, sostenuta dalla difesa, mentre il petrolio crolla sotto i 90 dollari al barile.",
+        "mainFact": "Il Consiglio direttivo della BCE ha selezionato il progetto “Rivers and birds: resilience in diversity” per la prossima serie di banconote in euro, dopo un concorso europeo e due indagini pubbliche. Le prime banconote dovrebbero entrare in circolazione all’inizio degli anni Trenta.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Le Borse europee chiudono la settimana in calo per le attese di una Fed restrittiva e i timori sul settore tech. Milano cede l'1,1% nella seduta dell'11 dicembre 2026, sostenuta dalla difesa, mentre il petrolio crolla sotto i 90 dollari al barile."
+          "Il Consiglio direttivo della BCE ha selezionato il progetto “Rivers and birds: resilience in diversity” per la prossima serie di banconote in euro, dopo un concorso europeo e due indagini pubbliche. Le prime banconote dovrebbero entrare in circolazione all’inizio degli anni Trenta."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "1,1",
-          "11",
-          "2026",
-          "90"
-        ]
+        "numbersAndDates": []
       }
     }
   ]
