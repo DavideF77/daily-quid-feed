@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "catalogId": "daily-quid-2026-12-16-a355c8aab971",
-  "generatedAt": "2026-12-16T01:50:27.884Z",
+  "catalogId": "daily-quid-2026-12-16-df8bf8d546b8",
+  "generatedAt": "2026-12-16T16:38:23.133Z",
   "edition": "manual",
   "language": "it-IT",
   "stories": [
     {
-      "id": "story-bd0fe54f435b4243",
-      "title": "ECT e clozapina: sequenza terapeutica nella schizofrenia",
-      "summary": "Uno studio giapponese su oltre 3.200 pazienti con disturbi dello spettro schizofrenico mostra che la clozapina viene avviata più spesso dopo l'elettroshock che prima, ma resta poco utilizzata nonostante la gravità della malattia.",
-      "content": "Uno studio pubblicato su BJPsych Open ha analizzato i percorsi di cura reali di oltre 3.200 pazienti con disturbi dello spettro schizofrenico in Giappone, tracciati da un database nazionale di ricoveri ospedalieri tra l'aprile 2008 e il marzo 2025. Tutti i pazienti avevano ricevuto elettroconvulsivoterapia, o ECT, un trattamento riservato di solito a situazioni cliniche selezionate, come la scarsa risposta ai farmaci o le gravi riacutizzazioni. I ricercatori hanno verificato quando veniva avviata la clozapina, il farmaco raccomandato per la schizofrenia resistente ai trattamenti, rispetto alla prima seduta di ECT. Il risultato è che solo 131 pazienti, pari al 4,1 per cento del campione, hanno ricevuto clozapina durante il periodo osservato. Di questi, 78 hanno iniziato il farmaco dopo l'ECT, contro 52 prima. Tra chi ha iniziato la clozapina dopo o contestualmente all'ECT, circa il 65,8 per cento lo ha fatto entro il primo anno dalla prima seduta. Gli autori attribuiscono a questi dati il suggerimento che ECT e clozapina possano talvolta far parte di un percorso terapeutico sequenziale nella pratica clinica ordinaria. Resta però l'incertezza sulle ragioni per cui la clozapina rimane poco utilizzata, nonostante la gravità della malattia implicata dal ricorso all'ECT. Lo studio è osservazionale e non consente di stabilire relazioni di causa ed effetto.",
-      "spokenText": "Uno studio pubblicato su BJPsych Open ha analizzato i percorsi di cura reali di oltre 3.200 pazienti con disturbi dello spettro schizofrenico in Giappone, tracciati da un database nazionale di ricoveri ospedalieri tra l'aprile 2008 e il marzo 2025. Tutti i pazienti avevano ricevuto elettroconvulsivoterapia, o ECT, un trattamento riservato di solito a situazioni cliniche selezionate, come la scarsa risposta ai farmaci o le gravi riacutizzazioni. I ricercatori hanno verificato quando veniva avviata la clozapina, il farmaco raccomandato per la schizofrenia resistente ai trattamenti, rispetto alla prima seduta di ECT. Il risultato è che solo 131 pazienti, pari al 4,1 per cento del campione, hanno ricevuto clozapina durante il periodo osservato. Di questi, 78 hanno iniziato il farmaco dopo l'ECT, contro 52 prima. Tra chi ha iniziato la clozapina dopo o contestualmente all'ECT, circa il 65,8 per cento lo ha fatto entro il primo anno dalla prima seduta. Gli autori attribuiscono a questi dati il suggerimento che ECT e clozapina possano talvolta far parte di un percorso terapeutico sequenziale nella pratica clinica ordinaria. Resta però l'incertezza sulle ragioni per cui la clozapina rimane poco utilizzata, nonostante la gravità della malattia implicata dal ricorso all'ECT. Lo studio è osservazionale e non consente di stabilire relazioni di causa ed effetto.",
+      "id": "story-394290ce231aeb65",
+      "title": "ESSENCE-D predice diagnosi neuroevolutive con alta sensibilità",
+      "summary": "Uno studio su BJPsych Open ha testato l'ESSENCE-D su 178 bambini sudafricani di 2-17 anni: lo strumento online ha predetto significativamente diagnosi cliniche di ADHD, autismo, disabilità intellettiva e ritardo del linguaggio, con sensibilità tra 0,84 e 0,99 ma specificità bassa (0,16-0,51).",
+      "content": "Uno studio pubblicato su BJPsych Open ha valutato la validità di ESSENCE-D, uno strumento online per l'individuazione di disturbi neuroevolutivi, su un campione di 178 bambini di età compresa tra i 2 e i 17 anni, inviati per una valutazione neuroevolutiva in Sudafrica. Le famiglie hanno compilato il questionario prima della visita, mentre i clinici, all'oscuro del risultato, hanno formulato le diagnosi. Secondo i risultati, ESSENCE-D ha predetto significativamente le diagnosi cliniche di disturbo da deficit di attenzione e iperattività, autismo, disabilità intellettiva e ritardo del linguaggio clinico, tenendo conto di status socioeconomico, età e genere. Lo strumento ha mostrato un'alta sensibilità, compresa tra 0,84 e 0,99, ma una specificità più bassa, tra 0,16 e 0,51. La validità discriminativa è risultata discreta per il ritardo del linguaggio, con un'area sotto la curva di 0,74, e modesta per ADHD, autismo e disabilità intellettiva, rispettivamente con AUC di 0,64, 0,68 e 0,62. Gli autori segnalano inoltre che lo strumento ha indicato più diagnosi rispetto a quelle assegnate dai clinici. Se utilizzato in ambito clinico, sia i livelli di rischio medio che alto dovrebbero essere presi in considerazione, poiché possono indicare sintomi, sopra o sotto la soglia clinica, che meritano attenzione.",
+      "spokenText": "Uno studio pubblicato su BJPsych Open ha valutato la validità di ESSENCE-D, uno strumento online per l'individuazione di disturbi neuroevolutivi, su un campione di 178 bambini di età compresa tra i 2 e i 17 anni, inviati per una valutazione neuroevolutiva in Sudafrica. Le famiglie hanno compilato il questionario prima della visita, mentre i clinici, all'oscuro del risultato, hanno formulato le diagnosi. Secondo i risultati, ESSENCE-D ha predetto significativamente le diagnosi cliniche di disturbo da deficit di attenzione e iperattività, autismo, disabilità intellettiva e ritardo del linguaggio clinico, tenendo conto di status socioeconomico, età e genere. Lo strumento ha mostrato un'alta sensibilità, compresa tra 0,84 e 0,99, ma una specificità più bassa, tra 0,16 e 0,51. La validità discriminativa è risultata discreta per il ritardo del linguaggio, con un'area sotto la curva di 0,74, e modesta per ADHD, autismo e disabilità intellettiva, rispettivamente con AUC di 0,64, 0,68 e 0,62. Gli autori segnalano inoltre che lo strumento ha indicato più diagnosi rispetto a quelle assegnate dai clinici. Se utilizzato in ambito clinico, sia i livelli di rischio medio che alto dovrebbero essere presi in considerazione, poiché possono indicare sintomi, sopra o sotto la soglia clinica, che meritano attenzione.",
       "category": "altro",
       "editorialGroup": "psicoterapia",
       "publishedAt": "2026-11-30T00:00:00.000Z",
@@ -19,205 +19,152 @@
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 84,
+      "estimatedSeconds": 80,
       "source": {
         "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12151?rft_dat=source%3Ddrss"
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12155?rft_dat=source%3Ddrss"
       },
       "analysis": {
-        "mainFact": "Uno studio giapponese su oltre 3.200 pazienti con disturbi dello spettro schizofrenico mostra che la clozapina viene avviata più spesso dopo l'elettroshock che prima, ma resta poco utilizzata nonostante la gravità della malattia.",
+        "mainFact": "Uno studio su BJPsych Open ha testato l'ESSENCE-D su 178 bambini sudafricani di 2-17 anni: lo strumento online ha predetto significativamente diagnosi cliniche di ADHD, autismo, disabilità intellettiva e ritardo del linguaggio, con sensibilità tra 0,84 e 0,99 ma specificità bassa (0,16-0,51).",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Uno studio giapponese su oltre 3.200 pazienti con disturbi dello spettro schizofrenico mostra che la clozapina viene avviata più spesso dopo l'elettroshock che prima, ma resta poco utilizzata nonostante la gravità della malattia."
+          "Uno studio su BJPsych Open ha testato l'ESSENCE-D su 178 bambini sudafricani di 2-17 anni: lo strumento online ha predetto significativamente diagnosi cliniche di ADHD, autismo, disabilità intellettiva e ritardo del linguaggio, con sensibilità tra 0,84 e 0,99 ma specificità bassa (0,16-0,51)."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "3.200"
+          "178",
+          "2",
+          "17",
+          "0,84",
+          "0,99",
+          "0,16",
+          "0,51"
         ]
       }
     },
     {
-      "id": "story-d0faf2fce66e54bd",
-      "title": "Clozapina e pattern di Brugada: un caso di stabilizzazione",
-      "summary": "Un caso pubblicato su BJPsych Open descrive la gestione multidisciplinare di un paziente con disturbo schizoaffettivo resistente al trattamento che ha sviluppato un pattern di Brugada tipo 1 e crisi epilettiche durante la titolazione di clozapina e litio.",
-      "content": "Un caso clinico pubblicato su BJPsych Open offre spunti per la pratica psicoterapeutica e psicofarmacologica sulla gestione del pattern di Brugada tipo 1 in pazienti trattati con clozapina. Il paziente, un uomo di 35 anni con disturbo schizoaffettivo, sottotipo bipolare, resistente al trattamento, ha sviluppato l'anomalia elettrocardiografica durante la titolazione di clozapina a 325 milligrammi al giorno e litio a 450 milligrammi al giorno. Nello stesso giorno ha avuto una crisi epilettica. Un'équipe multidisciplinare composta da cardiologia, neurologia, psichiatria e farmacia ha deciso di sospendere il litio, ridurre la clozapina a 100 milligrammi giornalieri e avviare brivaracetam come antiepilettico. Il pattern di Brugada tipo 1 è risolto nell'elettrocardiogramma ripetuto sette giorni dopo. Gli autori sottolineano che si tratta di un singolo caso e che i risultati non possono essere generalizzati, ma documentano un possibile percorso di stabilizzazione in una situazione clinica complessa.",
-      "spokenText": "Un caso clinico pubblicato su BJPsych Open offre spunti per la pratica psicoterapeutica e psicofarmacologica sulla gestione del pattern di Brugada tipo 1 in pazienti trattati con clozapina. Il paziente, un uomo di 35 anni con disturbo schizoaffettivo, sottotipo bipolare, resistente al trattamento, ha sviluppato l'anomalia elettrocardiografica durante la titolazione di clozapina a 325 milligrammi al giorno e litio a 450 milligrammi al giorno. Nello stesso giorno ha avuto una crisi epilettica. Un'équipe multidisciplinare composta da cardiologia, neurologia, psichiatria e farmacia ha deciso di sospendere il litio, ridurre la clozapina a 100 milligrammi giornalieri e avviare brivaracetam come antiepilettico. Il pattern di Brugada tipo 1 è risolto nell'elettrocardiogramma ripetuto sette giorni dopo. Gli autori sottolineano che si tratta di un singolo caso e che i risultati non possono essere generalizzati, ma documentano un possibile percorso di stabilizzazione in una situazione clinica complessa.",
+      "id": "story-a9a78d9b906bef6e",
+      "title": "Validato il PDI-CI, strumento breve per misurare la dignità nella cronicità",
+      "summary": "Uno studio pubblicato su BJPsych Open ha validato una versione ridotta dell’Inventario della Dignità del Paziente per malattie croniche, composta da 11 elementi e testata su 240 pazienti in Toscana tra giugno 2024 e maggio 2025.",
+      "content": "Una ricerca pubblicata su BJPsych Open ha validato una versione breve dell’Inventario della Dignità del Paziente per le malattie croniche, il PDI-CI. Lo studio, condotto tra giugno 2024 e maggio 2025 su 240 pazienti con diverse patologie croniche in Toscana, ha ridotto il questionario originale da 25 a 11 elementi per renderlo meno gravoso nella pratica clinica. I risultati mostrano una struttura supportata dall’analisi di Rasch, un’alta coerenza interna (alfa di Cronbach 0,93) e un’affidabilità test-retest eccellente (rho 0,904, p inferiore a 0,001). La validità convergente è stata confermata con la Scala del Benessere Psicologico PWBS-42, con evidenze minime di funzionamento differenziale degli elementi per età e genere. Gli autori attribuiscono allo strumento la capacità di misurare il disagio legato alla dignità nei pazienti cronici e ne indicano la fattibilità per usi ripetuti e longitudinali in clinica e ricerca. Non sono riportate stime o previsioni sull’impatto assistenziale futuro.",
+      "spokenText": "Una ricerca pubblicata su BJPsych Open ha validato una versione breve dell’Inventario della Dignità del Paziente per le malattie croniche, il PDI-CI. Lo studio, condotto tra giugno 2024 e maggio 2025 su 240 pazienti con diverse patologie croniche in Toscana, ha ridotto il questionario originale da 25 a 11 elementi per renderlo meno gravoso nella pratica clinica. I risultati mostrano una struttura supportata dall’analisi di Rasch, un’alta coerenza interna (alfa di Cronbach 0,93) e un’affidabilità test-retest eccellente (rho 0,904, p inferiore a 0,001). La validità convergente è stata confermata con la Scala del Benessere Psicologico PWBS-42, con evidenze minime di funzionamento differenziale degli elementi per età e genere. Gli autori attribuiscono allo strumento la capacità di misurare il disagio legato alla dignità nei pazienti cronici e ne indicano la fattibilità per usi ripetuti e longitudinali in clinica e ricerca. Non sono riportate stime o previsioni sull’impatto assistenziale futuro.",
       "category": "altro",
       "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
       "tags": [
         "altro"
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 57,
+      "estimatedSeconds": 60,
       "source": {
         "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12164?rft_dat=source%3Ddrss"
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12159?rft_dat=source%3Ddrss"
       },
       "analysis": {
-        "mainFact": "Un caso pubblicato su BJPsych Open descrive la gestione multidisciplinare di un paziente con disturbo schizoaffettivo resistente al trattamento che ha sviluppato un pattern di Brugada tipo 1 e crisi epilettiche durante la titolazione di clozapina e litio.",
+        "mainFact": "Uno studio pubblicato su BJPsych Open ha validato una versione ridotta dell’Inventario della Dignità del Paziente per malattie croniche, composta da 11 elementi e testata su 240 pazienti in Toscana tra giugno 2024 e maggio 2025.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Un caso pubblicato su BJPsych Open descrive la gestione multidisciplinare di un paziente con disturbo schizoaffettivo resistente al trattamento che ha sviluppato un pattern di Brugada tipo 1 e crisi epilettiche durante la titolazione di clozapina e litio."
+          "Uno studio pubblicato su BJPsych Open ha validato una versione ridotta dell’Inventario della Dignità del Paziente per malattie croniche, composta da 11 elementi e testata su 240 pazienti in Toscana tra giugno 2024 e maggio 2025."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "1"
+          "11",
+          "240",
+          "2024",
+          "2025"
         ]
       }
     },
     {
-      "id": "story-2460349b44ece6a0",
-      "title": "ECDC: crescono i virus respiratori in Europa, attenzione alle feste",
-      "summary": "L'ECDC segnala l'aumento di influenza, COVID-19 e RSV in Europa e invita a misure preventive per proteggere i più vulnerabili e ridurre la pressione sugli ospedali durante le festività.",
-      "content": "L'European Centre for Disease Prevention and Control lancia un allarme per la crescita delle infezioni respiratorie in Europa. I casi di influenza stanno aumentando in modo costante in tutta l'area UE/SEE, mentre l'attività del COVID-19 cresce in alcuni Paesi e i casi di RSV, il virus sinciziale, iniziano a salire, in particolare tra i bambini piccoli. Al momento, l'impatto su ricoveri ospedalieri e mortalità resta limitato, ma l'ECDC avverte che l'attuale aumento della trasmissione, unito ai ritrovi sociali e familiari delle festività, potrebbe portare a un incremento dei ricoveri nelle prossime settimane, esercitando pressione sui sistemi sanitari. L'agenzia sottolinea che la vaccinazione resta la misura più efficace contro le forme gravi di influenza e COVID-19, invitando le persone idonee, specialmente quelle a maggior rischio, a vaccinarsi senza indugio. Viene raccomandata anche l'immunizzazione dei bambini contro l'influenza e la protezione dei neonati contro il RSV tramite anticorpi monoclonali o vaccinazione materno nel terzo trimestre. Per ridurre i contagi, l'ECDC suggerisce di rafforzare le misure di controllo delle infezioni negli studi medici, negli ospedali e nelle case di cura, inclusi l'isolamento precoce dei pazienti sintomatici e l'uso di dispositivi di protezione. A livello generale, si raccomanda igiene delle mani e respiratoria, restare a casa in caso di malattia e garantire un'adeguata ventilazione degli ambienti chiusi. L'ECDC precisa che è ancora troppo presto per prevedere la gravità complessiva di questa stagione influenzale.",
-      "spokenText": "L'European Centre for Disease Prevention and Control lancia un allarme per la crescita delle infezioni respiratorie in Europa. I casi di influenza stanno aumentando in modo costante in tutta l'area UE/SEE, mentre l'attività del COVID-19 cresce in alcuni Paesi e i casi di RSV, il virus sinciziale, iniziano a salire, in particolare tra i bambini piccoli. Al momento, l'impatto su ricoveri ospedalieri e mortalità resta limitato, ma l'ECDC avverte che l'attuale aumento della trasmissione, unito ai ritrovi sociali e familiari delle festività, potrebbe portare a un incremento dei ricoveri nelle prossime settimane, esercitando pressione sui sistemi sanitari. L'agenzia sottolinea che la vaccinazione resta la misura più efficace contro le forme gravi di influenza e COVID-19, invitando le persone idonee, specialmente quelle a maggior rischio, a vaccinarsi senza indugio. Viene raccomandata anche l'immunizzazione dei bambini contro l'influenza e la protezione dei neonati contro il RSV tramite anticorpi monoclonali o vaccinazione materno nel terzo trimestre. Per ridurre i contagi, l'ECDC suggerisce di rafforzare le misure di controllo delle infezioni negli studi medici, negli ospedali e nelle case di cura, inclusi l'isolamento precoce dei pazienti sintomatici e l'uso di dispositivi di protezione. A livello generale, si raccomanda igiene delle mani e respiratoria, restare a casa in caso di malattia e garantire un'adeguata ventilazione degli ambienti chiusi. L'ECDC precisa che è ancora troppo presto per prevedere la gravità complessiva di questa stagione influenzale.",
-      "category": "attualita",
+      "id": "story-6247884297a22869",
+      "title": "Nepal, le conseguenze sanitarie delle inondazioni persistono oltre il ritiro delle acque",
+      "summary": "Le inondazioni di agosto in Nepal hanno distrutto o danneggiato strutture sanitarie e infrastrutture di accesso, compromettendo le cure in aree come Rasuwa, Nuwakot e Dhading, con effetti duraturi sulla salute pubblica.",
+      "content": "Le inondazioni di agosto in Nepal, scatenate dal collasso di un ghiacciaio, continuano a pesare sul sistema sanitario anche dopo il ritiro delle acque. A Rasuwa, tre strutture sanitarie e un centro nascita sono state spazzate via. A Nuwakot, l'ospedale distrettuale è rimasto in piedi, ma il ponte che lo collega al bazar principale è stato trascinato via dalla corrente. A Dhading, il piano inferiore di un ospedale è rimasto sommerso. L'autrice, che ha lavorato come ginecologa in quelle aree per migliorare l'assistenza materna e neonatale, ricorda come la distruzione di strade e strutture sanitarie possa interrompere l'accesso a trattamenti salvavita per intere comunità. L'esperienza del terremoto del 2015 a Sindhupalchowk, dove un team di circa sessanta professionisti sanitari ha trattato circa cinquemila pazienti in cinque giorni dopo il crollo di un centro sanitario, illustra le difficoltà degli interventi di emergenza. Le conseguenze sanitarie di questi eventi non si esauriscono con l'emgenza immediata, ma si protraggono nel tempo, con incertezza sul pieno ripristino dei servizi.",
+      "spokenText": "Le inondazioni di agosto in Nepal, scatenate dal collasso di un ghiacciaio, continuano a pesare sul sistema sanitario anche dopo il ritiro delle acque. A Rasuwa, tre strutture sanitarie e un centro nascita sono state spazzate via. A Nuwakot, l'ospedale distrettuale è rimasto in piedi, ma il ponte che lo collega al bazar principale è stato trascinato via dalla corrente. A Dhading, il piano inferiore di un ospedale è rimasto sommerso. L'autrice, che ha lavorato come ginecologa in quelle aree per migliorare l'assistenza materna e neonatale, ricorda come la distruzione di strade e strutture sanitarie possa interrompere l'accesso a trattamenti salvavita per intere comunità. L'esperienza del terremoto del 2015 a Sindhupalchowk, dove un team di circa sessanta professionisti sanitari ha trattato circa cinquemila pazienti in cinque giorni dopo il crollo di un centro sanitario, illustra le difficoltà degli interventi di emergenza. Le conseguenze sanitarie di questi eventi non si esauriscono con l'emgenza immediata, ma si protraggono nel tempo, con incertezza sul pieno ripristino dei servizi.",
+      "category": "altro",
       "editorialGroup": "salute",
-      "publishedAt": "2026-12-14T11:21:10.000Z",
+      "publishedAt": "2026-12-16T15:21:18.000Z",
       "tags": [
-        "attualita"
+        "altro"
       ],
-      "importance": 85,
+      "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 92,
+      "estimatedSeconds": 66,
       "source": {
-        "name": "ECDC News",
-        "url": "https://www.ecdc.europa.eu/en/news-events/ecdc-urges-preventive-measures-flu-and-other-respiratory-viruses-spread-across-europe"
+        "name": "The BMJ",
+        "url": "http://www.bmj.com/content/395/bmj-2026-101761.short?rss=1"
       },
       "analysis": {
-        "mainFact": "L'ECDC segnala l'aumento di influenza, COVID-19 e RSV in Europa e invita a misure preventive per proteggere i più vulnerabili e ridurre la pressione sugli ospedali durante le festività.",
+        "mainFact": "Le inondazioni di agosto in Nepal hanno distrutto o danneggiato strutture sanitarie e infrastrutture di accesso, compromettendo le cure in aree come Rasuwa, Nuwakot e Dhading, con effetti duraturi sulla salute pubblica.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "L'ECDC segnala l'aumento di influenza, COVID-19 e RSV in Europa e invita a misure preventive per proteggere i più vulnerabili e ridurre la pressione sugli ospedali durante le festività."
+          "Le inondazioni di agosto in Nepal hanno distrutto o danneggiato strutture sanitarie e infrastrutture di accesso, compromettendo le cure in aree come Rasuwa, Nuwakot e Dhading, con effetti duraturi sulla salute pubblica."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "19"
-        ]
+        "numbersAndDates": []
       }
     },
     {
-      "id": "story-ae58946cbaad7089",
-      "title": "IA in sanità: supporto, non sostituto del medico",
-      "summary": "Al congresso Simit di Udine, Raffaele Bruno ha spiegato che l'intelligenza artificiale può aiutare nella diagnosi precoce della sepsi, ma non sostituisce il giudizio clinico, citando la scarsa qualità degli studi disponibili.",
-      "content": "L'intelligenza artificiale può supportare i professionisti sanitari, ma non sostituire il giudizio clinico. È quanto emerso al 25mo Congresso nazionale della Società Italiana di Malattie Infettive e Tropicali, concluso a Udine. A intervenire è stato Raffaele Bruno, professore ordinario di Malattie Infettive all'Università di Pavia. Secondo l'esperto, l'IA può raccogliere informazioni, proporre diagnosi e segnalare situazioni di allarme, come nel caso della sepsi, un'infezione sistemica spesso legata a batteri resistenti. Tuttavia, l'ultima parola spetta sempre al medico, così come la responsabilità delle scelte terapeutiche. Bruno ha inoltre evidenziato una criticità riguardo le evidenze scientifiche: su 1.524 studi sull'intelligenza artificiale analizzati, soltanto due erano randomizzati. Sebbene la produzione di studi sia passata da 23 a 528 all'anno in dieci anni, l'esperto sottolinea che la quantità non equivale necessariamente a qualità.",
-      "spokenText": "L'intelligenza artificiale può supportare i professionisti sanitari, ma non sostituire il giudizio clinico. È quanto emerso al 25mo Congresso nazionale della Società Italiana di Malattie Infettive e Tropicali, concluso a Udine. A intervenire è stato Raffaele Bruno, professore ordinario di Malattie Infettive all'Università di Pavia. Secondo l'esperto, l'IA può raccogliere informazioni, proporre diagnosi e segnalare situazioni di allarme, come nel caso della sepsi, un'infezione sistemica spesso legata a batteri resistenti. Tuttavia, l'ultima parola spetta sempre al medico, così come la responsabilità delle scelte terapeutiche. Bruno ha inoltre evidenziato una criticità riguardo le evidenze scientifiche: su 1.524 studi sull'intelligenza artificiale analizzati, soltanto due erano randomizzati. Sebbene la produzione di studi sia passata da 23 a 528 all'anno in dieci anni, l'esperto sottolinea che la quantità non equivale necessariamente a qualità.",
+      "id": "story-15d1fba59ffb8ba9",
+      "title": "Tumori, sale la sopravvivenza ma restano sfide su prevenzione e pancreas",
+      "summary": "Secondo il rapporto 'I numeri del cancro in Italia 2026', la sopravvivenza a cinque anni migliora per donne e uomini, mentre il numero di nuovi casi resta stabile tra 362mila e 390mila. Aumentano però melanomi e tumore al pancreas, quest'ultimo con tassi di guarigione ancora sotto il 30%.",
+      "content": "Migliora in Italia la sopravvivenza dopo una diagnosi di tumore. Secondo il rapporto 'I numeri del cancro in Italia 2026', presentato oggi e giunto alla sedicesima edizione, il 71,3% delle donne e il 67% degli uomini sono vivi a cinque anni dalla malattia, rispetto rispettivamente al 69,1% e al 64,3% del 2008. In totale, 3,8 milioni di cittadini convivono oggi con la scoperta del cancro, contro i 2,6 milioni del 2010. Il numero assoluto di nuovi casi resta stabile, compreso in una forbice tra 362mila e 390mila diagnosi nel 2026. Il tumore più frequente si conferma quello al seno, con 56.300 nuovi casi, seguito da polmone, colon-retto, prostata e vescica. Il rapporto, frutto del lavoro di Aiom, Airtum, Fondazione Aiom, Osservatorio Nazionale Screening, Passi, Passi d'Argento e Siapec-Iap, segnala però un aumento importante di melanomi e cancro al pancreas. I tassi di sopravvivenza a cinque anni superano il 75% per diversi tumori, tra cui prostata, testicoli, seno, endometrio, tiroide, vescica, melanoma e linfoma di Hodgkin. Al contrario, tumori del sistema nervoso, fegato e pancreas restano sotto il 30%. Massimo Di Maio, presidente Aiom, sottolinea che l'incidenza tende a stabilizzarsi e che terapie più efficaci possono ridurre le ospedalizzazioni e favorire il reinserimento al lavoro, ma i pazienti che convivono con la malattia in forma cronica rappresentano una sfida prolungata per il Servizio sanitario nazionale. Fabrizio Stracci, presidente Airtum, evidenzia le disparità tra neoplasie. Il rapporto indica inoltre che resta molta strada da percorrere sulla prevenzione primaria: il 23% degli adulti fuma, il 32% è in sovrappeso, il 10% obeso, il 57% consuma alcol e il 26% è sedentario.",
+      "spokenText": "Migliora in Italia la sopravvivenza dopo una diagnosi di tumore. Secondo il rapporto 'I numeri del cancro in Italia 2026', presentato oggi e giunto alla sedicesima edizione, il 71,3% delle donne e il 67% degli uomini sono vivi a cinque anni dalla malattia, rispetto rispettivamente al 69,1% e al 64,3% del 2008. In totale, 3,8 milioni di cittadini convivono oggi con la scoperta del cancro, contro i 2,6 milioni del 2010. Il numero assoluto di nuovi casi resta stabile, compreso in una forbice tra 362mila e 390mila diagnosi nel 2026. Il tumore più frequente si conferma quello al seno, con 56.300 nuovi casi, seguito da polmone, colon-retto, prostata e vescica. Il rapporto, frutto del lavoro di Aiom, Airtum, Fondazione Aiom, Osservatorio Nazionale Screening, Passi, Passi d'Argento e Siapec-Iap, segnala però un aumento importante di melanomi e cancro al pancreas. I tassi di sopravvivenza a cinque anni superano il 75% per diversi tumori, tra cui prostata, testicoli, seno, endometrio, tiroide, vescica, melanoma e linfoma di Hodgkin. Al contrario, tumori del sistema nervoso, fegato e pancreas restano sotto il 30%. Massimo Di Maio, presidente Aiom, sottolinea che l'incidenza tende a stabilizzarsi e che terapie più efficaci possono ridurre le ospedalizzazioni e favorire il reinserimento al lavoro, ma i pazienti che convivono con la malattia in forma cronica rappresentano una sfida prolungata per il Servizio sanitario nazionale. Fabrizio Stracci, presidente Airtum, evidenzia le disparità tra neoplasie. Il rapporto indica inoltre che resta molta strada da percorrere sulla prevenzione primaria: il 23% degli adulti fuma, il 32% è in sovrappeso, il 10% obeso, il 57% consuma alcol e il 26% è sedentario.",
       "category": "salute",
       "editorialGroup": "salute",
-      "publishedAt": "2026-12-15T16:33:02.000Z",
+      "publishedAt": "2026-12-16T15:50:06.000Z",
       "tags": [
         "salute"
       ],
       "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 52,
+      "estimatedSeconds": 108,
       "source": {
         "name": "ANSA Salute",
-        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/15/da-diagnosi-a-sepsi-lia-aiuta-ma-non-sostituisce-il-giudizio-clinico_625b12f4-1257-4b29-bde7-e67c26d1fca8.html"
+        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/16/tumori-migliora-la-sopravvivenza-con-71-donne-e-67-uomini-vivi-dopo-5-anni_3272e786-7ece-4356-97b9-27b9ab3a18ef.html"
       },
       "analysis": {
-        "mainFact": "Al congresso Simit di Udine, Raffaele Bruno ha spiegato che l'intelligenza artificiale può aiutare nella diagnosi precoce della sepsi, ma non sostituisce il giudizio clinico, citando la scarsa qualità degli studi disponibili.",
+        "mainFact": "Secondo il rapporto 'I numeri del cancro in Italia 2026', la sopravvivenza a cinque anni migliora per donne e uomini, mentre il numero di nuovi casi resta stabile tra 362mila e 390mila. Aumentano però melanomi e tumore al pancreas, quest'ultimo con tassi di guarigione ancora sotto il 30%.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Al congresso Simit di Udine, Raffaele Bruno ha spiegato che l'intelligenza artificiale può aiutare nella diagnosi precoce della sepsi, ma non sostituisce il giudizio clinico, citando la scarsa qualità degli studi disponibili."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": []
-      }
-    },
-    {
-      "id": "story-69e820076c7303e4",
-      "title": "I serpenti a sonagli hanno personalità individuali",
-      "summary": "Uno studio dell'Università di Loma Linda pubblicato su Frontiers in Ethology mostra che i serpenti a sonaglio del Pacifico meridionale mantengono nel tempo attitudini individuali diverse nella tendenza a mordere e nella quantità di veleno utilizzata, indipendentemente dalla taglia.",
-      "content": "Uno studio dell'Università di Loma Linda, pubblicato sulla rivista Frontiers in Ethology, suggerisce che anche i serpenti a sonagli abbiano una personalità individuale. I ricercatori hanno testato 48 esemplari di serpente a sonaglio del Pacifico meridionale, 35 adulti catturati in natura e 13 giovani nati in cattività, sottoponendoli a tre prove a distanza di due settimane l'una dall'altra. In ogni sessione, gli animali venivano inseriti in un tubo e indotti a mordere un contenitore per raccogliere il veleno. Gli studiosi hanno osservato quanti attacchi ogni serpente tentava, se mordeva il contenitore, quanti schizzi di veleno emetteva e in quale quantità totale. I risultati mostrano che tutti i comportamenti valutati sono moderatamente ripetibili: ogni individuo tende a comportarsi in modo simile da una prova all'altra. Il sesso non ha influenzato significativamente i dati, mentre la taglia incide sulla quantità di veleno emesso, ma le differenze individuali restano visibili anche tenendo conto di questo fattore. Secondo gli autori, la probabilità di mordere e la dose di veleno utilizzata dipenderebbero almeno in parte da differenze comportamentali stabili. Poiché il veleno è una difesa costosa, gli studiosi ipotizzano che anche la personalità possa essere plasmata dalla selezione naturale, con possibili conseguenze sulla capacità di sopravvivere e riprodursi. I ricercatori avvertono però che il contesto era artificiale e stressante, e che i comportamenti osservati potrebbero non corrispondere pienamente a quelli in natura.",
-      "spokenText": "Uno studio dell'Università di Loma Linda, pubblicato sulla rivista Frontiers in Ethology, suggerisce che anche i serpenti a sonagli abbiano una personalità individuale. I ricercatori hanno testato 48 esemplari di serpente a sonaglio del Pacifico meridionale, 35 adulti catturati in natura e 13 giovani nati in cattività, sottoponendoli a tre prove a distanza di due settimane l'una dall'altra. In ogni sessione, gli animali venivano inseriti in un tubo e indotti a mordere un contenitore per raccogliere il veleno. Gli studiosi hanno osservato quanti attacchi ogni serpente tentava, se mordeva il contenitore, quanti schizzi di veleno emetteva e in quale quantità totale. I risultati mostrano che tutti i comportamenti valutati sono moderatamente ripetibili: ogni individuo tende a comportarsi in modo simile da una prova all'altra. Il sesso non ha influenzato significativamente i dati, mentre la taglia incide sulla quantità di veleno emesso, ma le differenze individuali restano visibili anche tenendo conto di questo fattore. Secondo gli autori, la probabilità di mordere e la dose di veleno utilizzata dipenderebbero almeno in parte da differenze comportamentali stabili. Poiché il veleno è una difesa costosa, gli studiosi ipotizzano che anche la personalità possa essere plasmata dalla selezione naturale, con possibili conseguenze sulla capacità di sopravvivere e riprodursi. I ricercatori avvertono però che il contesto era artificiale e stressante, e che i comportamenti osservati potrebbero non corrispondere pienamente a quelli in natura.",
-      "category": "scienza",
-      "editorialGroup": "scienza",
-      "publishedAt": "2026-12-06T15:54:06.000Z",
-      "tags": [
-        "scienza"
-      ],
-      "importance": 100,
-      "mustInclude": false,
-      "estimatedSeconds": 91,
-      "source": {
-        "name": "Il Bo Live",
-        "url": "https://ilbolive.unipd.it/it/news/scienza-ricerca/serpenti-a-sonagli-personalita-individuali-veleno-studio-etologia"
-      },
-      "analysis": {
-        "mainFact": "Uno studio dell'Università di Loma Linda pubblicato su Frontiers in Ethology mostra che i serpenti a sonaglio del Pacifico meridionale mantengono nel tempo attitudini individuali diverse nella tendenza a mordere e nella quantità di veleno utilizzata, indipendentemente dalla taglia.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Uno studio dell'Università di Loma Linda pubblicato su Frontiers in Ethology mostra che i serpenti a sonaglio del Pacifico meridionale mantengono nel tempo attitudini individuali diverse nella tendenza a mordere e nella quantità di veleno utilizzata, indipendentemente dalla taglia."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": []
-      }
-    },
-    {
-      "id": "story-0f394f2ace956de5",
-      "title": "Il buco nell’Artico: senza le stazioni russe i dati si dimezzano",
-      "summary": "Uno studio pubblicato su Nature Climate Change nel 2024 mostra che l’esclusione delle 17 stazioni di ricerca russe dalla rete INTERACT crea un vuoto osservativo in Siberia, rendendo più difficili le stime sulla biomassa vegetale e sul rilascio di carbonio dal permafrost.",
-      "content": "C’è un buco nell’Artico, ma non nel ghiaccio: è nella mappa della ricerca scientifica. Dal 2022, dopo l’invasione russa dell’Ucraina, le 17 stazioni di ricerca russe sono uscite dalla rete internazionale INTERACT, che monitora gli ecosistemi terrestri a nord del 59° parallelo. Un gruppo di ricercatori, guidato da Efrén López-Blanco dell’Università di Aarhus, ha confrontato i dati raccolti con tutte e sessanta le stazioni e quelli ottenuti escludendo quelle russe. I risultati, pubblicati nel 2024 su Nature Climate Change, rivelano uno scarto significativo. Per quanto riguarda la biomassa vegetale, la distanza tra il quadro parziale e quello complessivo dell’Artico è diventata grande quanto il cambiamento previsto dai modelli per i prossimi quasi ottant’anni in uno scenario ad alte emissioni. Il problema è particolarmente critico in Siberia, dove si concentra gran parte del carbonio artico. Quando il permafrost si disgelo, parte di questo carbonio può tornare nell’atmosfera sotto forma di anidride carbonica o metano, ma senza osservazioni sul posto è più difficile stimare quanto ne verrà rilasciato e quanto contribuirà al riscaldamento globale. Lo studio segnala anche una frattura nella cooperazione scientifica: il Consiglio Artico ha sospeso i progetti che coinvolgono la Russia, mettendo a rischio il monitoraggio di una regione chiave per il clima del pianeta.",
-      "spokenText": "C’è un buco nell’Artico, ma non nel ghiaccio: è nella mappa della ricerca scientifica. Dal 2022, dopo l’invasione russa dell’Ucraina, le 17 stazioni di ricerca russe sono uscite dalla rete internazionale INTERACT, che monitora gli ecosistemi terrestri a nord del 59° parallelo. Un gruppo di ricercatori, guidato da Efrén López-Blanco dell’Università di Aarhus, ha confrontato i dati raccolti con tutte e sessanta le stazioni e quelli ottenuti escludendo quelle russe. I risultati, pubblicati nel 2024 su Nature Climate Change, rivelano uno scarto significativo. Per quanto riguarda la biomassa vegetale, la distanza tra il quadro parziale e quello complessivo dell’Artico è diventata grande quanto il cambiamento previsto dai modelli per i prossimi quasi ottant’anni in uno scenario ad alte emissioni. Il problema è particolarmente critico in Siberia, dove si concentra gran parte del carbonio artico. Quando il permafrost si disgelo, parte di questo carbonio può tornare nell’atmosfera sotto forma di anidride carbonica o metano, ma senza osservazioni sul posto è più difficile stimare quanto ne verrà rilasciato e quanto contribuirà al riscaldamento globale. Lo studio segnala anche una frattura nella cooperazione scientifica: il Consiglio Artico ha sospeso i progetti che coinvolgono la Russia, mettendo a rischio il monitoraggio di una regione chiave per il clima del pianeta.",
-      "category": "scienza",
-      "editorialGroup": "scienza",
-      "publishedAt": "2026-12-10T07:00:00.000Z",
-      "tags": [
-        "scienza"
-      ],
-      "importance": 82,
-      "mustInclude": false,
-      "estimatedSeconds": 83,
-      "source": {
-        "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it/articoli/buco-artico-stazioni-ricerca-russe/"
-      },
-      "analysis": {
-        "mainFact": "Uno studio pubblicato su Nature Climate Change nel 2024 mostra che l’esclusione delle 17 stazioni di ricerca russe dalla rete INTERACT crea un vuoto osservativo in Siberia, rendendo più difficili le stime sulla biomassa vegetale e sul rilascio di carbonio dal permafrost.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Uno studio pubblicato su Nature Climate Change nel 2024 mostra che l’esclusione delle 17 stazioni di ricerca russe dalla rete INTERACT crea un vuoto osservativo in Siberia, rendendo più difficili le stime sulla biomassa vegetale e sul rilascio di carbonio dal permafrost."
+          "Secondo il rapporto 'I numeri del cancro in Italia 2026', la sopravvivenza a cinque anni migliora per donne e uomini, mentre il numero di nuovi casi resta stabile tra 362mila e 390mila. Aumentano però melanomi e tumore al pancreas, quest'ultimo con tassi di guarigione ancora sotto il 30%."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "2024",
-          "17"
+          "2026",
+          "30"
         ]
       }
     },
     {
-      "id": "story-7be843758cc5f7c8",
-      "title": "Borse in rosso, rally di Natale a rischio",
-      "summary": "Le Borse europee e Wall Street chiudono in calo, con Milano tra le peggiori, mentre i dati sull'inflazione e le prossime decisioni di Fed, Bce, BoE e BoJ mantengono i mercati volatili.",
-      "content": "Le Borse europee chiudono in rosso, mettendo a rischio il tradizionale rally di Natale. A Piazza Affari il Ftse Mib cede l'1,1%, zavorrato da banche, titoli oil e Stellantis, che tocca il minimo storico di 2,7810 euro e segna un calo da inizio anno intorno al 70%. Anche Parigi e Francoforte perdono l'1,1%, Madrid lo 0,6%. A Wall Street il Dow Jones cede l'1,62%, il Nasdaq lo 0,87% e l'S&P 500 l'1,30%. I conti positivi di Oracle non bastano a rassicurare gli investitori sull'intelligenza artificiale, mentre Nvidia scivola ai minimi da un anno e mezzo. Sul fronte macro, i prezzi alla produzione negli Stati Uniti sono calati dello 0,1% a novembre, ma l'aumento del costo dei servizi suggerisce che l'inflazione potrebbe restare elevata, rafforzando le attese di ulteriori rialzi dei tassi da parte della Fed. La settimana sarà decisiva anche per le decisioni di Bce, Bank of England e Bank of Japan. Il petrolio Brent scende ai minimi da agosto a 82,97 dollari, mentre il bitcoin resta sotto quota 45mila dollari.",
-      "spokenText": "Le Borse europee chiudono in rosso, mettendo a rischio il tradizionale rally di Natale. A Piazza Affari il Ftse Mib cede l'1,1%, zavorrato da banche, titoli oil e Stellantis, che tocca il minimo storico di 2,7810 euro e segna un calo da inizio anno intorno al 70%. Anche Parigi e Francoforte perdono l'1,1%, Madrid lo 0,6%. A Wall Street il Dow Jones cede l'1,62%, il Nasdaq lo 0,87% e l'S&P 500 l'1,30%. I conti positivi di Oracle non bastano a rassicurare gli investitori sull'intelligenza artificiale, mentre Nvidia scivola ai minimi da un anno e mezzo. Sul fronte macro, i prezzi alla produzione negli Stati Uniti sono calati dello 0,1% a novembre, ma l'aumento del costo dei servizi suggerisce che l'inflazione potrebbe restare elevata, rafforzando le attese di ulteriori rialzi dei tassi da parte della Fed. La settimana sarà decisiva anche per le decisioni di Bce, Bank of England e Bank of Japan. Il petrolio Brent scende ai minimi da agosto a 82,97 dollari, mentre il bitcoin resta sotto quota 45mila dollari.",
+      "id": "story-610e8a2b0c9d5f4d",
+      "title": "Corte Ue: chi riceve un no da un algoritmo ha diritto a una spiegazione comprensibile",
+      "summary": "La Corte di giustizia dell’Unione europea ha stabilito che chi viene scartato da una decisione automatizzata, come un prestito negato, ha diritto a informazioni significative sulla logica usata, non solo a formule matematiche. Una ricerca del Cnr analizza come questa regola si applichi anche all’intelligenza artificiale e ai suoi limiti.",
+      "content": "Una persona chiede un prestito e riceve un rifiuto secco, deciso da un algoritmo. Ha diritto di sapere perché? Per la Corte di giustizia dell’Unione europea, sì. La sentenza nasce dal caso Dun & Bradstreet Austria, in cui un operatore telefonico aveva rifiutato un contratto sulla base di una valutazione automatizzata della solvibilità. La Corte ha interpretato il regolamento europeo sulla protezione dei dati personali, il Gdpr, riconoscendo un vero e proprio diritto alla spiegazione. Non basta comunicare una formula matematica complessa né elencare tutte le fasi del processo. Occorre spiegare in modo comprensibile quali procedure e principi sono stati applicati ai dati personali per ottenere quel risultato. Lo scopo è permettere alla persona di esercitare le garanzie previste dall’articolo 22 del Gdpr: l’intervento umano, la possibilità di esprimere la propria opinione e il diritto di contestare la decisione. Una ricerca del Consiglio nazionale delle ricerche analizza questa pronuncia e le sue conseguenze. Il tema diventa ancora più rilevante passando dalle decisioni automatizzate a quelle mediate dall’intelligenza artificiale, sistemi con diversi livelli di autonomia e capacità inferenziali. Più il sistema è autonomo, più difficile può essere ricostruire il suo contributo alla decisione e renderla giuridicamente controllabile. Il Cnr sottolinea che spiegare non basta per contestare: servono anche strumenti giuridici per chiedere il riesame o la correzione. Nell’AI Act europeo, l’articolo 86 riconosce il diritto alla spiegazione per i sistemi ad alto rischio, ma non attribuisce da solo poteri di interlocuzione o correzione. Quella spiegazione resta quindi il presupposto conoscitivo per ogni eventuale contestazione, non un rimedio capace di modificare la decisione di per sé.",
+      "spokenText": "Una persona chiede un prestito e riceve un rifiuto secco, deciso da un algoritmo. Ha diritto di sapere perché? Per la Corte di giustizia dell’Unione europea, sì. La sentenza nasce dal caso Dun & Bradstreet Austria, in cui un operatore telefonico aveva rifiutato un contratto sulla base di una valutazione automatizzata della solvibilità. La Corte ha interpretato il regolamento europeo sulla protezione dei dati personali, il Gdpr, riconoscendo un vero e proprio diritto alla spiegazione. Non basta comunicare una formula matematica complessa né elencare tutte le fasi del processo. Occorre spiegare in modo comprensibile quali procedure e principi sono stati applicati ai dati personali per ottenere quel risultato. Lo scopo è permettere alla persona di esercitare le garanzie previste dall’articolo 22 del Gdpr: l’intervento umano, la possibilità di esprimere la propria opinione e il diritto di contestare la decisione. Una ricerca del Consiglio nazionale delle ricerche analizza questa pronuncia e le sue conseguenze. Il tema diventa ancora più rilevante passando dalle decisioni automatizzate a quelle mediate dall’intelligenza artificiale, sistemi con diversi livelli di autonomia e capacità inferenziali. Più il sistema è autonomo, più difficile può essere ricostruire il suo contributo alla decisione e renderla giuridicamente controllabile. Il Cnr sottolinea che spiegare non basta per contestare: servono anche strumenti giuridici per chiedere il riesame o la correzione. Nell’AI Act europeo, l’articolo 86 riconosce il diritto alla spiegazione per i sistemi ad alto rischio, ma non attribuisce da solo poteri di interlocuzione o correzione. Quella spiegazione resta quindi il presupposto conoscitivo per ogni eventuale contestazione, non un rimedio capace di modificare la decisione di per sé.",
       "category": "tecnologia",
-      "editorialGroup": "finanza",
-      "publishedAt": "2026-12-15T06:24:00.000Z",
+      "editorialGroup": "scienza",
+      "publishedAt": "2026-12-16T07:00:00.000Z",
       "tags": [
         "tecnologia"
       ],
       "importance": 55,
       "mustInclude": false,
-      "estimatedSeconds": 69,
+      "estimatedSeconds": 106,
       "source": {
-        "name": "Il Sole 24 Ore - Finanza",
-        "url": "https://www.ilsole24ore.com/art/borsa-ultime-notizie-indici-martedi-19-dicembre-2026-AJiRWWmC"
+        "name": "Scienza in rete",
+        "url": "https://www.scienzainrete.it/articoli/quando-decide-diritto-sapere-perche/"
       },
       "analysis": {
-        "mainFact": "Le Borse europee e Wall Street chiudono in calo, con Milano tra le peggiori, mentre i dati sull'inflazione e le prossime decisioni di Fed, Bce, BoE e BoJ mantengono i mercati volatili.",
+        "mainFact": "La Corte di giustizia dell’Unione europea ha stabilito che chi viene scartato da una decisione automatizzata, come un prestito negato, ha diritto a informazioni significative sulla logica usata, non solo a formule matematiche. Una ricerca del Cnr analizza come questa regola si applichi anche all’intelligenza artificiale e ai suoi limiti.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Le Borse europee e Wall Street chiudono in calo, con Milano tra le peggiori, mentre i dati sull'inflazione e le prossime decisioni di Fed, Bce, BoE e BoJ mantengono i mercati volatili."
+          "La Corte di giustizia dell’Unione europea ha stabilito che chi viene scartato da una decisione automatizzata, come un prestito negato, ha diritto a informazioni significative sulla logica usata, non solo a formule matematiche. Una ricerca del Cnr analizza come questa regola si applichi anche all’intelligenza artificiale e ai suoi limiti."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
@@ -225,35 +172,101 @@
       }
     },
     {
-      "id": "story-d7c932dc7caaa1cd",
-      "title": "BCE: scelti i nuovi vertici per il 2027",
-      "summary": "Il Consiglio direttivo della BCE non ha sollevato obiezioni sulle candidature di Pablo Hernández de Cos, Laurence Boone e Markus K. Brunnermeier per la presidenza e due posti nel Comitato esecutivo, con mandati di otto anni non rinnovabili a partire dal 2027.",
-      "content": "Il Consiglio direttivo della Banca centrale europea ha espresso parere favorevole sulle proposte del Consiglio dell'Unione europea per il rinnovo dei vertici dell'istituto. I candidati sono Pablo Hernández de Cos, attuale direttore generale della Banca per i regolamenti internazionali, Laurence Boone, responsabile di Santander Corporate and Investment Banking France, e Markus K. Brunnermeier, professore di economia a Princeton. Secondo la BCE, tutti e tre possiedono la riconosciuta competenza e l'esperienza professionale in materia monetaria o bancaria prevista dal trattato sul funzionamento dell'Unione europea. I pareri del Consiglio direttivo, insieme a quelli del Parlamento europeo, saranno trasmessi al Consiglio europeo, che procederà alle nomine definitive. Pablo Hernández de Cos assumerà la presidenza l'8 febbraio 2027, subito dopo l'uscita di Christine Lagarde. Laurence Boone entrerà nel Comitato esecutivo il 4 gennaio 2027, mentre Markus K. Brunnermeier inizierà il 1 giugno 2027. Tutti e tre avranno un mandato di otto anni, non rinnovabile. I documenti saranno pubblicati nella Gazzetta ufficiale dell'Unione europea e sul sito della BCE in tutte le lingue ufficiali.",
-      "spokenText": "Il Consiglio direttivo della Banca centrale europea ha espresso parere favorevole sulle proposte del Consiglio dell'Unione europea per il rinnovo dei vertici dell'istituto. I candidati sono Pablo Hernández de Cos, attuale direttore generale della Banca per i regolamenti internazionali, Laurence Boone, responsabile di Santander Corporate and Investment Banking France, e Markus K. Brunnermeier, professore di economia a Princeton. Secondo la BCE, tutti e tre possiedono la riconosciuta competenza e l'esperienza professionale in materia monetaria o bancaria prevista dal trattato sul funzionamento dell'Unione europea. I pareri del Consiglio direttivo, insieme a quelli del Parlamento europeo, saranno trasmessi al Consiglio europeo, che procederà alle nomine definitive. Pablo Hernández de Cos assumerà la presidenza l'8 febbraio 2027, subito dopo l'uscita di Christine Lagarde. Laurence Boone entrerà nel Comitato esecutivo il 4 gennaio 2027, mentre Markus K. Brunnermeier inizierà il 1 giugno 2027. Tutti e tre avranno un mandato di otto anni, non rinnovabile. I documenti saranno pubblicati nella Gazzetta ufficiale dell'Unione europea e sul sito della BCE in tutte le lingue ufficiali.",
+      "id": "story-bae6671d5af9c3cb",
+      "title": "Europa lancia il proprio programma di volo umano nello spazio",
+      "summary": "I ministri degli Stati membri dell'ESA hanno approvato a Roma il 15 dicembre la creazione di una capacità europea indipendente per trasportare astronauti in orbita, stanziando 100 milioni di euro e stimando un costo totale di circa 10 miliardi, con la prima missione europea autonoma prevista entro 10 anni.",
+      "content": "I ministri degli Stati membri dell'Agenzia Spaziale Europea, riuniti a Roma il 15 dicembre, hanno votato per la prima volta a favore della creazione di una capacità europea indipendente per trasportare astronauti regolarmente da e verso l'orbita. Finora l'Europa ha dovuto affidarsi a Stati Uniti e Russia per lanciare i propri astronauti. Il direttore generale dell'ESA, Josef Aschbacher, ha definito la decisione un momento storico. I ministri hanno riallocato 100 milioni di euro verso questo obiettivo, oltre a 100 milioni per missioni robotiche lunari e 60 milioni per il programma Artemis della NASA. Secondo le stime dell'ESA, sviluppare la capacità di inviare esseri umani nello spazio costerà circa 10 miliardi di euro e includerà lo sviluppo di un nuovo veicolo con equipaggio e dei relativi sistemi di sicurezza. La prima missione europea solo europea è attesa entro dieci anni, una stima definita prudente dallo stesso Aschbacher. Il veicolo si baserà sulla capacità di lancio del razzo Ariane 6, entrato in servizio nel 2024. La destinazione finale non è ancora chiara: dalla fine del 2030 la NASA prevede di dismettere la Stazione Spaziale Internazionale, e le opzioni potrebbero includere una stazione privata in orbita bassa, una stazione europea o persino una indiana, sebbene nessuna di queste esista ancora. Il voto rappresenta il primo passo: l'ESA dovrà ora avviare lo sviluppo, e i ministri voteranno sul finanziamento completo della proposta alla prossima riunione ministeriale prevista per il 2028.",
+      "spokenText": "I ministri degli Stati membri dell'Agenzia Spaziale Europea, riuniti a Roma il 15 dicembre, hanno votato per la prima volta a favore della creazione di una capacità europea indipendente per trasportare astronauti regolarmente da e verso l'orbita. Finora l'Europa ha dovuto affidarsi a Stati Uniti e Russia per lanciare i propri astronauti. Il direttore generale dell'ESA, Josef Aschbacher, ha definito la decisione un momento storico. I ministri hanno riallocato 100 milioni di euro verso questo obiettivo, oltre a 100 milioni per missioni robotiche lunari e 60 milioni per il programma Artemis della NASA. Secondo le stime dell'ESA, sviluppare la capacità di inviare esseri umani nello spazio costerà circa 10 miliardi di euro e includerà lo sviluppo di un nuovo veicolo con equipaggio e dei relativi sistemi di sicurezza. La prima missione europea solo europea è attesa entro dieci anni, una stima definita prudente dallo stesso Aschbacher. Il veicolo si baserà sulla capacità di lancio del razzo Ariane 6, entrato in servizio nel 2024. La destinazione finale non è ancora chiara: dalla fine del 2030 la NASA prevede di dismettere la Stazione Spaziale Internazionale, e le opzioni potrebbero includere una stazione privata in orbita bassa, una stazione europea o persino una indiana, sebbene nessuna di queste esista ancora. Il voto rappresenta il primo passo: l'ESA dovrà ora avviare lo sviluppo, e i ministri voteranno sul finanziamento completo della proposta alla prossima riunione ministeriale prevista per il 2028.",
       "category": "altro",
-      "editorialGroup": "finanza",
-      "publishedAt": "2026-12-14T15:00:00.000Z",
+      "editorialGroup": "scienza",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
       "tags": [
         "altro"
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 68,
+      "estimatedSeconds": 95,
       "source": {
-        "name": "Banca Centrale Europea",
-        "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
+        "name": "Nature",
+        "url": "https://www.nature.com/articles/d41586-026-04137-1"
       },
       "analysis": {
-        "mainFact": "Il Consiglio direttivo della BCE non ha sollevato obiezioni sulle candidature di Pablo Hernández de Cos, Laurence Boone e Markus K. Brunnermeier per la presidenza e due posti nel Comitato esecutivo, con mandati di otto anni non rinnovabili a partire dal 2027.",
+        "mainFact": "I ministri degli Stati membri dell'ESA hanno approvato a Roma il 15 dicembre la creazione di una capacità europea indipendente per trasportare astronauti in orbita, stanziando 100 milioni di euro e stimando un costo totale di circa 10 miliardi, con la prima missione europea autonoma prevista entro 10 anni.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Il Consiglio direttivo della BCE non ha sollevato obiezioni sulle candidature di Pablo Hernández de Cos, Laurence Boone e Markus K. Brunnermeier per la presidenza e due posti nel Comitato esecutivo, con mandati di otto anni non rinnovabili a partire dal 2027."
+          "I ministri degli Stati membri dell'ESA hanno approvato a Roma il 15 dicembre la creazione di una capacità europea indipendente per trasportare astronauti in orbita, stanziando 100 milioni di euro e stimando un costo totale di circa 10 miliardi, con la prima missione europea autonoma prevista entro 10 anni."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "2027"
+          "15",
+          "100",
+          "10"
         ]
+      }
+    },
+    {
+      "id": "story-c3b2cf27560b90f4",
+      "title": "Inwit verso il delisting: soci in newco e Opa obbligatoria",
+      "summary": "Ardian e Central Tower hanno siglato un accordo vincolante per riunire il 72,09% di Inwit in un unico veicolo, con l'obiettivo di delistare la società entro l'autunno 2027 e lanciare un'Opa obbligatoria sul restante 26,5% del capitale.",
+      "content": "I due principali soci di Inwit, il gruppo francese Ardian e Central Tower Holding, hanno raggiunto un'intesa per riunire le proprie quote in una newco. Insieme detengono già il 72,09% del capitale della società italiana che gestisce le torri per le telecomunicazioni mobili. L'accordo vincolante prevede il conferimento delle azioni entro settembre 2027 e, una volta ottenuti i via libera di Consob e Antitrust, scatterà l'offerta pubblica di acquisto obbligatoria sul restante 26,5% circa. Ai valori attuali di Borsa, il pacchetto vale oltre 1,8 miliardi di euro. L'operazione punta a portare Inwit fuori dal listino di Piazza Affari, con il delisting previsto non prima dell'autunno 2027. Il contesto è segnato dalla crisi dei rapporti con i clienti principali: a marzo, Tim e Fastweb più Vodafone hanno disdetto i contratti di ospitalità sulle torri, mettendo in discussione gli accordi che Inwit ritiene validi fino al 2038. Secondo il Sole 24 Ore, i soci intendono mettere in sicurezza il mercato delle TowerCo in Europa e difendere il valore dell'azienda, penalizzato negli ultimi mesi dall'incertezza sui master service agreement. Inwit è estranea all'accordo e solo dopo l'avvio dell'Opa il consiglio di amministrazione dovrà esprimersi sulla congruità del prezzo per azione.",
+      "spokenText": "I due principali soci di Inwit, il gruppo francese Ardian e Central Tower Holding, hanno raggiunto un'intesa per riunire le proprie quote in una newco. Insieme detengono già il 72,09% del capitale della società italiana che gestisce le torri per le telecomunicazioni mobili. L'accordo vincolante prevede il conferimento delle azioni entro settembre 2027 e, una volta ottenuti i via libera di Consob e Antitrust, scatterà l'offerta pubblica di acquisto obbligatoria sul restante 26,5% circa. Ai valori attuali di Borsa, il pacchetto vale oltre 1,8 miliardi di euro. L'operazione punta a portare Inwit fuori dal listino di Piazza Affari, con il delisting previsto non prima dell'autunno 2027. Il contesto è segnato dalla crisi dei rapporti con i clienti principali: a marzo, Tim e Fastweb più Vodafone hanno disdetto i contratti di ospitalità sulle torri, mettendo in discussione gli accordi che Inwit ritiene validi fino al 2038. Secondo il Sole 24 Ore, i soci intendono mettere in sicurezza il mercato delle TowerCo in Europa e difendere il valore dell'azienda, penalizzato negli ultimi mesi dall'incertezza sui master service agreement. Inwit è estranea all'accordo e solo dopo l'avvio dell'Opa il consiglio di amministrazione dovrà esprimersi sulla congruità del prezzo per azione.",
+      "category": "attualita",
+      "editorialGroup": "finanza",
+      "publishedAt": "2026-12-16T06:05:43.000Z",
+      "tags": [
+        "attualita"
+      ],
+      "importance": 85,
+      "mustInclude": false,
+      "estimatedSeconds": 79,
+      "source": {
+        "name": "Il Sole 24 Ore - Finanza",
+        "url": "https://www.ilsole24ore.com/art/inwit-soci-una-newco-il-delisting-2027-AJd0F6mC"
+      },
+      "analysis": {
+        "mainFact": "Ardian e Central Tower hanno siglato un accordo vincolante per riunire il 72,09% di Inwit in un unico veicolo, con l'obiettivo di delistare la società entro l'autunno 2027 e lanciare un'Opa obbligatoria sul restante 26,5% del capitale.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Ardian e Central Tower hanno siglato un accordo vincolante per riunire il 72,09% di Inwit in un unico veicolo, con l'obiettivo di delistare la società entro l'autunno 2027 e lanciare un'Opa obbligatoria sul restante 26,5% del capitale."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "72,09",
+          "2027",
+          "26,5"
+        ]
+      }
+    },
+    {
+      "id": "story-1dbc6f6efe3cccc7",
+      "title": "Lutnick al Senato sullo scandalo Nvidia e i chip verso la Cina",
+      "summary": "Il segretario al Commercio statunitense Howard Lutnick sarà ascoltato dalla commissione bancaria del Senato sul ruolo del suo dipartimento nello scandalo Nvidia, inclusi i ritardi nel blacklist di Megaspeed e i possibili conflitti d'interesse legati a Cantor Fitzgerald.",
+      "content": "Howard Lutnick, segretario al Commercio degli Stati Uniti, sarà ascoltato giovedì dalla commissione bancaria del Senato per il presunto ruolo del suo dipartimento nello scandalo Nvidia. L'audizione segue quella del presidente di Nvidia, Jensen Huang, sul caso di una presunta spia cinese e sul trasferimento illegale di chip avanzati verso la Cina. I senatori chiederanno perché l'azienda singaporiana Megaspeed non sia stata inserita nella lista nera prima, nonostante il dipartimento la indagasse dal 2024 per presunte violazioni dei controlli all'export. Nvidia ha interrotto le vendite a metà del 2025, ma il blacklist è arrivato solo dopo che sono emersi i rapporti tra un dirigente di Megaspeed e Huang. Secondo i legali del governo statunitense, chip Nvidia sono stati dirottati in Cina attraverso Megaspeed, nonostante il divieto in vigore dal 2022 per le entità cinesi. Huang ha dichiarato di non sapere come sia accaduto. Infine, i parlamentari esamineranno i legami tra Lutnick e Cantor Fitzgerald, società di investimento che detiene azioni Nvidia e che Lutnick ha trasferito ai suoi figli nel 2025. La società ha negato qualsiasi posizione proprietaria rilevante in Nvidia e qualsiasi compenso da parte dell'azienda. I democratici di diverse commissioni congressuali stanno già indagando sulle operazioni di Cantor Fitzgerald.",
+      "spokenText": "Howard Lutnick, segretario al Commercio degli Stati Uniti, sarà ascoltato giovedì dalla commissione bancaria del Senato per il presunto ruolo del suo dipartimento nello scandalo Nvidia. L'audizione segue quella del presidente di Nvidia, Jensen Huang, sul caso di una presunta spia cinese e sul trasferimento illegale di chip avanzati verso la Cina. I senatori chiederanno perché l'azienda singaporiana Megaspeed non sia stata inserita nella lista nera prima, nonostante il dipartimento la indagasse dal 2024 per presunte violazioni dei controlli all'export. Nvidia ha interrotto le vendite a metà del 2025, ma il blacklist è arrivato solo dopo che sono emersi i rapporti tra un dirigente di Megaspeed e Huang. Secondo i legali del governo statunitense, chip Nvidia sono stati dirottati in Cina attraverso Megaspeed, nonostante il divieto in vigore dal 2022 per le entità cinesi. Huang ha dichiarato di non sapere come sia accaduto. Infine, i parlamentari esamineranno i legami tra Lutnick e Cantor Fitzgerald, società di investimento che detiene azioni Nvidia e che Lutnick ha trasferito ai suoi figli nel 2025. La società ha negato qualsiasi posizione proprietaria rilevante in Nvidia e qualsiasi compenso da parte dell'azienda. I democratici di diverse commissioni congressuali stanno già indagando sulle operazioni di Cantor Fitzgerald.",
+      "category": "tecnologia",
+      "editorialGroup": "finanza",
+      "publishedAt": "2026-12-16T14:30:12.000Z",
+      "tags": [
+        "tecnologia"
+      ],
+      "importance": 55,
+      "mustInclude": false,
+      "estimatedSeconds": 81,
+      "source": {
+        "name": "BBC News - Business",
+        "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
+      },
+      "analysis": {
+        "mainFact": "Il segretario al Commercio statunitense Howard Lutnick sarà ascoltato dalla commissione bancaria del Senato sul ruolo del suo dipartimento nello scandalo Nvidia, inclusi i ritardi nel blacklist di Megaspeed e i possibili conflitti d'interesse legati a Cantor Fitzgerald.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Il segretario al Commercio statunitense Howard Lutnick sarà ascoltato dalla commissione bancaria del Senato sul ruolo del suo dipartimento nello scandalo Nvidia, inclusi i ritardi nel blacklist di Megaspeed e i possibili conflitti d'interesse legati a Cantor Fitzgerald."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": []
       }
     }
   ]
