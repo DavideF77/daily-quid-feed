@@ -1,16 +1,51 @@
 {
   "schemaVersion": 1,
-  "catalogId": "daily-quid-2026-12-16-df8bf8d546b8",
-  "generatedAt": "2026-12-16T16:38:23.133Z",
+  "catalogId": "daily-quid-2026-12-17-bb1fddc4407c",
+  "generatedAt": "2026-12-17T12:15:50.766Z",
   "edition": "manual",
   "language": "it-IT",
   "stories": [
     {
-      "id": "story-394290ce231aeb65",
-      "title": "ESSENCE-D predice diagnosi neuroevolutive con alta sensibilità",
-      "summary": "Uno studio su BJPsych Open ha testato l'ESSENCE-D su 178 bambini sudafricani di 2-17 anni: lo strumento online ha predetto significativamente diagnosi cliniche di ADHD, autismo, disabilità intellettiva e ritardo del linguaggio, con sensibilità tra 0,84 e 0,99 ma specificità bassa (0,16-0,51).",
-      "content": "Uno studio pubblicato su BJPsych Open ha valutato la validità di ESSENCE-D, uno strumento online per l'individuazione di disturbi neuroevolutivi, su un campione di 178 bambini di età compresa tra i 2 e i 17 anni, inviati per una valutazione neuroevolutiva in Sudafrica. Le famiglie hanno compilato il questionario prima della visita, mentre i clinici, all'oscuro del risultato, hanno formulato le diagnosi. Secondo i risultati, ESSENCE-D ha predetto significativamente le diagnosi cliniche di disturbo da deficit di attenzione e iperattività, autismo, disabilità intellettiva e ritardo del linguaggio clinico, tenendo conto di status socioeconomico, età e genere. Lo strumento ha mostrato un'alta sensibilità, compresa tra 0,84 e 0,99, ma una specificità più bassa, tra 0,16 e 0,51. La validità discriminativa è risultata discreta per il ritardo del linguaggio, con un'area sotto la curva di 0,74, e modesta per ADHD, autismo e disabilità intellettiva, rispettivamente con AUC di 0,64, 0,68 e 0,62. Gli autori segnalano inoltre che lo strumento ha indicato più diagnosi rispetto a quelle assegnate dai clinici. Se utilizzato in ambito clinico, sia i livelli di rischio medio che alto dovrebbero essere presi in considerazione, poiché possono indicare sintomi, sopra o sotto la soglia clinica, che meritano attenzione.",
-      "spokenText": "Uno studio pubblicato su BJPsych Open ha valutato la validità di ESSENCE-D, uno strumento online per l'individuazione di disturbi neuroevolutivi, su un campione di 178 bambini di età compresa tra i 2 e i 17 anni, inviati per una valutazione neuroevolutiva in Sudafrica. Le famiglie hanno compilato il questionario prima della visita, mentre i clinici, all'oscuro del risultato, hanno formulato le diagnosi. Secondo i risultati, ESSENCE-D ha predetto significativamente le diagnosi cliniche di disturbo da deficit di attenzione e iperattività, autismo, disabilità intellettiva e ritardo del linguaggio clinico, tenendo conto di status socioeconomico, età e genere. Lo strumento ha mostrato un'alta sensibilità, compresa tra 0,84 e 0,99, ma una specificità più bassa, tra 0,16 e 0,51. La validità discriminativa è risultata discreta per il ritardo del linguaggio, con un'area sotto la curva di 0,74, e modesta per ADHD, autismo e disabilità intellettiva, rispettivamente con AUC di 0,64, 0,68 e 0,62. Gli autori segnalano inoltre che lo strumento ha indicato più diagnosi rispetto a quelle assegnate dai clinici. Se utilizzato in ambito clinico, sia i livelli di rischio medio che alto dovrebbero essere presi in considerazione, poiché possono indicare sintomi, sopra o sotto la soglia clinica, che meritano attenzione.",
+      "id": "story-0867acfda9f4d65b",
+      "title": "Alta prevalenza di disturbi mentali tra richiedenti asilo e rifugiati in centri collettivi",
+      "summary": "Una revisione sistematica e meta-analisi su 30 studi stima che tra gli adulti alloggiati in campi e accoglienza collettiva il disturbo post-traumatico da stress colpisca il 68,2%, la depressione il 44,0% e l'ansia il 50,9%, con peggiori condizioni rispetto all'alloggio domestico.",
+      "content": "Una revisione sistematica con meta-analisi pubblicata su BJPsych Open ha analizzato trenta studi su adulti richiedenti asilo e rifugiati alloggiati in campi e strutture collettive di emergenza. I risultati stimano una prevalenza molto elevata di disturbi mentali: il 68,2 per cento per il disturbo post-traumatico da stress, con un intervallo di confidenza molto ampio tra il 24,6 e il 99,3 per cento; il 44,0 per cento per la depressione, tra il 35,0 e il 53,2 per cento; e il 50,9 per cento per l'ansia, tra il 33,7 e il 67,9 per cento. Gli autori sottolineano che queste stime superano quelle di precedenti revisioni sulle popolazioni globali di richiedenti asilo e rifugiati. La sintesi narrativa indica inoltre un benessere psicologico peggiore in chi vive in alloggi collettivi rispetto a chi è in alloggio domestico, con sensazione di insicurezza e mancanza di integrazione associate a esiti più sfavorevoli. I ricercatori concludono che la gravità e la diffusione delle malattie mentali in questa condizione abitativa richiedono attenzione specifica nella pratica clinica e nei servizi di salute mentale, pur con l'incertezza legata alla variabilità degli studi inclusi.",
+      "spokenText": "Una revisione sistematica con meta-analisi pubblicata su BJPsych Open ha analizzato trenta studi su adulti richiedenti asilo e rifugiati alloggiati in campi e strutture collettive di emergenza. I risultati stimano una prevalenza molto elevata di disturbi mentali: il 68,2 per cento per il disturbo post-traumatico da stress, con un intervallo di confidenza molto ampio tra il 24,6 e il 99,3 per cento; il 44,0 per cento per la depressione, tra il 35,0 e il 53,2 per cento; e il 50,9 per cento per l'ansia, tra il 33,7 e il 67,9 per cento. Gli autori sottolineano che queste stime superano quelle di precedenti revisioni sulle popolazioni globali di richiedenti asilo e rifugiati. La sintesi narrativa indica inoltre un benessere psicologico peggiore in chi vive in alloggi collettivi rispetto a chi è in alloggio domestico, con sensazione di insicurezza e mancanza di integrazione associate a esiti più sfavorevoli. I ricercatori concludono che la gravità e la diffusione delle malattie mentali in questa condizione abitativa richiedono attenzione specifica nella pratica clinica e nei servizi di salute mentale, pur con l'incertezza legata alla variabilità degli studi inclusi.",
+      "category": "tecnologia",
+      "editorialGroup": "psicoterapia",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "tags": [
+        "tecnologia"
+      ],
+      "importance": 55,
+      "mustInclude": false,
+      "estimatedSeconds": 74,
+      "source": {
+        "name": "BJPsych Open",
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12105?rft_dat=source%3Ddrss"
+      },
+      "analysis": {
+        "mainFact": "Una revisione sistematica e meta-analisi su 30 studi stima che tra gli adulti alloggiati in campi e accoglienza collettiva il disturbo post-traumatico da stress colpisca il 68,2%, la depressione il 44,0% e l'ansia il 50,9%, con peggiori condizioni rispetto all'alloggio domestico.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Una revisione sistematica e meta-analisi su 30 studi stima che tra gli adulti alloggiati in campi e accoglienza collettiva il disturbo post-traumatico da stress colpisca il 68,2%, la depressione il 44,0% e l'ansia il 50,9%, con peggiori condizioni rispetto all'alloggio domestico."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "30",
+          "68,2",
+          "44,0",
+          "50,9"
+        ]
+      }
+    },
+    {
+      "id": "story-362026e73c6a8e02",
+      "title": "Diabete e nuova malattia mentale grave: mortalità più alta e meno controlli",
+      "summary": "Uno studio britannico su dati collegati mostra che chi sviluppa schizofrenia o disturbo bipolare dopo il diabete di tipo 2 ha una mortalità quadruplicata e riceve meno esami del piede e della retina rispetto a chi ha solo il diabete.",
+      "content": "Uno studio pubblicato su BJPsych Open ha confrontato 693 pazienti con diabete di tipo 2 a cui è stata diagnosticata una nuova malattia mentale grave, come schizofrenia o disturbo bipolare, con 3.366 persone che hanno solo il diabete, abbinate per età, sesso e medico di base. I dati provengono dai servizi di salute mentale e di base del sud di Londra. Il risultato più marcato è la mortalità per tutte le cause: nel gruppo con malattia mentale grave è circa quattro volte e mezzo superiore, con un hazard ratio aggiustato di 4,52 e un intervallo di confidenza al 95 per cento tra 3,73 e 5,47. Gli unici altri effetti negativi significativi riguardano la prevenzione: gli esami del piede sono stati eseguiti meno spesso, con un odds ratio di 0,75, e gli screening della retina con un odds ratio di 0,77. Non sono emerse differenze significative per altri esiti, come i livelli di emoglobina glicata, colesterolo, indice di massa corporea, complicanze diabetiche o uso di statine e insulina. Gli autori concludono che la maggiore mortalità e la minore assistenza preventiva suggeriscono esiti peggiori in questa popolazione, ma i dati analizzati non permettono di identificare le cause della differenza di mortalità. Per chi esercita la psicoterapia, il dato segnala la necessità di coordinarsi con i servizi medici per monitorare l'accesso ai controlli di routine nei pazienti con diabete e nuova malattia mentale grave.",
+      "spokenText": "Uno studio pubblicato su BJPsych Open ha confrontato 693 pazienti con diabete di tipo 2 a cui è stata diagnosticata una nuova malattia mentale grave, come schizofrenia o disturbo bipolare, con 3.366 persone che hanno solo il diabete, abbinate per età, sesso e medico di base. I dati provengono dai servizi di salute mentale e di base del sud di Londra. Il risultato più marcato è la mortalità per tutte le cause: nel gruppo con malattia mentale grave è circa quattro volte e mezzo superiore, con un hazard ratio aggiustato di 4,52 e un intervallo di confidenza al 95 per cento tra 3,73 e 5,47. Gli unici altri effetti negativi significativi riguardano la prevenzione: gli esami del piede sono stati eseguiti meno spesso, con un odds ratio di 0,75, e gli screening della retina con un odds ratio di 0,77. Non sono emerse differenze significative per altri esiti, come i livelli di emoglobina glicata, colesterolo, indice di massa corporea, complicanze diabetiche o uso di statine e insulina. Gli autori concludono che la maggiore mortalità e la minore assistenza preventiva suggeriscono esiti peggiori in questa popolazione, ma i dati analizzati non permettono di identificare le cause della differenza di mortalità. Per chi esercita la psicoterapia, il dato segnala la necessità di coordinarsi con i servizi medici per monitorare l'accesso ai controlli di routine nei pazienti con diabete e nuova malattia mentale grave.",
       "category": "altro",
       "editorialGroup": "psicoterapia",
       "publishedAt": "2026-11-30T00:00:00.000Z",
@@ -19,152 +54,80 @@
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 80,
+      "estimatedSeconds": 93,
       "source": {
         "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12155?rft_dat=source%3Ddrss"
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12138?rft_dat=source%3Ddrss"
       },
       "analysis": {
-        "mainFact": "Uno studio su BJPsych Open ha testato l'ESSENCE-D su 178 bambini sudafricani di 2-17 anni: lo strumento online ha predetto significativamente diagnosi cliniche di ADHD, autismo, disabilità intellettiva e ritardo del linguaggio, con sensibilità tra 0,84 e 0,99 ma specificità bassa (0,16-0,51).",
+        "mainFact": "Uno studio britannico su dati collegati mostra che chi sviluppa schizofrenia o disturbo bipolare dopo il diabete di tipo 2 ha una mortalità quadruplicata e riceve meno esami del piede e della retina rispetto a chi ha solo il diabete.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Uno studio su BJPsych Open ha testato l'ESSENCE-D su 178 bambini sudafricani di 2-17 anni: lo strumento online ha predetto significativamente diagnosi cliniche di ADHD, autismo, disabilità intellettiva e ritardo del linguaggio, con sensibilità tra 0,84 e 0,99 ma specificità bassa (0,16-0,51)."
+          "Uno studio britannico su dati collegati mostra che chi sviluppa schizofrenia o disturbo bipolare dopo il diabete di tipo 2 ha una mortalità quadruplicata e riceve meno esami del piede e della retina rispetto a chi ha solo il diabete."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "178",
-          "2",
-          "17",
-          "0,84",
-          "0,99",
-          "0,16",
-          "0,51"
+          "2"
         ]
       }
     },
     {
-      "id": "story-a9a78d9b906bef6e",
-      "title": "Validato il PDI-CI, strumento breve per misurare la dignità nella cronicità",
-      "summary": "Uno studio pubblicato su BJPsych Open ha validato una versione ridotta dell’Inventario della Dignità del Paziente per malattie croniche, composta da 11 elementi e testata su 240 pazienti in Toscana tra giugno 2024 e maggio 2025.",
-      "content": "Una ricerca pubblicata su BJPsych Open ha validato una versione breve dell’Inventario della Dignità del Paziente per le malattie croniche, il PDI-CI. Lo studio, condotto tra giugno 2024 e maggio 2025 su 240 pazienti con diverse patologie croniche in Toscana, ha ridotto il questionario originale da 25 a 11 elementi per renderlo meno gravoso nella pratica clinica. I risultati mostrano una struttura supportata dall’analisi di Rasch, un’alta coerenza interna (alfa di Cronbach 0,93) e un’affidabilità test-retest eccellente (rho 0,904, p inferiore a 0,001). La validità convergente è stata confermata con la Scala del Benessere Psicologico PWBS-42, con evidenze minime di funzionamento differenziale degli elementi per età e genere. Gli autori attribuiscono allo strumento la capacità di misurare il disagio legato alla dignità nei pazienti cronici e ne indicano la fattibilità per usi ripetuti e longitudinali in clinica e ricerca. Non sono riportate stime o previsioni sull’impatto assistenziale futuro.",
-      "spokenText": "Una ricerca pubblicata su BJPsych Open ha validato una versione breve dell’Inventario della Dignità del Paziente per le malattie croniche, il PDI-CI. Lo studio, condotto tra giugno 2024 e maggio 2025 su 240 pazienti con diverse patologie croniche in Toscana, ha ridotto il questionario originale da 25 a 11 elementi per renderlo meno gravoso nella pratica clinica. I risultati mostrano una struttura supportata dall’analisi di Rasch, un’alta coerenza interna (alfa di Cronbach 0,93) e un’affidabilità test-retest eccellente (rho 0,904, p inferiore a 0,001). La validità convergente è stata confermata con la Scala del Benessere Psicologico PWBS-42, con evidenze minime di funzionamento differenziale degli elementi per età e genere. Gli autori attribuiscono allo strumento la capacità di misurare il disagio legato alla dignità nei pazienti cronici e ne indicano la fattibilità per usi ripetuti e longitudinali in clinica e ricerca. Non sono riportate stime o previsioni sull’impatto assistenziale futuro.",
-      "category": "altro",
-      "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "tags": [
-        "altro"
-      ],
-      "importance": 52,
-      "mustInclude": false,
-      "estimatedSeconds": 60,
-      "source": {
-        "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12159?rft_dat=source%3Ddrss"
-      },
-      "analysis": {
-        "mainFact": "Uno studio pubblicato su BJPsych Open ha validato una versione ridotta dell’Inventario della Dignità del Paziente per malattie croniche, composta da 11 elementi e testata su 240 pazienti in Toscana tra giugno 2024 e maggio 2025.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Uno studio pubblicato su BJPsych Open ha validato una versione ridotta dell’Inventario della Dignità del Paziente per malattie croniche, composta da 11 elementi e testata su 240 pazienti in Toscana tra giugno 2024 e maggio 2025."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "11",
-          "240",
-          "2024",
-          "2025"
-        ]
-      }
-    },
-    {
-      "id": "story-6247884297a22869",
-      "title": "Nepal, le conseguenze sanitarie delle inondazioni persistono oltre il ritiro delle acque",
-      "summary": "Le inondazioni di agosto in Nepal hanno distrutto o danneggiato strutture sanitarie e infrastrutture di accesso, compromettendo le cure in aree come Rasuwa, Nuwakot e Dhading, con effetti duraturi sulla salute pubblica.",
-      "content": "Le inondazioni di agosto in Nepal, scatenate dal collasso di un ghiacciaio, continuano a pesare sul sistema sanitario anche dopo il ritiro delle acque. A Rasuwa, tre strutture sanitarie e un centro nascita sono state spazzate via. A Nuwakot, l'ospedale distrettuale è rimasto in piedi, ma il ponte che lo collega al bazar principale è stato trascinato via dalla corrente. A Dhading, il piano inferiore di un ospedale è rimasto sommerso. L'autrice, che ha lavorato come ginecologa in quelle aree per migliorare l'assistenza materna e neonatale, ricorda come la distruzione di strade e strutture sanitarie possa interrompere l'accesso a trattamenti salvavita per intere comunità. L'esperienza del terremoto del 2015 a Sindhupalchowk, dove un team di circa sessanta professionisti sanitari ha trattato circa cinquemila pazienti in cinque giorni dopo il crollo di un centro sanitario, illustra le difficoltà degli interventi di emergenza. Le conseguenze sanitarie di questi eventi non si esauriscono con l'emgenza immediata, ma si protraggono nel tempo, con incertezza sul pieno ripristino dei servizi.",
-      "spokenText": "Le inondazioni di agosto in Nepal, scatenate dal collasso di un ghiacciaio, continuano a pesare sul sistema sanitario anche dopo il ritiro delle acque. A Rasuwa, tre strutture sanitarie e un centro nascita sono state spazzate via. A Nuwakot, l'ospedale distrettuale è rimasto in piedi, ma il ponte che lo collega al bazar principale è stato trascinato via dalla corrente. A Dhading, il piano inferiore di un ospedale è rimasto sommerso. L'autrice, che ha lavorato come ginecologa in quelle aree per migliorare l'assistenza materna e neonatale, ricorda come la distruzione di strade e strutture sanitarie possa interrompere l'accesso a trattamenti salvavita per intere comunità. L'esperienza del terremoto del 2015 a Sindhupalchowk, dove un team di circa sessanta professionisti sanitari ha trattato circa cinquemila pazienti in cinque giorni dopo il crollo di un centro sanitario, illustra le difficoltà degli interventi di emergenza. Le conseguenze sanitarie di questi eventi non si esauriscono con l'emgenza immediata, ma si protraggono nel tempo, con incertezza sul pieno ripristino dei servizi.",
-      "category": "altro",
-      "editorialGroup": "salute",
-      "publishedAt": "2026-12-16T15:21:18.000Z",
-      "tags": [
-        "altro"
-      ],
-      "importance": 52,
-      "mustInclude": false,
-      "estimatedSeconds": 66,
-      "source": {
-        "name": "The BMJ",
-        "url": "http://www.bmj.com/content/395/bmj-2026-101761.short?rss=1"
-      },
-      "analysis": {
-        "mainFact": "Le inondazioni di agosto in Nepal hanno distrutto o danneggiato strutture sanitarie e infrastrutture di accesso, compromettendo le cure in aree come Rasuwa, Nuwakot e Dhading, con effetti duraturi sulla salute pubblica.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Le inondazioni di agosto in Nepal hanno distrutto o danneggiato strutture sanitarie e infrastrutture di accesso, compromettendo le cure in aree come Rasuwa, Nuwakot e Dhading, con effetti duraturi sulla salute pubblica."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": []
-      }
-    },
-    {
-      "id": "story-15d1fba59ffb8ba9",
-      "title": "Tumori, sale la sopravvivenza ma restano sfide su prevenzione e pancreas",
-      "summary": "Secondo il rapporto 'I numeri del cancro in Italia 2026', la sopravvivenza a cinque anni migliora per donne e uomini, mentre il numero di nuovi casi resta stabile tra 362mila e 390mila. Aumentano però melanomi e tumore al pancreas, quest'ultimo con tassi di guarigione ancora sotto il 30%.",
-      "content": "Migliora in Italia la sopravvivenza dopo una diagnosi di tumore. Secondo il rapporto 'I numeri del cancro in Italia 2026', presentato oggi e giunto alla sedicesima edizione, il 71,3% delle donne e il 67% degli uomini sono vivi a cinque anni dalla malattia, rispetto rispettivamente al 69,1% e al 64,3% del 2008. In totale, 3,8 milioni di cittadini convivono oggi con la scoperta del cancro, contro i 2,6 milioni del 2010. Il numero assoluto di nuovi casi resta stabile, compreso in una forbice tra 362mila e 390mila diagnosi nel 2026. Il tumore più frequente si conferma quello al seno, con 56.300 nuovi casi, seguito da polmone, colon-retto, prostata e vescica. Il rapporto, frutto del lavoro di Aiom, Airtum, Fondazione Aiom, Osservatorio Nazionale Screening, Passi, Passi d'Argento e Siapec-Iap, segnala però un aumento importante di melanomi e cancro al pancreas. I tassi di sopravvivenza a cinque anni superano il 75% per diversi tumori, tra cui prostata, testicoli, seno, endometrio, tiroide, vescica, melanoma e linfoma di Hodgkin. Al contrario, tumori del sistema nervoso, fegato e pancreas restano sotto il 30%. Massimo Di Maio, presidente Aiom, sottolinea che l'incidenza tende a stabilizzarsi e che terapie più efficaci possono ridurre le ospedalizzazioni e favorire il reinserimento al lavoro, ma i pazienti che convivono con la malattia in forma cronica rappresentano una sfida prolungata per il Servizio sanitario nazionale. Fabrizio Stracci, presidente Airtum, evidenzia le disparità tra neoplasie. Il rapporto indica inoltre che resta molta strada da percorrere sulla prevenzione primaria: il 23% degli adulti fuma, il 32% è in sovrappeso, il 10% obeso, il 57% consuma alcol e il 26% è sedentario.",
-      "spokenText": "Migliora in Italia la sopravvivenza dopo una diagnosi di tumore. Secondo il rapporto 'I numeri del cancro in Italia 2026', presentato oggi e giunto alla sedicesima edizione, il 71,3% delle donne e il 67% degli uomini sono vivi a cinque anni dalla malattia, rispetto rispettivamente al 69,1% e al 64,3% del 2008. In totale, 3,8 milioni di cittadini convivono oggi con la scoperta del cancro, contro i 2,6 milioni del 2010. Il numero assoluto di nuovi casi resta stabile, compreso in una forbice tra 362mila e 390mila diagnosi nel 2026. Il tumore più frequente si conferma quello al seno, con 56.300 nuovi casi, seguito da polmone, colon-retto, prostata e vescica. Il rapporto, frutto del lavoro di Aiom, Airtum, Fondazione Aiom, Osservatorio Nazionale Screening, Passi, Passi d'Argento e Siapec-Iap, segnala però un aumento importante di melanomi e cancro al pancreas. I tassi di sopravvivenza a cinque anni superano il 75% per diversi tumori, tra cui prostata, testicoli, seno, endometrio, tiroide, vescica, melanoma e linfoma di Hodgkin. Al contrario, tumori del sistema nervoso, fegato e pancreas restano sotto il 30%. Massimo Di Maio, presidente Aiom, sottolinea che l'incidenza tende a stabilizzarsi e che terapie più efficaci possono ridurre le ospedalizzazioni e favorire il reinserimento al lavoro, ma i pazienti che convivono con la malattia in forma cronica rappresentano una sfida prolungata per il Servizio sanitario nazionale. Fabrizio Stracci, presidente Airtum, evidenzia le disparità tra neoplasie. Il rapporto indica inoltre che resta molta strada da percorrere sulla prevenzione primaria: il 23% degli adulti fuma, il 32% è in sovrappeso, il 10% obeso, il 57% consuma alcol e il 26% è sedentario.",
+      "id": "story-290052cb5de85c94",
+      "title": "Anticorpi del virus Shamonda in donatori di sangue in Baviera",
+      "summary": "L'ECDC ha rilevato anticorpi del virus Shamonda in cinque donatori sani di sangue in Baviera, dove il virus ha circolato nel bestiame nell'estate 2026. Il rischio per la popolazione generale resta basso, ma i dati sulle infezioni umane sono limitati e servono ulteriori indagini.",
+      "content": "Ricercatori hanno rilevato anticorpi del virus Shamonda in cinque campioni di sangue prelevati da donatori sani in Baviera, Germania, dove il virus ha circolato nel bestiame durante l'estate del 2026. Il dato indica che le infezioni umane sono state più numerose rispetto all'unico caso sintomatico precedentemente segnalato in Francia, ma non fornisce informazioni sulla diffusione dell'esposizione umana al virus in Europa. L'ECDC e l'EFSA confermano che il rischio per la popolazione generale resta basso, mentre è valutato medio per le persone con sistema immunitario gravemente compromesso. Non ci sono prove di focolai di malattia grave e, ad oggi, non è documentata alcuna trasmissione del virus attraverso trasfusioni di sangue. L'ECDC continuerà a monitorare la situazione e aggiornerà la valutazione se necessario, precisando che i dati sulle infezioni umane sono limitati e che sono necessarie ulteriori indagini per aumentare la certezza della stima.",
+      "spokenText": "Ricercatori hanno rilevato anticorpi del virus Shamonda in cinque campioni di sangue prelevati da donatori sani in Baviera, Germania, dove il virus ha circolato nel bestiame durante l'estate del 2026. Il dato indica che le infezioni umane sono state più numerose rispetto all'unico caso sintomatico precedentemente segnalato in Francia, ma non fornisce informazioni sulla diffusione dell'esposizione umana al virus in Europa. L'ECDC e l'EFSA confermano che il rischio per la popolazione generale resta basso, mentre è valutato medio per le persone con sistema immunitario gravemente compromesso. Non ci sono prove di focolai di malattia grave e, ad oggi, non è documentata alcuna trasmissione del virus attraverso trasfusioni di sangue. L'ECDC continuerà a monitorare la situazione e aggiornerà la valutazione se necessario, precisando che i dati sulle infezioni umane sono limitati e che sono necessarie ulteriori indagini per aumentare la certezza della stima.",
       "category": "salute",
       "editorialGroup": "salute",
-      "publishedAt": "2026-12-16T15:50:06.000Z",
+      "publishedAt": "2026-12-16T16:59:42.000Z",
       "tags": [
         "salute"
       ],
       "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 108,
+      "estimatedSeconds": 57,
       "source": {
-        "name": "ANSA Salute",
-        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/16/tumori-migliora-la-sopravvivenza-con-71-donne-e-67-uomini-vivi-dopo-5-anni_3272e786-7ece-4356-97b9-27b9ab3a18ef.html"
+        "name": "ECDC News",
+        "url": "https://www.ecdc.europa.eu/en/news-events/risk-general-population-remains-low-following-shamonda-virus-antibody-detections-blood"
       },
       "analysis": {
-        "mainFact": "Secondo il rapporto 'I numeri del cancro in Italia 2026', la sopravvivenza a cinque anni migliora per donne e uomini, mentre il numero di nuovi casi resta stabile tra 362mila e 390mila. Aumentano però melanomi e tumore al pancreas, quest'ultimo con tassi di guarigione ancora sotto il 30%.",
+        "mainFact": "L'ECDC ha rilevato anticorpi del virus Shamonda in cinque donatori sani di sangue in Baviera, dove il virus ha circolato nel bestiame nell'estate 2026. Il rischio per la popolazione generale resta basso, ma i dati sulle infezioni umane sono limitati e servono ulteriori indagini.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Secondo il rapporto 'I numeri del cancro in Italia 2026', la sopravvivenza a cinque anni migliora per donne e uomini, mentre il numero di nuovi casi resta stabile tra 362mila e 390mila. Aumentano però melanomi e tumore al pancreas, quest'ultimo con tassi di guarigione ancora sotto il 30%."
+          "L'ECDC ha rilevato anticorpi del virus Shamonda in cinque donatori sani di sangue in Baviera, dove il virus ha circolato nel bestiame nell'estate 2026. Il rischio per la popolazione generale resta basso, ma i dati sulle infezioni umane sono limitati e servono ulteriori indagini."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "2026",
-          "30"
+          "2026"
         ]
       }
     },
     {
-      "id": "story-610e8a2b0c9d5f4d",
-      "title": "Corte Ue: chi riceve un no da un algoritmo ha diritto a una spiegazione comprensibile",
-      "summary": "La Corte di giustizia dell’Unione europea ha stabilito che chi viene scartato da una decisione automatizzata, come un prestito negato, ha diritto a informazioni significative sulla logica usata, non solo a formule matematiche. Una ricerca del Cnr analizza come questa regola si applichi anche all’intelligenza artificiale e ai suoi limiti.",
-      "content": "Una persona chiede un prestito e riceve un rifiuto secco, deciso da un algoritmo. Ha diritto di sapere perché? Per la Corte di giustizia dell’Unione europea, sì. La sentenza nasce dal caso Dun & Bradstreet Austria, in cui un operatore telefonico aveva rifiutato un contratto sulla base di una valutazione automatizzata della solvibilità. La Corte ha interpretato il regolamento europeo sulla protezione dei dati personali, il Gdpr, riconoscendo un vero e proprio diritto alla spiegazione. Non basta comunicare una formula matematica complessa né elencare tutte le fasi del processo. Occorre spiegare in modo comprensibile quali procedure e principi sono stati applicati ai dati personali per ottenere quel risultato. Lo scopo è permettere alla persona di esercitare le garanzie previste dall’articolo 22 del Gdpr: l’intervento umano, la possibilità di esprimere la propria opinione e il diritto di contestare la decisione. Una ricerca del Consiglio nazionale delle ricerche analizza questa pronuncia e le sue conseguenze. Il tema diventa ancora più rilevante passando dalle decisioni automatizzate a quelle mediate dall’intelligenza artificiale, sistemi con diversi livelli di autonomia e capacità inferenziali. Più il sistema è autonomo, più difficile può essere ricostruire il suo contributo alla decisione e renderla giuridicamente controllabile. Il Cnr sottolinea che spiegare non basta per contestare: servono anche strumenti giuridici per chiedere il riesame o la correzione. Nell’AI Act europeo, l’articolo 86 riconosce il diritto alla spiegazione per i sistemi ad alto rischio, ma non attribuisce da solo poteri di interlocuzione o correzione. Quella spiegazione resta quindi il presupposto conoscitivo per ogni eventuale contestazione, non un rimedio capace di modificare la decisione di per sé.",
-      "spokenText": "Una persona chiede un prestito e riceve un rifiuto secco, deciso da un algoritmo. Ha diritto di sapere perché? Per la Corte di giustizia dell’Unione europea, sì. La sentenza nasce dal caso Dun & Bradstreet Austria, in cui un operatore telefonico aveva rifiutato un contratto sulla base di una valutazione automatizzata della solvibilità. La Corte ha interpretato il regolamento europeo sulla protezione dei dati personali, il Gdpr, riconoscendo un vero e proprio diritto alla spiegazione. Non basta comunicare una formula matematica complessa né elencare tutte le fasi del processo. Occorre spiegare in modo comprensibile quali procedure e principi sono stati applicati ai dati personali per ottenere quel risultato. Lo scopo è permettere alla persona di esercitare le garanzie previste dall’articolo 22 del Gdpr: l’intervento umano, la possibilità di esprimere la propria opinione e il diritto di contestare la decisione. Una ricerca del Consiglio nazionale delle ricerche analizza questa pronuncia e le sue conseguenze. Il tema diventa ancora più rilevante passando dalle decisioni automatizzate a quelle mediate dall’intelligenza artificiale, sistemi con diversi livelli di autonomia e capacità inferenziali. Più il sistema è autonomo, più difficile può essere ricostruire il suo contributo alla decisione e renderla giuridicamente controllabile. Il Cnr sottolinea che spiegare non basta per contestare: servono anche strumenti giuridici per chiedere il riesame o la correzione. Nell’AI Act europeo, l’articolo 86 riconosce il diritto alla spiegazione per i sistemi ad alto rischio, ma non attribuisce da solo poteri di interlocuzione o correzione. Quella spiegazione resta quindi il presupposto conoscitivo per ogni eventuale contestazione, non un rimedio capace di modificare la decisione di per sé.",
-      "category": "tecnologia",
-      "editorialGroup": "scienza",
-      "publishedAt": "2026-12-16T07:00:00.000Z",
+      "id": "story-b760e6d872c0e8c0",
+      "title": "Invecchiamento nello spazio: il paradosso dei gemelli Kelly",
+      "summary": "Uno studio della NASA sui gemelli Scott e Mark Kelly mostra che gli astronauti tornano dallo spazio biologicamente più invecchiati, nonostante abbiano vissuto meno tempo rispetto alla Terra per effetto della relatività ristretta.",
+      "content": "Gli astronauti che tornano dall'orbita hanno vissuto meno tempo rispetto ai loro simili sulla Terra, ma risultano biologicamente più vecchi di quando sono partiti. Questo paradosso, che unisce biologia e fisica, è diventato realtà nel 2015 con lo studio NASA Twins Study. La ricerca ha coinvolto due gemelli geneticamente identici: Scott Kelly ha trascorso quasi un anno nello spazio, mentre il fratello Mark è rimasto a terra come gruppo di controllo. Confrontando i due, i ricercatori hanno potuto analizzare come l'ambiente spaziale influenzi la salute fisica, molecolare e cognitiva, indipendentemente dalla genetica. Secondo la teoria della relatività ristretta di Einstein, chi viaggia in orbita sperimenta una dilatazione del tempo e invecchia meno rispetto a chi resta sulla superficie terrestre. Tuttavia, i dati biologici di Scott Kelly indicano un invecchiamento accelerato legato alle condizioni dell'orbita. Lo studio offre spunti sulle implicazioni per la salute dei voli spaziali di lunga durata, sebbene i risultati restino legati a un unico caso e richiedano ulteriori conferme.",
+      "spokenText": "Gli astronauti che tornano dall'orbita hanno vissuto meno tempo rispetto ai loro simili sulla Terra, ma risultano biologicamente più vecchi di quando sono partiti. Questo paradosso, che unisce biologia e fisica, è diventato realtà nel 2015 con lo studio NASA Twins Study. La ricerca ha coinvolto due gemelli geneticamente identici: Scott Kelly ha trascorso quasi un anno nello spazio, mentre il fratello Mark è rimasto a terra come gruppo di controllo. Confrontando i due, i ricercatori hanno potuto analizzare come l'ambiente spaziale influenzi la salute fisica, molecolare e cognitiva, indipendentemente dalla genetica. Secondo la teoria della relatività ristretta di Einstein, chi viaggia in orbita sperimenta una dilatazione del tempo e invecchia meno rispetto a chi resta sulla superficie terrestre. Tuttavia, i dati biologici di Scott Kelly indicano un invecchiamento accelerato legato alle condizioni dell'orbita. Lo studio offre spunti sulle implicazioni per la salute dei voli spaziali di lunga durata, sebbene i risultati restino legati a un unico caso e richiedano ulteriori conferme.",
+      "category": "scienza",
+      "editorialGroup": "salute",
+      "publishedAt": "2026-12-17T10:41:19.000Z",
       "tags": [
-        "tecnologia"
+        "scienza"
       ],
-      "importance": 55,
+      "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 106,
+      "estimatedSeconds": 65,
       "source": {
-        "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it/articoli/quando-decide-diritto-sapere-perche/"
+        "name": "The BMJ",
+        "url": "http://www.bmj.com/content/395/bmj-2026-101662.short?rss=1"
       },
       "analysis": {
-        "mainFact": "La Corte di giustizia dell’Unione europea ha stabilito che chi viene scartato da una decisione automatizzata, come un prestito negato, ha diritto a informazioni significative sulla logica usata, non solo a formule matematiche. Una ricerca del Cnr analizza come questa regola si applichi anche all’intelligenza artificiale e ai suoi limiti.",
+        "mainFact": "Uno studio della NASA sui gemelli Scott e Mark Kelly mostra che gli astronauti tornano dallo spazio biologicamente più invecchiati, nonostante abbiano vissuto meno tempo rispetto alla Terra per effetto della relatività ristretta.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "La Corte di giustizia dell’Unione europea ha stabilito che chi viene scartato da una decisione automatizzata, come un prestito negato, ha diritto a informazioni significative sulla logica usata, non solo a formule matematiche. Una ricerca del Cnr analizza come questa regola si applichi anche all’intelligenza artificiale e ai suoi limiti."
+          "Uno studio della NASA sui gemelli Scott e Mark Kelly mostra che gli astronauti tornano dallo spazio biologicamente più invecchiati, nonostante abbiano vissuto meno tempo rispetto alla Terra per effetto della relatività ristretta."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
@@ -172,101 +135,136 @@
       }
     },
     {
-      "id": "story-bae6671d5af9c3cb",
-      "title": "Europa lancia il proprio programma di volo umano nello spazio",
-      "summary": "I ministri degli Stati membri dell'ESA hanno approvato a Roma il 15 dicembre la creazione di una capacità europea indipendente per trasportare astronauti in orbita, stanziando 100 milioni di euro e stimando un costo totale di circa 10 miliardi, con la prima missione europea autonoma prevista entro 10 anni.",
-      "content": "I ministri degli Stati membri dell'Agenzia Spaziale Europea, riuniti a Roma il 15 dicembre, hanno votato per la prima volta a favore della creazione di una capacità europea indipendente per trasportare astronauti regolarmente da e verso l'orbita. Finora l'Europa ha dovuto affidarsi a Stati Uniti e Russia per lanciare i propri astronauti. Il direttore generale dell'ESA, Josef Aschbacher, ha definito la decisione un momento storico. I ministri hanno riallocato 100 milioni di euro verso questo obiettivo, oltre a 100 milioni per missioni robotiche lunari e 60 milioni per il programma Artemis della NASA. Secondo le stime dell'ESA, sviluppare la capacità di inviare esseri umani nello spazio costerà circa 10 miliardi di euro e includerà lo sviluppo di un nuovo veicolo con equipaggio e dei relativi sistemi di sicurezza. La prima missione europea solo europea è attesa entro dieci anni, una stima definita prudente dallo stesso Aschbacher. Il veicolo si baserà sulla capacità di lancio del razzo Ariane 6, entrato in servizio nel 2024. La destinazione finale non è ancora chiara: dalla fine del 2030 la NASA prevede di dismettere la Stazione Spaziale Internazionale, e le opzioni potrebbero includere una stazione privata in orbita bassa, una stazione europea o persino una indiana, sebbene nessuna di queste esista ancora. Il voto rappresenta il primo passo: l'ESA dovrà ora avviare lo sviluppo, e i ministri voteranno sul finanziamento completo della proposta alla prossima riunione ministeriale prevista per il 2028.",
-      "spokenText": "I ministri degli Stati membri dell'Agenzia Spaziale Europea, riuniti a Roma il 15 dicembre, hanno votato per la prima volta a favore della creazione di una capacità europea indipendente per trasportare astronauti regolarmente da e verso l'orbita. Finora l'Europa ha dovuto affidarsi a Stati Uniti e Russia per lanciare i propri astronauti. Il direttore generale dell'ESA, Josef Aschbacher, ha definito la decisione un momento storico. I ministri hanno riallocato 100 milioni di euro verso questo obiettivo, oltre a 100 milioni per missioni robotiche lunari e 60 milioni per il programma Artemis della NASA. Secondo le stime dell'ESA, sviluppare la capacità di inviare esseri umani nello spazio costerà circa 10 miliardi di euro e includerà lo sviluppo di un nuovo veicolo con equipaggio e dei relativi sistemi di sicurezza. La prima missione europea solo europea è attesa entro dieci anni, una stima definita prudente dallo stesso Aschbacher. Il veicolo si baserà sulla capacità di lancio del razzo Ariane 6, entrato in servizio nel 2024. La destinazione finale non è ancora chiara: dalla fine del 2030 la NASA prevede di dismettere la Stazione Spaziale Internazionale, e le opzioni potrebbero includere una stazione privata in orbita bassa, una stazione europea o persino una indiana, sebbene nessuna di queste esista ancora. Il voto rappresenta il primo passo: l'ESA dovrà ora avviare lo sviluppo, e i ministri voteranno sul finanziamento completo della proposta alla prossima riunione ministeriale prevista per il 2028.",
-      "category": "altro",
+      "id": "story-28b40b4ae8631e96",
+      "title": "Ecoansia nei genitori: lo stress climatico si riflette sui figli",
+      "summary": "Uno studio dell'Università di Roma Tor Vergata su circa 1.200 genitori italiani mostra che l'ecoansia elevata è associata a maggiore burnout genitoriale e a difficoltà emotive e comportamentali nei figli di età compresa tra 3 e 18 anni.",
+      "content": "Uno studio dell'Università di Roma Tor Vergata, guidato dal professor Nicola Carone, ha analizzato l'impatto dell'ecoansia sui genitori italiani. La ricerca, pubblicata nel corso del 2026, ha coinvolto circa 1.200 adulti con figli di età compresa tra i 3 e i 18 anni. I ricercatori hanno misurato lo stress legato alla crisi climatica e il burnout genitoriale, individuando tre profili emotivi. Circa il 61 per cento del campione era preoccupato in misura intermedia, il 19 per cento mostrava livelli bassi di emozioni ambientali, mentre circa un genitore su cinque si sentiva sopraffatto, con alti livelli di ecoansia, senso di colpa ecologico, lutto per le perdite ambientali e solastalgia. Secondo Carone, i genitori sopraffatti riportavano livelli più elevati di burnout genitoriale e una maggiore tendenza all'aggressività psicologica e fisica verso i figli, oltre che al loro abbandono. Lo stress climatico dei genitori si associava inoltre direttamente alle difficoltà emotive dei figli, come ansia, tristezza e problemi con i coetanei, mentre il burnout genitoriale era correlato a maggiori problemi di comportamento. Il team ha condotto anche interviste approfondite con 45 genitori e uno studio fenomenologico su nove persone, osservando che le conversazioni sul clima avvengono spesso in tempo reale all'interno della relazione con i figli. L'angoscia dei bambini cresceva quando la capacità dei genitori di leggere pensieri ed emozioni proprie e altrui si restringeva, ad esempio attraverso rassicurazioni troppo rapide o lezioni piene di dati e allarmi.",
+      "spokenText": "Uno studio dell'Università di Roma Tor Vergata, guidato dal professor Nicola Carone, ha analizzato l'impatto dell'ecoansia sui genitori italiani. La ricerca, pubblicata nel corso del 2026, ha coinvolto circa 1.200 adulti con figli di età compresa tra i 3 e i 18 anni. I ricercatori hanno misurato lo stress legato alla crisi climatica e il burnout genitoriale, individuando tre profili emotivi. Circa il 61 per cento del campione era preoccupato in misura intermedia, il 19 per cento mostrava livelli bassi di emozioni ambientali, mentre circa un genitore su cinque si sentiva sopraffatto, con alti livelli di ecoansia, senso di colpa ecologico, lutto per le perdite ambientali e solastalgia. Secondo Carone, i genitori sopraffatti riportavano livelli più elevati di burnout genitoriale e una maggiore tendenza all'aggressività psicologica e fisica verso i figli, oltre che al loro abbandono. Lo stress climatico dei genitori si associava inoltre direttamente alle difficoltà emotive dei figli, come ansia, tristezza e problemi con i coetanei, mentre il burnout genitoriale era correlato a maggiori problemi di comportamento. Il team ha condotto anche interviste approfondite con 45 genitori e uno studio fenomenologico su nove persone, osservando che le conversazioni sul clima avvengono spesso in tempo reale all'interno della relazione con i figli. L'angoscia dei bambini cresceva quando la capacità dei genitori di leggere pensieri ed emozioni proprie e altrui si restringeva, ad esempio attraverso rassicurazioni troppo rapide o lezioni piene di dati e allarmi.",
+      "category": "scienza",
       "editorialGroup": "scienza",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "publishedAt": "2026-12-10T12:20:42.000Z",
+      "tags": [
+        "scienza"
+      ],
+      "importance": 100,
+      "mustInclude": false,
+      "estimatedSeconds": 94,
+      "source": {
+        "name": "Il Bo Live",
+        "url": "https://ilbolive.unipd.it/it/news/societa/ecoansia-genitori-gestire-paura-clima-famiglia"
+      },
+      "analysis": {
+        "mainFact": "Uno studio dell'Università di Roma Tor Vergata su circa 1.200 genitori italiani mostra che l'ecoansia elevata è associata a maggiore burnout genitoriale e a difficoltà emotive e comportamentali nei figli di età compresa tra 3 e 18 anni.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Uno studio dell'Università di Roma Tor Vergata su circa 1.200 genitori italiani mostra che l'ecoansia elevata è associata a maggiore burnout genitoriale e a difficoltà emotive e comportamentali nei figli di età compresa tra 3 e 18 anni."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "1.200",
+          "3",
+          "18"
+        ]
+      }
+    },
+    {
+      "id": "story-d8d2761e6c22172d",
+      "title": "ESA punta all'autonomia nello spazio con primo volo europeo nel 2036",
+      "summary": "Il Consiglio ministeriale dell'ESA ha avviato i preparativi per una capacità europea autonoma di volo umano, con un primo lancio stimato per dicembre 2036 e una spesa prevista di circa dieci miliardi di euro entro il 2037.",
+      "content": "L'Europa sceglie l'autonomia nello spazio, anche se in ritardo. Lo ha annunciato Josef Aschbacher, direttore generale dell'Agenzia spaziale europea, al termine del Consiglio ministeriale svoltosi a Roma il 15 dicembre 2026. L'obiettivo è portare il primo astronauta europeo in orbita con veicolo, lanciatore e base di lancio tutti europei. La data indicata è dicembre 2036, verso Natale, ma Aschbacher ha definito la stima prudente e ha precisato che non è ancora stata approvata la costruzione di alcuna navicella. I ministri degli Stati membri hanno adottato una risoluzione per rafforzare l'esplorazione umana e robotica europea, senza stanziare nuove risorse. Hanno invece spostato 260 milioni di euro già sottoscritti nel programma di esplorazione E3P: 100 milioni agli studi e alle tecnologie per il trasporto degli astronauti, altrettanti alle missioni robotiche sulla Luna e 60 milioni ai moduli di servizio che l'Europa costruisce per la capsula americana Orion. Il programma completo, comprese navicella, lanciatore e destinazione dopo il ritiro della Stazione spaziale internazionale, dovrà essere sottoposto ai ministri entro il 2028, con la prossima ministeriale in programma a Matera. Aschbacher ha stimato che sviluppare una capacità europea di volo umano costerà circa dieci miliardi di euro fino al 2037, finanziati a tappe. Oggi l'Europa dipende dagli Stati Uniti, in particolare da SpaceX, per inviare i propri astronauti in orbita. La spinta verso l'autonomia è arrivata anche dopo le decisioni statunitensi di cancellare Mars Sample Return e sospendere Gateway, la stazione lunare prevista dalla NASA.",
+      "spokenText": "L'Europa sceglie l'autonomia nello spazio, anche se in ritardo. Lo ha annunciato Josef Aschbacher, direttore generale dell'Agenzia spaziale europea, al termine del Consiglio ministeriale svoltosi a Roma il 15 dicembre 2026. L'obiettivo è portare il primo astronauta europeo in orbita con veicolo, lanciatore e base di lancio tutti europei. La data indicata è dicembre 2036, verso Natale, ma Aschbacher ha definito la stima prudente e ha precisato che non è ancora stata approvata la costruzione di alcuna navicella. I ministri degli Stati membri hanno adottato una risoluzione per rafforzare l'esplorazione umana e robotica europea, senza stanziare nuove risorse. Hanno invece spostato 260 milioni di euro già sottoscritti nel programma di esplorazione E3P: 100 milioni agli studi e alle tecnologie per il trasporto degli astronauti, altrettanti alle missioni robotiche sulla Luna e 60 milioni ai moduli di servizio che l'Europa costruisce per la capsula americana Orion. Il programma completo, comprese navicella, lanciatore e destinazione dopo il ritiro della Stazione spaziale internazionale, dovrà essere sottoposto ai ministri entro il 2028, con la prossima ministeriale in programma a Matera. Aschbacher ha stimato che sviluppare una capacità europea di volo umano costerà circa dieci miliardi di euro fino al 2037, finanziati a tappe. Oggi l'Europa dipende dagli Stati Uniti, in particolare da SpaceX, per inviare i propri astronauti in orbita. La spinta verso l'autonomia è arrivata anche dopo le decisioni statunitensi di cancellare Mars Sample Return e sospendere Gateway, la stazione lunare prevista dalla NASA.",
+      "category": "scienza",
+      "editorialGroup": "scienza",
+      "publishedAt": "2026-12-16T10:24:16.000Z",
+      "tags": [
+        "scienza"
+      ],
+      "importance": 82,
+      "mustInclude": false,
+      "estimatedSeconds": 97,
+      "source": {
+        "name": "Il Bo Live",
+        "url": "https://ilbolive.unipd.it/it/news/societa/spazio-europa-ESA-autonomia-roma-consiglioministeriale"
+      },
+      "analysis": {
+        "mainFact": "Il Consiglio ministeriale dell'ESA ha avviato i preparativi per una capacità europea autonoma di volo umano, con un primo lancio stimato per dicembre 2036 e una spesa prevista di circa dieci miliardi di euro entro il 2037.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Il Consiglio ministeriale dell'ESA ha avviato i preparativi per una capacità europea autonoma di volo umano, con un primo lancio stimato per dicembre 2036 e una spesa prevista di circa dieci miliardi di euro entro il 2037."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "2036",
+          "2037"
+        ]
+      }
+    },
+    {
+      "id": "story-725b90f00186c2ce",
+      "title": "Poundland salvata dall'acquisto di un investitore immobiliare",
+      "summary": "Poundland è stata acquistata da Salim Patel, salvando 10.500 posti di lavoro dopo il collasso in amministrazione controllata del mese scorso. L'accordo riguarda circa 600 negozi nel Regno Unito e in Irlanda, con la vendita britannica completata e quella irlandese prevista entro sei settimane.",
+      "content": "Poundland è stata salvata da un accordo dell'ultimo minuto che salva 10.500 posti di lavoro. Il discount britannico è collassato in amministrazione controllata alla fine del mese scorso, mettendo a rischio migliaia di dipendenti. Ora è stato acquistato da Salim Patel, un investitore immobiliare di Blackburn poco noto, che ha presentato un'offerta agli amministratori negli ultimi giorni. Patel gestisce Adhan Group insieme a suo fratello, Mushtaq Khanjr, e possiede un portafoglio di centri commerciali e proprietà commerciali nel nord-ovest dell'Inghilterra. Il gruppo è già proprietario di alcuni negozi Poundland. Per l'acquisto è stato creato un veicolo d'investimento separato da Adhan Group. L'accordo copre l'attività e gli asset di Poundland nel Regno Unito, oltre ai negozi Dealz in Irlanda. La vendita britannica è completa, mentre quella nella Repubblica d'Irlanda dovrebbe concludersi tra circa sei settimane. Secondo il managing director Barry Williams, l'intesa ha salvato l'azienda da una certa chiusura. Il segretario al Commercio Jonathan Reynolds ha dichiarato che ci sono ancora decisioni importanti sul futuro del business e che il governo monitorerà da vicino il processo. Il fornitore Florelle, che ha perso 90.000 sterline con i precedenti proprietari, ha detto che prima di riprendere gli accordi dovrà essere concordata una nuova linea di credito, pur confidando in un'intesa dopo quasi un decennio di collaborazione.",
+      "spokenText": "Poundland è stata salvata da un accordo dell'ultimo minuto che salva 10.500 posti di lavoro. Il discount britannico è collassato in amministrazione controllata alla fine del mese scorso, mettendo a rischio migliaia di dipendenti. Ora è stato acquistato da Salim Patel, un investitore immobiliare di Blackburn poco noto, che ha presentato un'offerta agli amministratori negli ultimi giorni. Patel gestisce Adhan Group insieme a suo fratello, Mushtaq Khanjr, e possiede un portafoglio di centri commerciali e proprietà commerciali nel nord-ovest dell'Inghilterra. Il gruppo è già proprietario di alcuni negozi Poundland. Per l'acquisto è stato creato un veicolo d'investimento separato da Adhan Group. L'accordo copre l'attività e gli asset di Poundland nel Regno Unito, oltre ai negozi Dealz in Irlanda. La vendita britannica è completa, mentre quella nella Repubblica d'Irlanda dovrebbe concludersi tra circa sei settimane. Secondo il managing director Barry Williams, l'intesa ha salvato l'azienda da una certa chiusura. Il segretario al Commercio Jonathan Reynolds ha dichiarato che ci sono ancora decisioni importanti sul futuro del business e che il governo monitorerà da vicino il processo. Il fornitore Florelle, che ha perso 90.000 sterline con i precedenti proprietari, ha detto che prima di riprendere gli accordi dovrà essere concordata una nuova linea di credito, pur confidando in un'intesa dopo quasi un decennio di collaborazione.",
+      "category": "altro",
+      "editorialGroup": "finanza",
+      "publishedAt": "2026-12-17T12:08:21.000Z",
       "tags": [
         "altro"
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 95,
+      "estimatedSeconds": 86,
       "source": {
-        "name": "Nature",
-        "url": "https://www.nature.com/articles/d41586-026-04137-1"
+        "name": "BBC News - Business",
+        "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
       },
       "analysis": {
-        "mainFact": "I ministri degli Stati membri dell'ESA hanno approvato a Roma il 15 dicembre la creazione di una capacità europea indipendente per trasportare astronauti in orbita, stanziando 100 milioni di euro e stimando un costo totale di circa 10 miliardi, con la prima missione europea autonoma prevista entro 10 anni.",
+        "mainFact": "Poundland è stata acquistata da Salim Patel, salvando 10.500 posti di lavoro dopo il collasso in amministrazione controllata del mese scorso. L'accordo riguarda circa 600 negozi nel Regno Unito e in Irlanda, con la vendita britannica completata e quella irlandese prevista entro sei settimane.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "I ministri degli Stati membri dell'ESA hanno approvato a Roma il 15 dicembre la creazione di una capacità europea indipendente per trasportare astronauti in orbita, stanziando 100 milioni di euro e stimando un costo totale di circa 10 miliardi, con la prima missione europea autonoma prevista entro 10 anni."
+          "Poundland è stata acquistata da Salim Patel, salvando 10.500 posti di lavoro dopo il collasso in amministrazione controllata del mese scorso. L'accordo riguarda circa 600 negozi nel Regno Unito e in Irlanda, con la vendita britannica completata e quella irlandese prevista entro sei settimane."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "15",
-          "100",
-          "10"
+          "10.500",
+          "600"
         ]
       }
     },
     {
-      "id": "story-c3b2cf27560b90f4",
-      "title": "Inwit verso il delisting: soci in newco e Opa obbligatoria",
-      "summary": "Ardian e Central Tower hanno siglato un accordo vincolante per riunire il 72,09% di Inwit in un unico veicolo, con l'obiettivo di delistare la società entro l'autunno 2027 e lanciare un'Opa obbligatoria sul restante 26,5% del capitale.",
-      "content": "I due principali soci di Inwit, il gruppo francese Ardian e Central Tower Holding, hanno raggiunto un'intesa per riunire le proprie quote in una newco. Insieme detengono già il 72,09% del capitale della società italiana che gestisce le torri per le telecomunicazioni mobili. L'accordo vincolante prevede il conferimento delle azioni entro settembre 2027 e, una volta ottenuti i via libera di Consob e Antitrust, scatterà l'offerta pubblica di acquisto obbligatoria sul restante 26,5% circa. Ai valori attuali di Borsa, il pacchetto vale oltre 1,8 miliardi di euro. L'operazione punta a portare Inwit fuori dal listino di Piazza Affari, con il delisting previsto non prima dell'autunno 2027. Il contesto è segnato dalla crisi dei rapporti con i clienti principali: a marzo, Tim e Fastweb più Vodafone hanno disdetto i contratti di ospitalità sulle torri, mettendo in discussione gli accordi che Inwit ritiene validi fino al 2038. Secondo il Sole 24 Ore, i soci intendono mettere in sicurezza il mercato delle TowerCo in Europa e difendere il valore dell'azienda, penalizzato negli ultimi mesi dall'incertezza sui master service agreement. Inwit è estranea all'accordo e solo dopo l'avvio dell'Opa il consiglio di amministrazione dovrà esprimersi sulla congruità del prezzo per azione.",
-      "spokenText": "I due principali soci di Inwit, il gruppo francese Ardian e Central Tower Holding, hanno raggiunto un'intesa per riunire le proprie quote in una newco. Insieme detengono già il 72,09% del capitale della società italiana che gestisce le torri per le telecomunicazioni mobili. L'accordo vincolante prevede il conferimento delle azioni entro settembre 2027 e, una volta ottenuti i via libera di Consob e Antitrust, scatterà l'offerta pubblica di acquisto obbligatoria sul restante 26,5% circa. Ai valori attuali di Borsa, il pacchetto vale oltre 1,8 miliardi di euro. L'operazione punta a portare Inwit fuori dal listino di Piazza Affari, con il delisting previsto non prima dell'autunno 2027. Il contesto è segnato dalla crisi dei rapporti con i clienti principali: a marzo, Tim e Fastweb più Vodafone hanno disdetto i contratti di ospitalità sulle torri, mettendo in discussione gli accordi che Inwit ritiene validi fino al 2038. Secondo il Sole 24 Ore, i soci intendono mettere in sicurezza il mercato delle TowerCo in Europa e difendere il valore dell'azienda, penalizzato negli ultimi mesi dall'incertezza sui master service agreement. Inwit è estranea all'accordo e solo dopo l'avvio dell'Opa il consiglio di amministrazione dovrà esprimersi sulla congruità del prezzo per azione.",
-      "category": "attualita",
-      "editorialGroup": "finanza",
-      "publishedAt": "2026-12-16T06:05:43.000Z",
-      "tags": [
-        "attualita"
-      ],
-      "importance": 85,
-      "mustInclude": false,
-      "estimatedSeconds": 79,
-      "source": {
-        "name": "Il Sole 24 Ore - Finanza",
-        "url": "https://www.ilsole24ore.com/art/inwit-soci-una-newco-il-delisting-2027-AJd0F6mC"
-      },
-      "analysis": {
-        "mainFact": "Ardian e Central Tower hanno siglato un accordo vincolante per riunire il 72,09% di Inwit in un unico veicolo, con l'obiettivo di delistare la società entro l'autunno 2027 e lanciare un'Opa obbligatoria sul restante 26,5% del capitale.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Ardian e Central Tower hanno siglato un accordo vincolante per riunire il 72,09% di Inwit in un unico veicolo, con l'obiettivo di delistare la società entro l'autunno 2027 e lanciare un'Opa obbligatoria sul restante 26,5% del capitale."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "72,09",
-          "2027",
-          "26,5"
-        ]
-      }
-    },
-    {
-      "id": "story-1dbc6f6efe3cccc7",
-      "title": "Lutnick al Senato sullo scandalo Nvidia e i chip verso la Cina",
-      "summary": "Il segretario al Commercio statunitense Howard Lutnick sarà ascoltato dalla commissione bancaria del Senato sul ruolo del suo dipartimento nello scandalo Nvidia, inclusi i ritardi nel blacklist di Megaspeed e i possibili conflitti d'interesse legati a Cantor Fitzgerald.",
-      "content": "Howard Lutnick, segretario al Commercio degli Stati Uniti, sarà ascoltato giovedì dalla commissione bancaria del Senato per il presunto ruolo del suo dipartimento nello scandalo Nvidia. L'audizione segue quella del presidente di Nvidia, Jensen Huang, sul caso di una presunta spia cinese e sul trasferimento illegale di chip avanzati verso la Cina. I senatori chiederanno perché l'azienda singaporiana Megaspeed non sia stata inserita nella lista nera prima, nonostante il dipartimento la indagasse dal 2024 per presunte violazioni dei controlli all'export. Nvidia ha interrotto le vendite a metà del 2025, ma il blacklist è arrivato solo dopo che sono emersi i rapporti tra un dirigente di Megaspeed e Huang. Secondo i legali del governo statunitense, chip Nvidia sono stati dirottati in Cina attraverso Megaspeed, nonostante il divieto in vigore dal 2022 per le entità cinesi. Huang ha dichiarato di non sapere come sia accaduto. Infine, i parlamentari esamineranno i legami tra Lutnick e Cantor Fitzgerald, società di investimento che detiene azioni Nvidia e che Lutnick ha trasferito ai suoi figli nel 2025. La società ha negato qualsiasi posizione proprietaria rilevante in Nvidia e qualsiasi compenso da parte dell'azienda. I democratici di diverse commissioni congressuali stanno già indagando sulle operazioni di Cantor Fitzgerald.",
-      "spokenText": "Howard Lutnick, segretario al Commercio degli Stati Uniti, sarà ascoltato giovedì dalla commissione bancaria del Senato per il presunto ruolo del suo dipartimento nello scandalo Nvidia. L'audizione segue quella del presidente di Nvidia, Jensen Huang, sul caso di una presunta spia cinese e sul trasferimento illegale di chip avanzati verso la Cina. I senatori chiederanno perché l'azienda singaporiana Megaspeed non sia stata inserita nella lista nera prima, nonostante il dipartimento la indagasse dal 2024 per presunte violazioni dei controlli all'export. Nvidia ha interrotto le vendite a metà del 2025, ma il blacklist è arrivato solo dopo che sono emersi i rapporti tra un dirigente di Megaspeed e Huang. Secondo i legali del governo statunitense, chip Nvidia sono stati dirottati in Cina attraverso Megaspeed, nonostante il divieto in vigore dal 2022 per le entità cinesi. Huang ha dichiarato di non sapere come sia accaduto. Infine, i parlamentari esamineranno i legami tra Lutnick e Cantor Fitzgerald, società di investimento che detiene azioni Nvidia e che Lutnick ha trasferito ai suoi figli nel 2025. La società ha negato qualsiasi posizione proprietaria rilevante in Nvidia e qualsiasi compenso da parte dell'azienda. I democratici di diverse commissioni congressuali stanno già indagando sulle operazioni di Cantor Fitzgerald.",
+      "id": "story-377548faa901889d",
+      "title": "Nvidia perde 2.900 miliardi di capitalizzazione dai massimi storici",
+      "summary": "Nvidia ha chiuso in calo oltre il 3% a Wall Street, toccando un nuovo minimo annuale e dimezzando la capitalizzazione dai massimi storici, con una perdita di 2.900 miliardi di dollari legata allo scandalo sulle relazioni extraconiugali del CEO Jensen Huang.",
+      "content": "Nvidia ha chiuso la seduta odierna a Wall Street con un calo superiore al tre per cento, toccando un nuovo minimo annuale. Il colosso californiano dei microchip per l'intelligenza artificiale ha dimezzato la propria capitalizzazione di mercato rispetto ai massimi storici, bruciando circa duemilanovecento miliardi di dollari. La dinamica è scoppiata con lo scandalo relativo alle relazioni extraconiugali del ceo Jensen Huang, tra cui una con una presunta spia cinese. Secondo Il Sole 24 Ore, Nvidia non solo ha perso i guadagni recuperati dopo il ritorno di Huang alla guida della società, ma ha anche visto erosa una parte consistente del proprio valore di mercato. La fonte non riporta ulteriori effetti documentati su mercati, banche centrali, credito o risparmio, né fornisce previsioni sulle evoluzioni future del titolo.",
+      "spokenText": "Nvidia ha chiuso la seduta odierna a Wall Street con un calo superiore al tre per cento, toccando un nuovo minimo annuale. Il colosso californiano dei microchip per l'intelligenza artificiale ha dimezzato la propria capitalizzazione di mercato rispetto ai massimi storici, bruciando circa duemilanovecento miliardi di dollari. La dinamica è scoppiata con lo scandalo relativo alle relazioni extraconiugali del ceo Jensen Huang, tra cui una con una presunta spia cinese. Secondo Il Sole 24 Ore, Nvidia non solo ha perso i guadagni recuperati dopo il ritorno di Huang alla guida della società, ma ha anche visto erosa una parte consistente del proprio valore di mercato. La fonte non riporta ulteriori effetti documentati su mercati, banche centrali, credito o risparmio, né fornisce previsioni sulle evoluzioni future del titolo.",
       "category": "tecnologia",
       "editorialGroup": "finanza",
-      "publishedAt": "2026-12-16T14:30:12.000Z",
+      "publishedAt": "2026-12-15T21:37:00.000Z",
       "tags": [
         "tecnologia"
       ],
       "importance": 55,
       "mustInclude": false,
-      "estimatedSeconds": 81,
+      "estimatedSeconds": 51,
       "source": {
-        "name": "BBC News - Business",
-        "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
+        "name": "Il Sole 24 Ore - Finanza",
+        "url": "https://www.ilsole24ore.com/art/nvidia-dimezza-capitalizzazione-massimi-storici-e-brucia-2900-miliardi-AJ6bUSnC"
       },
       "analysis": {
-        "mainFact": "Il segretario al Commercio statunitense Howard Lutnick sarà ascoltato dalla commissione bancaria del Senato sul ruolo del suo dipartimento nello scandalo Nvidia, inclusi i ritardi nel blacklist di Megaspeed e i possibili conflitti d'interesse legati a Cantor Fitzgerald.",
+        "mainFact": "Nvidia ha chiuso in calo oltre il 3% a Wall Street, toccando un nuovo minimo annuale e dimezzando la capitalizzazione dai massimi storici, con una perdita di 2.900 miliardi di dollari legata allo scandalo sulle relazioni extraconiugali del CEO Jensen Huang.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Il segretario al Commercio statunitense Howard Lutnick sarà ascoltato dalla commissione bancaria del Senato sul ruolo del suo dipartimento nello scandalo Nvidia, inclusi i ritardi nel blacklist di Megaspeed e i possibili conflitti d'interesse legati a Cantor Fitzgerald."
+          "Nvidia ha chiuso in calo oltre il 3% a Wall Street, toccando un nuovo minimo annuale e dimezzando la capitalizzazione dai massimi storici, con una perdita di 2.900 miliardi di dollari legata allo scandalo sulle relazioni extraconiugali del CEO Jensen Huang."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
-        "numbersAndDates": []
+        "numbersAndDates": [
+          "3",
+          "2.900"
+        ]
       }
     }
   ]
