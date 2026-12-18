@@ -1,133 +1,34 @@
 {
   "schemaVersion": 1,
-  "catalogId": "daily-quid-2026-12-17-bb1fddc4407c",
-  "generatedAt": "2026-12-17T12:15:50.766Z",
+  "catalogId": "daily-quid-2026-12-18-187f7e554cb7",
+  "generatedAt": "2026-12-18T11:54:28.011Z",
   "edition": "manual",
   "language": "it-IT",
   "stories": [
     {
-      "id": "story-0867acfda9f4d65b",
-      "title": "Alta prevalenza di disturbi mentali tra richiedenti asilo e rifugiati in centri collettivi",
-      "summary": "Una revisione sistematica e meta-analisi su 30 studi stima che tra gli adulti alloggiati in campi e accoglienza collettiva il disturbo post-traumatico da stress colpisca il 68,2%, la depressione il 44,0% e l'ansia il 50,9%, con peggiori condizioni rispetto all'alloggio domestico.",
-      "content": "Una revisione sistematica con meta-analisi pubblicata su BJPsych Open ha analizzato trenta studi su adulti richiedenti asilo e rifugiati alloggiati in campi e strutture collettive di emergenza. I risultati stimano una prevalenza molto elevata di disturbi mentali: il 68,2 per cento per il disturbo post-traumatico da stress, con un intervallo di confidenza molto ampio tra il 24,6 e il 99,3 per cento; il 44,0 per cento per la depressione, tra il 35,0 e il 53,2 per cento; e il 50,9 per cento per l'ansia, tra il 33,7 e il 67,9 per cento. Gli autori sottolineano che queste stime superano quelle di precedenti revisioni sulle popolazioni globali di richiedenti asilo e rifugiati. La sintesi narrativa indica inoltre un benessere psicologico peggiore in chi vive in alloggi collettivi rispetto a chi è in alloggio domestico, con sensazione di insicurezza e mancanza di integrazione associate a esiti più sfavorevoli. I ricercatori concludono che la gravità e la diffusione delle malattie mentali in questa condizione abitativa richiedono attenzione specifica nella pratica clinica e nei servizi di salute mentale, pur con l'incertezza legata alla variabilità degli studi inclusi.",
-      "spokenText": "Una revisione sistematica con meta-analisi pubblicata su BJPsych Open ha analizzato trenta studi su adulti richiedenti asilo e rifugiati alloggiati in campi e strutture collettive di emergenza. I risultati stimano una prevalenza molto elevata di disturbi mentali: il 68,2 per cento per il disturbo post-traumatico da stress, con un intervallo di confidenza molto ampio tra il 24,6 e il 99,3 per cento; il 44,0 per cento per la depressione, tra il 35,0 e il 53,2 per cento; e il 50,9 per cento per l'ansia, tra il 33,7 e il 67,9 per cento. Gli autori sottolineano che queste stime superano quelle di precedenti revisioni sulle popolazioni globali di richiedenti asilo e rifugiati. La sintesi narrativa indica inoltre un benessere psicologico peggiore in chi vive in alloggi collettivi rispetto a chi è in alloggio domestico, con sensazione di insicurezza e mancanza di integrazione associate a esiti più sfavorevoli. I ricercatori concludono che la gravità e la diffusione delle malattie mentali in questa condizione abitativa richiedono attenzione specifica nella pratica clinica e nei servizi di salute mentale, pur con l'incertezza legata alla variabilità degli studi inclusi.",
-      "category": "tecnologia",
-      "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "tags": [
-        "tecnologia"
-      ],
-      "importance": 55,
-      "mustInclude": false,
-      "estimatedSeconds": 74,
-      "source": {
-        "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12105?rft_dat=source%3Ddrss"
-      },
-      "analysis": {
-        "mainFact": "Una revisione sistematica e meta-analisi su 30 studi stima che tra gli adulti alloggiati in campi e accoglienza collettiva il disturbo post-traumatico da stress colpisca il 68,2%, la depressione il 44,0% e l'ansia il 50,9%, con peggiori condizioni rispetto all'alloggio domestico.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Una revisione sistematica e meta-analisi su 30 studi stima che tra gli adulti alloggiati in campi e accoglienza collettiva il disturbo post-traumatico da stress colpisca il 68,2%, la depressione il 44,0% e l'ansia il 50,9%, con peggiori condizioni rispetto all'alloggio domestico."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "30",
-          "68,2",
-          "44,0",
-          "50,9"
-        ]
-      }
-    },
-    {
-      "id": "story-362026e73c6a8e02",
-      "title": "Diabete e nuova malattia mentale grave: mortalità più alta e meno controlli",
-      "summary": "Uno studio britannico su dati collegati mostra che chi sviluppa schizofrenia o disturbo bipolare dopo il diabete di tipo 2 ha una mortalità quadruplicata e riceve meno esami del piede e della retina rispetto a chi ha solo il diabete.",
-      "content": "Uno studio pubblicato su BJPsych Open ha confrontato 693 pazienti con diabete di tipo 2 a cui è stata diagnosticata una nuova malattia mentale grave, come schizofrenia o disturbo bipolare, con 3.366 persone che hanno solo il diabete, abbinate per età, sesso e medico di base. I dati provengono dai servizi di salute mentale e di base del sud di Londra. Il risultato più marcato è la mortalità per tutte le cause: nel gruppo con malattia mentale grave è circa quattro volte e mezzo superiore, con un hazard ratio aggiustato di 4,52 e un intervallo di confidenza al 95 per cento tra 3,73 e 5,47. Gli unici altri effetti negativi significativi riguardano la prevenzione: gli esami del piede sono stati eseguiti meno spesso, con un odds ratio di 0,75, e gli screening della retina con un odds ratio di 0,77. Non sono emerse differenze significative per altri esiti, come i livelli di emoglobina glicata, colesterolo, indice di massa corporea, complicanze diabetiche o uso di statine e insulina. Gli autori concludono che la maggiore mortalità e la minore assistenza preventiva suggeriscono esiti peggiori in questa popolazione, ma i dati analizzati non permettono di identificare le cause della differenza di mortalità. Per chi esercita la psicoterapia, il dato segnala la necessità di coordinarsi con i servizi medici per monitorare l'accesso ai controlli di routine nei pazienti con diabete e nuova malattia mentale grave.",
-      "spokenText": "Uno studio pubblicato su BJPsych Open ha confrontato 693 pazienti con diabete di tipo 2 a cui è stata diagnosticata una nuova malattia mentale grave, come schizofrenia o disturbo bipolare, con 3.366 persone che hanno solo il diabete, abbinate per età, sesso e medico di base. I dati provengono dai servizi di salute mentale e di base del sud di Londra. Il risultato più marcato è la mortalità per tutte le cause: nel gruppo con malattia mentale grave è circa quattro volte e mezzo superiore, con un hazard ratio aggiustato di 4,52 e un intervallo di confidenza al 95 per cento tra 3,73 e 5,47. Gli unici altri effetti negativi significativi riguardano la prevenzione: gli esami del piede sono stati eseguiti meno spesso, con un odds ratio di 0,75, e gli screening della retina con un odds ratio di 0,77. Non sono emerse differenze significative per altri esiti, come i livelli di emoglobina glicata, colesterolo, indice di massa corporea, complicanze diabetiche o uso di statine e insulina. Gli autori concludono che la maggiore mortalità e la minore assistenza preventiva suggeriscono esiti peggiori in questa popolazione, ma i dati analizzati non permettono di identificare le cause della differenza di mortalità. Per chi esercita la psicoterapia, il dato segnala la necessità di coordinarsi con i servizi medici per monitorare l'accesso ai controlli di routine nei pazienti con diabete e nuova malattia mentale grave.",
+      "id": "story-2051915c59faff87",
+      "title": "DBS per il disturbo ossessivo-compulsivo: il ruolo dei collegamenti sottocorticali",
+      "summary": "Uno studio esplorativo su BMJ Mental Health analizza le connessioni cerebrali di tre pazienti con disturbo ossessivo-compulsivo resistente ai trattamenti, sottoposti a capsulotomia fallita seguita da stimolazione cerebrale profonda efficace, evidenziando il ruolo cruciale di aree sottocorticali.",
+      "content": "Uno studio pubblicato su BMJ Mental Health ha analizzato la base neurale della stimolazione cerebrale profonda, o DBS, nel disturbo ossessivo-compulsivo resistente ai trattamenti, dopo il fallimento di una capsulotomia. La ricerca ha coinvolto tre pazienti, identificati come Cap-DBS1, Cap-DBS2 e Cap-DBS3, ai quali è stata applicata una capsulotomia senza successo, seguita però da un intervento di DBS efficace. Gli autori hanno utilizzato la risonanza magnetica con diffusione e la trattografia per confrontare le connessioni cerebrali interrotte dalla capsulotomia con quelle modulate dalla stimolazione. L'analisi è stata condotta su un gruppo di controllo di dodici pazienti con disturbo ossessivo-compulsivo resistente ai trattamenti e su due dei pazienti sottoposti a entrambi gli interventi. I risultati indicano che le aree della capsulotomia si collegano a diverse regioni della corteccia prefrontale e sottocorticali. Al contrario, i volumi di tessuto attivato dalla DBS e i tratti potenzialmente necessari hanno mostrato una connettività prefrontale limitata e incoerente, ma una connettività sottocorticale sostanziale. In particolare, le analisi più dettagliate hanno coinvolto tratti talamici, ipotalamici, del basal forebrain e del nucleo accumbens. Gli autori concludono che il profilo di connettività dei tratti necessari per il successo della DBS dopo una capsulotomia fallita rivela una sorprendente prevalenza di regioni sottocorticali e un coinvolgimento incoerente della corteccia prefrontale. Le implicazioni cliniche suggeriscono di considerare maggiormente le regioni sottocorticali, attraverso atlanti più dettagliati, come potenziali driver dell'effetto terapeutico della neuromodulazione nel disturbo ossessivo-compulsivo resistente ai trattamenti. Si tratta di un'indagine esplorativa, quindi i risultati richiedono ulteriori conferme.",
+      "spokenText": "Uno studio pubblicato su BMJ Mental Health ha analizzato la base neurale della stimolazione cerebrale profonda, o DBS, nel disturbo ossessivo-compulsivo resistente ai trattamenti, dopo il fallimento di una capsulotomia. La ricerca ha coinvolto tre pazienti, identificati come Cap-DBS1, Cap-DBS2 e Cap-DBS3, ai quali è stata applicata una capsulotomia senza successo, seguita però da un intervento di DBS efficace. Gli autori hanno utilizzato la risonanza magnetica con diffusione e la trattografia per confrontare le connessioni cerebrali interrotte dalla capsulotomia con quelle modulate dalla stimolazione. L'analisi è stata condotta su un gruppo di controllo di dodici pazienti con disturbo ossessivo-compulsivo resistente ai trattamenti e su due dei pazienti sottoposti a entrambi gli interventi. I risultati indicano che le aree della capsulotomia si collegano a diverse regioni della corteccia prefrontale e sottocorticali. Al contrario, i volumi di tessuto attivato dalla DBS e i tratti potenzialmente necessari hanno mostrato una connettività prefrontale limitata e incoerente, ma una connettività sottocorticale sostanziale. In particolare, le analisi più dettagliate hanno coinvolto tratti talamici, ipotalamici, del basal forebrain e del nucleo accumbens. Gli autori concludono che il profilo di connettività dei tratti necessari per il successo della DBS dopo una capsulotomia fallita rivela una sorprendente prevalenza di regioni sottocorticali e un coinvolgimento incoerente della corteccia prefrontale. Le implicazioni cliniche suggeriscono di considerare maggiormente le regioni sottocorticali, attraverso atlanti più dettagliati, come potenziali driver dell'effetto terapeutico della neuromodulazione nel disturbo ossessivo-compulsivo resistente ai trattamenti. Si tratta di un'indagine esplorativa, quindi i risultati richiedono ulteriori conferme.",
       "category": "altro",
       "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "publishedAt": "2026-12-08T15:19:21.000Z",
       "tags": [
         "altro"
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 93,
+      "estimatedSeconds": 99,
       "source": {
-        "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12138?rft_dat=source%3Ddrss"
+        "name": "BMJ Mental Health",
+        "url": "http://mentalhealth.bmj.com/cgi/content/short/29/1/e302909?rss=1"
       },
       "analysis": {
-        "mainFact": "Uno studio britannico su dati collegati mostra che chi sviluppa schizofrenia o disturbo bipolare dopo il diabete di tipo 2 ha una mortalità quadruplicata e riceve meno esami del piede e della retina rispetto a chi ha solo il diabete.",
+        "mainFact": "Uno studio esplorativo su BMJ Mental Health analizza le connessioni cerebrali di tre pazienti con disturbo ossessivo-compulsivo resistente ai trattamenti, sottoposti a capsulotomia fallita seguita da stimolazione cerebrale profonda efficace, evidenziando il ruolo cruciale di aree sottocorticali.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Uno studio britannico su dati collegati mostra che chi sviluppa schizofrenia o disturbo bipolare dopo il diabete di tipo 2 ha una mortalità quadruplicata e riceve meno esami del piede e della retina rispetto a chi ha solo il diabete."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "2"
-        ]
-      }
-    },
-    {
-      "id": "story-290052cb5de85c94",
-      "title": "Anticorpi del virus Shamonda in donatori di sangue in Baviera",
-      "summary": "L'ECDC ha rilevato anticorpi del virus Shamonda in cinque donatori sani di sangue in Baviera, dove il virus ha circolato nel bestiame nell'estate 2026. Il rischio per la popolazione generale resta basso, ma i dati sulle infezioni umane sono limitati e servono ulteriori indagini.",
-      "content": "Ricercatori hanno rilevato anticorpi del virus Shamonda in cinque campioni di sangue prelevati da donatori sani in Baviera, Germania, dove il virus ha circolato nel bestiame durante l'estate del 2026. Il dato indica che le infezioni umane sono state più numerose rispetto all'unico caso sintomatico precedentemente segnalato in Francia, ma non fornisce informazioni sulla diffusione dell'esposizione umana al virus in Europa. L'ECDC e l'EFSA confermano che il rischio per la popolazione generale resta basso, mentre è valutato medio per le persone con sistema immunitario gravemente compromesso. Non ci sono prove di focolai di malattia grave e, ad oggi, non è documentata alcuna trasmissione del virus attraverso trasfusioni di sangue. L'ECDC continuerà a monitorare la situazione e aggiornerà la valutazione se necessario, precisando che i dati sulle infezioni umane sono limitati e che sono necessarie ulteriori indagini per aumentare la certezza della stima.",
-      "spokenText": "Ricercatori hanno rilevato anticorpi del virus Shamonda in cinque campioni di sangue prelevati da donatori sani in Baviera, Germania, dove il virus ha circolato nel bestiame durante l'estate del 2026. Il dato indica che le infezioni umane sono state più numerose rispetto all'unico caso sintomatico precedentemente segnalato in Francia, ma non fornisce informazioni sulla diffusione dell'esposizione umana al virus in Europa. L'ECDC e l'EFSA confermano che il rischio per la popolazione generale resta basso, mentre è valutato medio per le persone con sistema immunitario gravemente compromesso. Non ci sono prove di focolai di malattia grave e, ad oggi, non è documentata alcuna trasmissione del virus attraverso trasfusioni di sangue. L'ECDC continuerà a monitorare la situazione e aggiornerà la valutazione se necessario, precisando che i dati sulle infezioni umane sono limitati e che sono necessarie ulteriori indagini per aumentare la certezza della stima.",
-      "category": "salute",
-      "editorialGroup": "salute",
-      "publishedAt": "2026-12-16T16:59:42.000Z",
-      "tags": [
-        "salute"
-      ],
-      "importance": 82,
-      "mustInclude": false,
-      "estimatedSeconds": 57,
-      "source": {
-        "name": "ECDC News",
-        "url": "https://www.ecdc.europa.eu/en/news-events/risk-general-population-remains-low-following-shamonda-virus-antibody-detections-blood"
-      },
-      "analysis": {
-        "mainFact": "L'ECDC ha rilevato anticorpi del virus Shamonda in cinque donatori sani di sangue in Baviera, dove il virus ha circolato nel bestiame nell'estate 2026. Il rischio per la popolazione generale resta basso, ma i dati sulle infezioni umane sono limitati e servono ulteriori indagini.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "L'ECDC ha rilevato anticorpi del virus Shamonda in cinque donatori sani di sangue in Baviera, dove il virus ha circolato nel bestiame nell'estate 2026. Il rischio per la popolazione generale resta basso, ma i dati sulle infezioni umane sono limitati e servono ulteriori indagini."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "2026"
-        ]
-      }
-    },
-    {
-      "id": "story-b760e6d872c0e8c0",
-      "title": "Invecchiamento nello spazio: il paradosso dei gemelli Kelly",
-      "summary": "Uno studio della NASA sui gemelli Scott e Mark Kelly mostra che gli astronauti tornano dallo spazio biologicamente più invecchiati, nonostante abbiano vissuto meno tempo rispetto alla Terra per effetto della relatività ristretta.",
-      "content": "Gli astronauti che tornano dall'orbita hanno vissuto meno tempo rispetto ai loro simili sulla Terra, ma risultano biologicamente più vecchi di quando sono partiti. Questo paradosso, che unisce biologia e fisica, è diventato realtà nel 2015 con lo studio NASA Twins Study. La ricerca ha coinvolto due gemelli geneticamente identici: Scott Kelly ha trascorso quasi un anno nello spazio, mentre il fratello Mark è rimasto a terra come gruppo di controllo. Confrontando i due, i ricercatori hanno potuto analizzare come l'ambiente spaziale influenzi la salute fisica, molecolare e cognitiva, indipendentemente dalla genetica. Secondo la teoria della relatività ristretta di Einstein, chi viaggia in orbita sperimenta una dilatazione del tempo e invecchia meno rispetto a chi resta sulla superficie terrestre. Tuttavia, i dati biologici di Scott Kelly indicano un invecchiamento accelerato legato alle condizioni dell'orbita. Lo studio offre spunti sulle implicazioni per la salute dei voli spaziali di lunga durata, sebbene i risultati restino legati a un unico caso e richiedano ulteriori conferme.",
-      "spokenText": "Gli astronauti che tornano dall'orbita hanno vissuto meno tempo rispetto ai loro simili sulla Terra, ma risultano biologicamente più vecchi di quando sono partiti. Questo paradosso, che unisce biologia e fisica, è diventato realtà nel 2015 con lo studio NASA Twins Study. La ricerca ha coinvolto due gemelli geneticamente identici: Scott Kelly ha trascorso quasi un anno nello spazio, mentre il fratello Mark è rimasto a terra come gruppo di controllo. Confrontando i due, i ricercatori hanno potuto analizzare come l'ambiente spaziale influenzi la salute fisica, molecolare e cognitiva, indipendentemente dalla genetica. Secondo la teoria della relatività ristretta di Einstein, chi viaggia in orbita sperimenta una dilatazione del tempo e invecchia meno rispetto a chi resta sulla superficie terrestre. Tuttavia, i dati biologici di Scott Kelly indicano un invecchiamento accelerato legato alle condizioni dell'orbita. Lo studio offre spunti sulle implicazioni per la salute dei voli spaziali di lunga durata, sebbene i risultati restino legati a un unico caso e richiedano ulteriori conferme.",
-      "category": "scienza",
-      "editorialGroup": "salute",
-      "publishedAt": "2026-12-17T10:41:19.000Z",
-      "tags": [
-        "scienza"
-      ],
-      "importance": 82,
-      "mustInclude": false,
-      "estimatedSeconds": 65,
-      "source": {
-        "name": "The BMJ",
-        "url": "http://www.bmj.com/content/395/bmj-2026-101662.short?rss=1"
-      },
-      "analysis": {
-        "mainFact": "Uno studio della NASA sui gemelli Scott e Mark Kelly mostra che gli astronauti tornano dallo spazio biologicamente più invecchiati, nonostante abbiano vissuto meno tempo rispetto alla Terra per effetto della relatività ristretta.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Uno studio della NASA sui gemelli Scott e Mark Kelly mostra che gli astronauti tornano dallo spazio biologicamente più invecchiati, nonostante abbiano vissuto meno tempo rispetto alla Terra per effetto della relatività ristretta."
+          "Uno studio esplorativo su BMJ Mental Health analizza le connessioni cerebrali di tre pazienti con disturbo ossessivo-compulsivo resistente ai trattamenti, sottoposti a capsulotomia fallita seguita da stimolazione cerebrale profonda efficace, evidenziando il ruolo cruciale di aree sottocorticali."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
@@ -135,136 +36,222 @@
       }
     },
     {
-      "id": "story-28b40b4ae8631e96",
-      "title": "Ecoansia nei genitori: lo stress climatico si riflette sui figli",
-      "summary": "Uno studio dell'Università di Roma Tor Vergata su circa 1.200 genitori italiani mostra che l'ecoansia elevata è associata a maggiore burnout genitoriale e a difficoltà emotive e comportamentali nei figli di età compresa tra 3 e 18 anni.",
-      "content": "Uno studio dell'Università di Roma Tor Vergata, guidato dal professor Nicola Carone, ha analizzato l'impatto dell'ecoansia sui genitori italiani. La ricerca, pubblicata nel corso del 2026, ha coinvolto circa 1.200 adulti con figli di età compresa tra i 3 e i 18 anni. I ricercatori hanno misurato lo stress legato alla crisi climatica e il burnout genitoriale, individuando tre profili emotivi. Circa il 61 per cento del campione era preoccupato in misura intermedia, il 19 per cento mostrava livelli bassi di emozioni ambientali, mentre circa un genitore su cinque si sentiva sopraffatto, con alti livelli di ecoansia, senso di colpa ecologico, lutto per le perdite ambientali e solastalgia. Secondo Carone, i genitori sopraffatti riportavano livelli più elevati di burnout genitoriale e una maggiore tendenza all'aggressività psicologica e fisica verso i figli, oltre che al loro abbandono. Lo stress climatico dei genitori si associava inoltre direttamente alle difficoltà emotive dei figli, come ansia, tristezza e problemi con i coetanei, mentre il burnout genitoriale era correlato a maggiori problemi di comportamento. Il team ha condotto anche interviste approfondite con 45 genitori e uno studio fenomenologico su nove persone, osservando che le conversazioni sul clima avvengono spesso in tempo reale all'interno della relazione con i figli. L'angoscia dei bambini cresceva quando la capacità dei genitori di leggere pensieri ed emozioni proprie e altrui si restringeva, ad esempio attraverso rassicurazioni troppo rapide o lezioni piene di dati e allarmi.",
-      "spokenText": "Uno studio dell'Università di Roma Tor Vergata, guidato dal professor Nicola Carone, ha analizzato l'impatto dell'ecoansia sui genitori italiani. La ricerca, pubblicata nel corso del 2026, ha coinvolto circa 1.200 adulti con figli di età compresa tra i 3 e i 18 anni. I ricercatori hanno misurato lo stress legato alla crisi climatica e il burnout genitoriale, individuando tre profili emotivi. Circa il 61 per cento del campione era preoccupato in misura intermedia, il 19 per cento mostrava livelli bassi di emozioni ambientali, mentre circa un genitore su cinque si sentiva sopraffatto, con alti livelli di ecoansia, senso di colpa ecologico, lutto per le perdite ambientali e solastalgia. Secondo Carone, i genitori sopraffatti riportavano livelli più elevati di burnout genitoriale e una maggiore tendenza all'aggressività psicologica e fisica verso i figli, oltre che al loro abbandono. Lo stress climatico dei genitori si associava inoltre direttamente alle difficoltà emotive dei figli, come ansia, tristezza e problemi con i coetanei, mentre il burnout genitoriale era correlato a maggiori problemi di comportamento. Il team ha condotto anche interviste approfondite con 45 genitori e uno studio fenomenologico su nove persone, osservando che le conversazioni sul clima avvengono spesso in tempo reale all'interno della relazione con i figli. L'angoscia dei bambini cresceva quando la capacità dei genitori di leggere pensieri ed emozioni proprie e altrui si restringeva, ad esempio attraverso rassicurazioni troppo rapide o lezioni piene di dati e allarmi.",
-      "category": "scienza",
-      "editorialGroup": "scienza",
-      "publishedAt": "2026-12-10T12:20:42.000Z",
-      "tags": [
-        "scienza"
-      ],
-      "importance": 100,
-      "mustInclude": false,
-      "estimatedSeconds": 94,
-      "source": {
-        "name": "Il Bo Live",
-        "url": "https://ilbolive.unipd.it/it/news/societa/ecoansia-genitori-gestire-paura-clima-famiglia"
-      },
-      "analysis": {
-        "mainFact": "Uno studio dell'Università di Roma Tor Vergata su circa 1.200 genitori italiani mostra che l'ecoansia elevata è associata a maggiore burnout genitoriale e a difficoltà emotive e comportamentali nei figli di età compresa tra 3 e 18 anni.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Uno studio dell'Università di Roma Tor Vergata su circa 1.200 genitori italiani mostra che l'ecoansia elevata è associata a maggiore burnout genitoriale e a difficoltà emotive e comportamentali nei figli di età compresa tra 3 e 18 anni."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "1.200",
-          "3",
-          "18"
-        ]
-      }
-    },
-    {
-      "id": "story-d8d2761e6c22172d",
-      "title": "ESA punta all'autonomia nello spazio con primo volo europeo nel 2036",
-      "summary": "Il Consiglio ministeriale dell'ESA ha avviato i preparativi per una capacità europea autonoma di volo umano, con un primo lancio stimato per dicembre 2036 e una spesa prevista di circa dieci miliardi di euro entro il 2037.",
-      "content": "L'Europa sceglie l'autonomia nello spazio, anche se in ritardo. Lo ha annunciato Josef Aschbacher, direttore generale dell'Agenzia spaziale europea, al termine del Consiglio ministeriale svoltosi a Roma il 15 dicembre 2026. L'obiettivo è portare il primo astronauta europeo in orbita con veicolo, lanciatore e base di lancio tutti europei. La data indicata è dicembre 2036, verso Natale, ma Aschbacher ha definito la stima prudente e ha precisato che non è ancora stata approvata la costruzione di alcuna navicella. I ministri degli Stati membri hanno adottato una risoluzione per rafforzare l'esplorazione umana e robotica europea, senza stanziare nuove risorse. Hanno invece spostato 260 milioni di euro già sottoscritti nel programma di esplorazione E3P: 100 milioni agli studi e alle tecnologie per il trasporto degli astronauti, altrettanti alle missioni robotiche sulla Luna e 60 milioni ai moduli di servizio che l'Europa costruisce per la capsula americana Orion. Il programma completo, comprese navicella, lanciatore e destinazione dopo il ritiro della Stazione spaziale internazionale, dovrà essere sottoposto ai ministri entro il 2028, con la prossima ministeriale in programma a Matera. Aschbacher ha stimato che sviluppare una capacità europea di volo umano costerà circa dieci miliardi di euro fino al 2037, finanziati a tappe. Oggi l'Europa dipende dagli Stati Uniti, in particolare da SpaceX, per inviare i propri astronauti in orbita. La spinta verso l'autonomia è arrivata anche dopo le decisioni statunitensi di cancellare Mars Sample Return e sospendere Gateway, la stazione lunare prevista dalla NASA.",
-      "spokenText": "L'Europa sceglie l'autonomia nello spazio, anche se in ritardo. Lo ha annunciato Josef Aschbacher, direttore generale dell'Agenzia spaziale europea, al termine del Consiglio ministeriale svoltosi a Roma il 15 dicembre 2026. L'obiettivo è portare il primo astronauta europeo in orbita con veicolo, lanciatore e base di lancio tutti europei. La data indicata è dicembre 2036, verso Natale, ma Aschbacher ha definito la stima prudente e ha precisato che non è ancora stata approvata la costruzione di alcuna navicella. I ministri degli Stati membri hanno adottato una risoluzione per rafforzare l'esplorazione umana e robotica europea, senza stanziare nuove risorse. Hanno invece spostato 260 milioni di euro già sottoscritti nel programma di esplorazione E3P: 100 milioni agli studi e alle tecnologie per il trasporto degli astronauti, altrettanti alle missioni robotiche sulla Luna e 60 milioni ai moduli di servizio che l'Europa costruisce per la capsula americana Orion. Il programma completo, comprese navicella, lanciatore e destinazione dopo il ritiro della Stazione spaziale internazionale, dovrà essere sottoposto ai ministri entro il 2028, con la prossima ministeriale in programma a Matera. Aschbacher ha stimato che sviluppare una capacità europea di volo umano costerà circa dieci miliardi di euro fino al 2037, finanziati a tappe. Oggi l'Europa dipende dagli Stati Uniti, in particolare da SpaceX, per inviare i propri astronauti in orbita. La spinta verso l'autonomia è arrivata anche dopo le decisioni statunitensi di cancellare Mars Sample Return e sospendere Gateway, la stazione lunare prevista dalla NASA.",
-      "category": "scienza",
-      "editorialGroup": "scienza",
-      "publishedAt": "2026-12-16T10:24:16.000Z",
-      "tags": [
-        "scienza"
-      ],
-      "importance": 82,
-      "mustInclude": false,
-      "estimatedSeconds": 97,
-      "source": {
-        "name": "Il Bo Live",
-        "url": "https://ilbolive.unipd.it/it/news/societa/spazio-europa-ESA-autonomia-roma-consiglioministeriale"
-      },
-      "analysis": {
-        "mainFact": "Il Consiglio ministeriale dell'ESA ha avviato i preparativi per una capacità europea autonoma di volo umano, con un primo lancio stimato per dicembre 2036 e una spesa prevista di circa dieci miliardi di euro entro il 2037.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Il Consiglio ministeriale dell'ESA ha avviato i preparativi per una capacità europea autonoma di volo umano, con un primo lancio stimato per dicembre 2036 e una spesa prevista di circa dieci miliardi di euro entro il 2037."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "2036",
-          "2037"
-        ]
-      }
-    },
-    {
-      "id": "story-725b90f00186c2ce",
-      "title": "Poundland salvata dall'acquisto di un investitore immobiliare",
-      "summary": "Poundland è stata acquistata da Salim Patel, salvando 10.500 posti di lavoro dopo il collasso in amministrazione controllata del mese scorso. L'accordo riguarda circa 600 negozi nel Regno Unito e in Irlanda, con la vendita britannica completata e quella irlandese prevista entro sei settimane.",
-      "content": "Poundland è stata salvata da un accordo dell'ultimo minuto che salva 10.500 posti di lavoro. Il discount britannico è collassato in amministrazione controllata alla fine del mese scorso, mettendo a rischio migliaia di dipendenti. Ora è stato acquistato da Salim Patel, un investitore immobiliare di Blackburn poco noto, che ha presentato un'offerta agli amministratori negli ultimi giorni. Patel gestisce Adhan Group insieme a suo fratello, Mushtaq Khanjr, e possiede un portafoglio di centri commerciali e proprietà commerciali nel nord-ovest dell'Inghilterra. Il gruppo è già proprietario di alcuni negozi Poundland. Per l'acquisto è stato creato un veicolo d'investimento separato da Adhan Group. L'accordo copre l'attività e gli asset di Poundland nel Regno Unito, oltre ai negozi Dealz in Irlanda. La vendita britannica è completa, mentre quella nella Repubblica d'Irlanda dovrebbe concludersi tra circa sei settimane. Secondo il managing director Barry Williams, l'intesa ha salvato l'azienda da una certa chiusura. Il segretario al Commercio Jonathan Reynolds ha dichiarato che ci sono ancora decisioni importanti sul futuro del business e che il governo monitorerà da vicino il processo. Il fornitore Florelle, che ha perso 90.000 sterline con i precedenti proprietari, ha detto che prima di riprendere gli accordi dovrà essere concordata una nuova linea di credito, pur confidando in un'intesa dopo quasi un decennio di collaborazione.",
-      "spokenText": "Poundland è stata salvata da un accordo dell'ultimo minuto che salva 10.500 posti di lavoro. Il discount britannico è collassato in amministrazione controllata alla fine del mese scorso, mettendo a rischio migliaia di dipendenti. Ora è stato acquistato da Salim Patel, un investitore immobiliare di Blackburn poco noto, che ha presentato un'offerta agli amministratori negli ultimi giorni. Patel gestisce Adhan Group insieme a suo fratello, Mushtaq Khanjr, e possiede un portafoglio di centri commerciali e proprietà commerciali nel nord-ovest dell'Inghilterra. Il gruppo è già proprietario di alcuni negozi Poundland. Per l'acquisto è stato creato un veicolo d'investimento separato da Adhan Group. L'accordo copre l'attività e gli asset di Poundland nel Regno Unito, oltre ai negozi Dealz in Irlanda. La vendita britannica è completa, mentre quella nella Repubblica d'Irlanda dovrebbe concludersi tra circa sei settimane. Secondo il managing director Barry Williams, l'intesa ha salvato l'azienda da una certa chiusura. Il segretario al Commercio Jonathan Reynolds ha dichiarato che ci sono ancora decisioni importanti sul futuro del business e che il governo monitorerà da vicino il processo. Il fornitore Florelle, che ha perso 90.000 sterline con i precedenti proprietari, ha detto che prima di riprendere gli accordi dovrà essere concordata una nuova linea di credito, pur confidando in un'intesa dopo quasi un decennio di collaborazione.",
+      "id": "story-661f273d23a84a8b",
+      "title": "Lutto: otto fattori di rischio comuni a tutti gli esiti",
+      "summary": "Uno studio di BJPsych Open su 890 adulti in lutto a Hong Kong identifica otto fattori associati a tutti e sei i domini del lutto, con la difficoltà di elaborazione come predittore più forte, utili per lo screening psicoterapeutico.",
+      "content": "Uno studio pubblicato su BJPsych Open esamina quali fattori di rischio sono più strettamente legati agli esiti del lutto. I ricercatori hanno analizzato le risposte di 890 adulti di Hong Kong, intervistati tra tre mesi e tre anni dopo un decesso, utilizzando modelli di regressione LASSO per selezionare le variabili su sei domini di esito. I risultati mostrano che la difficoltà di elaborazione del lutto è il fattore con l'associazione più forte e costante in tutti i domini. Altri sette fattori risultano associati a tutti e sei gli ambiti: cambiamenti importanti nella vita dopo il decesso, solitudine, percezione di responsabilità per la morte, relazione stretta con il defunto, morte del coniuge o di un figlio, bisogni di supporto sociale insoddisfatti e comunicazione insoddisfacente con un professionista sanitario. Gli autori sottolineano che i fattori di rischio non agiscono allo stesso modo su ogni esito del lutto, ma suggeriscono di dare priorità agli otto fattori comuni a tutti i domini nello screening delle persone a rischio, per facilitare l'accesso a cure specializzate. Restano incertezze sui fattori esclusi da tutti i modelli, otto in totale, che potrebbero comunque meritare attenzione supplementare. La ricerca è osservazionale e non stabilisce relazioni di causa ed effetto.",
+      "spokenText": "Uno studio pubblicato su BJPsych Open esamina quali fattori di rischio sono più strettamente legati agli esiti del lutto. I ricercatori hanno analizzato le risposte di 890 adulti di Hong Kong, intervistati tra tre mesi e tre anni dopo un decesso, utilizzando modelli di regressione LASSO per selezionare le variabili su sei domini di esito. I risultati mostrano che la difficoltà di elaborazione del lutto è il fattore con l'associazione più forte e costante in tutti i domini. Altri sette fattori risultano associati a tutti e sei gli ambiti: cambiamenti importanti nella vita dopo il decesso, solitudine, percezione di responsabilità per la morte, relazione stretta con il defunto, morte del coniuge o di un figlio, bisogni di supporto sociale insoddisfatti e comunicazione insoddisfacente con un professionista sanitario. Gli autori sottolineano che i fattori di rischio non agiscono allo stesso modo su ogni esito del lutto, ma suggeriscono di dare priorità agli otto fattori comuni a tutti i domini nello screening delle persone a rischio, per facilitare l'accesso a cure specializzate. Restano incertezze sui fattori esclusi da tutti i modelli, otto in totale, che potrebbero comunque meritare attenzione supplementare. La ricerca è osservazionale e non stabilisce relazioni di causa ed effetto.",
       "category": "altro",
-      "editorialGroup": "finanza",
-      "publishedAt": "2026-12-17T12:08:21.000Z",
+      "editorialGroup": "psicoterapia",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
       "tags": [
         "altro"
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 86,
+      "estimatedSeconds": 80,
       "source": {
-        "name": "BBC News - Business",
-        "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+        "name": "BJPsych Open",
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12177?rft_dat=source%3Ddrss"
       },
       "analysis": {
-        "mainFact": "Poundland è stata acquistata da Salim Patel, salvando 10.500 posti di lavoro dopo il collasso in amministrazione controllata del mese scorso. L'accordo riguarda circa 600 negozi nel Regno Unito e in Irlanda, con la vendita britannica completata e quella irlandese prevista entro sei settimane.",
+        "mainFact": "Uno studio di BJPsych Open su 890 adulti in lutto a Hong Kong identifica otto fattori associati a tutti e sei i domini del lutto, con la difficoltà di elaborazione come predittore più forte, utili per lo screening psicoterapeutico.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Poundland è stata acquistata da Salim Patel, salvando 10.500 posti di lavoro dopo il collasso in amministrazione controllata del mese scorso. L'accordo riguarda circa 600 negozi nel Regno Unito e in Irlanda, con la vendita britannica completata e quella irlandese prevista entro sei settimane."
+          "Uno studio di BJPsych Open su 890 adulti in lutto a Hong Kong identifica otto fattori associati a tutti e sei i domini del lutto, con la difficoltà di elaborazione come predittore più forte, utili per lo screening psicoterapeutico."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "10.500",
-          "600"
+          "890"
         ]
       }
     },
     {
-      "id": "story-377548faa901889d",
-      "title": "Nvidia perde 2.900 miliardi di capitalizzazione dai massimi storici",
-      "summary": "Nvidia ha chiuso in calo oltre il 3% a Wall Street, toccando un nuovo minimo annuale e dimezzando la capitalizzazione dai massimi storici, con una perdita di 2.900 miliardi di dollari legata allo scandalo sulle relazioni extraconiugali del CEO Jensen Huang.",
-      "content": "Nvidia ha chiuso la seduta odierna a Wall Street con un calo superiore al tre per cento, toccando un nuovo minimo annuale. Il colosso californiano dei microchip per l'intelligenza artificiale ha dimezzato la propria capitalizzazione di mercato rispetto ai massimi storici, bruciando circa duemilanovecento miliardi di dollari. La dinamica è scoppiata con lo scandalo relativo alle relazioni extraconiugali del ceo Jensen Huang, tra cui una con una presunta spia cinese. Secondo Il Sole 24 Ore, Nvidia non solo ha perso i guadagni recuperati dopo il ritorno di Huang alla guida della società, ma ha anche visto erosa una parte consistente del proprio valore di mercato. La fonte non riporta ulteriori effetti documentati su mercati, banche centrali, credito o risparmio, né fornisce previsioni sulle evoluzioni future del titolo.",
-      "spokenText": "Nvidia ha chiuso la seduta odierna a Wall Street con un calo superiore al tre per cento, toccando un nuovo minimo annuale. Il colosso californiano dei microchip per l'intelligenza artificiale ha dimezzato la propria capitalizzazione di mercato rispetto ai massimi storici, bruciando circa duemilanovecento miliardi di dollari. La dinamica è scoppiata con lo scandalo relativo alle relazioni extraconiugali del ceo Jensen Huang, tra cui una con una presunta spia cinese. Secondo Il Sole 24 Ore, Nvidia non solo ha perso i guadagni recuperati dopo il ritorno di Huang alla guida della società, ma ha anche visto erosa una parte consistente del proprio valore di mercato. La fonte non riporta ulteriori effetti documentati su mercati, banche centrali, credito o risparmio, né fornisce previsioni sulle evoluzioni future del titolo.",
-      "category": "tecnologia",
-      "editorialGroup": "finanza",
-      "publishedAt": "2026-12-15T21:37:00.000Z",
+      "id": "story-e71c5307a295b908",
+      "title": "Influenza ai massimi storici, ospedali inglesi in affanno",
+      "summary": "Il Servizio sanitario nazionale inglese segnala i secondi livelli più alti mai registrati di ricoveri per influenza, con un aumento dei pazienti in terapia intensiva e una pressione costante per covid e virus sinciziale nei bambini.",
+      "content": "Secondo NHS England, i ricoveri per influenza sono ai secondi livelli più alti mai registrati. La media giornaliera è scesa leggermente rispetto alla settimana precedente, passando da 5793 a 5699 pazienti, ma il numero di persone gravemente malate in terapia intensiva è aumentato da 212 a 238. I posti letto occupati da pazienti con covid restano elevati, con una media di 2151 al giorno, in lieve calo rispetto ai 2203 della settimana scorsa ma più del doppio rispetto ai 792 dello stesso periodo dell'anno scorso. Crescono anche i ricoveri pediatrici per virus sinciziale respiratorio, passati da 113 a 130, con un aumento del 31,8 per cento rispetto all'anno precedente. Infine, il servizio NHS 111 ha ricevuto un numero record di chiamate, con 401727 risposte fornite la scorsa settimana. Gli ospedali si preparano ora a un possibile secondo picco dopo il periodo natalizio.",
+      "spokenText": "Secondo NHS England, i ricoveri per influenza sono ai secondi livelli più alti mai registrati. La media giornaliera è scesa leggermente rispetto alla settimana precedente, passando da 5793 a 5699 pazienti, ma il numero di persone gravemente malate in terapia intensiva è aumentato da 212 a 238. I posti letto occupati da pazienti con covid restano elevati, con una media di 2151 al giorno, in lieve calo rispetto ai 2203 della settimana scorsa ma più del doppio rispetto ai 792 dello stesso periodo dell'anno scorso. Crescono anche i ricoveri pediatrici per virus sinciziale respiratorio, passati da 113 a 130, con un aumento del 31,8 per cento rispetto all'anno precedente. Infine, il servizio NHS 111 ha ricevuto un numero record di chiamate, con 401727 risposte fornite la scorsa settimana. Gli ospedali si preparano ora a un possibile secondo picco dopo il periodo natalizio.",
+      "category": "salute",
+      "editorialGroup": "salute",
+      "publishedAt": "2026-12-17T12:26:05.000Z",
       "tags": [
-        "tecnologia"
+        "salute"
       ],
-      "importance": 55,
+      "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 51,
+      "estimatedSeconds": 57,
       "source": {
-        "name": "Il Sole 24 Ore - Finanza",
-        "url": "https://www.ilsole24ore.com/art/nvidia-dimezza-capitalizzazione-massimi-storici-e-brucia-2900-miliardi-AJ6bUSnC"
+        "name": "The BMJ",
+        "url": "http://www.bmj.com/content/395/bmj-2026-101776.short?rss=1"
       },
       "analysis": {
-        "mainFact": "Nvidia ha chiuso in calo oltre il 3% a Wall Street, toccando un nuovo minimo annuale e dimezzando la capitalizzazione dai massimi storici, con una perdita di 2.900 miliardi di dollari legata allo scandalo sulle relazioni extraconiugali del CEO Jensen Huang.",
+        "mainFact": "Il Servizio sanitario nazionale inglese segnala i secondi livelli più alti mai registrati di ricoveri per influenza, con un aumento dei pazienti in terapia intensiva e una pressione costante per covid e virus sinciziale nei bambini.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Nvidia ha chiuso in calo oltre il 3% a Wall Street, toccando un nuovo minimo annuale e dimezzando la capitalizzazione dai massimi storici, con una perdita di 2.900 miliardi di dollari legata allo scandalo sulle relazioni extraconiugali del CEO Jensen Huang."
+          "Il Servizio sanitario nazionale inglese segnala i secondi livelli più alti mai registrati di ricoveri per influenza, con un aumento dei pazienti in terapia intensiva e una pressione costante per covid e virus sinciziale nei bambini."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": []
+      }
+    },
+    {
+      "id": "story-f387d0d44d761625",
+      "title": "Cagliari, primo ricovero nella nuova terapia intensiva pediatrica",
+      "summary": "Un bambino di circa sei anni con grave chetoacidosi diabetica è stato trasferito in elicottero da Olbia e ricoverato nella nuova Terapia Intensiva Pediatrica dell'Arnas Brotzu di Cagliari, la prima in Sardegna, inaugurata il 13 dicembre. La prognosi resta riservata, ma il paziente è vigile e non in immediato pericolo di vita.",
+      "content": "Primo ricovero nella nuova Terapia Intensiva Pediatrica dell'Arnas Brotzu di Cagliari, la prima attivata in Sardegna e inaugurata lo scorso tredici dicembre. Poco dopo la mezzanotte, un bambino di circa sei anni è arrivato all'ospedale San Michele in elicottero da Olbia. Il piccolo è affetto da una grave chetoacidosi diabetica ed è stato immediatamente preso in carico dal direttore del reparto, Alberto Lai, e dalla sua équipe, che hanno prestato le cure necessarie a stabilizzare le sue condizioni cliniche. Secondo quanto comunicato dalla Regione, la prognosi resta al momento riservata, ma il bambino è vigile e non versa in immediato pericolo di vita. Il reparto dispone di sei posti letto e di avanzate dotazioni tecnologiche per la gestione dei pazienti pediatrici in condizioni critiche. Il personale medico e infermieristico ha seguito un percorso di formazione specialistica all'ospedale pediatrico Bambino Gesù di Roma, nell'ambito dell'accordo di collaborazione siglato lo scorso marzo tra le due aziende.",
+      "spokenText": "Primo ricovero nella nuova Terapia Intensiva Pediatrica dell'Arnas Brotzu di Cagliari, la prima attivata in Sardegna e inaugurata lo scorso tredici dicembre. Poco dopo la mezzanotte, un bambino di circa sei anni è arrivato all'ospedale San Michele in elicottero da Olbia. Il piccolo è affetto da una grave chetoacidosi diabetica ed è stato immediatamente preso in carico dal direttore del reparto, Alberto Lai, e dalla sua équipe, che hanno prestato le cure necessarie a stabilizzare le sue condizioni cliniche. Secondo quanto comunicato dalla Regione, la prognosi resta al momento riservata, ma il bambino è vigile e non versa in immediato pericolo di vita. Il reparto dispone di sei posti letto e di avanzate dotazioni tecnologiche per la gestione dei pazienti pediatrici in condizioni critiche. Il personale medico e infermieristico ha seguito un percorso di formazione specialistica all'ospedale pediatrico Bambino Gesù di Roma, nell'ambito dell'accordo di collaborazione siglato lo scorso marzo tra le due aziende.",
+      "category": "salute",
+      "editorialGroup": "salute",
+      "publishedAt": "2026-12-18T11:13:46.000Z",
+      "tags": [
+        "salute"
+      ],
+      "importance": 82,
+      "mustInclude": false,
+      "estimatedSeconds": 62,
+      "source": {
+        "name": "ANSA Salute",
+        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/18/primo-ricovero-nella-nuova-terapia-intensiva-pediatrica-a-cagliari_3853d676-fe98-40e9-a3f0-f76e797977cd.html"
+      },
+      "analysis": {
+        "mainFact": "Un bambino di circa sei anni con grave chetoacidosi diabetica è stato trasferito in elicottero da Olbia e ricoverato nella nuova Terapia Intensiva Pediatrica dell'Arnas Brotzu di Cagliari, la prima in Sardegna, inaugurata il 13 dicembre. La prognosi resta riservata, ma il paziente è vigile e non in immediato pericolo di vita.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Un bambino di circa sei anni con grave chetoacidosi diabetica è stato trasferito in elicottero da Olbia e ricoverato nella nuova Terapia Intensiva Pediatrica dell'Arnas Brotzu di Cagliari, la prima in Sardegna, inaugurata il 13 dicembre. La prognosi resta riservata, ma il paziente è vigile e non in immediato pericolo di vita."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "3",
-          "2.900"
+          "13"
         ]
+      }
+    },
+    {
+      "id": "story-ca0daf6aa0690c5e",
+      "title": "Sette metropoli europee alla prova della sostenibilità urbana",
+      "summary": "Un confronto tra Parigi, Barcellona, Madrid, Berlino, Londra, Milano e Roma mostra come misure contro traffico, caldo e inquinamento stiano ridisegnando le città, con risultati diversi e ancora incerti per la salute.",
+      "content": "Più del 55 per cento della popolazione mondiale vive oggi in città, una quota che potrebbe salire al 68 per cento entro il 2050. In questo contesto, sette metropoli europee — Parigi, Barcellona, Madrid, Berlino, Londra, Milano e Roma — stanno affrontando la stessa sfida: contrastare il traffico, piantare alberi e imparare a convivere con il caldo. Secondo l’Agenzia Europea dell’Ambiente, il traffico è responsabile di circa il 39 per cento delle emissioni di biossido di azoto nelle aree urbane europee. Il nuovo rapporto europeo del Lancet Countdown sulle città, pubblicato nel settembre 2026, lega il particolato fine PM2,5 a 346 mila morti premature nel 2023 nelle sole città del continente. Uno studio dell’Imperial College e della London School of Hygiene, datato settembre 2025, attribuisce invece al cambiamento climatico circa 16 mila e 500 morti in eccesso per il caldo nell’estate 2025 in 854 città europee: la prima è Milano con 1.156 vittime, la seconda Roma con 835. I risultati variano molto. Londra ha ridotto del 49 per cento il biossido di azoto su strada tra il 2016 e il 2023. Berlino ha raggiunto il 18 per cento di spostamenti in bicicletta nel 2023. Parigi, da circa 200 chilometri di piste ciclabili nel 2001, è passata a oltre 1.400 chilometri nel 2024, quasi tutti separati dal traffico. Milano e Roma restano legate a piani regolatori più lenti e a una scala metropolitana debole. Le conseguenze documentate riguardano quindi qualità dell’aria, mobilità, verde, adattamento al caldo e salute, ma l’efficacia delle misure dipende dalla scala e dalla continuità nel tempo, con incertezze sui benefici a lungo termine.",
+      "spokenText": "Più del 55 per cento della popolazione mondiale vive oggi in città, una quota che potrebbe salire al 68 per cento entro il 2050. In questo contesto, sette metropoli europee — Parigi, Barcellona, Madrid, Berlino, Londra, Milano e Roma — stanno affrontando la stessa sfida: contrastare il traffico, piantare alberi e imparare a convivere con il caldo. Secondo l’Agenzia Europea dell’Ambiente, il traffico è responsabile di circa il 39 per cento delle emissioni di biossido di azoto nelle aree urbane europee. Il nuovo rapporto europeo del Lancet Countdown sulle città, pubblicato nel settembre 2026, lega il particolato fine PM2,5 a 346 mila morti premature nel 2023 nelle sole città del continente. Uno studio dell’Imperial College e della London School of Hygiene, datato settembre 2025, attribuisce invece al cambiamento climatico circa 16 mila e 500 morti in eccesso per il caldo nell’estate 2025 in 854 città europee: la prima è Milano con 1.156 vittime, la seconda Roma con 835. I risultati variano molto. Londra ha ridotto del 49 per cento il biossido di azoto su strada tra il 2016 e il 2023. Berlino ha raggiunto il 18 per cento di spostamenti in bicicletta nel 2023. Parigi, da circa 200 chilometri di piste ciclabili nel 2001, è passata a oltre 1.400 chilometri nel 2024, quasi tutti separati dal traffico. Milano e Roma restano legate a piani regolatori più lenti e a una scala metropolitana debole. Le conseguenze documentate riguardano quindi qualità dell’aria, mobilità, verde, adattamento al caldo e salute, ma l’efficacia delle misure dipende dalla scala e dalla continuità nel tempo, con incertezze sui benefici a lungo termine.",
+      "category": "scienza",
+      "editorialGroup": "scienza",
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "tags": [
+        "scienza"
+      ],
+      "importance": 100,
+      "mustInclude": false,
+      "estimatedSeconds": 107,
+      "source": {
+        "name": "Scienza in rete",
+        "url": "https://www.scienzainrete.it/articoli/citta-da-reinventare/"
+      },
+      "analysis": {
+        "mainFact": "Un confronto tra Parigi, Barcellona, Madrid, Berlino, Londra, Milano e Roma mostra come misure contro traffico, caldo e inquinamento stiano ridisegnando le città, con risultati diversi e ancora incerti per la salute.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Un confronto tra Parigi, Barcellona, Madrid, Berlino, Londra, Milano e Roma mostra come misure contro traffico, caldo e inquinamento stiano ridisegnando le città, con risultati diversi e ancora incerti per la salute."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": []
+      }
+    },
+    {
+      "id": "story-4a23e975d02292b4",
+      "title": "Il gioco animale è un ponte evolutivo tra le specie",
+      "summary": "Il saggio di David Toomey ripercorre gli studi sul comportamento ludico nel regno animale, dalle sue caratteristiche definitorie alle ipotesi sulle funzioni evolutive, sottolineando quanto il gioco accomuni specie molto diverse, inclusi gli esseri umani.",
+      "content": "Dal polpo che spinge un flacone nella vasca al corvo che fa snowboard con il coperchio di un barattolo, il gioco attraversa il regno animale. È quanto esplora David Toomey, docente di scrittura e storia della scienza all'Università del Massachusetts, nel saggio \"Nel regno del gioco\", pubblicato da Adelphi. L'autore ripercorre la storia degli studi sul comportamento ludico, nati nell'Ottocento ma sviluppati sperimentalmente solo in tempi recenti. Secondo la definizione dello psicologo Gordon Burghardt, per essere considerato gioco un comportamento deve essere non funzionale, volontario, messo in atto in condizioni di benessere, esagerato e ripetuto ma non stereotipato. Le ipotesi sulle sue funzioni sono diverse: il gioco aiuterebbe i giovani a prepararsi all'età adulta, a rinforzare i legami sociali, a esercitare corpo e mente e a prepararsi all'imprevisto. Toomey sottolinea inoltre come il gioco possa influenzare l'evoluzione stessa delle specie e come rappresenti un elemento che supera i confini tra uomo e altri animali.",
+      "spokenText": "Dal polpo che spinge un flacone nella vasca al corvo che fa snowboard con il coperchio di un barattolo, il gioco attraversa il regno animale. È quanto esplora David Toomey, docente di scrittura e storia della scienza all'Università del Massachusetts, nel saggio \"Nel regno del gioco\", pubblicato da Adelphi. L'autore ripercorre la storia degli studi sul comportamento ludico, nati nell'Ottocento ma sviluppati sperimentalmente solo in tempi recenti. Secondo la definizione dello psicologo Gordon Burghardt, per essere considerato gioco un comportamento deve essere non funzionale, volontario, messo in atto in condizioni di benessere, esagerato e ripetuto ma non stereotipato. Le ipotesi sulle sue funzioni sono diverse: il gioco aiuterebbe i giovani a prepararsi all'età adulta, a rinforzare i legami sociali, a esercitare corpo e mente e a prepararsi all'imprevisto. Toomey sottolinea inoltre come il gioco possa influenzare l'evoluzione stessa delle specie e come rappresenti un elemento che supera i confini tra uomo e altri animali.",
+      "category": "scienza",
+      "editorialGroup": "scienza",
+      "publishedAt": "2026-12-18T07:00:00.000Z",
+      "tags": [
+        "scienza"
+      ],
+      "importance": 82,
+      "mustInclude": false,
+      "estimatedSeconds": 62,
+      "source": {
+        "name": "Scienza in rete",
+        "url": "https://www.scienzainrete.it/articoli/regno-gioco-toomey-comportamento-animale/"
+      },
+      "analysis": {
+        "mainFact": "Il saggio di David Toomey ripercorre gli studi sul comportamento ludico nel regno animale, dalle sue caratteristiche definitorie alle ipotesi sulle funzioni evolutive, sottolineando quanto il gioco accomuni specie molto diverse, inclusi gli esseri umani.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Il saggio di David Toomey ripercorre gli studi sul comportamento ludico nel regno animale, dalle sue caratteristiche definitorie alle ipotesi sulle funzioni evolutive, sottolineando quanto il gioco accomuni specie molto diverse, inclusi gli esseri umani."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": []
+      }
+    },
+    {
+      "id": "story-7307dd71ca84b1a9",
+      "title": "Igd rileva il Fondo Juice e vende quattro centri per 109 milioni",
+      "summary": "Igd acquisisce il restante 60% del Fondo Juice da Intermediate Capital Group per 48,6 milioni e riceve un'offerta vincolante da Coop Alleanza 3.0 per quattro ipermercati, con cessioni attese entro febbraio 2027.",
+      "content": "Igd sale al cento per cento del Fondo Juice, il fondo immobiliare di diritto italiano gestito da Savills Investment Management. La società, con sede a Bologna, ha perfezionato l'acquisto del sessanta per cento delle quote detenute da Intermediate Capital Group per quarantotto virgola sei milioni di euro, diventando unico proprietario del fondo di cui già possedeva il restante quaranta per cento. Contestualmente, Coop Alleanza tre punto zero ha presentato un'offerta vincolante da centonove milioni di euro per quattro ipermercati situati a Schio, Lugo, Pesaro e Senigallia. Il perfezionamento delle cessioni è atteso entro il mese di febbraio duemilaventisette. L'operazione comporterà il consolidamento del debito del fondo, pari a settantasette milioni di euro, e un incremento temporaneo del loan to value di circa trecentocinquanta punti base rispetto al dato comunicato al trenta settembre duemilaventisei. Tale incremento sarà riassorbito entro fine febbraio duemilaventisette grazie alle vendite. Dopo le cessioni, nel Fondo Juice rimarranno l'ipermercato di Livorno e il supermercato di Cecina, per un valore complessivo di circa trentanove virgola quattro milioni di euro, che confluiranno nel portafoglio di Igd. Il gruppo beneficerà al cento per cento del reddito operativo netto prodotto dagli immobili non ceduti, pari a circa due virgola quattro milioni di euro all'anno. Al termine delle operazioni, il portafoglio immobiliare di Igd comprenderà complessivamente dieci tra ipermercati e supermercati.",
+      "spokenText": "Igd sale al cento per cento del Fondo Juice, il fondo immobiliare di diritto italiano gestito da Savills Investment Management. La società, con sede a Bologna, ha perfezionato l'acquisto del sessanta per cento delle quote detenute da Intermediate Capital Group per quarantotto virgola sei milioni di euro, diventando unico proprietario del fondo di cui già possedeva il restante quaranta per cento. Contestualmente, Coop Alleanza tre punto zero ha presentato un'offerta vincolante da centonove milioni di euro per quattro ipermercati situati a Schio, Lugo, Pesaro e Senigallia. Il perfezionamento delle cessioni è atteso entro il mese di febbraio duemilaventisette. L'operazione comporterà il consolidamento del debito del fondo, pari a settantasette milioni di euro, e un incremento temporaneo del loan to value di circa trecentocinquanta punti base rispetto al dato comunicato al trenta settembre duemilaventisei. Tale incremento sarà riassorbito entro fine febbraio duemilaventisette grazie alle vendite. Dopo le cessioni, nel Fondo Juice rimarranno l'ipermercato di Livorno e il supermercato di Cecina, per un valore complessivo di circa trentanove virgola quattro milioni di euro, che confluiranno nel portafoglio di Igd. Il gruppo beneficerà al cento per cento del reddito operativo netto prodotto dagli immobili non ceduti, pari a circa due virgola quattro milioni di euro all'anno. Al termine delle operazioni, il portafoglio immobiliare di Igd comprenderà complessivamente dieci tra ipermercati e supermercati.",
+      "category": "attualita",
+      "editorialGroup": "finanza",
+      "publishedAt": "2026-12-18T07:11:17.000Z",
+      "tags": [
+        "attualita"
+      ],
+      "importance": 85,
+      "mustInclude": false,
+      "estimatedSeconds": 88,
+      "source": {
+        "name": "Il Sole 24 Ore - Finanza",
+        "url": "https://www.ilsole24ore.com/art/igd-sale-100percento-fondo-juice-e-riceve-un-offerta-109-milioni-quattro-centri-commerciali-AJPpXvpC"
+      },
+      "analysis": {
+        "mainFact": "Igd acquisisce il restante 60% del Fondo Juice da Intermediate Capital Group per 48,6 milioni e riceve un'offerta vincolante da Coop Alleanza 3.0 per quattro ipermercati, con cessioni attese entro febbraio 2027.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Igd acquisisce il restante 60% del Fondo Juice da Intermediate Capital Group per 48,6 milioni e riceve un'offerta vincolante da Coop Alleanza 3.0 per quattro ipermercati, con cessioni attese entro febbraio 2027."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "60",
+          "48,6",
+          "3.0",
+          "2027"
+        ]
+      }
+    },
+    {
+      "id": "story-564c4e3e8e633e1e",
+      "title": "FlowPay autorizzata da Bankitalia come Istituto di moneta elettronica",
+      "summary": "FlowPay, fintech controllata da Bancomat, ha ricevuto l'autorizzazione di Banca d'Italia per operare come Imel, aprendo la strada all'emissione di Bancomat Coin, la prima stablecoin italiana denominata in euro.",
+      "content": "Banca d'Italia ha autorizzato FlowPay a operare come Istituto di moneta elettronica. La fintech, interamente controllata da Bancomat, ha concluso l'iter autorizzativo avviato per estendere la propria attività all'emissione di moneta elettronica, inclusa la forma tokenizzata su blockchain, disciplinata dal regolamento europeo Micar. L'autorizzazione consente a FlowPay di fungere da emittente per Bancomat Coin, presentata lo scorso 24 novembre al Salone dei Pagamenti come prima stablecoin italiana di sistema denominata in euro. Il progetto punta a creare un ecosistema finanziario digitale basato sull'interoperabilità tra operatori, piattaforme e infrastrutture, integrando il sistema bancario tradizionale con i servizi basati su blockchain. Tra gli scenari applicativi citati figurano i pagamenti transfrontalieri, il regolamento delle transazioni 24/7 e la tokenizzazione degli asset. Secondo l'amministratore delegato di FlowPay, Federico Masi, il traguardo testimonia la crescita dell'azienda e la capacità di conciliare competenze tecnologiche, rigore regolamentare e capacità organizzative. Per Fabrizio Burlando, amministratore delegato di Bancomat, l'autorizzazione rappresenta un passo concreto verso lo sviluppo di un nuovo ecosistema dei pagamenti digitali, capace di connettere l'affidabilità delle infrastrutture finanziarie tradizionali con le opportunità della tecnologia blockchain.",
+      "spokenText": "Banca d'Italia ha autorizzato FlowPay a operare come Istituto di moneta elettronica. La fintech, interamente controllata da Bancomat, ha concluso l'iter autorizzativo avviato per estendere la propria attività all'emissione di moneta elettronica, inclusa la forma tokenizzata su blockchain, disciplinata dal regolamento europeo Micar. L'autorizzazione consente a FlowPay di fungere da emittente per Bancomat Coin, presentata lo scorso 24 novembre al Salone dei Pagamenti come prima stablecoin italiana di sistema denominata in euro. Il progetto punta a creare un ecosistema finanziario digitale basato sull'interoperabilità tra operatori, piattaforme e infrastrutture, integrando il sistema bancario tradizionale con i servizi basati su blockchain. Tra gli scenari applicativi citati figurano i pagamenti transfrontalieri, il regolamento delle transazioni 24/7 e la tokenizzazione degli asset. Secondo l'amministratore delegato di FlowPay, Federico Masi, il traguardo testimonia la crescita dell'azienda e la capacità di conciliare competenze tecnologiche, rigore regolamentare e capacità organizzative. Per Fabrizio Burlando, amministratore delegato di Bancomat, l'autorizzazione rappresenta un passo concreto verso lo sviluppo di un nuovo ecosistema dei pagamenti digitali, capace di connettere l'affidabilità delle infrastrutture finanziarie tradizionali con le opportunità della tecnologia blockchain.",
+      "category": "attualita",
+      "editorialGroup": "finanza",
+      "publishedAt": "2026-12-17T18:12:44.000Z",
+      "tags": [
+        "attualita"
+      ],
+      "importance": 85,
+      "mustInclude": false,
+      "estimatedSeconds": 72,
+      "source": {
+        "name": "Il Sole 24 Ore - Finanza",
+        "url": "https://www.ilsole24ore.com/art/flowpay-ok-bankitalia-operare-come-istituto-moneta-elettronica-AJPKuQpC"
+      },
+      "analysis": {
+        "mainFact": "FlowPay, fintech controllata da Bancomat, ha ricevuto l'autorizzazione di Banca d'Italia per operare come Imel, aprendo la strada all'emissione di Bancomat Coin, la prima stablecoin italiana denominata in euro.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "FlowPay, fintech controllata da Bancomat, ha ricevuto l'autorizzazione di Banca d'Italia per operare come Imel, aprendo la strada all'emissione di Bancomat Coin, la prima stablecoin italiana denominata in euro."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": []
       }
     }
   ]
