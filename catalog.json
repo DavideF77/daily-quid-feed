@@ -1,96 +1,99 @@
 {
   "schemaVersion": 1,
-  "catalogId": "daily-quid-2026-12-18-187f7e554cb7",
-  "generatedAt": "2026-12-18T11:54:28.011Z",
+  "catalogId": "daily-quid-2026-12-24-05a97294e7dc",
+  "generatedAt": "2026-12-24T13:07:34.666Z",
   "edition": "manual",
   "language": "it-IT",
   "stories": [
     {
-      "id": "story-2051915c59faff87",
-      "title": "DBS per il disturbo ossessivo-compulsivo: il ruolo dei collegamenti sottocorticali",
-      "summary": "Uno studio esplorativo su BMJ Mental Health analizza le connessioni cerebrali di tre pazienti con disturbo ossessivo-compulsivo resistente ai trattamenti, sottoposti a capsulotomia fallita seguita da stimolazione cerebrale profonda efficace, evidenziando il ruolo cruciale di aree sottocorticali.",
-      "content": "Uno studio pubblicato su BMJ Mental Health ha analizzato la base neurale della stimolazione cerebrale profonda, o DBS, nel disturbo ossessivo-compulsivo resistente ai trattamenti, dopo il fallimento di una capsulotomia. La ricerca ha coinvolto tre pazienti, identificati come Cap-DBS1, Cap-DBS2 e Cap-DBS3, ai quali è stata applicata una capsulotomia senza successo, seguita però da un intervento di DBS efficace. Gli autori hanno utilizzato la risonanza magnetica con diffusione e la trattografia per confrontare le connessioni cerebrali interrotte dalla capsulotomia con quelle modulate dalla stimolazione. L'analisi è stata condotta su un gruppo di controllo di dodici pazienti con disturbo ossessivo-compulsivo resistente ai trattamenti e su due dei pazienti sottoposti a entrambi gli interventi. I risultati indicano che le aree della capsulotomia si collegano a diverse regioni della corteccia prefrontale e sottocorticali. Al contrario, i volumi di tessuto attivato dalla DBS e i tratti potenzialmente necessari hanno mostrato una connettività prefrontale limitata e incoerente, ma una connettività sottocorticale sostanziale. In particolare, le analisi più dettagliate hanno coinvolto tratti talamici, ipotalamici, del basal forebrain e del nucleo accumbens. Gli autori concludono che il profilo di connettività dei tratti necessari per il successo della DBS dopo una capsulotomia fallita rivela una sorprendente prevalenza di regioni sottocorticali e un coinvolgimento incoerente della corteccia prefrontale. Le implicazioni cliniche suggeriscono di considerare maggiormente le regioni sottocorticali, attraverso atlanti più dettagliati, come potenziali driver dell'effetto terapeutico della neuromodulazione nel disturbo ossessivo-compulsivo resistente ai trattamenti. Si tratta di un'indagine esplorativa, quindi i risultati richiedono ulteriori conferme.",
-      "spokenText": "Uno studio pubblicato su BMJ Mental Health ha analizzato la base neurale della stimolazione cerebrale profonda, o DBS, nel disturbo ossessivo-compulsivo resistente ai trattamenti, dopo il fallimento di una capsulotomia. La ricerca ha coinvolto tre pazienti, identificati come Cap-DBS1, Cap-DBS2 e Cap-DBS3, ai quali è stata applicata una capsulotomia senza successo, seguita però da un intervento di DBS efficace. Gli autori hanno utilizzato la risonanza magnetica con diffusione e la trattografia per confrontare le connessioni cerebrali interrotte dalla capsulotomia con quelle modulate dalla stimolazione. L'analisi è stata condotta su un gruppo di controllo di dodici pazienti con disturbo ossessivo-compulsivo resistente ai trattamenti e su due dei pazienti sottoposti a entrambi gli interventi. I risultati indicano che le aree della capsulotomia si collegano a diverse regioni della corteccia prefrontale e sottocorticali. Al contrario, i volumi di tessuto attivato dalla DBS e i tratti potenzialmente necessari hanno mostrato una connettività prefrontale limitata e incoerente, ma una connettività sottocorticale sostanziale. In particolare, le analisi più dettagliate hanno coinvolto tratti talamici, ipotalamici, del basal forebrain e del nucleo accumbens. Gli autori concludono che il profilo di connettività dei tratti necessari per il successo della DBS dopo una capsulotomia fallita rivela una sorprendente prevalenza di regioni sottocorticali e un coinvolgimento incoerente della corteccia prefrontale. Le implicazioni cliniche suggeriscono di considerare maggiormente le regioni sottocorticali, attraverso atlanti più dettagliati, come potenziali driver dell'effetto terapeutico della neuromodulazione nel disturbo ossessivo-compulsivo resistente ai trattamenti. Si tratta di un'indagine esplorativa, quindi i risultati richiedono ulteriori conferme.",
-      "category": "altro",
+      "id": "story-c7729bca040868f7",
+      "title": "Stimolazione cerebrale a casa per la depressione acuta",
+      "summary": "Uno studio osservazionale britannico su 178 adulti in cura presso un servizio di crisi domiciliare ha valutato la stimolazione transcraniale a corrente continua (tDCS) a casa insieme alle cure ordinarie per sei settimane, rilevando miglioramenti significativi nei sintomi depressivi, nel funzionamento e nella qualità di vita, ma senza poter stabilire un nesso di causalità.",
+      "content": "Uno studio osservazionale pubblicato su BJPsych Open ha esaminato l’uso domiciliare della stimolazione transcraniale a corrente continua, o tDCS, in 178 adulti seguiti da un servizio britannico di crisi e trattamento a domicilio del Servizio Sanitario Nazionale. I pazienti, con sintomi depressivi gravi, compromissione funzionale e rischio elevato, hanno ricevuto la stimolazione portatile e non invasiva insieme alle cure ordinarie per sei settimane. I ricercatori hanno valutato i sintomi con i questionari PHQ-9 e MADRS-S, mentre funzionamento e qualità di vita sono stati misurati con altre scale standardizzate. Alla sesta settimana si sono osservati miglioramenti significativi nei sintomi depressivi, nel funzionamento e nella qualità di vita, con riduzioni medie superiori alla soglia considerata clinicamente rilevante. Il tasso di risposta è stato del 32 al 38 per cento, mentre la remissione ha riguardato dall’11 al 13 per cento. L’abbandono del trattamento non è risultato legato alla gravità iniziale dei sintomi. Un’analisi esplorativa ha suggerito un’interazione tra tempo e disturbo di personalità registrato sul PHQ-9, ma non sul MADRS-S. Gli autori sottolineano che il disegno osservazionale, a braccio singolo e senza gruppo di controllo, non consente di attribuire i miglioramenti alla tDCS, quindi i risultati supportano la fattibilità in setting di salute mentale acuta comunitari, ma non dimostrano l’efficacia della tecnica.",
+      "spokenText": "Uno studio osservazionale pubblicato su BJPsych Open ha esaminato l’uso domiciliare della stimolazione transcraniale a corrente continua, o tDCS, in 178 adulti seguiti da un servizio britannico di crisi e trattamento a domicilio del Servizio Sanitario Nazionale. I pazienti, con sintomi depressivi gravi, compromissione funzionale e rischio elevato, hanno ricevuto la stimolazione portatile e non invasiva insieme alle cure ordinarie per sei settimane. I ricercatori hanno valutato i sintomi con i questionari PHQ-9 e MADRS-S, mentre funzionamento e qualità di vita sono stati misurati con altre scale standardizzate. Alla sesta settimana si sono osservati miglioramenti significativi nei sintomi depressivi, nel funzionamento e nella qualità di vita, con riduzioni medie superiori alla soglia considerata clinicamente rilevante. Il tasso di risposta è stato del 32 al 38 per cento, mentre la remissione ha riguardato dall’11 al 13 per cento. L’abbandono del trattamento non è risultato legato alla gravità iniziale dei sintomi. Un’analisi esplorativa ha suggerito un’interazione tra tempo e disturbo di personalità registrato sul PHQ-9, ma non sul MADRS-S. Gli autori sottolineano che il disegno osservazionale, a braccio singolo e senza gruppo di controllo, non consente di attribuire i miglioramenti alla tDCS, quindi i risultati supportano la fattibilità in setting di salute mentale acuta comunitari, ma non dimostrano l’efficacia della tecnica.",
+      "category": "attualita",
       "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-12-08T15:19:21.000Z",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
       "tags": [
-        "altro"
+        "attualita"
       ],
-      "importance": 52,
+      "importance": 85,
       "mustInclude": false,
-      "estimatedSeconds": 99,
-      "source": {
-        "name": "BMJ Mental Health",
-        "url": "http://mentalhealth.bmj.com/cgi/content/short/29/1/e302909?rss=1"
-      },
-      "analysis": {
-        "mainFact": "Uno studio esplorativo su BMJ Mental Health analizza le connessioni cerebrali di tre pazienti con disturbo ossessivo-compulsivo resistente ai trattamenti, sottoposti a capsulotomia fallita seguita da stimolazione cerebrale profonda efficace, evidenziando il ruolo cruciale di aree sottocorticali.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Uno studio esplorativo su BMJ Mental Health analizza le connessioni cerebrali di tre pazienti con disturbo ossessivo-compulsivo resistente ai trattamenti, sottoposti a capsulotomia fallita seguita da stimolazione cerebrale profonda efficace, evidenziando il ruolo cruciale di aree sottocorticali."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": []
-      }
-    },
-    {
-      "id": "story-661f273d23a84a8b",
-      "title": "Lutto: otto fattori di rischio comuni a tutti gli esiti",
-      "summary": "Uno studio di BJPsych Open su 890 adulti in lutto a Hong Kong identifica otto fattori associati a tutti e sei i domini del lutto, con la difficoltà di elaborazione come predittore più forte, utili per lo screening psicoterapeutico.",
-      "content": "Uno studio pubblicato su BJPsych Open esamina quali fattori di rischio sono più strettamente legati agli esiti del lutto. I ricercatori hanno analizzato le risposte di 890 adulti di Hong Kong, intervistati tra tre mesi e tre anni dopo un decesso, utilizzando modelli di regressione LASSO per selezionare le variabili su sei domini di esito. I risultati mostrano che la difficoltà di elaborazione del lutto è il fattore con l'associazione più forte e costante in tutti i domini. Altri sette fattori risultano associati a tutti e sei gli ambiti: cambiamenti importanti nella vita dopo il decesso, solitudine, percezione di responsabilità per la morte, relazione stretta con il defunto, morte del coniuge o di un figlio, bisogni di supporto sociale insoddisfatti e comunicazione insoddisfacente con un professionista sanitario. Gli autori sottolineano che i fattori di rischio non agiscono allo stesso modo su ogni esito del lutto, ma suggeriscono di dare priorità agli otto fattori comuni a tutti i domini nello screening delle persone a rischio, per facilitare l'accesso a cure specializzate. Restano incertezze sui fattori esclusi da tutti i modelli, otto in totale, che potrebbero comunque meritare attenzione supplementare. La ricerca è osservazionale e non stabilisce relazioni di causa ed effetto.",
-      "spokenText": "Uno studio pubblicato su BJPsych Open esamina quali fattori di rischio sono più strettamente legati agli esiti del lutto. I ricercatori hanno analizzato le risposte di 890 adulti di Hong Kong, intervistati tra tre mesi e tre anni dopo un decesso, utilizzando modelli di regressione LASSO per selezionare le variabili su sei domini di esito. I risultati mostrano che la difficoltà di elaborazione del lutto è il fattore con l'associazione più forte e costante in tutti i domini. Altri sette fattori risultano associati a tutti e sei gli ambiti: cambiamenti importanti nella vita dopo il decesso, solitudine, percezione di responsabilità per la morte, relazione stretta con il defunto, morte del coniuge o di un figlio, bisogni di supporto sociale insoddisfatti e comunicazione insoddisfacente con un professionista sanitario. Gli autori sottolineano che i fattori di rischio non agiscono allo stesso modo su ogni esito del lutto, ma suggeriscono di dare priorità agli otto fattori comuni a tutti i domini nello screening delle persone a rischio, per facilitare l'accesso a cure specializzate. Restano incertezze sui fattori esclusi da tutti i modelli, otto in totale, che potrebbero comunque meritare attenzione supplementare. La ricerca è osservazionale e non stabilisce relazioni di causa ed effetto.",
-      "category": "altro",
-      "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "tags": [
-        "altro"
-      ],
-      "importance": 52,
-      "mustInclude": false,
-      "estimatedSeconds": 80,
+      "estimatedSeconds": 84,
       "source": {
         "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12177?rft_dat=source%3Ddrss"
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12168?rft_dat=source%3Ddrss"
       },
       "analysis": {
-        "mainFact": "Uno studio di BJPsych Open su 890 adulti in lutto a Hong Kong identifica otto fattori associati a tutti e sei i domini del lutto, con la difficoltà di elaborazione come predittore più forte, utili per lo screening psicoterapeutico.",
+        "mainFact": "Uno studio osservazionale britannico su 178 adulti in cura presso un servizio di crisi domiciliare ha valutato la stimolazione transcraniale a corrente continua (tDCS) a casa insieme alle cure ordinarie per sei settimane, rilevando miglioramenti significativi nei sintomi depressivi, nel funzionamento e nella qualità di vita, ma senza poter stabilire un nesso di causalità.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Uno studio di BJPsych Open su 890 adulti in lutto a Hong Kong identifica otto fattori associati a tutti e sei i domini del lutto, con la difficoltà di elaborazione come predittore più forte, utili per lo screening psicoterapeutico."
+          "Uno studio osservazionale britannico su 178 adulti in cura presso un servizio di crisi domiciliare ha valutato la stimolazione transcraniale a corrente continua (tDCS) a casa insieme alle cure ordinarie per sei settimane, rilevando miglioramenti significativi nei sintomi depressivi, nel funzionamento e nella qualità di vita, ma senza poter stabilire un nesso di causalità."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "890"
+          "178"
         ]
       }
     },
     {
-      "id": "story-e71c5307a295b908",
-      "title": "Influenza ai massimi storici, ospedali inglesi in affanno",
-      "summary": "Il Servizio sanitario nazionale inglese segnala i secondi livelli più alti mai registrati di ricoveri per influenza, con un aumento dei pazienti in terapia intensiva e una pressione costante per covid e virus sinciziale nei bambini.",
-      "content": "Secondo NHS England, i ricoveri per influenza sono ai secondi livelli più alti mai registrati. La media giornaliera è scesa leggermente rispetto alla settimana precedente, passando da 5793 a 5699 pazienti, ma il numero di persone gravemente malate in terapia intensiva è aumentato da 212 a 238. I posti letto occupati da pazienti con covid restano elevati, con una media di 2151 al giorno, in lieve calo rispetto ai 2203 della settimana scorsa ma più del doppio rispetto ai 792 dello stesso periodo dell'anno scorso. Crescono anche i ricoveri pediatrici per virus sinciziale respiratorio, passati da 113 a 130, con un aumento del 31,8 per cento rispetto all'anno precedente. Infine, il servizio NHS 111 ha ricevuto un numero record di chiamate, con 401727 risposte fornite la scorsa settimana. Gli ospedali si preparano ora a un possibile secondo picco dopo il periodo natalizio.",
-      "spokenText": "Secondo NHS England, i ricoveri per influenza sono ai secondi livelli più alti mai registrati. La media giornaliera è scesa leggermente rispetto alla settimana precedente, passando da 5793 a 5699 pazienti, ma il numero di persone gravemente malate in terapia intensiva è aumentato da 212 a 238. I posti letto occupati da pazienti con covid restano elevati, con una media di 2151 al giorno, in lieve calo rispetto ai 2203 della settimana scorsa ma più del doppio rispetto ai 792 dello stesso periodo dell'anno scorso. Crescono anche i ricoveri pediatrici per virus sinciziale respiratorio, passati da 113 a 130, con un aumento del 31,8 per cento rispetto all'anno precedente. Infine, il servizio NHS 111 ha ricevuto un numero record di chiamate, con 401727 risposte fornite la scorsa settimana. Gli ospedali si preparano ora a un possibile secondo picco dopo il periodo natalizio.",
+      "id": "story-39fd71ac3d9aac59",
+      "title": "Violenza di coppia e sintomi ansia-depressivi nelle donne dell'Africa subsahariana",
+      "summary": "Uno studio su BJPsych Open analizza 15.322 donne in Zambia, Mozambico e Lesotho: chi ha subito violenza di coppia nell'ultimo anno mostra più del doppio di prevalenza di sintomi depressivi e l'80% in più di sintomi ansiosi rispetto alle non esposte.",
+      "content": "Uno studio pubblicato su BJPsych Open, basato sui Demographic and Health Surveys di Zambia, Mozambico e Lesotho, ha analizzato 15.322 donne di età compresa tra 15 e 49 anni che avevano avuto un partner e avevano completato la valutazione della salute mentale. Circa una donna su quattro, tra il 24,1 e il 25,0 per cento, ha riferito di aver subito violenza di coppia nell'anno precedente. Rispetto alle donne non esposte, chi ha subito violenza ha mostrato più del doppio della prevalenza di sintomi depressivi, con un rapporto di prevalenza aggiustato di 2,47, intervallo di confidenza al 95 per cento da 2,05 a 2,98, e un'80 per cento in più di prevalenza di sintomi ansiosi, rapporto di prevalenza 1,80, intervallo da 1,63 a 2,00. Le forme di violenza emotiva e sessuale mostrano le associazioni più forti, con la violenza emotiva legata a una prevalenza triplicata di sintomi depressivi. Gli autori, pur non stabilendo un nesso di causalità, sottolineano l'importanza di integrare il rilevamento della violenza di coppia, lo screening per ansia e depressione e la cura informata sul trauma nei servizi sanitari primari e comunitari per ridurre il carico di malattia mentale associato alla violenza.",
+      "spokenText": "Uno studio pubblicato su BJPsych Open, basato sui Demographic and Health Surveys di Zambia, Mozambico e Lesotho, ha analizzato 15.322 donne di età compresa tra 15 e 49 anni che avevano avuto un partner e avevano completato la valutazione della salute mentale. Circa una donna su quattro, tra il 24,1 e il 25,0 per cento, ha riferito di aver subito violenza di coppia nell'anno precedente. Rispetto alle donne non esposte, chi ha subito violenza ha mostrato più del doppio della prevalenza di sintomi depressivi, con un rapporto di prevalenza aggiustato di 2,47, intervallo di confidenza al 95 per cento da 2,05 a 2,98, e un'80 per cento in più di prevalenza di sintomi ansiosi, rapporto di prevalenza 1,80, intervallo da 1,63 a 2,00. Le forme di violenza emotiva e sessuale mostrano le associazioni più forti, con la violenza emotiva legata a una prevalenza triplicata di sintomi depressivi. Gli autori, pur non stabilendo un nesso di causalità, sottolineano l'importanza di integrare il rilevamento della violenza di coppia, lo screening per ansia e depressione e la cura informata sul trauma nei servizi sanitari primari e comunitari per ridurre il carico di malattia mentale associato alla violenza.",
+      "category": "tecnologia",
+      "editorialGroup": "psicoterapia",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "tags": [
+        "tecnologia"
+      ],
+      "importance": 55,
+      "mustInclude": false,
+      "estimatedSeconds": 78,
+      "source": {
+        "name": "BJPsych Open",
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12157?rft_dat=source%3Ddrss"
+      },
+      "analysis": {
+        "mainFact": "Uno studio su BJPsych Open analizza 15.322 donne in Zambia, Mozambico e Lesotho: chi ha subito violenza di coppia nell'ultimo anno mostra più del doppio di prevalenza di sintomi depressivi e l'80% in più di sintomi ansiosi rispetto alle non esposte.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Uno studio su BJPsych Open analizza 15.322 donne in Zambia, Mozambico e Lesotho: chi ha subito violenza di coppia nell'ultimo anno mostra più del doppio di prevalenza di sintomi depressivi e l'80% in più di sintomi ansiosi rispetto alle non esposte."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "15.322",
+          "80"
+        ]
+      }
+    },
+    {
+      "id": "story-2ef074972e08c6e9",
+      "title": "Legge caregiver: associazioni oncologia, passo avanti ma tutele ancora da definire",
+      "summary": "Le associazioni del gruppo 'La salute: un bene da difendere, un diritto da promuovere' valutano positivamente l'approvazione definitiva della legge sui caregiver familiari, ma chiedono tutele più accessibili per chi assiste malati oncologici, inclusi congedi retribuiti anche senza convivenza.",
+      "content": "L'approvazione definitiva della legge sul riconoscimento e la tutela dei caregiver familiari rappresenta, secondo le associazioni del gruppo 'La salute: un bene da difendere, un diritto da promuovere', un importante passo avanti per chi si prende cura quotidianamente di un proprio caro. Le associazioni, che da anni portano all'attenzione delle istituzioni le esigenze dei pazienti oncologici e delle loro famiglie insieme all'Intergruppo parlamentare 'Insieme per un impegno contro il cancro', sottolineano tuttavia che il provvedimento non è ancora sufficiente. Annamaria Mancuso, coordinatrice del gruppo e presidente di Salute Donna Odv, afferma che è necessario continuare a lavorare affinché al riconoscimento del ruolo dei caregiver familiari dei malati oncologici corrispondano tutele realmente accessibili, capaci di rispondere alla specificità dei loro bisogni. In particolare, le associazioni chiedono una revisione della normativa vigente affinché ai caregiver familiari che assistono un paziente oncologico in fase di fine vita sia riconosciuto, sulla base di una certificazione medica, il diritto a un congedo retribuito di almeno un anno, indipendentemente dal requisito della convivenza. Prendersi cura di una persona cara è un atto d'amore, ma non deve tradursi nella rinuncia ai propri diritti, alla propria salute e alla propria vita.",
+      "spokenText": "L'approvazione definitiva della legge sul riconoscimento e la tutela dei caregiver familiari rappresenta, secondo le associazioni del gruppo 'La salute: un bene da difendere, un diritto da promuovere', un importante passo avanti per chi si prende cura quotidianamente di un proprio caro. Le associazioni, che da anni portano all'attenzione delle istituzioni le esigenze dei pazienti oncologici e delle loro famiglie insieme all'Intergruppo parlamentare 'Insieme per un impegno contro il cancro', sottolineano tuttavia che il provvedimento non è ancora sufficiente. Annamaria Mancuso, coordinatrice del gruppo e presidente di Salute Donna Odv, afferma che è necessario continuare a lavorare affinché al riconoscimento del ruolo dei caregiver familiari dei malati oncologici corrispondano tutele realmente accessibili, capaci di rispondere alla specificità dei loro bisogni. In particolare, le associazioni chiedono una revisione della normativa vigente affinché ai caregiver familiari che assistono un paziente oncologico in fase di fine vita sia riconosciuto, sulla base di una certificazione medica, il diritto a un congedo retribuito di almeno un anno, indipendentemente dal requisito della convivenza. Prendersi cura di una persona cara è un atto d'amore, ma non deve tradursi nella rinuncia ai propri diritti, alla propria salute e alla propria vita.",
       "category": "salute",
       "editorialGroup": "salute",
-      "publishedAt": "2026-12-17T12:26:05.000Z",
+      "publishedAt": "2026-12-23T12:55:04.000Z",
       "tags": [
         "salute"
       ],
       "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 57,
+      "estimatedSeconds": 78,
       "source": {
-        "name": "The BMJ",
-        "url": "http://www.bmj.com/content/395/bmj-2026-101776.short?rss=1"
+        "name": "ANSA Salute",
+        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/23/associazioni-oncologia-legge-sui-caregiver-importante-passo-avanti_8a5e2123-2e38-4c4c-a937-8999b1554b19.html"
       },
       "analysis": {
-        "mainFact": "Il Servizio sanitario nazionale inglese segnala i secondi livelli più alti mai registrati di ricoveri per influenza, con un aumento dei pazienti in terapia intensiva e una pressione costante per covid e virus sinciziale nei bambini.",
+        "mainFact": "Le associazioni del gruppo 'La salute: un bene da difendere, un diritto da promuovere' valutano positivamente l'approvazione definitiva della legge sui caregiver familiari, ma chiedono tutele più accessibili per chi assiste malati oncologici, inclusi congedi retribuiti anche senza convivenza.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Il Servizio sanitario nazionale inglese segnala i secondi livelli più alti mai registrati di ricoveri per influenza, con un aumento dei pazienti in terapia intensiva e una pressione costante per covid e virus sinciziale nei bambini."
+          "Le associazioni del gruppo 'La salute: un bene da difendere, un diritto da promuovere' valutano positivamente l'approvazione definitiva della legge sui caregiver familiari, ma chiedono tutele più accessibili per chi assiste malati oncologici, inclusi congedi retribuiti anche senza convivenza."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
@@ -98,160 +101,166 @@
       }
     },
     {
-      "id": "story-f387d0d44d761625",
-      "title": "Cagliari, primo ricovero nella nuova terapia intensiva pediatrica",
-      "summary": "Un bambino di circa sei anni con grave chetoacidosi diabetica è stato trasferito in elicottero da Olbia e ricoverato nella nuova Terapia Intensiva Pediatrica dell'Arnas Brotzu di Cagliari, la prima in Sardegna, inaugurata il 13 dicembre. La prognosi resta riservata, ma il paziente è vigile e non in immediato pericolo di vita.",
-      "content": "Primo ricovero nella nuova Terapia Intensiva Pediatrica dell'Arnas Brotzu di Cagliari, la prima attivata in Sardegna e inaugurata lo scorso tredici dicembre. Poco dopo la mezzanotte, un bambino di circa sei anni è arrivato all'ospedale San Michele in elicottero da Olbia. Il piccolo è affetto da una grave chetoacidosi diabetica ed è stato immediatamente preso in carico dal direttore del reparto, Alberto Lai, e dalla sua équipe, che hanno prestato le cure necessarie a stabilizzare le sue condizioni cliniche. Secondo quanto comunicato dalla Regione, la prognosi resta al momento riservata, ma il bambino è vigile e non versa in immediato pericolo di vita. Il reparto dispone di sei posti letto e di avanzate dotazioni tecnologiche per la gestione dei pazienti pediatrici in condizioni critiche. Il personale medico e infermieristico ha seguito un percorso di formazione specialistica all'ospedale pediatrico Bambino Gesù di Roma, nell'ambito dell'accordo di collaborazione siglato lo scorso marzo tra le due aziende.",
-      "spokenText": "Primo ricovero nella nuova Terapia Intensiva Pediatrica dell'Arnas Brotzu di Cagliari, la prima attivata in Sardegna e inaugurata lo scorso tredici dicembre. Poco dopo la mezzanotte, un bambino di circa sei anni è arrivato all'ospedale San Michele in elicottero da Olbia. Il piccolo è affetto da una grave chetoacidosi diabetica ed è stato immediatamente preso in carico dal direttore del reparto, Alberto Lai, e dalla sua équipe, che hanno prestato le cure necessarie a stabilizzare le sue condizioni cliniche. Secondo quanto comunicato dalla Regione, la prognosi resta al momento riservata, ma il bambino è vigile e non versa in immediato pericolo di vita. Il reparto dispone di sei posti letto e di avanzate dotazioni tecnologiche per la gestione dei pazienti pediatrici in condizioni critiche. Il personale medico e infermieristico ha seguito un percorso di formazione specialistica all'ospedale pediatrico Bambino Gesù di Roma, nell'ambito dell'accordo di collaborazione siglato lo scorso marzo tra le due aziende.",
+      "id": "story-67c3d2a1a3deaebd",
+      "title": "Rimossa massa ovarica da 18 chili a Mirano",
+      "summary": "Un intervento chirurgico all'ospedale dell'Angelo di Mestre ha asportato una massa ovarica di 18 chili a una donna di 50 anni; gli esami istologici hanno escluso la malignità e la paziente è stata dimessa dopo quattro giorni di ricovero.",
+      "content": "Un intervento chirurgico all'ospedale dell'Angelo di Mestre ha rimosso una massa ovarica di 18 chili e oltre trenta centimetri di diametro a una paziente di 50 anni. L'operazione, durata tre ore, è stata eseguita dai ginecologi Jacopo Wabersich e Leonardo Forzano. La donna, che soffriva di obesità, aveva inizialmente sottovalutato gonfiore addominale e dolore pelvico, fino a sviluppare difficoltà a camminare. Prima dell'intervento, il caso è stato discusso dal Gruppo oncologico multidisciplinare. Secondo il primario Wabersich, la formazione causava lo spostamento e la compressione delle anse intestinali, dell'aorta e della cava. I medici hanno evitato la rottura della massa e lesioni intestinali. Dopo quattro giorni di ricovero e un mese di convalescenza, la paziente sta bene e gli esami istologici hanno escluso un tumore maligno.",
+      "spokenText": "Un intervento chirurgico all'ospedale dell'Angelo di Mestre ha rimosso una massa ovarica di 18 chili e oltre trenta centimetri di diametro a una paziente di 50 anni. L'operazione, durata tre ore, è stata eseguita dai ginecologi Jacopo Wabersich e Leonardo Forzano. La donna, che soffriva di obesità, aveva inizialmente sottovalutato gonfiore addominale e dolore pelvico, fino a sviluppare difficoltà a camminare. Prima dell'intervento, il caso è stato discusso dal Gruppo oncologico multidisciplinare. Secondo il primario Wabersich, la formazione causava lo spostamento e la compressione delle anse intestinali, dell'aorta e della cava. I medici hanno evitato la rottura della massa e lesioni intestinali. Dopo quattro giorni di ricovero e un mese di convalescenza, la paziente sta bene e gli esami istologici hanno escluso un tumore maligno.",
       "category": "salute",
       "editorialGroup": "salute",
-      "publishedAt": "2026-12-18T11:13:46.000Z",
+      "publishedAt": "2026-12-23T12:01:45.000Z",
       "tags": [
         "salute"
       ],
       "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 62,
+      "estimatedSeconds": 50,
       "source": {
         "name": "ANSA Salute",
-        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/18/primo-ricovero-nella-nuova-terapia-intensiva-pediatrica-a-cagliari_3853d676-fe98-40e9-a3f0-f76e797977cd.html"
+        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/23/intervento-nel-veneziano-rimossa-massa-ovarica-da-18-chili_f7766e7b-fc23-4291-8c9e-5bf22b0af25b.html"
       },
       "analysis": {
-        "mainFact": "Un bambino di circa sei anni con grave chetoacidosi diabetica è stato trasferito in elicottero da Olbia e ricoverato nella nuova Terapia Intensiva Pediatrica dell'Arnas Brotzu di Cagliari, la prima in Sardegna, inaugurata il 13 dicembre. La prognosi resta riservata, ma il paziente è vigile e non in immediato pericolo di vita.",
+        "mainFact": "Un intervento chirurgico all'ospedale dell'Angelo di Mestre ha asportato una massa ovarica di 18 chili a una donna di 50 anni; gli esami istologici hanno escluso la malignità e la paziente è stata dimessa dopo quattro giorni di ricovero.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Un bambino di circa sei anni con grave chetoacidosi diabetica è stato trasferito in elicottero da Olbia e ricoverato nella nuova Terapia Intensiva Pediatrica dell'Arnas Brotzu di Cagliari, la prima in Sardegna, inaugurata il 13 dicembre. La prognosi resta riservata, ma il paziente è vigile e non in immediato pericolo di vita."
+          "Un intervento chirurgico all'ospedale dell'Angelo di Mestre ha asportato una massa ovarica di 18 chili a una donna di 50 anni; gli esami istologici hanno escluso la malignità e la paziente è stata dimessa dopo quattro giorni di ricovero."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "13"
+          "18",
+          "50"
         ]
       }
     },
     {
-      "id": "story-ca0daf6aa0690c5e",
-      "title": "Sette metropoli europee alla prova della sostenibilità urbana",
-      "summary": "Un confronto tra Parigi, Barcellona, Madrid, Berlino, Londra, Milano e Roma mostra come misure contro traffico, caldo e inquinamento stiano ridisegnando le città, con risultati diversi e ancora incerti per la salute.",
-      "content": "Più del 55 per cento della popolazione mondiale vive oggi in città, una quota che potrebbe salire al 68 per cento entro il 2050. In questo contesto, sette metropoli europee — Parigi, Barcellona, Madrid, Berlino, Londra, Milano e Roma — stanno affrontando la stessa sfida: contrastare il traffico, piantare alberi e imparare a convivere con il caldo. Secondo l’Agenzia Europea dell’Ambiente, il traffico è responsabile di circa il 39 per cento delle emissioni di biossido di azoto nelle aree urbane europee. Il nuovo rapporto europeo del Lancet Countdown sulle città, pubblicato nel settembre 2026, lega il particolato fine PM2,5 a 346 mila morti premature nel 2023 nelle sole città del continente. Uno studio dell’Imperial College e della London School of Hygiene, datato settembre 2025, attribuisce invece al cambiamento climatico circa 16 mila e 500 morti in eccesso per il caldo nell’estate 2025 in 854 città europee: la prima è Milano con 1.156 vittime, la seconda Roma con 835. I risultati variano molto. Londra ha ridotto del 49 per cento il biossido di azoto su strada tra il 2016 e il 2023. Berlino ha raggiunto il 18 per cento di spostamenti in bicicletta nel 2023. Parigi, da circa 200 chilometri di piste ciclabili nel 2001, è passata a oltre 1.400 chilometri nel 2024, quasi tutti separati dal traffico. Milano e Roma restano legate a piani regolatori più lenti e a una scala metropolitana debole. Le conseguenze documentate riguardano quindi qualità dell’aria, mobilità, verde, adattamento al caldo e salute, ma l’efficacia delle misure dipende dalla scala e dalla continuità nel tempo, con incertezze sui benefici a lungo termine.",
-      "spokenText": "Più del 55 per cento della popolazione mondiale vive oggi in città, una quota che potrebbe salire al 68 per cento entro il 2050. In questo contesto, sette metropoli europee — Parigi, Barcellona, Madrid, Berlino, Londra, Milano e Roma — stanno affrontando la stessa sfida: contrastare il traffico, piantare alberi e imparare a convivere con il caldo. Secondo l’Agenzia Europea dell’Ambiente, il traffico è responsabile di circa il 39 per cento delle emissioni di biossido di azoto nelle aree urbane europee. Il nuovo rapporto europeo del Lancet Countdown sulle città, pubblicato nel settembre 2026, lega il particolato fine PM2,5 a 346 mila morti premature nel 2023 nelle sole città del continente. Uno studio dell’Imperial College e della London School of Hygiene, datato settembre 2025, attribuisce invece al cambiamento climatico circa 16 mila e 500 morti in eccesso per il caldo nell’estate 2025 in 854 città europee: la prima è Milano con 1.156 vittime, la seconda Roma con 835. I risultati variano molto. Londra ha ridotto del 49 per cento il biossido di azoto su strada tra il 2016 e il 2023. Berlino ha raggiunto il 18 per cento di spostamenti in bicicletta nel 2023. Parigi, da circa 200 chilometri di piste ciclabili nel 2001, è passata a oltre 1.400 chilometri nel 2024, quasi tutti separati dal traffico. Milano e Roma restano legate a piani regolatori più lenti e a una scala metropolitana debole. Le conseguenze documentate riguardano quindi qualità dell’aria, mobilità, verde, adattamento al caldo e salute, ma l’efficacia delle misure dipende dalla scala e dalla continuità nel tempo, con incertezze sui benefici a lungo termine.",
+      "id": "story-692e6d15e392be5d",
+      "title": "Volume sulla giustizia climatica raccoglie 40 voci da ricerca e attivismo",
+      "summary": "Il libro \"Climate Justice on Earth\", curato da Massimo De Marchi e Francesca Peroni dell'Università di Padova, raccoglie contributi di 40 esperti e attivisti su transizione energetica e giustizia climatica, presentato il 14 e 15 dicembre 2026.",
+      "content": "È stato presentato il 14 e 15 dicembre 2026 durante la Terza Conferenza Internazionale sull'Azione Climatica e la Giusta Transizione il volume Climate Justice on Earth, curato da Massimo De Marchi e Francesca Peroni dell'Università di Padova. Il libro raccoglie i contributi di quaranta ricercatori, ricercatrici e attivisti provenienti da tutto il mondo, organizzati in cinque sezioni che spaziano dalla transizione dai combustibili fossili alle disuguaglianze urbane, fino ai diritti dei popoli indigeni e all'intersezionalità di genere. De Marchi sottolinea che l'abbandono dei combustibili fossili non può essere visto come un processo tecno-ottimistico automatico, ma richiede una gestione creativa dei conflitti per evitare nuove disuguaglianze o forme di ingiustizia verde. Peroni evidenzia che i capitoli sono stati scritti congiuntamente da accademici, operatori di ONG e membri della società civile, con l'obiettivo di dare voce anche al Sud globale, spesso sottorappresentato nella letteratura scientifica. Tra le esperienze citate, il Patto ecosociale e interculturale del Sud, nato in America Latina nel 2020, e le battaglie legali in Ecuador contro le operazioni della compagnia Chevron-Texaco nell'Amazzonia. Il volume è disponibile in open access.",
+      "spokenText": "È stato presentato il 14 e 15 dicembre 2026 durante la Terza Conferenza Internazionale sull'Azione Climatica e la Giusta Transizione il volume Climate Justice on Earth, curato da Massimo De Marchi e Francesca Peroni dell'Università di Padova. Il libro raccoglie i contributi di quaranta ricercatori, ricercatrici e attivisti provenienti da tutto il mondo, organizzati in cinque sezioni che spaziano dalla transizione dai combustibili fossili alle disuguaglianze urbane, fino ai diritti dei popoli indigeni e all'intersezionalità di genere. De Marchi sottolinea che l'abbandono dei combustibili fossili non può essere visto come un processo tecno-ottimistico automatico, ma richiede una gestione creativa dei conflitti per evitare nuove disuguaglianze o forme di ingiustizia verde. Peroni evidenzia che i capitoli sono stati scritti congiuntamente da accademici, operatori di ONG e membri della società civile, con l'obiettivo di dare voce anche al Sud globale, spesso sottorappresentato nella letteratura scientifica. Tra le esperienze citate, il Patto ecosociale e interculturale del Sud, nato in America Latina nel 2020, e le battaglie legali in Ecuador contro le operazioni della compagnia Chevron-Texaco nell'Amazzonia. Il volume è disponibile in open access.",
       "category": "scienza",
       "editorialGroup": "scienza",
-      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "publishedAt": "2026-12-19T10:40:07.000Z",
       "tags": [
         "scienza"
       ],
       "importance": 100,
       "mustInclude": false,
-      "estimatedSeconds": 107,
+      "estimatedSeconds": 72,
       "source": {
-        "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it/articoli/citta-da-reinventare/"
+        "name": "Il Bo Live",
+        "url": "https://ilbolive.unipd.it/it/news/societa/giustizia-climatica-democrazia-centro-jean-monnet"
       },
       "analysis": {
-        "mainFact": "Un confronto tra Parigi, Barcellona, Madrid, Berlino, Londra, Milano e Roma mostra come misure contro traffico, caldo e inquinamento stiano ridisegnando le città, con risultati diversi e ancora incerti per la salute.",
+        "mainFact": "Il libro \"Climate Justice on Earth\", curato da Massimo De Marchi e Francesca Peroni dell'Università di Padova, raccoglie contributi di 40 esperti e attivisti su transizione energetica e giustizia climatica, presentato il 14 e 15 dicembre 2026.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Un confronto tra Parigi, Barcellona, Madrid, Berlino, Londra, Milano e Roma mostra come misure contro traffico, caldo e inquinamento stiano ridisegnando le città, con risultati diversi e ancora incerti per la salute."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": []
-      }
-    },
-    {
-      "id": "story-4a23e975d02292b4",
-      "title": "Il gioco animale è un ponte evolutivo tra le specie",
-      "summary": "Il saggio di David Toomey ripercorre gli studi sul comportamento ludico nel regno animale, dalle sue caratteristiche definitorie alle ipotesi sulle funzioni evolutive, sottolineando quanto il gioco accomuni specie molto diverse, inclusi gli esseri umani.",
-      "content": "Dal polpo che spinge un flacone nella vasca al corvo che fa snowboard con il coperchio di un barattolo, il gioco attraversa il regno animale. È quanto esplora David Toomey, docente di scrittura e storia della scienza all'Università del Massachusetts, nel saggio \"Nel regno del gioco\", pubblicato da Adelphi. L'autore ripercorre la storia degli studi sul comportamento ludico, nati nell'Ottocento ma sviluppati sperimentalmente solo in tempi recenti. Secondo la definizione dello psicologo Gordon Burghardt, per essere considerato gioco un comportamento deve essere non funzionale, volontario, messo in atto in condizioni di benessere, esagerato e ripetuto ma non stereotipato. Le ipotesi sulle sue funzioni sono diverse: il gioco aiuterebbe i giovani a prepararsi all'età adulta, a rinforzare i legami sociali, a esercitare corpo e mente e a prepararsi all'imprevisto. Toomey sottolinea inoltre come il gioco possa influenzare l'evoluzione stessa delle specie e come rappresenti un elemento che supera i confini tra uomo e altri animali.",
-      "spokenText": "Dal polpo che spinge un flacone nella vasca al corvo che fa snowboard con il coperchio di un barattolo, il gioco attraversa il regno animale. È quanto esplora David Toomey, docente di scrittura e storia della scienza all'Università del Massachusetts, nel saggio \"Nel regno del gioco\", pubblicato da Adelphi. L'autore ripercorre la storia degli studi sul comportamento ludico, nati nell'Ottocento ma sviluppati sperimentalmente solo in tempi recenti. Secondo la definizione dello psicologo Gordon Burghardt, per essere considerato gioco un comportamento deve essere non funzionale, volontario, messo in atto in condizioni di benessere, esagerato e ripetuto ma non stereotipato. Le ipotesi sulle sue funzioni sono diverse: il gioco aiuterebbe i giovani a prepararsi all'età adulta, a rinforzare i legami sociali, a esercitare corpo e mente e a prepararsi all'imprevisto. Toomey sottolinea inoltre come il gioco possa influenzare l'evoluzione stessa delle specie e come rappresenti un elemento che supera i confini tra uomo e altri animali.",
-      "category": "scienza",
-      "editorialGroup": "scienza",
-      "publishedAt": "2026-12-18T07:00:00.000Z",
-      "tags": [
-        "scienza"
-      ],
-      "importance": 82,
-      "mustInclude": false,
-      "estimatedSeconds": 62,
-      "source": {
-        "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it/articoli/regno-gioco-toomey-comportamento-animale/"
-      },
-      "analysis": {
-        "mainFact": "Il saggio di David Toomey ripercorre gli studi sul comportamento ludico nel regno animale, dalle sue caratteristiche definitorie alle ipotesi sulle funzioni evolutive, sottolineando quanto il gioco accomuni specie molto diverse, inclusi gli esseri umani.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Il saggio di David Toomey ripercorre gli studi sul comportamento ludico nel regno animale, dalle sue caratteristiche definitorie alle ipotesi sulle funzioni evolutive, sottolineando quanto il gioco accomuni specie molto diverse, inclusi gli esseri umani."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": []
-      }
-    },
-    {
-      "id": "story-7307dd71ca84b1a9",
-      "title": "Igd rileva il Fondo Juice e vende quattro centri per 109 milioni",
-      "summary": "Igd acquisisce il restante 60% del Fondo Juice da Intermediate Capital Group per 48,6 milioni e riceve un'offerta vincolante da Coop Alleanza 3.0 per quattro ipermercati, con cessioni attese entro febbraio 2027.",
-      "content": "Igd sale al cento per cento del Fondo Juice, il fondo immobiliare di diritto italiano gestito da Savills Investment Management. La società, con sede a Bologna, ha perfezionato l'acquisto del sessanta per cento delle quote detenute da Intermediate Capital Group per quarantotto virgola sei milioni di euro, diventando unico proprietario del fondo di cui già possedeva il restante quaranta per cento. Contestualmente, Coop Alleanza tre punto zero ha presentato un'offerta vincolante da centonove milioni di euro per quattro ipermercati situati a Schio, Lugo, Pesaro e Senigallia. Il perfezionamento delle cessioni è atteso entro il mese di febbraio duemilaventisette. L'operazione comporterà il consolidamento del debito del fondo, pari a settantasette milioni di euro, e un incremento temporaneo del loan to value di circa trecentocinquanta punti base rispetto al dato comunicato al trenta settembre duemilaventisei. Tale incremento sarà riassorbito entro fine febbraio duemilaventisette grazie alle vendite. Dopo le cessioni, nel Fondo Juice rimarranno l'ipermercato di Livorno e il supermercato di Cecina, per un valore complessivo di circa trentanove virgola quattro milioni di euro, che confluiranno nel portafoglio di Igd. Il gruppo beneficerà al cento per cento del reddito operativo netto prodotto dagli immobili non ceduti, pari a circa due virgola quattro milioni di euro all'anno. Al termine delle operazioni, il portafoglio immobiliare di Igd comprenderà complessivamente dieci tra ipermercati e supermercati.",
-      "spokenText": "Igd sale al cento per cento del Fondo Juice, il fondo immobiliare di diritto italiano gestito da Savills Investment Management. La società, con sede a Bologna, ha perfezionato l'acquisto del sessanta per cento delle quote detenute da Intermediate Capital Group per quarantotto virgola sei milioni di euro, diventando unico proprietario del fondo di cui già possedeva il restante quaranta per cento. Contestualmente, Coop Alleanza tre punto zero ha presentato un'offerta vincolante da centonove milioni di euro per quattro ipermercati situati a Schio, Lugo, Pesaro e Senigallia. Il perfezionamento delle cessioni è atteso entro il mese di febbraio duemilaventisette. L'operazione comporterà il consolidamento del debito del fondo, pari a settantasette milioni di euro, e un incremento temporaneo del loan to value di circa trecentocinquanta punti base rispetto al dato comunicato al trenta settembre duemilaventisei. Tale incremento sarà riassorbito entro fine febbraio duemilaventisette grazie alle vendite. Dopo le cessioni, nel Fondo Juice rimarranno l'ipermercato di Livorno e il supermercato di Cecina, per un valore complessivo di circa trentanove virgola quattro milioni di euro, che confluiranno nel portafoglio di Igd. Il gruppo beneficerà al cento per cento del reddito operativo netto prodotto dagli immobili non ceduti, pari a circa due virgola quattro milioni di euro all'anno. Al termine delle operazioni, il portafoglio immobiliare di Igd comprenderà complessivamente dieci tra ipermercati e supermercati.",
-      "category": "attualita",
-      "editorialGroup": "finanza",
-      "publishedAt": "2026-12-18T07:11:17.000Z",
-      "tags": [
-        "attualita"
-      ],
-      "importance": 85,
-      "mustInclude": false,
-      "estimatedSeconds": 88,
-      "source": {
-        "name": "Il Sole 24 Ore - Finanza",
-        "url": "https://www.ilsole24ore.com/art/igd-sale-100percento-fondo-juice-e-riceve-un-offerta-109-milioni-quattro-centri-commerciali-AJPpXvpC"
-      },
-      "analysis": {
-        "mainFact": "Igd acquisisce il restante 60% del Fondo Juice da Intermediate Capital Group per 48,6 milioni e riceve un'offerta vincolante da Coop Alleanza 3.0 per quattro ipermercati, con cessioni attese entro febbraio 2027.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Igd acquisisce il restante 60% del Fondo Juice da Intermediate Capital Group per 48,6 milioni e riceve un'offerta vincolante da Coop Alleanza 3.0 per quattro ipermercati, con cessioni attese entro febbraio 2027."
+          "Il libro \"Climate Justice on Earth\", curato da Massimo De Marchi e Francesca Peroni dell'Università di Padova, raccoglie contributi di 40 esperti e attivisti su transizione energetica e giustizia climatica, presentato il 14 e 15 dicembre 2026."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "60",
-          "48,6",
-          "3.0",
-          "2027"
+          "40",
+          "14",
+          "15",
+          "2026"
         ]
       }
     },
     {
-      "id": "story-564c4e3e8e633e1e",
-      "title": "FlowPay autorizzata da Bankitalia come Istituto di moneta elettronica",
-      "summary": "FlowPay, fintech controllata da Bancomat, ha ricevuto l'autorizzazione di Banca d'Italia per operare come Imel, aprendo la strada all'emissione di Bancomat Coin, la prima stablecoin italiana denominata in euro.",
-      "content": "Banca d'Italia ha autorizzato FlowPay a operare come Istituto di moneta elettronica. La fintech, interamente controllata da Bancomat, ha concluso l'iter autorizzativo avviato per estendere la propria attività all'emissione di moneta elettronica, inclusa la forma tokenizzata su blockchain, disciplinata dal regolamento europeo Micar. L'autorizzazione consente a FlowPay di fungere da emittente per Bancomat Coin, presentata lo scorso 24 novembre al Salone dei Pagamenti come prima stablecoin italiana di sistema denominata in euro. Il progetto punta a creare un ecosistema finanziario digitale basato sull'interoperabilità tra operatori, piattaforme e infrastrutture, integrando il sistema bancario tradizionale con i servizi basati su blockchain. Tra gli scenari applicativi citati figurano i pagamenti transfrontalieri, il regolamento delle transazioni 24/7 e la tokenizzazione degli asset. Secondo l'amministratore delegato di FlowPay, Federico Masi, il traguardo testimonia la crescita dell'azienda e la capacità di conciliare competenze tecnologiche, rigore regolamentare e capacità organizzative. Per Fabrizio Burlando, amministratore delegato di Bancomat, l'autorizzazione rappresenta un passo concreto verso lo sviluppo di un nuovo ecosistema dei pagamenti digitali, capace di connettere l'affidabilità delle infrastrutture finanziarie tradizionali con le opportunità della tecnologia blockchain.",
-      "spokenText": "Banca d'Italia ha autorizzato FlowPay a operare come Istituto di moneta elettronica. La fintech, interamente controllata da Bancomat, ha concluso l'iter autorizzativo avviato per estendere la propria attività all'emissione di moneta elettronica, inclusa la forma tokenizzata su blockchain, disciplinata dal regolamento europeo Micar. L'autorizzazione consente a FlowPay di fungere da emittente per Bancomat Coin, presentata lo scorso 24 novembre al Salone dei Pagamenti come prima stablecoin italiana di sistema denominata in euro. Il progetto punta a creare un ecosistema finanziario digitale basato sull'interoperabilità tra operatori, piattaforme e infrastrutture, integrando il sistema bancario tradizionale con i servizi basati su blockchain. Tra gli scenari applicativi citati figurano i pagamenti transfrontalieri, il regolamento delle transazioni 24/7 e la tokenizzazione degli asset. Secondo l'amministratore delegato di FlowPay, Federico Masi, il traguardo testimonia la crescita dell'azienda e la capacità di conciliare competenze tecnologiche, rigore regolamentare e capacità organizzative. Per Fabrizio Burlando, amministratore delegato di Bancomat, l'autorizzazione rappresenta un passo concreto verso lo sviluppo di un nuovo ecosistema dei pagamenti digitali, capace di connettere l'affidabilità delle infrastrutture finanziarie tradizionali con le opportunità della tecnologia blockchain.",
+      "id": "story-13283c9dcd0388cd",
+      "title": "Il canto del cuculo guida i passi dei bambini non vedenti",
+      "summary": "Un sistema dell'Università di Padova trasforma i movimenti del corpo in suoni nello spazio, aiutando bambini non vedenti a camminare dritti senza bastoni.",
+      "content": "All'Università di Padova, Sergio Canazza dirige il Centro di Sonologia Computazionale. Partendo da sistemi interattivi nati per la musica contemporanea, il suo team ha creato un ambiente che trasforma i movimenti del corpo in risposte sonore in tempo reale. Una o due telecamere 3D, montate a soffitto o su una struttura in alluminio, rilevano posizione e distanza della persona senza sensori indossabili. Un software associa poi ogni spostamento a un output audio diffuso da altoparlanti attorno alla stanza, rendendo il corpo stesso un cursore vivente. Il sistema usa hardware di fascia base, a basso costo, pensato per scuole e ospedali con risorse limitate. Una delle applicazioni, chiamata Following the Cuckoo Sound, insegna a bambini e bambine non vedenti a camminare in linea retta senza bastoni. Il suono di un cuculo cambia se il bambino si allontana dal corridoio centrale, permettendogli di percepire autonomamente l'errore e correggere la traiettoria senza indicazioni verbali esterne. L'applicazione è utilizzabile anche con persone ipovedenti, con lo stesso sistema ma software diverso. Secondo Canazza, la sonorizzazione interattiva dei movimenti ha un impatto emotivo profondo, favorendo coinvolgimento, attenzione e curiosità.",
+      "spokenText": "All'Università di Padova, Sergio Canazza dirige il Centro di Sonologia Computazionale. Partendo da sistemi interattivi nati per la musica contemporanea, il suo team ha creato un ambiente che trasforma i movimenti del corpo in risposte sonore in tempo reale. Una o due telecamere 3D, montate a soffitto o su una struttura in alluminio, rilevano posizione e distanza della persona senza sensori indossabili. Un software associa poi ogni spostamento a un output audio diffuso da altoparlanti attorno alla stanza, rendendo il corpo stesso un cursore vivente. Il sistema usa hardware di fascia base, a basso costo, pensato per scuole e ospedali con risorse limitate. Una delle applicazioni, chiamata Following the Cuckoo Sound, insegna a bambini e bambine non vedenti a camminare in linea retta senza bastoni. Il suono di un cuculo cambia se il bambino si allontana dal corridoio centrale, permettendogli di percepire autonomamente l'errore e correggere la traiettoria senza indicazioni verbali esterne. L'applicazione è utilizzabile anche con persone ipovedenti, con lo stesso sistema ma software diverso. Secondo Canazza, la sonorizzazione interattiva dei movimenti ha un impatto emotivo profondo, favorendo coinvolgimento, attenzione e curiosità.",
+      "category": "scienza",
+      "editorialGroup": "scienza",
+      "publishedAt": "2026-12-16T17:02:05.000Z",
+      "tags": [
+        "scienza"
+      ],
+      "importance": 100,
+      "mustInclude": false,
+      "estimatedSeconds": 74,
+      "source": {
+        "name": "Il Bo Live",
+        "url": "https://ilbolive.unipd.it/it/news/scienza-ricerca/canto-cuculo-suono-interattivo-riabilitazione"
+      },
+      "analysis": {
+        "mainFact": "Un sistema dell'Università di Padova trasforma i movimenti del corpo in suoni nello spazio, aiutando bambini non vedenti a camminare dritti senza bastoni.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Un sistema dell'Università di Padova trasforma i movimenti del corpo in suoni nello spazio, aiutando bambini non vedenti a camminare dritti senza bastoni."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": []
+      }
+    },
+    {
+      "id": "story-9b7efdf5f9c63368",
+      "title": "The Italian Sea Group ceduto a Sri Global per 220 milioni di euro",
+      "summary": "Il cantiere di Marina di Carrara passa alla holding di Giulio Gallazzi e Bernardo Vacchi. L’atto è stato firmato oggi dal notaio Vincenzo Gunnella, designato dal tribunale di Firenze, e prevede il pagamento degli stipendi arretrati per i 485 dipendenti.",
+      "content": "Il gruppo di nautica di lusso The Italian Sea Group è ufficialmente passato a Sri Global, la holding d’investimento partecipata da Giulio Gallazzi al 52 per cento e da Bernardo Vacchi al 48 per cento. L’operazione è stata conclusa per 220 milioni di euro, a cui si aggiungono 15 milioni di imposta di registro. L’atto di cessione è stato firmato oggi presso il notaio Vincenzo Gunnella, designato dalla sezione fallimentare del tribunale di Firenze. Subito dopo il rogito, l’acquirente ha autorizzato il pagamento degli stipendi arretrati per i 485 dipendenti dell’azienda. Ieri, in una riunione in Regione Toscana, Sri e i sindacati avevano raggiunto l’accordo per il passaggio in continuità di tutto il personale alla holding acquirente, con l’impegno di saldare stipendi e tredicesime non appena sottoscritto il contratto. Le segreterie di Fim, Fiom e Uilm spiegano che l’intesa garantisce integralmente il mantenimento dei medesimi diritti, delle tutele contrattuali e delle condizioni economiche in essere. I sindacati definiscono il risultato molto importante per lavoratrici, lavoratori e famiglie, e sottolineano che continueranno a monitorare i prossimi passaggi formali affinché ogni punto dell’accordo trovi piena applicazione. È stata inoltre convocata per il 26 gennaio l’assemblea dei soci di The Italian Sea Group.",
+      "spokenText": "Il gruppo di nautica di lusso The Italian Sea Group è ufficialmente passato a Sri Global, la holding d’investimento partecipata da Giulio Gallazzi al 52 per cento e da Bernardo Vacchi al 48 per cento. L’operazione è stata conclusa per 220 milioni di euro, a cui si aggiungono 15 milioni di imposta di registro. L’atto di cessione è stato firmato oggi presso il notaio Vincenzo Gunnella, designato dalla sezione fallimentare del tribunale di Firenze. Subito dopo il rogito, l’acquirente ha autorizzato il pagamento degli stipendi arretrati per i 485 dipendenti dell’azienda. Ieri, in una riunione in Regione Toscana, Sri e i sindacati avevano raggiunto l’accordo per il passaggio in continuità di tutto il personale alla holding acquirente, con l’impegno di saldare stipendi e tredicesime non appena sottoscritto il contratto. Le segreterie di Fim, Fiom e Uilm spiegano che l’intesa garantisce integralmente il mantenimento dei medesimi diritti, delle tutele contrattuali e delle condizioni economiche in essere. I sindacati definiscono il risultato molto importante per lavoratrici, lavoratori e famiglie, e sottolineano che continueranno a monitorare i prossimi passaggi formali affinché ogni punto dell’accordo trovi piena applicazione. È stata inoltre convocata per il 26 gennaio l’assemblea dei soci di The Italian Sea Group.",
       "category": "attualita",
       "editorialGroup": "finanza",
-      "publishedAt": "2026-12-17T18:12:44.000Z",
+      "publishedAt": "2026-12-23T14:44:29.000Z",
       "tags": [
         "attualita"
       ],
       "importance": 85,
       "mustInclude": false,
-      "estimatedSeconds": 72,
+      "estimatedSeconds": 80,
       "source": {
         "name": "Il Sole 24 Ore - Finanza",
-        "url": "https://www.ilsole24ore.com/art/flowpay-ok-bankitalia-operare-come-istituto-moneta-elettronica-AJPKuQpC"
+        "url": "https://www.ilsole24ore.com/art/ceduto-the-italian-sea-group-asset-e-personale-passano-sri-global-AJNKROvC"
       },
       "analysis": {
-        "mainFact": "FlowPay, fintech controllata da Bancomat, ha ricevuto l'autorizzazione di Banca d'Italia per operare come Imel, aprendo la strada all'emissione di Bancomat Coin, la prima stablecoin italiana denominata in euro.",
+        "mainFact": "Il cantiere di Marina di Carrara passa alla holding di Giulio Gallazzi e Bernardo Vacchi. L’atto è stato firmato oggi dal notaio Vincenzo Gunnella, designato dal tribunale di Firenze, e prevede il pagamento degli stipendi arretrati per i 485 dipendenti.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "FlowPay, fintech controllata da Bancomat, ha ricevuto l'autorizzazione di Banca d'Italia per operare come Imel, aprendo la strada all'emissione di Bancomat Coin, la prima stablecoin italiana denominata in euro."
+          "Il cantiere di Marina di Carrara passa alla holding di Giulio Gallazzi e Bernardo Vacchi. L’atto è stato firmato oggi dal notaio Vincenzo Gunnella, designato dal tribunale di Firenze, e prevede il pagamento degli stipendi arretrati per i 485 dipendenti."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
-        "numbersAndDates": []
+        "numbersAndDates": [
+          "485"
+        ]
+      }
+    },
+    {
+      "id": "story-a2b1c33be569af84",
+      "title": "Lazio, titolo in rialzo dopo la Supercoppa",
+      "summary": "La vittoria della Lazio in Supercoppa Italiana ha spinto il titolo del club a Piazza Affari, con un rialzo del 106,7% da inizio anno e un incasso di 4,55 milioni di euro dal montepremi.",
+      "content": "La vittoria della S. S. Lazio in Supercoppa Italiana ha avuto effetti immediati sui mercati. Il titolo del club biancoceleste è volato a Piazza Affari, arrivando a guadagnare inizialmente più del 12% e attestandosi poi a 2,5 euro. Da inizio anno, le azioni registrano un rialzo del 106,7%, recuperando ampiamente rispetto al minimo di 1,035 euro toccato a gennaio. Sul piano economico, il successo contro l'Inter consente alla Lazio di incassare 4,55 milioni di euro, pari al 65% del montepremi complessivo di 7 milioni. A differenza delle edizioni passate, i proventi non sono stati suddivisi equamente, ma premiano maggiormente la squadra vincitrice; l'Inter ha infatti incassato 2,45 milioni di euro. Secondo quanto riportato, l'incasso potrebbe permettere alla Lazio di rientrare nei parametri del Costo del Lavoro Allargato, sbloccando potenzialmente il mercato in entrata nella sessione invernale del calciomercato.",
+      "spokenText": "La vittoria della S. S. Lazio in Supercoppa Italiana ha avuto effetti immediati sui mercati. Il titolo del club biancoceleste è volato a Piazza Affari, arrivando a guadagnare inizialmente più del 12% e attestandosi poi a 2,5 euro. Da inizio anno, le azioni registrano un rialzo del 106,7%, recuperando ampiamente rispetto al minimo di 1,035 euro toccato a gennaio. Sul piano economico, il successo contro l'Inter consente alla Lazio di incassare 4,55 milioni di euro, pari al 65% del montepremi complessivo di 7 milioni. A differenza delle edizioni passate, i proventi non sono stati suddivisi equamente, ma premiano maggiormente la squadra vincitrice; l'Inter ha infatti incassato 2,45 milioni di euro. Secondo quanto riportato, l'incasso potrebbe permettere alla Lazio di rientrare nei parametri del Costo del Lavoro Allargato, sbloccando potenzialmente il mercato in entrata nella sessione invernale del calciomercato.",
+      "category": "attualita",
+      "editorialGroup": "finanza",
+      "publishedAt": "2026-12-23T12:02:45.000Z",
+      "tags": [
+        "attualita"
+      ],
+      "importance": 85,
+      "mustInclude": false,
+      "estimatedSeconds": 56,
+      "source": {
+        "name": "Il Sole 24 Ore - Finanza",
+        "url": "https://www.ilsole24ore.com/art/la-lazio-vola-ali-vittoria-supercoppa-AJshSBvC"
+      },
+      "analysis": {
+        "mainFact": "La vittoria della Lazio in Supercoppa Italiana ha spinto il titolo del club a Piazza Affari, con un rialzo del 106,7% da inizio anno e un incasso di 4,55 milioni di euro dal montepremi.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "La vittoria della Lazio in Supercoppa Italiana ha spinto il titolo del club a Piazza Affari, con un rialzo del 106,7% da inizio anno e un incasso di 4,55 milioni di euro dal montepremi."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "106,7",
+          "4,55"
+        ]
       }
     }
   ]
