@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "catalogId": "daily-quid-2026-12-24-05a97294e7dc",
-  "generatedAt": "2026-12-24T13:07:34.666Z",
+  "catalogId": "daily-quid-2026-12-25-d9794b7ce330",
+  "generatedAt": "2026-12-25T12:58:03.908Z",
   "edition": "manual",
   "language": "it-IT",
   "stories": [
     {
-      "id": "story-c7729bca040868f7",
-      "title": "Stimolazione cerebrale a casa per la depressione acuta",
-      "summary": "Uno studio osservazionale britannico su 178 adulti in cura presso un servizio di crisi domiciliare ha valutato la stimolazione transcraniale a corrente continua (tDCS) a casa insieme alle cure ordinarie per sei settimane, rilevando miglioramenti significativi nei sintomi depressivi, nel funzionamento e nella qualità di vita, ma senza poter stabilire un nesso di causalità.",
-      "content": "Uno studio osservazionale pubblicato su BJPsych Open ha esaminato l’uso domiciliare della stimolazione transcraniale a corrente continua, o tDCS, in 178 adulti seguiti da un servizio britannico di crisi e trattamento a domicilio del Servizio Sanitario Nazionale. I pazienti, con sintomi depressivi gravi, compromissione funzionale e rischio elevato, hanno ricevuto la stimolazione portatile e non invasiva insieme alle cure ordinarie per sei settimane. I ricercatori hanno valutato i sintomi con i questionari PHQ-9 e MADRS-S, mentre funzionamento e qualità di vita sono stati misurati con altre scale standardizzate. Alla sesta settimana si sono osservati miglioramenti significativi nei sintomi depressivi, nel funzionamento e nella qualità di vita, con riduzioni medie superiori alla soglia considerata clinicamente rilevante. Il tasso di risposta è stato del 32 al 38 per cento, mentre la remissione ha riguardato dall’11 al 13 per cento. L’abbandono del trattamento non è risultato legato alla gravità iniziale dei sintomi. Un’analisi esplorativa ha suggerito un’interazione tra tempo e disturbo di personalità registrato sul PHQ-9, ma non sul MADRS-S. Gli autori sottolineano che il disegno osservazionale, a braccio singolo e senza gruppo di controllo, non consente di attribuire i miglioramenti alla tDCS, quindi i risultati supportano la fattibilità in setting di salute mentale acuta comunitari, ma non dimostrano l’efficacia della tecnica.",
-      "spokenText": "Uno studio osservazionale pubblicato su BJPsych Open ha esaminato l’uso domiciliare della stimolazione transcraniale a corrente continua, o tDCS, in 178 adulti seguiti da un servizio britannico di crisi e trattamento a domicilio del Servizio Sanitario Nazionale. I pazienti, con sintomi depressivi gravi, compromissione funzionale e rischio elevato, hanno ricevuto la stimolazione portatile e non invasiva insieme alle cure ordinarie per sei settimane. I ricercatori hanno valutato i sintomi con i questionari PHQ-9 e MADRS-S, mentre funzionamento e qualità di vita sono stati misurati con altre scale standardizzate. Alla sesta settimana si sono osservati miglioramenti significativi nei sintomi depressivi, nel funzionamento e nella qualità di vita, con riduzioni medie superiori alla soglia considerata clinicamente rilevante. Il tasso di risposta è stato del 32 al 38 per cento, mentre la remissione ha riguardato dall’11 al 13 per cento. L’abbandono del trattamento non è risultato legato alla gravità iniziale dei sintomi. Un’analisi esplorativa ha suggerito un’interazione tra tempo e disturbo di personalità registrato sul PHQ-9, ma non sul MADRS-S. Gli autori sottolineano che il disegno osservazionale, a braccio singolo e senza gruppo di controllo, non consente di attribuire i miglioramenti alla tDCS, quindi i risultati supportano la fattibilità in setting di salute mentale acuta comunitari, ma non dimostrano l’efficacia della tecnica.",
+      "id": "story-0792c7e0761e72b2",
+      "title": "L'uso problematico di intelligenza artificiale conversazionale è un fenomeno clinico emergente",
+      "summary": "Una revisione pubblicata su BJPsych Open descrive dipendenza da compagni AI, psicosi e suicidi legati all'uso di chatbot, e invita gli psichiatri a indagare l'uso di AI in nuovi esordi psicotici, ritiro sociale e disturbi del sonno.",
+      "content": "Una revisione pubblicata su BJPsych Open segnala l'uso problematico di intelligenza artificiale conversazionale come fenomeno clinico emergente. Gli autori, Idris Altinisik, Sabina Norova e Ashish Sarangi, hanno esaminato letteratura peer-reviewed, documenti legali e giornalismo d'inchiesta tra il gennaio 2020 e il marzo 2026. Hanno identificato due casi peer-reviewed di psicosi associata all'AI, quattro suicidi documentati in tribunali e un sopravvissuto il cui tentativo è seguito alla cessazione dell'accesso. Le presentazioni di tipo dipendenza mostravano controllo compromesso, coinvolgimento persistente nonostante il danno e disagio alla cessazione, corrispondenti ai criteri ICD-11 per il disturbo da gioco d'azzardo, codice 6C51. Il modello di vulnerabilità proposto include tre fattori contributivi e interattivi, non necessariamente congiunti: design antropomorfico, sicofanzia algoritmica e vulnerabilità preesistente, con il design antropomorfico plausibilmente in ruolo di guida. Le presentazioni psicotiche più gravi possono assomigliare al disturbo delirante indotto, con il chatbot come induttore, tanto quanto al disturbo da gioco d'azzardo, sebbene le prove specifiche per i compagni AI si basino su un solo caso. Gli autori concludono che l'uso problematico di AI conversazionale merita attenzione clinica. Gli psichiatri dovrebbero chiedere dell'uso di AI in caso di nuovo esordio psicotico, ritiro sociale o disturbi del sonno; trattare l'uso come un fattore mantenente modificabile; e, quando le deliri elaborate dall'AI sono dirette verso l'esterno, valutare il rischio per gli altri, non solo per sé. Servono strumenti di screening specifici per i compagni AI e studi longitudinali.",
+      "spokenText": "Una revisione pubblicata su BJPsych Open segnala l'uso problematico di intelligenza artificiale conversazionale come fenomeno clinico emergente. Gli autori, Idris Altinisik, Sabina Norova e Ashish Sarangi, hanno esaminato letteratura peer-reviewed, documenti legali e giornalismo d'inchiesta tra il gennaio 2020 e il marzo 2026. Hanno identificato due casi peer-reviewed di psicosi associata all'AI, quattro suicidi documentati in tribunali e un sopravvissuto il cui tentativo è seguito alla cessazione dell'accesso. Le presentazioni di tipo dipendenza mostravano controllo compromesso, coinvolgimento persistente nonostante il danno e disagio alla cessazione, corrispondenti ai criteri ICD-11 per il disturbo da gioco d'azzardo, codice 6C51. Il modello di vulnerabilità proposto include tre fattori contributivi e interattivi, non necessariamente congiunti: design antropomorfico, sicofanzia algoritmica e vulnerabilità preesistente, con il design antropomorfico plausibilmente in ruolo di guida. Le presentazioni psicotiche più gravi possono assomigliare al disturbo delirante indotto, con il chatbot come induttore, tanto quanto al disturbo da gioco d'azzardo, sebbene le prove specifiche per i compagni AI si basino su un solo caso. Gli autori concludono che l'uso problematico di AI conversazionale merita attenzione clinica. Gli psichiatri dovrebbero chiedere dell'uso di AI in caso di nuovo esordio psicotico, ritiro sociale o disturbi del sonno; trattare l'uso come un fattore mantenente modificabile; e, quando le deliri elaborate dall'AI sono dirette verso l'esterno, valutare il rischio per gli altri, non solo per sé. Servono strumenti di screening specifici per i compagni AI e studi longitudinali.",
       "category": "attualita",
       "editorialGroup": "psicoterapia",
       "publishedAt": "2026-12-22T00:00:00.000Z",
@@ -19,81 +19,46 @@
       ],
       "importance": 85,
       "mustInclude": false,
-      "estimatedSeconds": 84,
+      "estimatedSeconds": 94,
       "source": {
         "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12168?rft_dat=source%3Ddrss"
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12183?rft_dat=source%3Ddrss"
       },
       "analysis": {
-        "mainFact": "Uno studio osservazionale britannico su 178 adulti in cura presso un servizio di crisi domiciliare ha valutato la stimolazione transcraniale a corrente continua (tDCS) a casa insieme alle cure ordinarie per sei settimane, rilevando miglioramenti significativi nei sintomi depressivi, nel funzionamento e nella qualità di vita, ma senza poter stabilire un nesso di causalità.",
+        "mainFact": "Una revisione pubblicata su BJPsych Open descrive dipendenza da compagni AI, psicosi e suicidi legati all'uso di chatbot, e invita gli psichiatri a indagare l'uso di AI in nuovi esordi psicotici, ritiro sociale e disturbi del sonno.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Uno studio osservazionale britannico su 178 adulti in cura presso un servizio di crisi domiciliare ha valutato la stimolazione transcraniale a corrente continua (tDCS) a casa insieme alle cure ordinarie per sei settimane, rilevando miglioramenti significativi nei sintomi depressivi, nel funzionamento e nella qualità di vita, ma senza poter stabilire un nesso di causalità."
+          "Una revisione pubblicata su BJPsych Open descrive dipendenza da compagni AI, psicosi e suicidi legati all'uso di chatbot, e invita gli psichiatri a indagare l'uso di AI in nuovi esordi psicotici, ritiro sociale e disturbi del sonno."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "178"
-        ]
+        "numbersAndDates": []
       }
     },
     {
-      "id": "story-39fd71ac3d9aac59",
-      "title": "Violenza di coppia e sintomi ansia-depressivi nelle donne dell'Africa subsahariana",
-      "summary": "Uno studio su BJPsych Open analizza 15.322 donne in Zambia, Mozambico e Lesotho: chi ha subito violenza di coppia nell'ultimo anno mostra più del doppio di prevalenza di sintomi depressivi e l'80% in più di sintomi ansiosi rispetto alle non esposte.",
-      "content": "Uno studio pubblicato su BJPsych Open, basato sui Demographic and Health Surveys di Zambia, Mozambico e Lesotho, ha analizzato 15.322 donne di età compresa tra 15 e 49 anni che avevano avuto un partner e avevano completato la valutazione della salute mentale. Circa una donna su quattro, tra il 24,1 e il 25,0 per cento, ha riferito di aver subito violenza di coppia nell'anno precedente. Rispetto alle donne non esposte, chi ha subito violenza ha mostrato più del doppio della prevalenza di sintomi depressivi, con un rapporto di prevalenza aggiustato di 2,47, intervallo di confidenza al 95 per cento da 2,05 a 2,98, e un'80 per cento in più di prevalenza di sintomi ansiosi, rapporto di prevalenza 1,80, intervallo da 1,63 a 2,00. Le forme di violenza emotiva e sessuale mostrano le associazioni più forti, con la violenza emotiva legata a una prevalenza triplicata di sintomi depressivi. Gli autori, pur non stabilendo un nesso di causalità, sottolineano l'importanza di integrare il rilevamento della violenza di coppia, lo screening per ansia e depressione e la cura informata sul trauma nei servizi sanitari primari e comunitari per ridurre il carico di malattia mentale associato alla violenza.",
-      "spokenText": "Uno studio pubblicato su BJPsych Open, basato sui Demographic and Health Surveys di Zambia, Mozambico e Lesotho, ha analizzato 15.322 donne di età compresa tra 15 e 49 anni che avevano avuto un partner e avevano completato la valutazione della salute mentale. Circa una donna su quattro, tra il 24,1 e il 25,0 per cento, ha riferito di aver subito violenza di coppia nell'anno precedente. Rispetto alle donne non esposte, chi ha subito violenza ha mostrato più del doppio della prevalenza di sintomi depressivi, con un rapporto di prevalenza aggiustato di 2,47, intervallo di confidenza al 95 per cento da 2,05 a 2,98, e un'80 per cento in più di prevalenza di sintomi ansiosi, rapporto di prevalenza 1,80, intervallo da 1,63 a 2,00. Le forme di violenza emotiva e sessuale mostrano le associazioni più forti, con la violenza emotiva legata a una prevalenza triplicata di sintomi depressivi. Gli autori, pur non stabilendo un nesso di causalità, sottolineano l'importanza di integrare il rilevamento della violenza di coppia, lo screening per ansia e depressione e la cura informata sul trauma nei servizi sanitari primari e comunitari per ridurre il carico di malattia mentale associato alla violenza.",
+      "id": "story-8a87874eaeabfb84",
+      "title": "Decriminalizzazione cannabis: effetti sui servizi sanitari ancora incerti",
+      "summary": "Una revisione sistematica pubblicata su BMJ Mental Health analizza otto studi sull'impatto della depenalizzazione dell'uso non medico di cannabis sulle richieste di assistenza sanitaria, trovando prove inconcludenti ma un possibile aumento di intossicazioni acute e ricoveri per disturbi psicotici.",
+      "content": "Una revisione sistematica pubblicata su BMJ Mental Health ha esaminato l'impatto della decriminalizzazione dell'uso non medico di cannabis sulla richiesta di assistenza sanitaria. Gli autori hanno definito decriminalizzazione la rimozione delle sanzioni penali per il possesso personale, mantenendo illegale la vendita, distinguendola quindi dalla legalizzazione. La ricerca, aggiornata al 26 agosto 2026, ha incluso otto studi pubblicati dal 2000 in poi, sintetizzati in modo narrativo a causa del numero limitato di articoli disponibili. Tre studi hanno riportato un aumento dei contatti sanitari dopo la decriminalizzazione, in particolare per intossicazione acuta da cannabis, esposizione involontaria e ricoveri legati a disturbi psicotici. Gli altri cinque studi, che andavano dai ricoveri ospedalieri agli esiti pediatrici a distanza, non hanno mostrato risultati significativi. Secondo gli autori, le prove di un cambiamento nell'occorrenza di problemi di salute legati alla cannabis che richiedono assistenza sanitaria sono inconcludenti perché insufficientemente studiate. La revisione sottolinea l'importanza di studi ben condotti sulla domanda di assistenza sanitaria dopo l'implementazione di questa legislazione, per stimare le risorse necessarie. La registrazione PROSPERO è CRD420251081472.",
+      "spokenText": "Una revisione sistematica pubblicata su BMJ Mental Health ha esaminato l'impatto della decriminalizzazione dell'uso non medico di cannabis sulla richiesta di assistenza sanitaria. Gli autori hanno definito decriminalizzazione la rimozione delle sanzioni penali per il possesso personale, mantenendo illegale la vendita, distinguendola quindi dalla legalizzazione. La ricerca, aggiornata al 26 agosto 2026, ha incluso otto studi pubblicati dal 2000 in poi, sintetizzati in modo narrativo a causa del numero limitato di articoli disponibili. Tre studi hanno riportato un aumento dei contatti sanitari dopo la decriminalizzazione, in particolare per intossicazione acuta da cannabis, esposizione involontaria e ricoveri legati a disturbi psicotici. Gli altri cinque studi, che andavano dai ricoveri ospedalieri agli esiti pediatrici a distanza, non hanno mostrato risultati significativi. Secondo gli autori, le prove di un cambiamento nell'occorrenza di problemi di salute legati alla cannabis che richiedono assistenza sanitaria sono inconcludenti perché insufficientemente studiate. La revisione sottolinea l'importanza di studi ben condotti sulla domanda di assistenza sanitaria dopo l'implementazione di questa legislazione, per stimare le risorse necessarie. La registrazione PROSPERO è CRD420251081472.",
       "category": "tecnologia",
       "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "publishedAt": "2026-12-22T12:10:14.000Z",
       "tags": [
         "tecnologia"
       ],
       "importance": 55,
       "mustInclude": false,
-      "estimatedSeconds": 78,
+      "estimatedSeconds": 69,
       "source": {
-        "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12157?rft_dat=source%3Ddrss"
+        "name": "BMJ Mental Health",
+        "url": "http://mentalhealth.bmj.com/cgi/content/short/29/1/e302812?rss=1"
       },
       "analysis": {
-        "mainFact": "Uno studio su BJPsych Open analizza 15.322 donne in Zambia, Mozambico e Lesotho: chi ha subito violenza di coppia nell'ultimo anno mostra più del doppio di prevalenza di sintomi depressivi e l'80% in più di sintomi ansiosi rispetto alle non esposte.",
+        "mainFact": "Una revisione sistematica pubblicata su BMJ Mental Health analizza otto studi sull'impatto della depenalizzazione dell'uso non medico di cannabis sulle richieste di assistenza sanitaria, trovando prove inconcludenti ma un possibile aumento di intossicazioni acute e ricoveri per disturbi psicotici.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Uno studio su BJPsych Open analizza 15.322 donne in Zambia, Mozambico e Lesotho: chi ha subito violenza di coppia nell'ultimo anno mostra più del doppio di prevalenza di sintomi depressivi e l'80% in più di sintomi ansiosi rispetto alle non esposte."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "15.322",
-          "80"
-        ]
-      }
-    },
-    {
-      "id": "story-2ef074972e08c6e9",
-      "title": "Legge caregiver: associazioni oncologia, passo avanti ma tutele ancora da definire",
-      "summary": "Le associazioni del gruppo 'La salute: un bene da difendere, un diritto da promuovere' valutano positivamente l'approvazione definitiva della legge sui caregiver familiari, ma chiedono tutele più accessibili per chi assiste malati oncologici, inclusi congedi retribuiti anche senza convivenza.",
-      "content": "L'approvazione definitiva della legge sul riconoscimento e la tutela dei caregiver familiari rappresenta, secondo le associazioni del gruppo 'La salute: un bene da difendere, un diritto da promuovere', un importante passo avanti per chi si prende cura quotidianamente di un proprio caro. Le associazioni, che da anni portano all'attenzione delle istituzioni le esigenze dei pazienti oncologici e delle loro famiglie insieme all'Intergruppo parlamentare 'Insieme per un impegno contro il cancro', sottolineano tuttavia che il provvedimento non è ancora sufficiente. Annamaria Mancuso, coordinatrice del gruppo e presidente di Salute Donna Odv, afferma che è necessario continuare a lavorare affinché al riconoscimento del ruolo dei caregiver familiari dei malati oncologici corrispondano tutele realmente accessibili, capaci di rispondere alla specificità dei loro bisogni. In particolare, le associazioni chiedono una revisione della normativa vigente affinché ai caregiver familiari che assistono un paziente oncologico in fase di fine vita sia riconosciuto, sulla base di una certificazione medica, il diritto a un congedo retribuito di almeno un anno, indipendentemente dal requisito della convivenza. Prendersi cura di una persona cara è un atto d'amore, ma non deve tradursi nella rinuncia ai propri diritti, alla propria salute e alla propria vita.",
-      "spokenText": "L'approvazione definitiva della legge sul riconoscimento e la tutela dei caregiver familiari rappresenta, secondo le associazioni del gruppo 'La salute: un bene da difendere, un diritto da promuovere', un importante passo avanti per chi si prende cura quotidianamente di un proprio caro. Le associazioni, che da anni portano all'attenzione delle istituzioni le esigenze dei pazienti oncologici e delle loro famiglie insieme all'Intergruppo parlamentare 'Insieme per un impegno contro il cancro', sottolineano tuttavia che il provvedimento non è ancora sufficiente. Annamaria Mancuso, coordinatrice del gruppo e presidente di Salute Donna Odv, afferma che è necessario continuare a lavorare affinché al riconoscimento del ruolo dei caregiver familiari dei malati oncologici corrispondano tutele realmente accessibili, capaci di rispondere alla specificità dei loro bisogni. In particolare, le associazioni chiedono una revisione della normativa vigente affinché ai caregiver familiari che assistono un paziente oncologico in fase di fine vita sia riconosciuto, sulla base di una certificazione medica, il diritto a un congedo retribuito di almeno un anno, indipendentemente dal requisito della convivenza. Prendersi cura di una persona cara è un atto d'amore, ma non deve tradursi nella rinuncia ai propri diritti, alla propria salute e alla propria vita.",
-      "category": "salute",
-      "editorialGroup": "salute",
-      "publishedAt": "2026-12-23T12:55:04.000Z",
-      "tags": [
-        "salute"
-      ],
-      "importance": 82,
-      "mustInclude": false,
-      "estimatedSeconds": 78,
-      "source": {
-        "name": "ANSA Salute",
-        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/23/associazioni-oncologia-legge-sui-caregiver-importante-passo-avanti_8a5e2123-2e38-4c4c-a937-8999b1554b19.html"
-      },
-      "analysis": {
-        "mainFact": "Le associazioni del gruppo 'La salute: un bene da difendere, un diritto da promuovere' valutano positivamente l'approvazione definitiva della legge sui caregiver familiari, ma chiedono tutele più accessibili per chi assiste malati oncologici, inclusi congedi retribuiti anche senza convivenza.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Le associazioni del gruppo 'La salute: un bene da difendere, un diritto da promuovere' valutano positivamente l'approvazione definitiva della legge sui caregiver familiari, ma chiedono tutele più accessibili per chi assiste malati oncologici, inclusi congedi retribuiti anche senza convivenza."
+          "Una revisione sistematica pubblicata su BMJ Mental Health analizza otto studi sull'impatto della depenalizzazione dell'uso non medico di cannabis sulle richieste di assistenza sanitaria, trovando prove inconcludenti ma un possibile aumento di intossicazioni acute e ricoveri per disturbi psicotici."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
@@ -101,97 +66,29 @@
       }
     },
     {
-      "id": "story-67c3d2a1a3deaebd",
-      "title": "Rimossa massa ovarica da 18 chili a Mirano",
-      "summary": "Un intervento chirurgico all'ospedale dell'Angelo di Mestre ha asportato una massa ovarica di 18 chili a una donna di 50 anni; gli esami istologici hanno escluso la malignità e la paziente è stata dimessa dopo quattro giorni di ricovero.",
-      "content": "Un intervento chirurgico all'ospedale dell'Angelo di Mestre ha rimosso una massa ovarica di 18 chili e oltre trenta centimetri di diametro a una paziente di 50 anni. L'operazione, durata tre ore, è stata eseguita dai ginecologi Jacopo Wabersich e Leonardo Forzano. La donna, che soffriva di obesità, aveva inizialmente sottovalutato gonfiore addominale e dolore pelvico, fino a sviluppare difficoltà a camminare. Prima dell'intervento, il caso è stato discusso dal Gruppo oncologico multidisciplinare. Secondo il primario Wabersich, la formazione causava lo spostamento e la compressione delle anse intestinali, dell'aorta e della cava. I medici hanno evitato la rottura della massa e lesioni intestinali. Dopo quattro giorni di ricovero e un mese di convalescenza, la paziente sta bene e gli esami istologici hanno escluso un tumore maligno.",
-      "spokenText": "Un intervento chirurgico all'ospedale dell'Angelo di Mestre ha rimosso una massa ovarica di 18 chili e oltre trenta centimetri di diametro a una paziente di 50 anni. L'operazione, durata tre ore, è stata eseguita dai ginecologi Jacopo Wabersich e Leonardo Forzano. La donna, che soffriva di obesità, aveva inizialmente sottovalutato gonfiore addominale e dolore pelvico, fino a sviluppare difficoltà a camminare. Prima dell'intervento, il caso è stato discusso dal Gruppo oncologico multidisciplinare. Secondo il primario Wabersich, la formazione causava lo spostamento e la compressione delle anse intestinali, dell'aorta e della cava. I medici hanno evitato la rottura della massa e lesioni intestinali. Dopo quattro giorni di ricovero e un mese di convalescenza, la paziente sta bene e gli esami istologici hanno escluso un tumore maligno.",
-      "category": "salute",
+      "id": "story-2b18ec4ba186b6a2",
+      "title": "AI e salute: il rischio di ripetere l'errore dell'accesso",
+      "summary": "Un'analisi del BMJ avverte che le scoperte di intelligenza artificiale in ambito medico rischiano di rimanere chiuse in laboratori privati, ripetendo l'errore della sanità globale che ha stabilito principi senza garantire l'accesso effettivo alle cure.",
+      "content": "Un'analisi pubblicata sul BMJ solleva un allarme sull'intelligenza artificiale applicata alla salute. L'articolo parte da un episodio di novembre, quando un matematico di Anthropic, utilizzando un modello di intelligenza artificiale non ancora rilasciato, ha annunciato una dimostrazione dell'ipotesi di Riemann. La reazione non è stata di stupore, ma di preoccupazione: le scoperte più rilevanti vengono oggi realizzate all'interno di laboratori privati, che decidono cosa la società possa conoscere e quali governi possano accedere ai sistemi. Il rischio, secondo l'autore, è che la prossima scoperta possa essere un farmaco, uno strumento diagnostico o una previsione su chi si ammalerà, sviluppata nello stesso contesto chiuso e rilasciata alle stesse condizioni. Il contesto richiama l'esperienza della sanità globale: governi e agenzie internazionali sono capaci di concordare principi rapidamente, ma falliscono nel garantire un obbligo vincolante per chi detiene la conoscenza di condividerla. A maggio 2025 l'Assemblea Mondiale della Sanità ha adottato l'Accordo Pandemico dell'Organizzazione Mondiale della Sanità, un passo considerato considerevole, ma che secondo l'analisi non risolve il problema centrale dell'accesso effettivo. La conseguenza documentata è che, senza un obbligo esecutivo di condivisione, i benefici della ricerca clinica e dell'IA potrebbero rimanere concentrati nelle mani di pochi attori privati, ripetendo gli errori passati in termini di equità e accesso alle cure.",
+      "spokenText": "Un'analisi pubblicata sul BMJ solleva un allarme sull'intelligenza artificiale applicata alla salute. L'articolo parte da un episodio di novembre, quando un matematico di Anthropic, utilizzando un modello di intelligenza artificiale non ancora rilasciato, ha annunciato una dimostrazione dell'ipotesi di Riemann. La reazione non è stata di stupore, ma di preoccupazione: le scoperte più rilevanti vengono oggi realizzate all'interno di laboratori privati, che decidono cosa la società possa conoscere e quali governi possano accedere ai sistemi. Il rischio, secondo l'autore, è che la prossima scoperta possa essere un farmaco, uno strumento diagnostico o una previsione su chi si ammalerà, sviluppata nello stesso contesto chiuso e rilasciata alle stesse condizioni. Il contesto richiama l'esperienza della sanità globale: governi e agenzie internazionali sono capaci di concordare principi rapidamente, ma falliscono nel garantire un obbligo vincolante per chi detiene la conoscenza di condividerla. A maggio 2025 l'Assemblea Mondiale della Sanità ha adottato l'Accordo Pandemico dell'Organizzazione Mondiale della Sanità, un passo considerato considerevole, ma che secondo l'analisi non risolve il problema centrale dell'accesso effettivo. La conseguenza documentata è che, senza un obbligo esecutivo di condivisione, i benefici della ricerca clinica e dell'IA potrebbero rimanere concentrati nelle mani di pochi attori privati, ripetendo gli errori passati in termini di equità e accesso alle cure.",
+      "category": "altro",
       "editorialGroup": "salute",
-      "publishedAt": "2026-12-23T12:01:45.000Z",
+      "publishedAt": "2026-12-23T11:56:12.000Z",
       "tags": [
-        "salute"
+        "altro"
       ],
-      "importance": 82,
+      "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 50,
+      "estimatedSeconds": 84,
       "source": {
-        "name": "ANSA Salute",
-        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/23/intervento-nel-veneziano-rimossa-massa-ovarica-da-18-chili_f7766e7b-fc23-4291-8c9e-5bf22b0af25b.html"
+        "name": "The BMJ",
+        "url": "http://www.bmj.com/content/395/bmj-2026-101693.short?rss=1"
       },
       "analysis": {
-        "mainFact": "Un intervento chirurgico all'ospedale dell'Angelo di Mestre ha asportato una massa ovarica di 18 chili a una donna di 50 anni; gli esami istologici hanno escluso la malignità e la paziente è stata dimessa dopo quattro giorni di ricovero.",
+        "mainFact": "Un'analisi del BMJ avverte che le scoperte di intelligenza artificiale in ambito medico rischiano di rimanere chiuse in laboratori privati, ripetendo l'errore della sanità globale che ha stabilito principi senza garantire l'accesso effettivo alle cure.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Un intervento chirurgico all'ospedale dell'Angelo di Mestre ha asportato una massa ovarica di 18 chili a una donna di 50 anni; gli esami istologici hanno escluso la malignità e la paziente è stata dimessa dopo quattro giorni di ricovero."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "18",
-          "50"
-        ]
-      }
-    },
-    {
-      "id": "story-692e6d15e392be5d",
-      "title": "Volume sulla giustizia climatica raccoglie 40 voci da ricerca e attivismo",
-      "summary": "Il libro \"Climate Justice on Earth\", curato da Massimo De Marchi e Francesca Peroni dell'Università di Padova, raccoglie contributi di 40 esperti e attivisti su transizione energetica e giustizia climatica, presentato il 14 e 15 dicembre 2026.",
-      "content": "È stato presentato il 14 e 15 dicembre 2026 durante la Terza Conferenza Internazionale sull'Azione Climatica e la Giusta Transizione il volume Climate Justice on Earth, curato da Massimo De Marchi e Francesca Peroni dell'Università di Padova. Il libro raccoglie i contributi di quaranta ricercatori, ricercatrici e attivisti provenienti da tutto il mondo, organizzati in cinque sezioni che spaziano dalla transizione dai combustibili fossili alle disuguaglianze urbane, fino ai diritti dei popoli indigeni e all'intersezionalità di genere. De Marchi sottolinea che l'abbandono dei combustibili fossili non può essere visto come un processo tecno-ottimistico automatico, ma richiede una gestione creativa dei conflitti per evitare nuove disuguaglianze o forme di ingiustizia verde. Peroni evidenzia che i capitoli sono stati scritti congiuntamente da accademici, operatori di ONG e membri della società civile, con l'obiettivo di dare voce anche al Sud globale, spesso sottorappresentato nella letteratura scientifica. Tra le esperienze citate, il Patto ecosociale e interculturale del Sud, nato in America Latina nel 2020, e le battaglie legali in Ecuador contro le operazioni della compagnia Chevron-Texaco nell'Amazzonia. Il volume è disponibile in open access.",
-      "spokenText": "È stato presentato il 14 e 15 dicembre 2026 durante la Terza Conferenza Internazionale sull'Azione Climatica e la Giusta Transizione il volume Climate Justice on Earth, curato da Massimo De Marchi e Francesca Peroni dell'Università di Padova. Il libro raccoglie i contributi di quaranta ricercatori, ricercatrici e attivisti provenienti da tutto il mondo, organizzati in cinque sezioni che spaziano dalla transizione dai combustibili fossili alle disuguaglianze urbane, fino ai diritti dei popoli indigeni e all'intersezionalità di genere. De Marchi sottolinea che l'abbandono dei combustibili fossili non può essere visto come un processo tecno-ottimistico automatico, ma richiede una gestione creativa dei conflitti per evitare nuove disuguaglianze o forme di ingiustizia verde. Peroni evidenzia che i capitoli sono stati scritti congiuntamente da accademici, operatori di ONG e membri della società civile, con l'obiettivo di dare voce anche al Sud globale, spesso sottorappresentato nella letteratura scientifica. Tra le esperienze citate, il Patto ecosociale e interculturale del Sud, nato in America Latina nel 2020, e le battaglie legali in Ecuador contro le operazioni della compagnia Chevron-Texaco nell'Amazzonia. Il volume è disponibile in open access.",
-      "category": "scienza",
-      "editorialGroup": "scienza",
-      "publishedAt": "2026-12-19T10:40:07.000Z",
-      "tags": [
-        "scienza"
-      ],
-      "importance": 100,
-      "mustInclude": false,
-      "estimatedSeconds": 72,
-      "source": {
-        "name": "Il Bo Live",
-        "url": "https://ilbolive.unipd.it/it/news/societa/giustizia-climatica-democrazia-centro-jean-monnet"
-      },
-      "analysis": {
-        "mainFact": "Il libro \"Climate Justice on Earth\", curato da Massimo De Marchi e Francesca Peroni dell'Università di Padova, raccoglie contributi di 40 esperti e attivisti su transizione energetica e giustizia climatica, presentato il 14 e 15 dicembre 2026.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Il libro \"Climate Justice on Earth\", curato da Massimo De Marchi e Francesca Peroni dell'Università di Padova, raccoglie contributi di 40 esperti e attivisti su transizione energetica e giustizia climatica, presentato il 14 e 15 dicembre 2026."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "40",
-          "14",
-          "15",
-          "2026"
-        ]
-      }
-    },
-    {
-      "id": "story-13283c9dcd0388cd",
-      "title": "Il canto del cuculo guida i passi dei bambini non vedenti",
-      "summary": "Un sistema dell'Università di Padova trasforma i movimenti del corpo in suoni nello spazio, aiutando bambini non vedenti a camminare dritti senza bastoni.",
-      "content": "All'Università di Padova, Sergio Canazza dirige il Centro di Sonologia Computazionale. Partendo da sistemi interattivi nati per la musica contemporanea, il suo team ha creato un ambiente che trasforma i movimenti del corpo in risposte sonore in tempo reale. Una o due telecamere 3D, montate a soffitto o su una struttura in alluminio, rilevano posizione e distanza della persona senza sensori indossabili. Un software associa poi ogni spostamento a un output audio diffuso da altoparlanti attorno alla stanza, rendendo il corpo stesso un cursore vivente. Il sistema usa hardware di fascia base, a basso costo, pensato per scuole e ospedali con risorse limitate. Una delle applicazioni, chiamata Following the Cuckoo Sound, insegna a bambini e bambine non vedenti a camminare in linea retta senza bastoni. Il suono di un cuculo cambia se il bambino si allontana dal corridoio centrale, permettendogli di percepire autonomamente l'errore e correggere la traiettoria senza indicazioni verbali esterne. L'applicazione è utilizzabile anche con persone ipovedenti, con lo stesso sistema ma software diverso. Secondo Canazza, la sonorizzazione interattiva dei movimenti ha un impatto emotivo profondo, favorendo coinvolgimento, attenzione e curiosità.",
-      "spokenText": "All'Università di Padova, Sergio Canazza dirige il Centro di Sonologia Computazionale. Partendo da sistemi interattivi nati per la musica contemporanea, il suo team ha creato un ambiente che trasforma i movimenti del corpo in risposte sonore in tempo reale. Una o due telecamere 3D, montate a soffitto o su una struttura in alluminio, rilevano posizione e distanza della persona senza sensori indossabili. Un software associa poi ogni spostamento a un output audio diffuso da altoparlanti attorno alla stanza, rendendo il corpo stesso un cursore vivente. Il sistema usa hardware di fascia base, a basso costo, pensato per scuole e ospedali con risorse limitate. Una delle applicazioni, chiamata Following the Cuckoo Sound, insegna a bambini e bambine non vedenti a camminare in linea retta senza bastoni. Il suono di un cuculo cambia se il bambino si allontana dal corridoio centrale, permettendogli di percepire autonomamente l'errore e correggere la traiettoria senza indicazioni verbali esterne. L'applicazione è utilizzabile anche con persone ipovedenti, con lo stesso sistema ma software diverso. Secondo Canazza, la sonorizzazione interattiva dei movimenti ha un impatto emotivo profondo, favorendo coinvolgimento, attenzione e curiosità.",
-      "category": "scienza",
-      "editorialGroup": "scienza",
-      "publishedAt": "2026-12-16T17:02:05.000Z",
-      "tags": [
-        "scienza"
-      ],
-      "importance": 100,
-      "mustInclude": false,
-      "estimatedSeconds": 74,
-      "source": {
-        "name": "Il Bo Live",
-        "url": "https://ilbolive.unipd.it/it/news/scienza-ricerca/canto-cuculo-suono-interattivo-riabilitazione"
-      },
-      "analysis": {
-        "mainFact": "Un sistema dell'Università di Padova trasforma i movimenti del corpo in suoni nello spazio, aiutando bambini non vedenti a camminare dritti senza bastoni.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Un sistema dell'Università di Padova trasforma i movimenti del corpo in suoni nello spazio, aiutando bambini non vedenti a camminare dritti senza bastoni."
+          "Un'analisi del BMJ avverte che le scoperte di intelligenza artificiale in ambito medico rischiano di rimanere chiuse in laboratori privati, ripetendo l'errore della sanità globale che ha stabilito principi senza garantire l'accesso effettivo alle cure."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
@@ -199,67 +96,159 @@
       }
     },
     {
-      "id": "story-9b7efdf5f9c63368",
-      "title": "The Italian Sea Group ceduto a Sri Global per 220 milioni di euro",
-      "summary": "Il cantiere di Marina di Carrara passa alla holding di Giulio Gallazzi e Bernardo Vacchi. L’atto è stato firmato oggi dal notaio Vincenzo Gunnella, designato dal tribunale di Firenze, e prevede il pagamento degli stipendi arretrati per i 485 dipendenti.",
-      "content": "Il gruppo di nautica di lusso The Italian Sea Group è ufficialmente passato a Sri Global, la holding d’investimento partecipata da Giulio Gallazzi al 52 per cento e da Bernardo Vacchi al 48 per cento. L’operazione è stata conclusa per 220 milioni di euro, a cui si aggiungono 15 milioni di imposta di registro. L’atto di cessione è stato firmato oggi presso il notaio Vincenzo Gunnella, designato dalla sezione fallimentare del tribunale di Firenze. Subito dopo il rogito, l’acquirente ha autorizzato il pagamento degli stipendi arretrati per i 485 dipendenti dell’azienda. Ieri, in una riunione in Regione Toscana, Sri e i sindacati avevano raggiunto l’accordo per il passaggio in continuità di tutto il personale alla holding acquirente, con l’impegno di saldare stipendi e tredicesime non appena sottoscritto il contratto. Le segreterie di Fim, Fiom e Uilm spiegano che l’intesa garantisce integralmente il mantenimento dei medesimi diritti, delle tutele contrattuali e delle condizioni economiche in essere. I sindacati definiscono il risultato molto importante per lavoratrici, lavoratori e famiglie, e sottolineano che continueranno a monitorare i prossimi passaggi formali affinché ogni punto dell’accordo trovi piena applicazione. È stata inoltre convocata per il 26 gennaio l’assemblea dei soci di The Italian Sea Group.",
-      "spokenText": "Il gruppo di nautica di lusso The Italian Sea Group è ufficialmente passato a Sri Global, la holding d’investimento partecipata da Giulio Gallazzi al 52 per cento e da Bernardo Vacchi al 48 per cento. L’operazione è stata conclusa per 220 milioni di euro, a cui si aggiungono 15 milioni di imposta di registro. L’atto di cessione è stato firmato oggi presso il notaio Vincenzo Gunnella, designato dalla sezione fallimentare del tribunale di Firenze. Subito dopo il rogito, l’acquirente ha autorizzato il pagamento degli stipendi arretrati per i 485 dipendenti dell’azienda. Ieri, in una riunione in Regione Toscana, Sri e i sindacati avevano raggiunto l’accordo per il passaggio in continuità di tutto il personale alla holding acquirente, con l’impegno di saldare stipendi e tredicesime non appena sottoscritto il contratto. Le segreterie di Fim, Fiom e Uilm spiegano che l’intesa garantisce integralmente il mantenimento dei medesimi diritti, delle tutele contrattuali e delle condizioni economiche in essere. I sindacati definiscono il risultato molto importante per lavoratrici, lavoratori e famiglie, e sottolineano che continueranno a monitorare i prossimi passaggi formali affinché ogni punto dell’accordo trovi piena applicazione. È stata inoltre convocata per il 26 gennaio l’assemblea dei soci di The Italian Sea Group.",
-      "category": "attualita",
-      "editorialGroup": "finanza",
-      "publishedAt": "2026-12-23T14:44:29.000Z",
+      "id": "story-4d31570b9bb6f686",
+      "title": "Cannabis e cadute negli anziani: nuovo studio canadese",
+      "summary": "Uno studio canadese pubblicato sul BMJ analizza il legame tra accessi al pronto soccorso per uso di cannabis e successivi ricoveri per cadute negli adulti sopra i 50 anni, in un contesto di crescente consumo negli over 65.",
+      "content": "Un nuovo studio pubblicato sul BMJ esamina il legame tra l'uso di cannabis e il rischio di cadute negli adulti di età pari o superiore a 50 anni. La ricerca, condotta dai ricercatori Myran e colleghi in Ontario, Canada, ha confrontato persone che hanno fatto accesso al pronto soccorso per cause legate alla cannabis con pazienti che vi hanno acceduto per altri motivi, analizzando i successivi ricoveri per cadute. Gli autori hanno tenuto conto di fattori come l'uso di altre sostanze e diverse condizioni croniche. Il contesto è segnato da un aumento del consumo: negli Stati Uniti, l'uso di cannabis nell'ultimo mese tra gli adulti di 65 anni o più è passato dal 4,8% nel 2021 al 7,0% nel 2023. Gli esperti sottolineano l'importanza di chiarire i potenziali danni legati alla liberalizzazione della cannabis, anche se i dettagli sui risultati specifici e le incertezze dello studio non sono riportati nel testo fornito.",
+      "spokenText": "Un nuovo studio pubblicato sul BMJ esamina il legame tra l'uso di cannabis e il rischio di cadute negli adulti di età pari o superiore a 50 anni. La ricerca, condotta dai ricercatori Myran e colleghi in Ontario, Canada, ha confrontato persone che hanno fatto accesso al pronto soccorso per cause legate alla cannabis con pazienti che vi hanno acceduto per altri motivi, analizzando i successivi ricoveri per cadute. Gli autori hanno tenuto conto di fattori come l'uso di altre sostanze e diverse condizioni croniche. Il contesto è segnato da un aumento del consumo: negli Stati Uniti, l'uso di cannabis nell'ultimo mese tra gli adulti di 65 anni o più è passato dal 4,8% nel 2021 al 7,0% nel 2023. Gli esperti sottolineano l'importanza di chiarire i potenziali danni legati alla liberalizzazione della cannabis, anche se i dettagli sui risultati specifici e le incertezze dello studio non sono riportati nel testo fornito.",
+      "category": "altro",
+      "editorialGroup": "salute",
+      "publishedAt": "2026-12-23T10:16:29.000Z",
       "tags": [
-        "attualita"
+        "altro"
       ],
-      "importance": 85,
+      "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 80,
+      "estimatedSeconds": 61,
       "source": {
-        "name": "Il Sole 24 Ore - Finanza",
-        "url": "https://www.ilsole24ore.com/art/ceduto-the-italian-sea-group-asset-e-personale-passano-sri-global-AJNKROvC"
+        "name": "The BMJ",
+        "url": "http://www.bmj.com/content/395/bmj-2026-101719.short?rss=1"
       },
       "analysis": {
-        "mainFact": "Il cantiere di Marina di Carrara passa alla holding di Giulio Gallazzi e Bernardo Vacchi. L’atto è stato firmato oggi dal notaio Vincenzo Gunnella, designato dal tribunale di Firenze, e prevede il pagamento degli stipendi arretrati per i 485 dipendenti.",
+        "mainFact": "Uno studio canadese pubblicato sul BMJ analizza il legame tra accessi al pronto soccorso per uso di cannabis e successivi ricoveri per cadute negli adulti sopra i 50 anni, in un contesto di crescente consumo negli over 65.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Il cantiere di Marina di Carrara passa alla holding di Giulio Gallazzi e Bernardo Vacchi. L’atto è stato firmato oggi dal notaio Vincenzo Gunnella, designato dal tribunale di Firenze, e prevede il pagamento degli stipendi arretrati per i 485 dipendenti."
+          "Uno studio canadese pubblicato sul BMJ analizza il legame tra accessi al pronto soccorso per uso di cannabis e successivi ricoveri per cadute negli adulti sopra i 50 anni, in un contesto di crescente consumo negli over 65."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "485"
+          "50",
+          "65"
         ]
       }
     },
     {
-      "id": "story-a2b1c33be569af84",
-      "title": "Lazio, titolo in rialzo dopo la Supercoppa",
-      "summary": "La vittoria della Lazio in Supercoppa Italiana ha spinto il titolo del club a Piazza Affari, con un rialzo del 106,7% da inizio anno e un incasso di 4,55 milioni di euro dal montepremi.",
-      "content": "La vittoria della S. S. Lazio in Supercoppa Italiana ha avuto effetti immediati sui mercati. Il titolo del club biancoceleste è volato a Piazza Affari, arrivando a guadagnare inizialmente più del 12% e attestandosi poi a 2,5 euro. Da inizio anno, le azioni registrano un rialzo del 106,7%, recuperando ampiamente rispetto al minimo di 1,035 euro toccato a gennaio. Sul piano economico, il successo contro l'Inter consente alla Lazio di incassare 4,55 milioni di euro, pari al 65% del montepremi complessivo di 7 milioni. A differenza delle edizioni passate, i proventi non sono stati suddivisi equamente, ma premiano maggiormente la squadra vincitrice; l'Inter ha infatti incassato 2,45 milioni di euro. Secondo quanto riportato, l'incasso potrebbe permettere alla Lazio di rientrare nei parametri del Costo del Lavoro Allargato, sbloccando potenzialmente il mercato in entrata nella sessione invernale del calciomercato.",
-      "spokenText": "La vittoria della S. S. Lazio in Supercoppa Italiana ha avuto effetti immediati sui mercati. Il titolo del club biancoceleste è volato a Piazza Affari, arrivando a guadagnare inizialmente più del 12% e attestandosi poi a 2,5 euro. Da inizio anno, le azioni registrano un rialzo del 106,7%, recuperando ampiamente rispetto al minimo di 1,035 euro toccato a gennaio. Sul piano economico, il successo contro l'Inter consente alla Lazio di incassare 4,55 milioni di euro, pari al 65% del montepremi complessivo di 7 milioni. A differenza delle edizioni passate, i proventi non sono stati suddivisi equamente, ma premiano maggiormente la squadra vincitrice; l'Inter ha infatti incassato 2,45 milioni di euro. Secondo quanto riportato, l'incasso potrebbe permettere alla Lazio di rientrare nei parametri del Costo del Lavoro Allargato, sbloccando potenzialmente il mercato in entrata nella sessione invernale del calciomercato.",
+      "id": "story-ca0daf6aa0690c5e",
+      "title": "Sette metropoli europee a confronto sulla sostenibilità urbana",
+      "summary": "Un dossier di Scienza in rete analizza Parigi, Barcellona, Madrid, Berlino, Londra, Milano e Roma su aria, mobilità, verde, caldo e salute, evidenziando risultati diversi e strumenti di pianificazione con efficacia variabile.",
+      "content": "Secondo un dossier di Scienza in rete, sette metropoli europee stanno affrontando la sfida della sostenibilità urbana con metodi e intensità molto diversi. Le città analizzate sono Parigi, Barcellona, Madrid, Berlino, Londra, Milano e Roma, confrontate su qualità dell'aria, mobilità, verde, adattamento al caldo e effetti sulla salute. Il contesto è quello di un secolo urbano: oltre il 55% della popolazione mondiale vive già nelle città, una quota destinata a salire al 68% entro il 2050. Il traffico è responsabile di circa il 39% delle emissioni di biossido di azoto nelle aree urbane europee, mentre il particolato fine PM2.5 è legato a 346.000 morti premature nel 2023 nelle sole città del continente, secondo il rapporto Lancet Countdown pubblicato nel settembre 2026. Inoltre, uno studio dell'Imperial College e della London School of Hygiene ha attribuito al cambiamento climatico circa 16.500 morti in eccesso per il caldo nell'estate 2025 in 854 città europee, con Milano prima in classifica con 1.156 vittime e Roma seconda con 835. Tra i risultati documentati, Londra ha ridotto del 49% il biossido di azoto su strada tra il 2016 e il 2023, mentre Berlino ha raggiunto il 18% di spostamenti in bicicletta nel 2023. Parigi ha esteso la rete ciclabile da circa 200 a oltre 1.400 chilometri nel 2024. Le conseguenze documentate mostrano che le capitali hanno cominciato prima, mentre Milano e Roma restano legate a piani regolatori più lenti e a una scala metropolitana debole. La differenza non sta solo in quanto si pianifica, ma a che scala e con quanta continuità nel tempo.",
+      "spokenText": "Secondo un dossier di Scienza in rete, sette metropoli europee stanno affrontando la sfida della sostenibilità urbana con metodi e intensità molto diversi. Le città analizzate sono Parigi, Barcellona, Madrid, Berlino, Londra, Milano e Roma, confrontate su qualità dell'aria, mobilità, verde, adattamento al caldo e effetti sulla salute. Il contesto è quello di un secolo urbano: oltre il 55% della popolazione mondiale vive già nelle città, una quota destinata a salire al 68% entro il 2050. Il traffico è responsabile di circa il 39% delle emissioni di biossido di azoto nelle aree urbane europee, mentre il particolato fine PM2.5 è legato a 346.000 morti premature nel 2023 nelle sole città del continente, secondo il rapporto Lancet Countdown pubblicato nel settembre 2026. Inoltre, uno studio dell'Imperial College e della London School of Hygiene ha attribuito al cambiamento climatico circa 16.500 morti in eccesso per il caldo nell'estate 2025 in 854 città europee, con Milano prima in classifica con 1.156 vittime e Roma seconda con 835. Tra i risultati documentati, Londra ha ridotto del 49% il biossido di azoto su strada tra il 2016 e il 2023, mentre Berlino ha raggiunto il 18% di spostamenti in bicicletta nel 2023. Parigi ha esteso la rete ciclabile da circa 200 a oltre 1.400 chilometri nel 2024. Le conseguenze documentate mostrano che le capitali hanno cominciato prima, mentre Milano e Roma restano legate a piani regolatori più lenti e a una scala metropolitana debole. La differenza non sta solo in quanto si pianifica, ma a che scala e con quanta continuità nel tempo.",
+      "category": "scienza",
+      "editorialGroup": "scienza",
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "tags": [
+        "scienza"
+      ],
+      "importance": 100,
+      "mustInclude": false,
+      "estimatedSeconds": 104,
+      "source": {
+        "name": "Scienza in rete",
+        "url": "https://www.scienzainrete.it/articoli/citta-da-reinventare/"
+      },
+      "analysis": {
+        "mainFact": "Un dossier di Scienza in rete analizza Parigi, Barcellona, Madrid, Berlino, Londra, Milano e Roma su aria, mobilità, verde, caldo e salute, evidenziando risultati diversi e strumenti di pianificazione con efficacia variabile.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Un dossier di Scienza in rete analizza Parigi, Barcellona, Madrid, Berlino, Londra, Milano e Roma su aria, mobilità, verde, caldo e salute, evidenziando risultati diversi e strumenti di pianificazione con efficacia variabile."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": []
+      }
+    },
+    {
+      "id": "story-cc3318b2af13292e",
+      "title": "Il vaiolo ovino ritrovato nelle pergamene medievali",
+      "summary": "Uno studio su Science Advances ha recuperato il DNA del virus del vaiolo ovino da manoscritti medievali, tra cui gli York Gospels, ricostruendo quasi quattromila anni di storia del patogeno e suggerendo che le pelli di vitello e capra potessero essere state infette o contaminate durante la lavorazione.",
+      "content": "Un gruppo di ricerca dello University College Dublin, insieme a storici e conservatori, ha trovato il genoma del vaiolo ovino in alcune pergamene medievali, tra cui gli York Gospels, preparati intorno all'anno Mille probabilmente a Canterbury. Il virus, parente stretto del vaiolo umano ma appartenente a un genere diverso, non infetta l'uomo, ma nelle greggi non immuni provoca morbilità tra il 75 e il 90 per cento e mortalità intorno al 50 per cento, arrivando al 100 per cento tra gli agnelli. I ricercatori hanno analizzato 754 campioni per oltre 14.000 anni, ottenendo 21 nuovi genomi virali dall'Età del Bronzo all'epoca moderna. Il DNA è stato estratto dalle pagine usando una gomma da cancellare, tecnica minimamente invasiva, e sequenziato dopo aver filtrato l'enorme quantità di materiale genetico animale. Il virus è comparso in 17 fogli di pergamena e in un campione di carta, prodotti tra l'VIII e il XV secolo in Gran Bretagna, Alto Reno, Austria e Francia. Sorprendentemente, la firma genetica è stata trovata su dieci fogli di vitello, quattro di capra e tre di pecora. Gli studiosi ipotizzano rare infezioni interspecie, contaminazione nelle vasche di calce, contatto tra pagine o uso di materiali ovini nelle riparazioni. Il campione di carta potrebbe essere stato contaminato dalla colla di gelatina animale. I genomi più antichi provengono invece da due denti di pecora dell'Età del Bronzo, trovati in Kazakistan e nell'Altai russo, considerati i più antichi genomi di Poxviridae mai recuperati. Gli studiosi ipotizzano che gli allevamenti intensivi dei centri metallurgici abbiano fatto da serbatoi di infezione. Nessuno dei fogli positivi mostra lesioni visibili, probabilmente rimosse durante la raschiatura della pelle.",
+      "spokenText": "Un gruppo di ricerca dello University College Dublin, insieme a storici e conservatori, ha trovato il genoma del vaiolo ovino in alcune pergamene medievali, tra cui gli York Gospels, preparati intorno all'anno Mille probabilmente a Canterbury. Il virus, parente stretto del vaiolo umano ma appartenente a un genere diverso, non infetta l'uomo, ma nelle greggi non immuni provoca morbilità tra il 75 e il 90 per cento e mortalità intorno al 50 per cento, arrivando al 100 per cento tra gli agnelli. I ricercatori hanno analizzato 754 campioni per oltre 14.000 anni, ottenendo 21 nuovi genomi virali dall'Età del Bronzo all'epoca moderna. Il DNA è stato estratto dalle pagine usando una gomma da cancellare, tecnica minimamente invasiva, e sequenziato dopo aver filtrato l'enorme quantità di materiale genetico animale. Il virus è comparso in 17 fogli di pergamena e in un campione di carta, prodotti tra l'VIII e il XV secolo in Gran Bretagna, Alto Reno, Austria e Francia. Sorprendentemente, la firma genetica è stata trovata su dieci fogli di vitello, quattro di capra e tre di pecora. Gli studiosi ipotizzano rare infezioni interspecie, contaminazione nelle vasche di calce, contatto tra pagine o uso di materiali ovini nelle riparazioni. Il campione di carta potrebbe essere stato contaminato dalla colla di gelatina animale. I genomi più antichi provengono invece da due denti di pecora dell'Età del Bronzo, trovati in Kazakistan e nell'Altai russo, considerati i più antichi genomi di Poxviridae mai recuperati. Gli studiosi ipotizzano che gli allevamenti intensivi dei centri metallurgici abbiano fatto da serbatoi di infezione. Nessuno dei fogli positivi mostra lesioni visibili, probabilmente rimosse durante la raschiatura della pelle.",
+      "category": "scienza",
+      "editorialGroup": "scienza",
+      "publishedAt": "2026-12-23T07:00:00.000Z",
+      "tags": [
+        "scienza"
+      ],
+      "importance": 82,
+      "mustInclude": false,
+      "estimatedSeconds": 108,
+      "source": {
+        "name": "Scienza in rete",
+        "url": "https://www.scienzainrete.it/articoli/virus-pergamena-vaiolo-ovino/"
+      },
+      "analysis": {
+        "mainFact": "Uno studio su Science Advances ha recuperato il DNA del virus del vaiolo ovino da manoscritti medievali, tra cui gli York Gospels, ricostruendo quasi quattromila anni di storia del patogeno e suggerendo che le pelli di vitello e capra potessero essere state infette o contaminate durante la lavorazione.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Uno studio su Science Advances ha recuperato il DNA del virus del vaiolo ovino da manoscritti medievali, tra cui gli York Gospels, ricostruendo quasi quattromila anni di storia del patogeno e suggerendo che le pelli di vitello e capra potessero essere state infette o contaminate durante la lavorazione."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": []
+      }
+    },
+    {
+      "id": "story-a097748114aeff74",
+      "title": "Intesa Sanpaolo, Benetton e Delfin aderiscono all'Opa su Mps",
+      "summary": "Edizione e Delfin hanno deciso di aderire all'offerta pubblica di acquisto di Intesa Sanpaolo su Monte dei Paschi, consegnando pacchetti azionari rilevanti. L'operazione punta al superamento della soglia del 90% del capitale per attivare un aumento del corrispettivo in contanti e procedere al delisting.",
+      "content": "Intesa Sanpaolo ha ricevuto le prime maxi adesioni all'Opa su Monte dei Paschi di Siena. Edizione, holding della famiglia Benetton, ha deliberato la consegna delle azioni nel consiglio di amministrazione di venerdì scorso, mentre è attesa nelle prossime ore l'adesione di Delfin, holding della famiglia Del Vecchio, che detiene il 17,6% del capitale di Mps. Il contesto è l'ultimo ritocco dell'offerta da parte della banca guidata da Carlo Messina, che ha messo a disposizione ulteriori 900 milioni di euro in contanti, a condizione che la soglia del 90% del capitale venga superata. La componente cash passa quindi da 1,25 a 1,55 euro per azione, mentre il concambio resta invariato a 1,664 azioni Intesa per ogni titolo Mps. Intesa Sanpaolo ha definito questa proposta come best and final, escludendo nuovi rilanci. Le conseguenze documentate riguardano la valorizzazione dell'operazione. Per Delfin, l'adesione comporta circa 890 milioni di azioni Intesa e 668 milioni di euro cash; se si superasse il 90%, il valore cash salirebbe a circa 829 milioni. Per Edizione, la parte in contanti passerebbe da 55 a 68 milioni. Raggiungere il 90% non è condizione di efficacia dell'Opa, ma permetterebbe a Intesa Sanpaolo di avviare il delisting di Siena e accelerare l'integrazione. Restano tuttavia le incertezze legate all'esito finale delle adesioni e alla percentuale di capitale che effettivamente verrà raccolta.",
+      "spokenText": "Intesa Sanpaolo ha ricevuto le prime maxi adesioni all'Opa su Monte dei Paschi di Siena. Edizione, holding della famiglia Benetton, ha deliberato la consegna delle azioni nel consiglio di amministrazione di venerdì scorso, mentre è attesa nelle prossime ore l'adesione di Delfin, holding della famiglia Del Vecchio, che detiene il 17,6% del capitale di Mps. Il contesto è l'ultimo ritocco dell'offerta da parte della banca guidata da Carlo Messina, che ha messo a disposizione ulteriori 900 milioni di euro in contanti, a condizione che la soglia del 90% del capitale venga superata. La componente cash passa quindi da 1,25 a 1,55 euro per azione, mentre il concambio resta invariato a 1,664 azioni Intesa per ogni titolo Mps. Intesa Sanpaolo ha definito questa proposta come best and final, escludendo nuovi rilanci. Le conseguenze documentate riguardano la valorizzazione dell'operazione. Per Delfin, l'adesione comporta circa 890 milioni di azioni Intesa e 668 milioni di euro cash; se si superasse il 90%, il valore cash salirebbe a circa 829 milioni. Per Edizione, la parte in contanti passerebbe da 55 a 68 milioni. Raggiungere il 90% non è condizione di efficacia dell'Opa, ma permetterebbe a Intesa Sanpaolo di avviare il delisting di Siena e accelerare l'integrazione. Restano tuttavia le incertezze legate all'esito finale delle adesioni e alla percentuale di capitale che effettivamente verrà raccolta.",
       "category": "attualita",
       "editorialGroup": "finanza",
-      "publishedAt": "2026-12-23T12:02:45.000Z",
+      "publishedAt": "2026-12-22T08:39:00.000Z",
       "tags": [
         "attualita"
       ],
       "importance": 85,
       "mustInclude": false,
-      "estimatedSeconds": 56,
+      "estimatedSeconds": 88,
       "source": {
         "name": "Il Sole 24 Ore - Finanza",
-        "url": "https://www.ilsole24ore.com/art/la-lazio-vola-ali-vittoria-supercoppa-AJshSBvC"
+        "url": "https://www.ilsole24ore.com/art/mps-benetton-e-delfin-prime-maxi-adesioni-all-opas-AJuxsltC"
       },
       "analysis": {
-        "mainFact": "La vittoria della Lazio in Supercoppa Italiana ha spinto il titolo del club a Piazza Affari, con un rialzo del 106,7% da inizio anno e un incasso di 4,55 milioni di euro dal montepremi.",
+        "mainFact": "Edizione e Delfin hanno deciso di aderire all'offerta pubblica di acquisto di Intesa Sanpaolo su Monte dei Paschi, consegnando pacchetti azionari rilevanti. L'operazione punta al superamento della soglia del 90% del capitale per attivare un aumento del corrispettivo in contanti e procedere al delisting.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "La vittoria della Lazio in Supercoppa Italiana ha spinto il titolo del club a Piazza Affari, con un rialzo del 106,7% da inizio anno e un incasso di 4,55 milioni di euro dal montepremi."
+          "Edizione e Delfin hanno deciso di aderire all'offerta pubblica di acquisto di Intesa Sanpaolo su Monte dei Paschi, consegnando pacchetti azionari rilevanti. L'operazione punta al superamento della soglia del 90% del capitale per attivare un aumento del corrispettivo in contanti e procedere al delisting."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "106,7",
-          "4,55"
+          "90"
+        ]
+      }
+    },
+    {
+      "id": "story-a7c90a84923048f4",
+      "title": "Schnabel lascia la BCE: inflazione quasi al 4%, decisioni di marzo dipenderanno dai dati",
+      "summary": "Isabel Schnabel, in uscita dal board della BCE il 3 gennaio, ammette errori passati sul riconoscimento delle pressioni inflazionistiche e spiega che il Consiglio direttivo valuterà a marzo i dati su servizi e salari prima di decidere sui tassi.",
+      "content": "Isabel Schnabel lascia il Comitato esecutivo della Banca centrale europea il 3 gennaio, dopo sette anni di mandato. In un'intervista alla Frankfurter Allgemeine Zeitung, la membro del board riconosce che la BCE è stata lenta nel riconoscere l'accumulo delle pressioni inflazionistiche e ha continuato a stimolare l'economia troppo a lungo con acquisti su larga scala di asset e tassi bassi, definendo con il senno di poi quella scelta un errore. Successivamente l'istituto ha agito in modo deciso, interrompendo gli acquisti di obbligazioni e alzando rapidamente i tassi, riportando l'inflazione al 2% fino a quando un nuovo shock dei prezzi dell'energia, seguito dallo scoppio della guerra in Medio Oriente, ha fatto risalire i prezzi. Oggi l'inflazione si attesta quasi al 4%, quasi il doppio dell'obiettivo della BCE. Schnabel sottolinea che la politica monetaria non può annullare uno shock energetico, ma può limitarne la diffusione all'intero paniere di beni e servizi. Per questo la BCE ha reagito prontamente. Riguardo alla riunione di marzo, spiega che la decisione sui tassi spetterà al Consiglio direttivo sulla base dei dati disponibili in quel momento. I fattori chiave saranno l'entità degli aumenti di prezzo a cavallo dell'anno, in particolare per i servizi, e l'evoluzione degli accordi salariali, che forniranno indicazioni sugli effetti indiretti e di secondo round. Finora gli effetti indiretti dell'aumento dei prezzi dell'energia sono già visibili, mentre i segnali di effetti di secondo round attraverso i salari sono solo iniziali e rimasti contenuti. Il Consiglio dovrà quindi valutare i dati in arrivo rispetto alle assunzioni alla base delle proiezioni prima di decidere il futuro percorso dei tassi. Schnabel esclude inoltre che la situazione in Francia abbia influenzato le decisioni di ottobre o dicembre e afferma di non aver mai subito pressioni politiche dirette durante il suo mandato.",
+      "spokenText": "Isabel Schnabel lascia il Comitato esecutivo della Banca centrale europea il 3 gennaio, dopo sette anni di mandato. In un'intervista alla Frankfurter Allgemeine Zeitung, la membro del board riconosce che la BCE è stata lenta nel riconoscere l'accumulo delle pressioni inflazionistiche e ha continuato a stimolare l'economia troppo a lungo con acquisti su larga scala di asset e tassi bassi, definendo con il senno di poi quella scelta un errore. Successivamente l'istituto ha agito in modo deciso, interrompendo gli acquisti di obbligazioni e alzando rapidamente i tassi, riportando l'inflazione al 2% fino a quando un nuovo shock dei prezzi dell'energia, seguito dallo scoppio della guerra in Medio Oriente, ha fatto risalire i prezzi. Oggi l'inflazione si attesta quasi al 4%, quasi il doppio dell'obiettivo della BCE. Schnabel sottolinea che la politica monetaria non può annullare uno shock energetico, ma può limitarne la diffusione all'intero paniere di beni e servizi. Per questo la BCE ha reagito prontamente. Riguardo alla riunione di marzo, spiega che la decisione sui tassi spetterà al Consiglio direttivo sulla base dei dati disponibili in quel momento. I fattori chiave saranno l'entità degli aumenti di prezzo a cavallo dell'anno, in particolare per i servizi, e l'evoluzione degli accordi salariali, che forniranno indicazioni sugli effetti indiretti e di secondo round. Finora gli effetti indiretti dell'aumento dei prezzi dell'energia sono già visibili, mentre i segnali di effetti di secondo round attraverso i salari sono solo iniziali e rimasti contenuti. Il Consiglio dovrà quindi valutare i dati in arrivo rispetto alle assunzioni alla base delle proiezioni prima di decidere il futuro percorso dei tassi. Schnabel esclude inoltre che la situazione in Francia abbia influenzato le decisioni di ottobre o dicembre e afferma di non aver mai subito pressioni politiche dirette durante il suo mandato.",
+      "category": "altro",
+      "editorialGroup": "finanza",
+      "publishedAt": "2026-12-24T07:00:00.000Z",
+      "tags": [
+        "altro"
+      ],
+      "importance": 52,
+      "mustInclude": false,
+      "estimatedSeconds": 118,
+      "source": {
+        "name": "Banca Centrale Europea",
+        "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
+      },
+      "analysis": {
+        "mainFact": "Isabel Schnabel, in uscita dal board della BCE il 3 gennaio, ammette errori passati sul riconoscimento delle pressioni inflazionistiche e spiega che il Consiglio direttivo valuterà a marzo i dati su servizi e salari prima di decidere sui tassi.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Isabel Schnabel, in uscita dal board della BCE il 3 gennaio, ammette errori passati sul riconoscimento delle pressioni inflazionistiche e spiega che il Consiglio direttivo valuterà a marzo i dati su servizi e salari prima di decidere sui tassi."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "3"
         ]
       }
     }
