@@ -1,46 +1,49 @@
 {
   "schemaVersion": 1,
-  "catalogId": "daily-quid-2026-12-26-34e417a4427b",
-  "generatedAt": "2026-12-26T12:18:58.986Z",
+  "catalogId": "daily-quid-2026-12-28-745f492684fd",
+  "generatedAt": "2026-12-28T15:25:43.421Z",
   "edition": "manual",
   "language": "it-IT",
   "stories": [
     {
-      "id": "story-2051915c59faff87",
-      "title": "DBS per il disturbo ossessivo-compulsivo: il ruolo delle connessioni sottocorticali",
-      "summary": "Uno studio esplorativo su BMJ Mental Health analizza perché la stimolazione cerebrale profonda ha avuto successo in tre pazienti con OCD resistente al trattamento dopo un fallito capsulotomia, evidenziando l'importanza delle connessioni sottocorticali rispetto a quelle prefrontali.",
-      "content": "Uno studio pubblicato su BMJ Mental Health ha analizzato la base neurale del successo della stimolazione cerebrale profonda, o DBS, nel disturbo ossessivo-compulsivo resistente ai trattamenti, dopo il fallimento di una capsulotomia. La ricerca ha coinvolto tre pazienti, identificati come Cap-DBS1, 2 e 3, ai quali la DBS ha avuto successo dopo un precedente intervento di capsulotomia fallito. Gli autori hanno utilizzato la tractografia basata sulla risonanza magnetica a diffusione in una coorte di controllo di dodici pazienti con OCD resistente al trattamento e in due dei pazienti sottoposti a DBS. L'obiettivo era comprendere quali connessioni cerebrali fossero state interrotte dalla capsulotomia e quali modulate dalla stimolazione. I risultati mostrano che le aree della capsulotomia si connettevano con diverse regioni della corteccia prefrontale e sottocorticali. Al contrario, i volumi di tessuto attivato dalla DBS e i tratti potenzialmente necessari hanno mostrato una connettività prefrontale limitata e inconsistente, ma una connettività sottocorticale sostanziale. In particolare, le analisi più dettagliate hanno implicato tratti talamici, ipotalamici, del basal forebrain e del nucleo accumbens. Gli autori concludono che il profilo di connettività dei tratti necessari per il successo della DBS dopo un fallito capsulotomia rivela una sorprendente prevalenza di regioni sottocorticali e un coinvolgimento prefrontale inconsistente. Le implicazioni cliniche suggeriscono di considerare maggiormente le regioni sottocorticali, attraverso atlanti più dettagliati, come potenziali driver dell'effetto terapeutico della neuromodulazione nell'OCD resistente al trattamento. Si tratta di un'indagine esplorativa, quindi i risultati richiedono ulteriori conferme.",
-      "spokenText": "Uno studio pubblicato su BMJ Mental Health ha analizzato la base neurale del successo della stimolazione cerebrale profonda, o DBS, nel disturbo ossessivo-compulsivo resistente ai trattamenti, dopo il fallimento di una capsulotomia. La ricerca ha coinvolto tre pazienti, identificati come Cap-DBS1, 2 e 3, ai quali la DBS ha avuto successo dopo un precedente intervento di capsulotomia fallito. Gli autori hanno utilizzato la tractografia basata sulla risonanza magnetica a diffusione in una coorte di controllo di dodici pazienti con OCD resistente al trattamento e in due dei pazienti sottoposti a DBS. L'obiettivo era comprendere quali connessioni cerebrali fossero state interrotte dalla capsulotomia e quali modulate dalla stimolazione. I risultati mostrano che le aree della capsulotomia si connettevano con diverse regioni della corteccia prefrontale e sottocorticali. Al contrario, i volumi di tessuto attivato dalla DBS e i tratti potenzialmente necessari hanno mostrato una connettività prefrontale limitata e inconsistente, ma una connettività sottocorticale sostanziale. In particolare, le analisi più dettagliate hanno implicato tratti talamici, ipotalamici, del basal forebrain e del nucleo accumbens. Gli autori concludono che il profilo di connettività dei tratti necessari per il successo della DBS dopo un fallito capsulotomia rivela una sorprendente prevalenza di regioni sottocorticali e un coinvolgimento prefrontale inconsistente. Le implicazioni cliniche suggeriscono di considerare maggiormente le regioni sottocorticali, attraverso atlanti più dettagliati, come potenziali driver dell'effetto terapeutico della neuromodulazione nell'OCD resistente al trattamento. Si tratta di un'indagine esplorativa, quindi i risultati richiedono ulteriori conferme.",
+      "id": "story-a00a3bee8030fb3a",
+      "title": "Metformina profilattica poco usata negli antipsicotici",
+      "summary": "Uno studio su 22.783 pazienti del nord-ovest di Londra mostra che solo il 3% riceve metformina per prevenire l'aumento di peso da antipsicotici, nonostante l'incremento di BMI osservato nel gruppo di controllo.",
+      "content": "Uno studio pubblicato su BJPsych Open ha analizzato i dati di oltre 22.700 pazienti adulti del nord-ovest di Londra in terapia con antipsicotici e senza diabete all'ingresso. Solo il 3% di questi pazienti ha ricevuto metformina come misura preventiva contro gli effetti metabolici dei farmaci. I ricercatori hanno confrontato chi ha assunto il farmaco con chi no. Nel gruppo di controllo, l'indice di massa corporea è aumentato in modo significativo dal basale all'ultimo follow-up, con una crescita della quota di pazienti nelle categorie di peso più elevate. Al contrario, nel gruppo trattato con metformina le variazioni di BMI non sono risultate significative e la distribuzione nelle categorie di peso è rimasta stabile. Entrambi i gruppi hanno mostrato un aumento significativo dell'emoglobina glicata, ma il diabete si è sviluppato più frequentemente nel gruppo metformina, un dato associato, secondo gli autori, a un avvio più tardivo del trattamento. Gli studiosi sottolineano che, nonostante le linee guida esistenti, l'uso profilattico della metformina resta raro, segnalando un bisogno insoddisfatto nella gestione del rischio metabolico. Le diverse traiettorie del peso suggeriscono un possibile effetto preventivo, ma i risultati vanno interpretati con cautela per via del disegno osservazionale dello studio.",
+      "spokenText": "Uno studio pubblicato su BJPsych Open ha analizzato i dati di oltre 22.700 pazienti adulti del nord-ovest di Londra in terapia con antipsicotici e senza diabete all'ingresso. Solo il 3% di questi pazienti ha ricevuto metformina come misura preventiva contro gli effetti metabolici dei farmaci. I ricercatori hanno confrontato chi ha assunto il farmaco con chi no. Nel gruppo di controllo, l'indice di massa corporea è aumentato in modo significativo dal basale all'ultimo follow-up, con una crescita della quota di pazienti nelle categorie di peso più elevate. Al contrario, nel gruppo trattato con metformina le variazioni di BMI non sono risultate significative e la distribuzione nelle categorie di peso è rimasta stabile. Entrambi i gruppi hanno mostrato un aumento significativo dell'emoglobina glicata, ma il diabete si è sviluppato più frequentemente nel gruppo metformina, un dato associato, secondo gli autori, a un avvio più tardivo del trattamento. Gli studiosi sottolineano che, nonostante le linee guida esistenti, l'uso profilattico della metformina resta raro, segnalando un bisogno insoddisfatto nella gestione del rischio metabolico. Le diverse traiettorie del peso suggeriscono un possibile effetto preventivo, ma i risultati vanno interpretati con cautela per via del disegno osservazionale dello studio.",
       "category": "altro",
       "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-12-08T15:19:21.000Z",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
       "tags": [
         "altro"
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 96,
+      "estimatedSeconds": 78,
       "source": {
-        "name": "BMJ Mental Health",
-        "url": "http://mentalhealth.bmj.com/cgi/content/short/29/1/e302909?rss=1"
+        "name": "BJPsych Open",
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12148?rft_dat=source%3Ddrss"
       },
       "analysis": {
-        "mainFact": "Uno studio esplorativo su BMJ Mental Health analizza perché la stimolazione cerebrale profonda ha avuto successo in tre pazienti con OCD resistente al trattamento dopo un fallito capsulotomia, evidenziando l'importanza delle connessioni sottocorticali rispetto a quelle prefrontali.",
+        "mainFact": "Uno studio su 22.783 pazienti del nord-ovest di Londra mostra che solo il 3% riceve metformina per prevenire l'aumento di peso da antipsicotici, nonostante l'incremento di BMI osservato nel gruppo di controllo.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Uno studio esplorativo su BMJ Mental Health analizza perché la stimolazione cerebrale profonda ha avuto successo in tre pazienti con OCD resistente al trattamento dopo un fallito capsulotomia, evidenziando l'importanza delle connessioni sottocorticali rispetto a quelle prefrontali."
+          "Uno studio su 22.783 pazienti del nord-ovest di Londra mostra che solo il 3% riceve metformina per prevenire l'aumento di peso da antipsicotici, nonostante l'incremento di BMI osservato nel gruppo di controllo."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
-        "numbersAndDates": []
+        "numbersAndDates": [
+          "22.783",
+          "3"
+        ]
       }
     },
     {
-      "id": "story-234f74de004d3efb",
-      "title": "Valore economico di sei interventi per la salute mentale dei giovani",
-      "summary": "Uno studio su BJPsych Open valuta l'efficacia economica di sei interventi in Australia con modellazione dinamica: tre risultano convenienti, tre no nelle condizioni di base.",
-      "content": "Uno studio pubblicato su BJPsych Open ha valutato il rapporto costo-efficacia di sei interventi per la salute mentale dei giovani in Western Sydney, usando un modello di sistema dinamico partecipativo che integra tredici sottosistemi. I ricercatori hanno analizzato gli interventi singolarmente e in combinazione, adottando prospettive sanitaria e sociale e misurando i rapporti incrementali costo-efficacia e il beneficio monetario netto incrementale. Tre interventi sono risultati convenienti in tutti gli scenari: l'assistenza integrata abilitata dalla tecnologia, il programma Youth Active e l'assistenza post-tentativo di suicidio giovanile. Il pacchetto combinato ha mostrato guadagni sinergici. Al contrario, il social prescribing, la prevenzione del suicidio in ambito scolastico e il programma Kids Early Years non sono risultati convenienti nelle condizioni di base, sebbene le analisi di sensibilità abbiano individuato circostanze in cui potrebbero diventarlo. L'assistenza integrata abilitata dalla tecnologia si è rivelata particolarmente sensibile alle variazioni nell'efficacia del recupero. Gli autori concludono che questi strumenti decisionali offrono indicazioni solide per gli investimenti, identificando strategie scalabili e indicando dove serve riprogettazione o implementazione più efficace per massimizzare l'impatto.",
-      "spokenText": "Uno studio pubblicato su BJPsych Open ha valutato il rapporto costo-efficacia di sei interventi per la salute mentale dei giovani in Western Sydney, usando un modello di sistema dinamico partecipativo che integra tredici sottosistemi. I ricercatori hanno analizzato gli interventi singolarmente e in combinazione, adottando prospettive sanitaria e sociale e misurando i rapporti incrementali costo-efficacia e il beneficio monetario netto incrementale. Tre interventi sono risultati convenienti in tutti gli scenari: l'assistenza integrata abilitata dalla tecnologia, il programma Youth Active e l'assistenza post-tentativo di suicidio giovanile. Il pacchetto combinato ha mostrato guadagni sinergici. Al contrario, il social prescribing, la prevenzione del suicidio in ambito scolastico e il programma Kids Early Years non sono risultati convenienti nelle condizioni di base, sebbene le analisi di sensibilità abbiano individuato circostanze in cui potrebbero diventarlo. L'assistenza integrata abilitata dalla tecnologia si è rivelata particolarmente sensibile alle variazioni nell'efficacia del recupero. Gli autori concludono che questi strumenti decisionali offrono indicazioni solide per gli investimenti, identificando strategie scalabili e indicando dove serve riprogettazione o implementazione più efficace per massimizzare l'impatto.",
+      "id": "story-a23b9e3d33de43bf",
+      "title": "Stato clinico e fumo prevedono visite saltate negli studi longitudinali",
+      "summary": "Una ricerca su BJPsych Open mostra che pazienti con disturbo bipolare o schizofrenia, clinicamente instabili e fumatori, saltano più spesso le visite di follow-up, distortendo i dati degli studi real-world.",
+      "content": "Uno studio pubblicato su BJPsych Open ha analizzato due grandi ricerche longitudinali condotte su campioni reali: STEP-BD, con 3835 persone con disturbo bipolare seguite per cinque anni, e CATIE, con 1447 persone con schizofrenia seguite per diciotto mesi. L'obiettivo era capire se lo stato clinico e il fumo di sigaretta influenzassero la probabilità di saltare le visite di studio, definita come l'assenza a due appuntamenti. I risultati mostrano che i partecipanti clinicamente instabili avevano tempi significativamente più brevi prima di saltare una visita: nel disturbo bipolare il rischio era 1,50 volte superiore, con un intervallo di confidenza tra 1,29 e 1,76; nella schizofrenia il rischio saliva a 2,34, tra 1,13 e 4,87. 2,16 volte maggiore nella schizofrenia, tra 1,04. Chi era sia instabile che fumatore presentava il tempo più breve prima della mancata presenza, con un rischio di 1,65 nel disturbo bipolare, tra 1,35 e 2,03, e di 2,48 nella schizofrenia, tra 1,18 e 5,19. Gli autori avvertono che questi dati mancanti in modo differenziale possono distorcere i risultati degli studi longitudinali e raccomandano di inserire strategie specifiche per mitigare questo bias nelle future ricerche sullo stato clinico e sul fumo.",
+      "spokenText": "Uno studio pubblicato su BJPsych Open ha analizzato due grandi ricerche longitudinali condotte su campioni reali: STEP-BD, con 3835 persone con disturbo bipolare seguite per cinque anni, e CATIE, con 1447 persone con schizofrenia seguite per diciotto mesi. L'obiettivo era capire se lo stato clinico e il fumo di sigaretta influenzassero la probabilità di saltare le visite di studio, definita come l'assenza a due appuntamenti. I risultati mostrano che i partecipanti clinicamente instabili avevano tempi significativamente più brevi prima di saltare una visita: nel disturbo bipolare il rischio era 1,50 volte superiore, con un intervallo di confidenza tra 1,29 e 1,76; nella schizofrenia il rischio saliva a 2,34, tra 1,13 e 4,87. 2,16 volte maggiore nella schizofrenia, tra 1,04. Chi era sia instabile che fumatore presentava il tempo più breve prima della mancata presenza, con un rischio di 1,65 nel disturbo bipolare, tra 1,35 e 2,03, e di 2,48 nella schizofrenia, tra 1,18 e 5,19. Gli autori avvertono che questi dati mancanti in modo differenziale possono distorcere i risultati degli studi longitudinali e raccomandano di inserire strategie specifiche per mitigare questo bias nelle future ricerche sullo stato clinico e sul fumo.",
       "category": "altro",
       "editorialGroup": "psicoterapia",
       "publishedAt": "2026-12-21T00:00:00.000Z",
@@ -49,16 +52,16 @@
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 70,
+      "estimatedSeconds": 77,
       "source": {
         "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12125?rft_dat=source%3Ddrss"
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12142?rft_dat=source%3Ddrss"
       },
       "analysis": {
-        "mainFact": "Uno studio su BJPsych Open valuta l'efficacia economica di sei interventi in Australia con modellazione dinamica: tre risultano convenienti, tre no nelle condizioni di base.",
+        "mainFact": "Una ricerca su BJPsych Open mostra che pazienti con disturbo bipolare o schizofrenia, clinicamente instabili e fumatori, saltano più spesso le visite di follow-up, distortendo i dati degli studi real-world.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Uno studio su BJPsych Open valuta l'efficacia economica di sei interventi in Australia con modellazione dinamica: tre risultano convenienti, tre no nelle condizioni di base."
+          "Una ricerca su BJPsych Open mostra che pazienti con disturbo bipolare o schizofrenia, clinicamente instabili e fumatori, saltano più spesso le visite di follow-up, distortendo i dati degli studi real-world."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
@@ -66,119 +69,93 @@
       }
     },
     {
-      "id": "story-eb122992dc702990",
-      "title": "Revisione della formula Carr-Hill: proposta di riforma dei finanziamenti ai medici di base in Inghilterra",
-      "summary": "Una revisione commissionata dal governo britannico raccomanda di superare l'attuale formula di finanziamento per gli studi medici, legando i fondi ai bisogni reali della popolazione e alle cure effettivamente erogate.",
-      "content": "Una revisione indipendente commissionata dal Dipartimento per la Salute e l'Assistenza Sociale del Regno Unito e condotta dai ricercatori delle Università di Manchester e York ha raccomandato una profonda riforma della formula Carr-Hill, il meccanismo che determina i finanziamenti di base per gli studi medici generali in Inghilterra. Il documento, pubblicato da The BMJ, definisce il modello attuale superato perché non riflette più le attuali modalità di erogazione delle cure. La proposta principale è di passare gradualmente a un sistema più progressivo, che tenga maggiormente conto della deprivazione socioeconomica, della multimorbilità e delle disuguaglianze sanitarie. I finanziamenti dovrebbero essere collegati ai bisogni misurati dei pazienti e al fatto che tali bisogni vengano effettivamente soddisfatti. In particolare, i ricercatori suggeriscono di sviluppare e testare un nuovo modello di capitazione ponderata condizionata: agli studi verrebbe assegnato un budget atteso basato sui bisogni della popolazione, con pagamenti poi aggiustati in funzione delle cure realmente erogate. La revisione raccomanda un passaggio sequenziale e graduale, affinché il nuovo modello si allinei alle priorità del Servizio Sanitario Nazionale e del governo, incluse la prevenzione delle malattie e la riduzione delle disuguaglianze di salute. Non sono riportate stime quantitative sull'impatto finanziario né tempistiche precise per l'attuazione.",
-      "spokenText": "Una revisione indipendente commissionata dal Dipartimento per la Salute e l'Assistenza Sociale del Regno Unito e condotta dai ricercatori delle Università di Manchester e York ha raccomandato una profonda riforma della formula Carr-Hill, il meccanismo che determina i finanziamenti di base per gli studi medici generali in Inghilterra. Il documento, pubblicato da The BMJ, definisce il modello attuale superato perché non riflette più le attuali modalità di erogazione delle cure. La proposta principale è di passare gradualmente a un sistema più progressivo, che tenga maggiormente conto della deprivazione socioeconomica, della multimorbilità e delle disuguaglianze sanitarie. I finanziamenti dovrebbero essere collegati ai bisogni misurati dei pazienti e al fatto che tali bisogni vengano effettivamente soddisfatti. In particolare, i ricercatori suggeriscono di sviluppare e testare un nuovo modello di capitazione ponderata condizionata: agli studi verrebbe assegnato un budget atteso basato sui bisogni della popolazione, con pagamenti poi aggiustati in funzione delle cure realmente erogate. La revisione raccomanda un passaggio sequenziale e graduale, affinché il nuovo modello si allinei alle priorità del Servizio Sanitario Nazionale e del governo, incluse la prevenzione delle malattie e la riduzione delle disuguaglianze di salute. Non sono riportate stime quantitative sull'impatto finanziario né tempistiche precise per l'attuazione.",
+      "id": "story-423928101fc01bf2",
+      "title": "Fnomceo: nel 2027 focus su equità d'accesso alle cure e nuovo Codice deontologico",
+      "summary": "Il presidente della Federazione nazionale degli Ordini dei medici, Filippo Anelli, annuncia per il 2027 l'impegno contro le disuguaglianze nell'accesso alle cure, il rafforzamento del Servizio sanitario nazionale e l'approvazione del nuovo Codice di deontologia medica.",
+      "content": "Il presidente della Federazione nazionale degli Ordini dei medici chirurghi e degli odontoiatri, Filippo Anelli, ha delineato le priorità per il 2027. Al centro dell'impegno della Federazione c'è il contrasto alle disuguaglianze nell'accesso alle cure, attraverso il rafforzamento del Servizio sanitario nazionale e la valorizzazione dei professionisti. Anelli ha ricordato che milioni di cittadini rinunciano alle cure e ha citato l'obbligo costituzionale di rimuovere gli ostacoli all'uguaglianza. I medici, ha aggiunto, si aspettano una valorizzazione del ruolo non solo contrattuale e retributiva, con stipendi allineati alla media europea, ma anche nel governo clinico. Per il 2027 è prevista inoltre l'approvazione del nuovo Codice di deontologia medica, che metterà al centro il tempo di relazione con il paziente come tempo di cura. La Federazione ha anche ribadito il proprio impegno per la pace, espresso nel Manifesto",
+      "spokenText": "Il presidente della Federazione nazionale degli Ordini dei medici chirurghi e degli odontoiatri, Filippo Anelli, ha delineato le priorità per il 2027. Al centro dell'impegno della Federazione c'è il contrasto alle disuguaglianze nell'accesso alle cure, attraverso il rafforzamento del Servizio sanitario nazionale e la valorizzazione dei professionisti. Anelli ha ricordato che milioni di cittadini rinunciano alle cure e ha citato l'obbligo costituzionale di rimuovere gli ostacoli all'uguaglianza. I medici, ha aggiunto, si aspettano una valorizzazione del ruolo non solo contrattuale e retributiva, con stipendi allineati alla media europea, ma anche nel governo clinico. Per il 2027 è prevista inoltre l'approvazione del nuovo Codice di deontologia medica, che metterà al centro il tempo di relazione con il paziente come tempo di cura. La Federazione ha anche ribadito il proprio impegno per la pace, espresso nel Manifesto",
       "category": "altro",
       "editorialGroup": "salute",
-      "publishedAt": "2026-12-22T15:51:18.000Z",
+      "publishedAt": "2026-12-28T11:25:20.000Z",
       "tags": [
         "altro"
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 80,
+      "estimatedSeconds": 54,
       "source": {
-        "name": "The BMJ",
-        "url": "http://www.bmj.com/content/395/bmj-2026-101804.short?rss=1"
+        "name": "ANSA Salute",
+        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/28/ordini-dei-medici-impegno-quotidiano-per-costruire-una-societa-di-pace_b37b6670-92ff-4a45-955e-567476c15e6a.html"
       },
       "analysis": {
-        "mainFact": "Una revisione commissionata dal governo britannico raccomanda di superare l'attuale formula di finanziamento per gli studi medici, legando i fondi ai bisogni reali della popolazione e alle cure effettivamente erogate.",
+        "mainFact": "Il presidente della Federazione nazionale degli Ordini dei medici, Filippo Anelli, annuncia per il 2027 l'impegno contro le disuguaglianze nell'accesso alle cure, il rafforzamento del Servizio sanitario nazionale e l'approvazione del nuovo Codice di deontologia medica.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Una revisione commissionata dal governo britannico raccomanda di superare l'attuale formula di finanziamento per gli studi medici, legando i fondi ai bisogni reali della popolazione e alle cure effettivamente erogate."
+          "Il presidente della Federazione nazionale degli Ordini dei medici, Filippo Anelli, annuncia per il 2027 l'impegno contro le disuguaglianze nell'accesso alle cure, il rafforzamento del Servizio sanitario nazionale e l'approvazione del nuovo Codice di deontologia medica."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
-        "numbersAndDates": []
+        "numbersAndDates": [
+          "2027"
+        ]
       }
     },
     {
-      "id": "story-5566b5e7c52a6c9f",
-      "title": "Il confronto tra NHS e sistema sanitario USA sulla protezione finanziaria",
-      "summary": "Un'analisi del BMJ confronta il Servizio Sanitario Nazionale britannico con quello statunitense, evidenziando come il primo protegga i cittadini dalla rovina finanziaria per motivi di salute, a differenza del secondo.",
-      "content": "Un recente articolo del BMJ analizza il confronto tra il sistema sanitario britannico e quello statunitense, partendo dalle dichiarazioni reciproche di due leader politici. A dicembre 2026, il vicepresidente USA JD Vance ha definito il sistema sanitario del Regno Unito uno dei peggiori al mondo, suscitando condanne. Prima di allora, il primo ministro britannico Andy Burnham aveva paragonato il sistema di assistenza sociale inglese a quello sanitario americano, citando l'impatto economico sulle famiglie. L'analisi sottolinea che, sebbene le classifiche internazionali, come il rapporto Mirror, Mirror 2024 del Commonwealth Fund che colloca il Regno Unito al terzo posto tra dieci paesi ad alto reddito, forniscano dati utili, il valore principale del NHS risiederebbe in un aspetto meno misurabile: la protezione dell'intera società dalla paura della rovina finanziaria causata dalla malattia. Al contrario, il sistema statunitense non offrirebbe questa stessa sicurezza ai propri cittadini.",
-      "spokenText": "Un recente articolo del BMJ analizza il confronto tra il sistema sanitario britannico e quello statunitense, partendo dalle dichiarazioni reciproche di due leader politici. A dicembre 2026, il vicepresidente USA JD Vance ha definito il sistema sanitario del Regno Unito uno dei peggiori al mondo, suscitando condanne. Prima di allora, il primo ministro britannico Andy Burnham aveva paragonato il sistema di assistenza sociale inglese a quello sanitario americano, citando l'impatto economico sulle famiglie. L'analisi sottolinea che, sebbene le classifiche internazionali, come il rapporto Mirror, Mirror 2024 del Commonwealth Fund che colloca il Regno Unito al terzo posto tra dieci paesi ad alto reddito, forniscano dati utili, il valore principale del NHS risiederebbe in un aspetto meno misurabile: la protezione dell'intera società dalla paura della rovina finanziaria causata dalla malattia. Al contrario, il sistema statunitense non offrirebbe questa stessa sicurezza ai propri cittadini.",
+      "id": "story-167190f2e56e1df7",
+      "title": "Commissioni Affari sociali: bilancio 2026 tra caregiver, Hiv e fine vita",
+      "summary": "Le Commissioni Affari sociali e Sanità di Camera e Senato hanno chiuso il 2026 con l'approvazione della legge sui caregiver familiari e l'esame della proposta di legge su Hiv e infezioni sessualmente trasmissibili, mentre restano aperti i dossier sul fine vita, sul suicidio medicalmente assistito e sulla riforma farmaceutica.",
+      "content": "Le Commissioni Affari sociali e Sanità di Camera e Senato hanno tracciato il bilancio dell'attività del 2026, focalizzandosi su prevenzione, tutela della salute e sostegno alle famiglie. Il risultato più concreto è l'approvazione definitiva da parte del Senato il 23 dicembre della legge sul riconoscimento e la tutela dei caregiver familiari, che introduce misure per valorizzare chi assiste persone non autosufficienti o con disabilità, anche con forme di sostegno economico. La XII Commissione di Montecitorio ha inoltre concluso l'esame della proposta di legge su Hiv, Aids, Hpv e infezioni sessualmente trasmissibili, conferendo il mandato al relatore per l'Aula; il testo punta a rafforzare prevenzione e diagnosi precoce, promuovendo l'accesso agli screening e contrastando le discriminazioni. Restano invece aperti diversi dossier che rischiano di slittare con la fine della legislatura. Tra questi, il disegno di legge sul fine vita e quello sul suicidio medicalmente assistito, il cui confronto politico resta complesso. In attesa di completare l'iter ci sono anche la riforma farmaceutica, già approvata dal Senato per migliorare l'accesso ai medicinali, e le iniziative sulla riforma della medicina generale, l'assistenza territoriale e la salute mentale. Alla Camera è in esame il Registro unico nazionale dei dispositivi medici impiantabili, mentre prosegue l'esame del disegno di legge per la riorganizzazione dell'assistenza territoriale e ospedaliera.",
+      "spokenText": "Le Commissioni Affari sociali e Sanità di Camera e Senato hanno tracciato il bilancio dell'attività del 2026, focalizzandosi su prevenzione, tutela della salute e sostegno alle famiglie. Il risultato più concreto è l'approvazione definitiva da parte del Senato il 23 dicembre della legge sul riconoscimento e la tutela dei caregiver familiari, che introduce misure per valorizzare chi assiste persone non autosufficienti o con disabilità, anche con forme di sostegno economico. La XII Commissione di Montecitorio ha inoltre concluso l'esame della proposta di legge su Hiv, Aids, Hpv e infezioni sessualmente trasmissibili, conferendo il mandato al relatore per l'Aula; il testo punta a rafforzare prevenzione e diagnosi precoce, promuovendo l'accesso agli screening e contrastando le discriminazioni. Restano invece aperti diversi dossier che rischiano di slittare con la fine della legislatura. Tra questi, il disegno di legge sul fine vita e quello sul suicidio medicalmente assistito, il cui confronto politico resta complesso. In attesa di completare l'iter ci sono anche la riforma farmaceutica, già approvata dal Senato per migliorare l'accesso ai medicinali, e le iniziative sulla riforma della medicina generale, l'assistenza territoriale e la salute mentale. Alla Camera è in esame il Registro unico nazionale dei dispositivi medici impiantabili, mentre prosegue l'esame del disegno di legge per la riorganizzazione dell'assistenza territoriale e ospedaliera.",
       "category": "altro",
       "editorialGroup": "salute",
-      "publishedAt": "2026-12-22T14:56:28.000Z",
+      "publishedAt": "2026-12-28T09:14:28.000Z",
       "tags": [
         "altro"
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 57,
+      "estimatedSeconds": 85,
       "source": {
-        "name": "The BMJ",
-        "url": "http://www.bmj.com/content/395/bmj-2026-101803.short?rss=1"
+        "name": "ANSA Salute",
+        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/28/caregiver-hiv-e-fine-vita-bilancio-2026-delle-commissioni-affari-sociali_570d3f39-0226-43ab-bbc8-b584f98c21f5.html"
       },
       "analysis": {
-        "mainFact": "Un'analisi del BMJ confronta il Servizio Sanitario Nazionale britannico con quello statunitense, evidenziando come il primo protegga i cittadini dalla rovina finanziaria per motivi di salute, a differenza del secondo.",
+        "mainFact": "Le Commissioni Affari sociali e Sanità di Camera e Senato hanno chiuso il 2026 con l'approvazione della legge sui caregiver familiari e l'esame della proposta di legge su Hiv e infezioni sessualmente trasmissibili, mentre restano aperti i dossier sul fine vita, sul suicidio medicalmente assistito e sulla riforma farmaceutica.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Un'analisi del BMJ confronta il Servizio Sanitario Nazionale britannico con quello statunitense, evidenziando come il primo protegga i cittadini dalla rovina finanziaria per motivi di salute, a differenza del secondo."
+          "Le Commissioni Affari sociali e Sanità di Camera e Senato hanno chiuso il 2026 con l'approvazione della legge sui caregiver familiari e l'esame della proposta di legge su Hiv e infezioni sessualmente trasmissibili, mentre restano aperti i dossier sul fine vita, sul suicidio medicalmente assistito e sulla riforma farmaceutica."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
-        "numbersAndDates": []
+        "numbersAndDates": [
+          "2026"
+        ]
       }
     },
     {
-      "id": "story-ea3e203a68698664",
-      "title": "Il cuore si sincronizza quando si offre supporto sotto stress",
-      "summary": "Uno studio delle università di Padova e Pisa, pubblicato su Psychophysiology, mostra che la frequenza cardiaca di chi sostiene e di chi affronta uno stress sociale si influenza reciprocamente. Una minore sincronizzazione è associata a maggiore ansia e stress percepito.",
-      "content": "Una ricerca delle università di Padova e Pisa, pubblicata sulla rivista Psychophysiology, ha analizzato come il cuore reagisce quando una persona affronta una situazione stressante mentre un'altra le sta accanto per offrirle supporto. Lo studio ha coinvolto centoventuno coppie: novantaquattro formate da partner sentimentali e quarantaquattro da sconosciuti. Un membro di ogni coppia ha sostenuto il Trier Social Stress Test, un protocollo standardizzato che induce stress attraverso un discorso in pubblico, mentre l'altro restava vicino. Durante il compito, i ricercatori hanno registrato la frequenza cardiaca di entrambi, insieme ai livelli di ansia e stress percepiti. Grazie a un modello matematico sviluppato da Vincenzo Catrambone dell'ateneo pisano, il team ha potuto osservare l'influenza reciproca tra i due ritmi cardiaci nel tempo, superando le semplici associazioni statistiche dei lavori precedenti. I risultati mostrano che la frequenza cardiaca di chi offre supporto influenza significativamente quella di chi è sotto stress, mentre si riduce l'influenza inversa. Questa sincronizzazione è anche predittiva delle emozioni negative: una minore coordinazione dei battiti è associata a livelli più alti di ansia e stress. L'empatia gioca un ruolo determinante, ma in modo diverso a seconda del legame. Tra sconosciuti, il battito si allinea di più se chi aiuta prova disagio empatico di fronte alla difficoltà dell'altro. Nelle coppie sentimentali, invece, la sincronizzazione è maggiore quando chi osserva mantiene la calma e prova meno disagio. Antonio Maffei, ricercatore dell'università di Padova, spiega che l'obiettivo è capire quando e attraverso quali processi il supporto sociale aiuta a gestire lo stress e la minaccia, collegando questi meccanismi alla salute a trecentosessanta gradi. I risultati sottolineano l'importanza di studiare gli effetti dello stress considerando il contesto sociale, non solo il singolo individuo, per identificare e correggere traiettorie disadattive e promuovere il benessere.",
-      "spokenText": "Una ricerca delle università di Padova e Pisa, pubblicata sulla rivista Psychophysiology, ha analizzato come il cuore reagisce quando una persona affronta una situazione stressante mentre un'altra le sta accanto per offrirle supporto. Lo studio ha coinvolto centoventuno coppie: novantaquattro formate da partner sentimentali e quarantaquattro da sconosciuti. Un membro di ogni coppia ha sostenuto il Trier Social Stress Test, un protocollo standardizzato che induce stress attraverso un discorso in pubblico, mentre l'altro restava vicino. Durante il compito, i ricercatori hanno registrato la frequenza cardiaca di entrambi, insieme ai livelli di ansia e stress percepiti. Grazie a un modello matematico sviluppato da Vincenzo Catrambone dell'ateneo pisano, il team ha potuto osservare l'influenza reciproca tra i due ritmi cardiaci nel tempo, superando le semplici associazioni statistiche dei lavori precedenti. I risultati mostrano che la frequenza cardiaca di chi offre supporto influenza significativamente quella di chi è sotto stress, mentre si riduce l'influenza inversa. Questa sincronizzazione è anche predittiva delle emozioni negative: una minore coordinazione dei battiti è associata a livelli più alti di ansia e stress. L'empatia gioca un ruolo determinante, ma in modo diverso a seconda del legame. Tra sconosciuti, il battito si allinea di più se chi aiuta prova disagio empatico di fronte alla difficoltà dell'altro. Nelle coppie sentimentali, invece, la sincronizzazione è maggiore quando chi osserva mantiene la calma e prova meno disagio. Antonio Maffei, ricercatore dell'università di Padova, spiega che l'obiettivo è capire quando e attraverso quali processi il supporto sociale aiuta a gestire lo stress e la minaccia, collegando questi meccanismi alla salute a trecentosessanta gradi. I risultati sottolineano l'importanza di studiare gli effetti dello stress considerando il contesto sociale, non solo il singolo individuo, per identificare e correggere traiettorie disadattive e promuovere il benessere.",
-      "category": "salute",
+      "id": "story-0c1f2c8eaf88f547",
+      "title": "IA risolve problemi matematici storici, ma a scuola cresce l’allarme",
+      "summary": "L’IA ha firmato dimostrazioni epocali, tra cui Navier-Stokes e l’ipotesi di Riemann, mentre un esperimento ha mostrato come un agente possa ottenere una laurea online al posto di uno studente, alimentando i timori negli Stati Uniti.",
+      "content": "L’intelligenza artificiale sta segnando successi straordinari in matematica: Science ha scelto proprio questa rivoluzione come Breakthrough of the year. A settembre OpenAI ha dichiarato di aver risolto il problema di Navier-Stokes, uno dei sette problemi del millennio, facendo lavorare 10.000 agenti per 88 ore, anche se non richiederà il premio da un milione di dollari. Il 20 novembre il matematico di Anthropic Levent Alpöge ha annunciato di aver risolto con Claude l’ipotesi di Riemann, irrisolta da 167 anni. Le affermazioni sono state controllate, ma mancano spesso spiegazioni chiare e i matematici devono ancora comprendere gli output delle macchine, divisi tra entusiasmo e timore che l’intuizione umana lasci il posto alla potenza di calcolo. Parallelamente cresce l’allarme nelle scuole. Un esperto di software si è iscritto a un corso di laurea breve online presso la Newlane University, nello Utah, e ha demandato tutto a un agente AI istruito per sembrare uno studente medio, con errori e tempi normali. Dopo 22 corsi e 22 videochiamate, a settembre 2026 ha ottenuto il titolo senza mai studiare. L’uomo ha dichiarato che sarebbe assurdo considerare il traguardo significativo, perché ha mancato lo scopo degli studi: imparare, pensare e riflettere. Negli Stati Uniti distretti scolastici, genitori e autorità stanno mettendo un freno ai chatbot, e i genitori di otto Stati, tra cui la California, hanno fatto causa a Google per l’utilizzo dell’IA.",
+      "spokenText": "L’intelligenza artificiale sta segnando successi straordinari in matematica: Science ha scelto proprio questa rivoluzione come Breakthrough of the year. A settembre OpenAI ha dichiarato di aver risolto il problema di Navier-Stokes, uno dei sette problemi del millennio, facendo lavorare 10.000 agenti per 88 ore, anche se non richiederà il premio da un milione di dollari. Il 20 novembre il matematico di Anthropic Levent Alpöge ha annunciato di aver risolto con Claude l’ipotesi di Riemann, irrisolta da 167 anni. Le affermazioni sono state controllate, ma mancano spesso spiegazioni chiare e i matematici devono ancora comprendere gli output delle macchine, divisi tra entusiasmo e timore che l’intuizione umana lasci il posto alla potenza di calcolo. Parallelamente cresce l’allarme nelle scuole. Un esperto di software si è iscritto a un corso di laurea breve online presso la Newlane University, nello Utah, e ha demandato tutto a un agente AI istruito per sembrare uno studente medio, con errori e tempi normali. Dopo 22 corsi e 22 videochiamate, a settembre 2026 ha ottenuto il titolo senza mai studiare. L’uomo ha dichiarato che sarebbe assurdo considerare il traguardo significativo, perché ha mancato lo scopo degli studi: imparare, pensare e riflettere. Negli Stati Uniti distretti scolastici, genitori e autorità stanno mettendo un freno ai chatbot, e i genitori di otto Stati, tra cui la California, hanno fatto causa a Google per l’utilizzo dell’IA.",
+      "category": "tecnologia",
       "editorialGroup": "scienza",
-      "publishedAt": "2026-12-17T09:42:11.000Z",
+      "publishedAt": "2026-12-24T07:00:00.000Z",
       "tags": [
-        "salute"
+        "tecnologia"
       ],
-      "importance": 100,
+      "importance": 55,
       "mustInclude": false,
-      "estimatedSeconds": 116,
-      "source": {
-        "name": "Il Bo Live",
-        "url": "https://ilbolive.unipd.it/it/news/scienza-ricerca/sincronizzazione-cardiaca-stress-supporto-sociale"
-      },
-      "analysis": {
-        "mainFact": "Uno studio delle università di Padova e Pisa, pubblicato su Psychophysiology, mostra che la frequenza cardiaca di chi sostiene e di chi affronta uno stress sociale si influenza reciprocamente. Una minore sincronizzazione è associata a maggiore ansia e stress percepito.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Uno studio delle università di Padova e Pisa, pubblicato su Psychophysiology, mostra che la frequenza cardiaca di chi sostiene e di chi affronta uno stress sociale si influenza reciprocamente. Una minore sincronizzazione è associata a maggiore ansia e stress percepito."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": []
-      }
-    },
-    {
-      "id": "story-dd3dda573e7552c4",
-      "title": "Comunità energetiche e comitati anti-data center: chi decide su energia e territorio",
-      "summary": "In Italia crescono le comunità energetiche rinnovabili e le proteste contro i data center. Due fenomeni distinti che pongono la stessa domanda su chi decida l'uso di energia, acqua e suolo, con valutazioni preventive come strumento di democrazia e prevenzione sanitaria.",
-      "content": "In Italia crescono due esperienze diverse che pongono la stessa domanda: chi decide sull'uso di energia, acqua e suolo, e nell'interesse di chi? Da un lato le comunità energetiche rinnovabili, dall'altro i comitati di residenti che contestano l'espansione dei data center. Secondo i dati GSE e RSE ripresi da Fondosviluppo, alla fine del 2025 erano operative 904 configurazioni di comunità energetiche, con circa 95 megawatt e 8.653 utenze coinvolte. Nell'ottobre 2026 le iniziative censite, comprese quelle in sviluppo, erano 2.526. Sul fronte digitale, un'interrogazione al Senato riporta 262 data center operativi in Italia, con una capacità installata passata da 282 megawatt del 2020 a 609 megawatt, e 83 nuovi progetti annunciati per investimenti potenziali di 25,4 miliardi di euro. La concentrazione è particolarmente elevata in Lombardia. A livello globale, l'Agenzia Internazionale per l'Energia stima che i data center abbiano consumato circa 415 terawattora di elettricità nel 2024, l'1,5 per cento della domanda mondiale, con una proiezione centrale di 945 terawattora nel 2030. Gli esperti ricordano che una maggiore efficienza per operazione non riduce i consumi complessivi se la domanda cresce più rapidamente. Gli impatti ambientali e potenzialmente sanitari dipendono da tecnologie e contesti, come i fabbisogni idrici del raffreddamento, il consumo di suolo e le fonti di produzione elettrica. Gli studi epidemiologici specifici sono ancora limitati, quindi non si possono presumere danni ovunque, ma neppure scambiare l'assenza di studi per una prova di innocuità. Le comunità energetiche possono contribuire alla sostituzione dei combustibili fossili e al contrasto della povertà energetica, ma l'equità non è automatica. I comitati chiedono invece di discutere le alternative prima che le scelte diventino irreversibili, utilizzando valutazioni preventive come strumenti di democrazia e prevenzione primaria.",
-      "spokenText": "In Italia crescono due esperienze diverse che pongono la stessa domanda: chi decide sull'uso di energia, acqua e suolo, e nell'interesse di chi? Da un lato le comunità energetiche rinnovabili, dall'altro i comitati di residenti che contestano l'espansione dei data center. Secondo i dati GSE e RSE ripresi da Fondosviluppo, alla fine del 2025 erano operative 904 configurazioni di comunità energetiche, con circa 95 megawatt e 8.653 utenze coinvolte. Nell'ottobre 2026 le iniziative censite, comprese quelle in sviluppo, erano 2.526. Sul fronte digitale, un'interrogazione al Senato riporta 262 data center operativi in Italia, con una capacità installata passata da 282 megawatt del 2020 a 609 megawatt, e 83 nuovi progetti annunciati per investimenti potenziali di 25,4 miliardi di euro. La concentrazione è particolarmente elevata in Lombardia. A livello globale, l'Agenzia Internazionale per l'Energia stima che i data center abbiano consumato circa 415 terawattora di elettricità nel 2024, l'1,5 per cento della domanda mondiale, con una proiezione centrale di 945 terawattora nel 2030. Gli esperti ricordano che una maggiore efficienza per operazione non riduce i consumi complessivi se la domanda cresce più rapidamente. Gli impatti ambientali e potenzialmente sanitari dipendono da tecnologie e contesti, come i fabbisogni idrici del raffreddamento, il consumo di suolo e le fonti di produzione elettrica. Gli studi epidemiologici specifici sono ancora limitati, quindi non si possono presumere danni ovunque, ma neppure scambiare l'assenza di studi per una prova di innocuità. Le comunità energetiche possono contribuire alla sostituzione dei combustibili fossili e al contrasto della povertà energetica, ma l'equità non è automatica. I comitati chiedono invece di discutere le alternative prima che le scelte diventino irreversibili, utilizzando valutazioni preventive come strumenti di democrazia e prevenzione primaria.",
-      "category": "scienza",
-      "editorialGroup": "scienza",
-      "publishedAt": "2026-12-22T07:00:00.000Z",
-      "tags": [
-        "scienza"
-      ],
-      "importance": 82,
-      "mustInclude": false,
-      "estimatedSeconds": 112,
+      "estimatedSeconds": 91,
       "source": {
         "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it/articoli/comunita-energetiche-data-center-valutazione/"
+        "url": "https://www.scienzainrete.it/articoli/artificiale-troppo-artificiale-possibili-danni-ia-soprattutto-scuola/"
       },
       "analysis": {
-        "mainFact": "In Italia crescono le comunità energetiche rinnovabili e le proteste contro i data center. Due fenomeni distinti che pongono la stessa domanda su chi decida l'uso di energia, acqua e suolo, con valutazioni preventive come strumento di democrazia e prevenzione sanitaria.",
+        "mainFact": "L’IA ha firmato dimostrazioni epocali, tra cui Navier-Stokes e l’ipotesi di Riemann, mentre un esperimento ha mostrato come un agente possa ottenere una laurea online al posto di uno studente, alimentando i timori negli Stati Uniti.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "In Italia crescono le comunità energetiche rinnovabili e le proteste contro i data center. Due fenomeni distinti che pongono la stessa domanda su chi decida l'uso di energia, acqua e suolo, con valutazioni preventive come strumento di democrazia e prevenzione sanitaria."
+          "L’IA ha firmato dimostrazioni epocali, tra cui Navier-Stokes e l’ipotesi di Riemann, mentre un esperimento ha mostrato come un agente possa ottenere una laurea online al posto di uno studente, alimentando i timori negli Stati Uniti."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
@@ -186,29 +163,61 @@
       }
     },
     {
-      "id": "story-cbb2bdbca2b92e9e",
-      "title": "Vendere i regali di Natale indesiderati: consigli e rischi",
-      "summary": "Esperti di finanza personale spiegano come rivendere subito i regali non graditi su piattaforme di seconda mano, preservando etichette e imballaggi, e come proteggersi da truffe e dispute con gli acquirenti.",
-      "content": "Il giorno dopo Natale, molti si trovano con regali che non desiderano e troppo imbarazzati per chiedere lo scontrino. Secondo Jasmine Birtles, fondatrice del sito di finanza personale MoneyMagpie, la soluzione è rivendere subito l'oggetto su piattaforme come eBay, Vinted, Facebook Marketplace o Gumtree, approfittando del fatto che molti cercano affari o spendono buoni regalo nei giorni successivi alle feste. Birtles consiglia di tenere intatti imballaggi, etichette e cartellini, perché possono fare una grande differenza sul prezzo di vendita, specialmente per articoli di marca o di design. Per elettronica, giochi e prodotti di intrattenimento suggerisce CeX, Depop per moda e accessori vintage, e Vestiaire Collective per moda di lusso. Martyn James, esperto di finanza personale, avverte di leggere attentamente i termini delle piattaforme su annunci, foto e difetti, perché un oggetto nuovo ma fuori dalla confezione potrebbe non poter essere definito",
-      "spokenText": "Il giorno dopo Natale, molti si trovano con regali che non desiderano e troppo imbarazzati per chiedere lo scontrino. Secondo Jasmine Birtles, fondatrice del sito di finanza personale MoneyMagpie, la soluzione è rivendere subito l'oggetto su piattaforme come eBay, Vinted, Facebook Marketplace o Gumtree, approfittando del fatto che molti cercano affari o spendono buoni regalo nei giorni successivi alle feste. Birtles consiglia di tenere intatti imballaggi, etichette e cartellini, perché possono fare una grande differenza sul prezzo di vendita, specialmente per articoli di marca o di design. Per elettronica, giochi e prodotti di intrattenimento suggerisce CeX, Depop per moda e accessori vintage, e Vestiaire Collective per moda di lusso. Martyn James, esperto di finanza personale, avverte di leggere attentamente i termini delle piattaforme su annunci, foto e difetti, perché un oggetto nuovo ma fuori dalla confezione potrebbe non poter essere definito",
+      "id": "story-e3c32b00ca010c44",
+      "title": "Naldini eletto nella National Academy of Medicine per i vettori lentivirali",
+      "summary": "Luigi Naldini è stato eletto membro internazionale della National Academy of Medicine per lo sviluppo e la traslazione clinica dei vettori lentivirali, inclusa una terapia per la sindrome di Wiskott-Aldrich approvata dalla FDA nel dicembre 2025 e portata all'autorizzazione da Fondazione Telethon.",
+      "content": "Luigi Naldini, direttore dell'Istituto San Raffaele Telethon per la Terapia Genica a Milano, è stato eletto membro internazionale della National Academy of Medicine degli Stati Uniti. Il riconoscimento, annunciato lo scorso ottobre, premia il suo contributo allo sviluppo e alla traslazione clinica dei vettori lentivirali. L'idea nasce a metà degli anni Novanta, quando Naldini, allora all'Istituto Salk di San Diego, propose di privare l'HIV della capacità di moltiplicarsi per usarlo come corriere di geni sani nelle cellule umane. Il virus modificato compie un solo round infettivo e lascia nella cellula l'informazione terapeutica, senza produrre nuovi virus. Da questi laboratori sono uscite terapie per l'ADA-SCID, per la leucodistrofia metacromatica e per la sindrome di Wiskott-Aldrich. Quest'ultima è stata approvata dalla Food and Drug Administration nel dicembre del 2025. Un aspetto inedito è che a condurla fino all'autorizzazione statunitense non è stata un'azienda farmaceutica, ma Fondazione Telethon, primo ente non profit al mondo a percorrere quella strada per intero. Naldini spiega che la terapia genica usa i geni come farmaci per sostituire l'informazione genetica difettosa alla radice di malattie spesso devastanti. Il riconoscimento internazionale, sottolinea, è motivo di orgoglio perché l'attenzione dagli Stati Uniti verso l'Europa e l'Italia non è mai così alta.",
+      "spokenText": "Luigi Naldini, direttore dell'Istituto San Raffaele Telethon per la Terapia Genica a Milano, è stato eletto membro internazionale della National Academy of Medicine degli Stati Uniti. Il riconoscimento, annunciato lo scorso ottobre, premia il suo contributo allo sviluppo e alla traslazione clinica dei vettori lentivirali. L'idea nasce a metà degli anni Novanta, quando Naldini, allora all'Istituto Salk di San Diego, propose di privare l'HIV della capacità di moltiplicarsi per usarlo come corriere di geni sani nelle cellule umane. Il virus modificato compie un solo round infettivo e lascia nella cellula l'informazione terapeutica, senza produrre nuovi virus. Da questi laboratori sono uscite terapie per l'ADA-SCID, per la leucodistrofia metacromatica e per la sindrome di Wiskott-Aldrich. Quest'ultima è stata approvata dalla Food and Drug Administration nel dicembre del 2025. Un aspetto inedito è che a condurla fino all'autorizzazione statunitense non è stata un'azienda farmaceutica, ma Fondazione Telethon, primo ente non profit al mondo a percorrere quella strada per intero. Naldini spiega che la terapia genica usa i geni come farmaci per sostituire l'informazione genetica difettosa alla radice di malattie spesso devastanti. Il riconoscimento internazionale, sottolinea, è motivo di orgoglio perché l'attenzione dagli Stati Uniti verso l'Europa e l'Italia non è mai così alta.",
       "category": "altro",
-      "editorialGroup": "finanza",
-      "publishedAt": "2026-12-26T09:50:53.000Z",
+      "editorialGroup": "scienza",
+      "publishedAt": "2026-12-24T07:00:00.000Z",
       "tags": [
         "altro"
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 57,
+      "estimatedSeconds": 81,
+      "source": {
+        "name": "Scienza in rete",
+        "url": "https://www.scienzainrete.it/articoli/naldini-usare-geni-come-farmaci/"
+      },
+      "analysis": {
+        "mainFact": "Luigi Naldini è stato eletto membro internazionale della National Academy of Medicine per lo sviluppo e la traslazione clinica dei vettori lentivirali, inclusa una terapia per la sindrome di Wiskott-Aldrich approvata dalla FDA nel dicembre 2025 e portata all'autorizzazione da Fondazione Telethon.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Luigi Naldini è stato eletto membro internazionale della National Academy of Medicine per lo sviluppo e la traslazione clinica dei vettori lentivirali, inclusa una terapia per la sindrome di Wiskott-Aldrich approvata dalla FDA nel dicembre 2025 e portata all'autorizzazione da Fondazione Telethon."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "2025"
+        ]
+      }
+    },
+    {
+      "id": "story-119cb0bf819ab229",
+      "title": "Singapore accusa Megaspeed nello scandalo chip Nvidia",
+      "summary": "Singapore ha formulato due capi d'imputazione contro Megaspeed per il trasferimento di server contenenti chip Nvidia, nel quadro di un'indagine su presunte esportazioni verso la Cina e corruzione. Il caso coinvolge anche l'ex amministratore delegato Alice Huang e il rapporto con il ceo di Nvidia Jensen Huang.",
+      "content": "Singapore è diventato il primo Paese a sporgere accuse penali contro Megaspeed, la società tecnologica al centro dello scandalo che coinvolge Nvidia. Lunedì l'azienda ha ricevuto due capi d'imputazione in base a una legge anticorruzione per il movimento di chip Nvidia. Le accuse riguardano il presunto trasferimento, avvenuto nel 2024, di 576 server contenenti chip Nvidia del valore di circa 162 milioni di dollari a Superphi, un'altra società registrata a Singapore, già incriminata a novembre. Secondo i documenti del tribunale, Megaspeed e Aperia International avrebbero cospirato per spostare server ottenuti attraverso condotte criminali. Aperia, con sede a Singapore, è accusata dal governo statunitense di aver dirottato chip verso la Cina. Gli Stati Uniti stanno indagando separatamente su Megaspeed per presunte violazioni dei controlli sull'export. Singapore indaga sulla società dall'inizio del 2025 per dichiarazioni false sugli acquisti di server e altri reati correlati. La polizia di Singapore ha precisato che Megaspeed è la settima società incriminata nell'ambito dell'indagine sui chip Nvidia e che cinque individui sono stati accusati in relazione al caso. Le indagini sono in corso e i procedimenti sono stati aggiornati di otto settimane per dare tempo ai legali di Megaspeed di esaminare le accuse. In caso di condanna, l'azienda rischia una multa fino a un milione di dollari di Singapore o il doppio del valore dei proventi criminali, se superiore. L'ex amministratore delegato Alice Huang, sospettata dalle autorità statunitensi di essere una spia cinese, affermazione negata da Pechino, ha lasciato l'azienda nel 2025. Il ceo di Nvidia Jensen Huang ha dichiarato di sapere poco del suo ruolo nella società e di non aver trovato prove del coinvolgimento di Megaspeed nello smaltimento di chip verso la Cina, una valutazione contestata dai procuratori statunitensi.",
+      "spokenText": "Singapore è diventato il primo Paese a sporgere accuse penali contro Megaspeed, la società tecnologica al centro dello scandalo che coinvolge Nvidia. Lunedì l'azienda ha ricevuto due capi d'imputazione in base a una legge anticorruzione per il movimento di chip Nvidia. Le accuse riguardano il presunto trasferimento, avvenuto nel 2024, di 576 server contenenti chip Nvidia del valore di circa 162 milioni di dollari a Superphi, un'altra società registrata a Singapore, già incriminata a novembre. Secondo i documenti del tribunale, Megaspeed e Aperia International avrebbero cospirato per spostare server ottenuti attraverso condotte criminali. Aperia, con sede a Singapore, è accusata dal governo statunitense di aver dirottato chip verso la Cina. Gli Stati Uniti stanno indagando separatamente su Megaspeed per presunte violazioni dei controlli sull'export. Singapore indaga sulla società dall'inizio del 2025 per dichiarazioni false sugli acquisti di server e altri reati correlati. La polizia di Singapore ha precisato che Megaspeed è la settima società incriminata nell'ambito dell'indagine sui chip Nvidia e che cinque individui sono stati accusati in relazione al caso. Le indagini sono in corso e i procedimenti sono stati aggiornati di otto settimane per dare tempo ai legali di Megaspeed di esaminare le accuse. In caso di condanna, l'azienda rischia una multa fino a un milione di dollari di Singapore o il doppio del valore dei proventi criminali, se superiore. L'ex amministratore delegato Alice Huang, sospettata dalle autorità statunitensi di essere una spia cinese, affermazione negata da Pechino, ha lasciato l'azienda nel 2025. Il ceo di Nvidia Jensen Huang ha dichiarato di sapere poco del suo ruolo nella società e di non aver trovato prove del coinvolgimento di Megaspeed nello smaltimento di chip verso la Cina, una valutazione contestata dai procuratori statunitensi.",
+      "category": "tecnologia",
+      "editorialGroup": "finanza",
+      "publishedAt": "2026-12-28T03:37:58.000Z",
+      "tags": [
+        "tecnologia"
+      ],
+      "importance": 55,
+      "mustInclude": false,
+      "estimatedSeconds": 114,
       "source": {
         "name": "BBC News - Business",
-        "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
+        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
       },
       "analysis": {
-        "mainFact": "Esperti di finanza personale spiegano come rivendere subito i regali non graditi su piattaforme di seconda mano, preservando etichette e imballaggi, e come proteggersi da truffe e dispute con gli acquirenti.",
+        "mainFact": "Singapore ha formulato due capi d'imputazione contro Megaspeed per il trasferimento di server contenenti chip Nvidia, nel quadro di un'indagine su presunte esportazioni verso la Cina e corruzione. Il caso coinvolge anche l'ex amministratore delegato Alice Huang e il rapporto con il ceo di Nvidia Jensen Huang.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Esperti di finanza personale spiegano come rivendere subito i regali non graditi su piattaforme di seconda mano, preservando etichette e imballaggi, e come proteggersi da truffe e dispute con gli acquirenti."
+          "Singapore ha formulato due capi d'imputazione contro Megaspeed per il trasferimento di server contenenti chip Nvidia, nel quadro di un'indagine su presunte esportazioni verso la Cina e corruzione. Il caso coinvolge anche l'ex amministratore delegato Alice Huang e il rapporto con il ceo di Nvidia Jensen Huang."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
@@ -216,33 +225,36 @@
       }
     },
     {
-      "id": "story-502fd3541e6c3930",
-      "title": "BCE aggiorna la strategia macroprudenziale per le banche",
-      "summary": "La BCE ha pubblicato una strategia aggiornata per rendere il settore bancario più resiliente, puntando sull'accumulo graduale di riserve di capitale rilasciabili per sostenere il credito in caso di shock sistemici.",
-      "content": "La Banca Centrale Europea ha aggiornato la propria strategia di politica macroprudenziale per il settore bancario, con l'obiettivo di garantire che le banche rimangano sufficientemente resilienti ai rischi sistemici e continuino a erogare credito a famiglie e imprese in caso di shock. Il documento, pubblicato il 21 dicembre 2026, si basa sull'esperienza maturata dal 2014, anno in cui la BCE ha assunto le responsabilità macroprudenziali per le misure basate sul capitale. Un elemento centrale della strategia è il sostegno a un accumulo precoce e graduale di riserve di capitale rilasciabili. Secondo la BCE, queste riserve permetterebbero alle autorità di intervenire rapidamente rilasciando capitale in situazioni di shock avversi e perdite diffuse, mitigando i cicli di feedback negativi. La strategia riguarda anche le misure basate sul mutuatario per i prestiti immobiliari, come i limiti legati al reddito o al valore dell'immobile, che restano di competenza delle autorità nazionali ma interagiscono con il mandato della BCE. Infine, l'istituto punta a promuovere un uso più armonizzato degli strumenti di capitale nell'Unione bancaria, mantenendo un quadro flessibile per affrontare rischi emergenti, tra cui i legami tra banche e non-banche, le minacce informatiche e la dipendenza da fornitori di servizi comuni.",
-      "spokenText": "La Banca Centrale Europea ha aggiornato la propria strategia di politica macroprudenziale per il settore bancario, con l'obiettivo di garantire che le banche rimangano sufficientemente resilienti ai rischi sistemici e continuino a erogare credito a famiglie e imprese in caso di shock. Il documento, pubblicato il 21 dicembre 2026, si basa sull'esperienza maturata dal 2014, anno in cui la BCE ha assunto le responsabilità macroprudenziali per le misure basate sul capitale. Un elemento centrale della strategia è il sostegno a un accumulo precoce e graduale di riserve di capitale rilasciabili. Secondo la BCE, queste riserve permetterebbero alle autorità di intervenire rapidamente rilasciando capitale in situazioni di shock avversi e perdite diffuse, mitigando i cicli di feedback negativi. La strategia riguarda anche le misure basate sul mutuatario per i prestiti immobiliari, come i limiti legati al reddito o al valore dell'immobile, che restano di competenza delle autorità nazionali ma interagiscono con il mandato della BCE. Infine, l'istituto punta a promuovere un uso più armonizzato degli strumenti di capitale nell'Unione bancaria, mantenendo un quadro flessibile per affrontare rischi emergenti, tra cui i legami tra banche e non-banche, le minacce informatiche e la dipendenza da fornitori di servizi comuni.",
+      "id": "story-f27b06257c007209",
+      "title": "Prysmian acquisisce il business fibra ottica di Tkh Group",
+      "summary": "Prysmian ha sottoscritto un accordo per rilevare il business della fibra ottica di Tkh Group e i relativi asset in un'operazione interamente in contanti per un enterprise value di 225 milioni di euro, con closing previsto nel 2026.",
+      "content": "Prysmian annuncia una nuova acquisizione nel settore dei cavi. La multinazionale ha sottoscritto un accordo per rilevare il business della fibra ottica di Tkh Group e i relativi asset in un'operazione interamente in contanti, per un enterprise value di 225 milioni di euro. Il prezzo finale di acquisto sarà determinato al closing dell'operazione, su base debt-free e cash-free, considerando un livello normalizzato del capitale circolante netto. Secondo le stime riportate, il business acquisito dovrebbe registrare ricavi pari a 126 milioni di euro e un Ebitda di 33 milioni nel 2026, con una posizione finanziaria netta prevista di 11,4 milioni al 31 dicembre dello stesso anno. L'operazione punta a rafforzare la capacità di Prysmian di rispondere alle esigenze degli hyperscaler e dei clienti globali. Il ceo Massimo Battaini ha spiegato che l'azienda sta registrando una domanda globale straordinaria di fibra e cavi ottici, definendo il settore un business in rapida crescita e altamente redditizio. L'acquisizione consentirà di migliorare l'efficienza operativa e la capacità produttiva del business Digital Solutions, offrendo accordi di fornitura di più lungo periodo. Prysmian ha già annunciato iniziative commerciali fino al 2035, tra cui un accordo da 5,5 miliardi di euro con Molex, e sono in corso discussioni con i clienti su ulteriori iniziative future non ancora comunicate al mercato.",
+      "spokenText": "Prysmian annuncia una nuova acquisizione nel settore dei cavi. La multinazionale ha sottoscritto un accordo per rilevare il business della fibra ottica di Tkh Group e i relativi asset in un'operazione interamente in contanti, per un enterprise value di 225 milioni di euro. Il prezzo finale di acquisto sarà determinato al closing dell'operazione, su base debt-free e cash-free, considerando un livello normalizzato del capitale circolante netto. Secondo le stime riportate, il business acquisito dovrebbe registrare ricavi pari a 126 milioni di euro e un Ebitda di 33 milioni nel 2026, con una posizione finanziaria netta prevista di 11,4 milioni al 31 dicembre dello stesso anno. L'operazione punta a rafforzare la capacità di Prysmian di rispondere alle esigenze degli hyperscaler e dei clienti globali. Il ceo Massimo Battaini ha spiegato che l'azienda sta registrando una domanda globale straordinaria di fibra e cavi ottici, definendo il settore un business in rapida crescita e altamente redditizio. L'acquisizione consentirà di migliorare l'efficienza operativa e la capacità produttiva del business Digital Solutions, offrendo accordi di fornitura di più lungo periodo. Prysmian ha già annunciato iniziative commerciali fino al 2035, tra cui un accordo da 5,5 miliardi di euro con Molex, e sono in corso discussioni con i clienti su ulteriori iniziative future non ancora comunicate al mercato.",
       "category": "altro",
       "editorialGroup": "finanza",
-      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "publishedAt": "2026-12-28T07:53:00.000Z",
       "tags": [
         "altro"
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 79,
+      "estimatedSeconds": 85,
       "source": {
-        "name": "Banca Centrale Europea",
-        "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
+        "name": "Il Sole 24 Ore - Finanza",
+        "url": "https://www.ilsole24ore.com/art/prysmian-nuova-acquisizione-cavi-domanda-globale-straordinaria-AJhOxeyC"
       },
       "analysis": {
-        "mainFact": "La BCE ha pubblicato una strategia aggiornata per rendere il settore bancario più resiliente, puntando sull'accumulo graduale di riserve di capitale rilasciabili per sostenere il credito in caso di shock sistemici.",
+        "mainFact": "Prysmian ha sottoscritto un accordo per rilevare il business della fibra ottica di Tkh Group e i relativi asset in un'operazione interamente in contanti per un enterprise value di 225 milioni di euro, con closing previsto nel 2026.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "La BCE ha pubblicato una strategia aggiornata per rendere il settore bancario più resiliente, puntando sull'accumulo graduale di riserve di capitale rilasciabili per sostenere il credito in caso di shock sistemici."
+          "Prysmian ha sottoscritto un accordo per rilevare il business della fibra ottica di Tkh Group e i relativi asset in un'operazione interamente in contanti per un enterprise value di 225 milioni di euro, con closing previsto nel 2026."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
-        "numbersAndDates": []
+        "numbersAndDates": [
+          "225",
+          "2026"
+        ]
       }
     }
   ]
