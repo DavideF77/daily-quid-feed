@@ -1,161 +1,203 @@
 {
   "schemaVersion": 1,
-  "catalogId": "daily-quid-2026-12-28-745f492684fd",
-  "generatedAt": "2026-12-28T15:25:43.421Z",
+  "catalogId": "daily-quid-2026-12-30-f50d7295d22c",
+  "generatedAt": "2026-12-30T13:34:25.218Z",
   "edition": "manual",
   "language": "it-IT",
   "stories": [
     {
-      "id": "story-a00a3bee8030fb3a",
-      "title": "Metformina profilattica poco usata negli antipsicotici",
-      "summary": "Uno studio su 22.783 pazienti del nord-ovest di Londra mostra che solo il 3% riceve metformina per prevenire l'aumento di peso da antipsicotici, nonostante l'incremento di BMI osservato nel gruppo di controllo.",
-      "content": "Uno studio pubblicato su BJPsych Open ha analizzato i dati di oltre 22.700 pazienti adulti del nord-ovest di Londra in terapia con antipsicotici e senza diabete all'ingresso. Solo il 3% di questi pazienti ha ricevuto metformina come misura preventiva contro gli effetti metabolici dei farmaci. I ricercatori hanno confrontato chi ha assunto il farmaco con chi no. Nel gruppo di controllo, l'indice di massa corporea è aumentato in modo significativo dal basale all'ultimo follow-up, con una crescita della quota di pazienti nelle categorie di peso più elevate. Al contrario, nel gruppo trattato con metformina le variazioni di BMI non sono risultate significative e la distribuzione nelle categorie di peso è rimasta stabile. Entrambi i gruppi hanno mostrato un aumento significativo dell'emoglobina glicata, ma il diabete si è sviluppato più frequentemente nel gruppo metformina, un dato associato, secondo gli autori, a un avvio più tardivo del trattamento. Gli studiosi sottolineano che, nonostante le linee guida esistenti, l'uso profilattico della metformina resta raro, segnalando un bisogno insoddisfatto nella gestione del rischio metabolico. Le diverse traiettorie del peso suggeriscono un possibile effetto preventivo, ma i risultati vanno interpretati con cautela per via del disegno osservazionale dello studio.",
-      "spokenText": "Uno studio pubblicato su BJPsych Open ha analizzato i dati di oltre 22.700 pazienti adulti del nord-ovest di Londra in terapia con antipsicotici e senza diabete all'ingresso. Solo il 3% di questi pazienti ha ricevuto metformina come misura preventiva contro gli effetti metabolici dei farmaci. I ricercatori hanno confrontato chi ha assunto il farmaco con chi no. Nel gruppo di controllo, l'indice di massa corporea è aumentato in modo significativo dal basale all'ultimo follow-up, con una crescita della quota di pazienti nelle categorie di peso più elevate. Al contrario, nel gruppo trattato con metformina le variazioni di BMI non sono risultate significative e la distribuzione nelle categorie di peso è rimasta stabile. Entrambi i gruppi hanno mostrato un aumento significativo dell'emoglobina glicata, ma il diabete si è sviluppato più frequentemente nel gruppo metformina, un dato associato, secondo gli autori, a un avvio più tardivo del trattamento. Gli studiosi sottolineano che, nonostante le linee guida esistenti, l'uso profilattico della metformina resta raro, segnalando un bisogno insoddisfatto nella gestione del rischio metabolico. Le diverse traiettorie del peso suggeriscono un possibile effetto preventivo, ma i risultati vanno interpretati con cautela per via del disegno osservazionale dello studio.",
-      "category": "altro",
+      "id": "story-c7729bca040868f7",
+      "title": "Stimolazione cerebrale a domicilio per la depressione acuta",
+      "summary": "Uno studio osservazionale britannico su 178 adulti in cura presso un servizio di crisi domiciliare ha valutato la tDCS domiciliare associata alle cure ordinarie per sei settimane, rilevando miglioramenti significativi nei sintomi depressivi, nel funzionamento e nella qualità di vita, senza poter stabilire un nesso causale.",
+      "content": "Uno studio pubblicato su BJPsych Open ha esaminato l'uso della stimolazione transcraniale a corrente continua, o tDCS, direttamente a casa di pazienti in carico a un servizio britannico di risoluzione delle crisi e trattamento domiciliare. Si tratta di una tecnica non invasiva e portatile, già indicata come promettente per il trattamento domiciliare della depressione. La ricerca ha coinvolto 178 adulti con sintomi depressivi gravi, compromissione funzionale e rischio elevato, che hanno ricevuto la stimolazione a domicilio insieme alle cure ordinarie per sei settimane. I sintomi sono stati misurati con i questionari PHQ-9 e MADRS-S, mentre funzionamento e qualità di vita sono stati valutati con scale specifiche. Alla sesta settimana si sono osservati miglioramenti significativi nei sintomi depressivi, nel funzionamento e nella qualità di vita, con riduzioni medie superiori alle soglie considerate clinicamente rilevanti. Il tasso di risposta è stato compreso tra il 32 e il 38 per cento, mentre la remissione si è attestata tra l'11 e il 13 per cento. L'abbandono del trattamento non è risultato associato alla gravità iniziale dei sintomi. Le analisi esplorative hanno inoltre rilevato un'interazione tra tempo e presenza di disturbo di personalità per il PHQ-9, ma non per il MADRS-S. Gli autori sottolineano che i risultati supportano la fattibilità dell'intervento nell'assistenza psichiatrica acuta di comunità, ma il disegno osservazionale a braccio singolo non consente di attribuire i miglioramenti direttamente alla stimolazione.",
+      "spokenText": "Uno studio pubblicato su BJPsych Open ha esaminato l'uso della stimolazione transcraniale a corrente continua, o tDCS, direttamente a casa di pazienti in carico a un servizio britannico di risoluzione delle crisi e trattamento domiciliare. Si tratta di una tecnica non invasiva e portatile, già indicata come promettente per il trattamento domiciliare della depressione. La ricerca ha coinvolto 178 adulti con sintomi depressivi gravi, compromissione funzionale e rischio elevato, che hanno ricevuto la stimolazione a domicilio insieme alle cure ordinarie per sei settimane. I sintomi sono stati misurati con i questionari PHQ-9 e MADRS-S, mentre funzionamento e qualità di vita sono stati valutati con scale specifiche. Alla sesta settimana si sono osservati miglioramenti significativi nei sintomi depressivi, nel funzionamento e nella qualità di vita, con riduzioni medie superiori alle soglie considerate clinicamente rilevanti. Il tasso di risposta è stato compreso tra il 32 e il 38 per cento, mentre la remissione si è attestata tra l'11 e il 13 per cento. L'abbandono del trattamento non è risultato associato alla gravità iniziale dei sintomi. Le analisi esplorative hanno inoltre rilevato un'interazione tra tempo e presenza di disturbo di personalità per il PHQ-9, ma non per il MADRS-S. Gli autori sottolineano che i risultati supportano la fattibilità dell'intervento nell'assistenza psichiatrica acuta di comunità, ma il disegno osservazionale a braccio singolo non consente di attribuire i miglioramenti direttamente alla stimolazione.",
+      "category": "attualita",
       "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
       "tags": [
-        "altro"
+        "attualita"
       ],
-      "importance": 52,
+      "importance": 85,
       "mustInclude": false,
-      "estimatedSeconds": 78,
+      "estimatedSeconds": 91,
       "source": {
         "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12148?rft_dat=source%3Ddrss"
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12168?rft_dat=source%3Ddrss"
       },
       "analysis": {
-        "mainFact": "Uno studio su 22.783 pazienti del nord-ovest di Londra mostra che solo il 3% riceve metformina per prevenire l'aumento di peso da antipsicotici, nonostante l'incremento di BMI osservato nel gruppo di controllo.",
+        "mainFact": "Uno studio osservazionale britannico su 178 adulti in cura presso un servizio di crisi domiciliare ha valutato la tDCS domiciliare associata alle cure ordinarie per sei settimane, rilevando miglioramenti significativi nei sintomi depressivi, nel funzionamento e nella qualità di vita, senza poter stabilire un nesso causale.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Uno studio su 22.783 pazienti del nord-ovest di Londra mostra che solo il 3% riceve metformina per prevenire l'aumento di peso da antipsicotici, nonostante l'incremento di BMI osservato nel gruppo di controllo."
+          "Uno studio osservazionale britannico su 178 adulti in cura presso un servizio di crisi domiciliare ha valutato la tDCS domiciliare associata alle cure ordinarie per sei settimane, rilevando miglioramenti significativi nei sintomi depressivi, nel funzionamento e nella qualità di vita, senza poter stabilire un nesso causale."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "22.783",
-          "3"
+          "178"
         ]
       }
     },
     {
-      "id": "story-a23b9e3d33de43bf",
-      "title": "Stato clinico e fumo prevedono visite saltate negli studi longitudinali",
-      "summary": "Una ricerca su BJPsych Open mostra che pazienti con disturbo bipolare o schizofrenia, clinicamente instabili e fumatori, saltano più spesso le visite di follow-up, distortendo i dati degli studi real-world.",
-      "content": "Uno studio pubblicato su BJPsych Open ha analizzato due grandi ricerche longitudinali condotte su campioni reali: STEP-BD, con 3835 persone con disturbo bipolare seguite per cinque anni, e CATIE, con 1447 persone con schizofrenia seguite per diciotto mesi. L'obiettivo era capire se lo stato clinico e il fumo di sigaretta influenzassero la probabilità di saltare le visite di studio, definita come l'assenza a due appuntamenti. I risultati mostrano che i partecipanti clinicamente instabili avevano tempi significativamente più brevi prima di saltare una visita: nel disturbo bipolare il rischio era 1,50 volte superiore, con un intervallo di confidenza tra 1,29 e 1,76; nella schizofrenia il rischio saliva a 2,34, tra 1,13 e 4,87. 2,16 volte maggiore nella schizofrenia, tra 1,04. Chi era sia instabile che fumatore presentava il tempo più breve prima della mancata presenza, con un rischio di 1,65 nel disturbo bipolare, tra 1,35 e 2,03, e di 2,48 nella schizofrenia, tra 1,18 e 5,19. Gli autori avvertono che questi dati mancanti in modo differenziale possono distorcere i risultati degli studi longitudinali e raccomandano di inserire strategie specifiche per mitigare questo bias nelle future ricerche sullo stato clinico e sul fumo.",
-      "spokenText": "Uno studio pubblicato su BJPsych Open ha analizzato due grandi ricerche longitudinali condotte su campioni reali: STEP-BD, con 3835 persone con disturbo bipolare seguite per cinque anni, e CATIE, con 1447 persone con schizofrenia seguite per diciotto mesi. L'obiettivo era capire se lo stato clinico e il fumo di sigaretta influenzassero la probabilità di saltare le visite di studio, definita come l'assenza a due appuntamenti. I risultati mostrano che i partecipanti clinicamente instabili avevano tempi significativamente più brevi prima di saltare una visita: nel disturbo bipolare il rischio era 1,50 volte superiore, con un intervallo di confidenza tra 1,29 e 1,76; nella schizofrenia il rischio saliva a 2,34, tra 1,13 e 4,87. 2,16 volte maggiore nella schizofrenia, tra 1,04. Chi era sia instabile che fumatore presentava il tempo più breve prima della mancata presenza, con un rischio di 1,65 nel disturbo bipolare, tra 1,35 e 2,03, e di 2,48 nella schizofrenia, tra 1,18 e 5,19. Gli autori avvertono che questi dati mancanti in modo differenziale possono distorcere i risultati degli studi longitudinali e raccomandano di inserire strategie specifiche per mitigare questo bias nelle future ricerche sullo stato clinico e sul fumo.",
+      "id": "story-39fd71ac3d9aac59",
+      "title": "Attentato di Magdeburgo: stress post-traumatico più alto tra i soccorritori",
+      "summary": "Uno studio su BJPsych Open mostra che il personale di emergenza impiegato dopo l'attacco del 20 dicembre 2024 presenta sintomi di stress post-traumatico e depressione significativamente più elevati rispetto ai colleghi non impiegati, con una prevalenza di probabile PTSD del 7,2% contro lo 0%.",
+      "content": "Un'osservazione pubblicata su BJPsych Open ha esaminato 238 operatori dei servizi di emergenza circa sei mesi dopo l'attacco con veicolo al mercatino di Natale di Magdeburgo, avvenuto il 20 dicembre 2024. I ricercatori hanno confrontato il personale impiegato sul luogo della strage con quello non impiegato, utilizzando questionari standardizzati e correggendo i dati per genere, traumi infantili ed eventi di vita recenti. I risultati documentano livelli significativamente più alti di sintomi da stress post-traumatico tra gli impiegati. La prevalenza di probabile disturbo da stress post-traumatico è stata del 7,2% nel gruppo impiegato e dello 0% in quello di confronto, con un odds ratio di 13,80, sebbene l'intervallo di confidenza al 95% sia molto ampio, da 0,80 a 237,18, il che indica una stima incerta. Gli impiegati hanno anche riportato sintomi depressivi significativamente più elevati, con una differenza media di 0,89 e un valore p di 0,037, mentre non è emersa una differenza significativa per la probabile depressione clinica. Le donne hanno mostrato sintomi e prevalenze più alti rispetto agli uomini, e gli eventi di vita recenti insieme agli abusi emotivi infantili sono risultati costantemente associati a una maggiore gravità dei sintomi. Gli autori concludono che le conseguenze psicologiche dell'impiego in incidenti di massa sono multifattoriali e che i fattori preesistenti potrebbero contribuire più dell'esposizione stessa all'evento, sottolineando l'importanza di misure di promozione della salute mirate per chi esercita la psicoterapia con questo personale.",
+      "spokenText": "Un'osservazione pubblicata su BJPsych Open ha esaminato 238 operatori dei servizi di emergenza circa sei mesi dopo l'attacco con veicolo al mercatino di Natale di Magdeburgo, avvenuto il 20 dicembre 2024. I ricercatori hanno confrontato il personale impiegato sul luogo della strage con quello non impiegato, utilizzando questionari standardizzati e correggendo i dati per genere, traumi infantili ed eventi di vita recenti. I risultati documentano livelli significativamente più alti di sintomi da stress post-traumatico tra gli impiegati. La prevalenza di probabile disturbo da stress post-traumatico è stata del 7,2% nel gruppo impiegato e dello 0% in quello di confronto, con un odds ratio di 13,80, sebbene l'intervallo di confidenza al 95% sia molto ampio, da 0,80 a 237,18, il che indica una stima incerta. Gli impiegati hanno anche riportato sintomi depressivi significativamente più elevati, con una differenza media di 0,89 e un valore p di 0,037, mentre non è emersa una differenza significativa per la probabile depressione clinica. Le donne hanno mostrato sintomi e prevalenze più alti rispetto agli uomini, e gli eventi di vita recenti insieme agli abusi emotivi infantili sono risultati costantemente associati a una maggiore gravità dei sintomi. Gli autori concludono che le conseguenze psicologiche dell'impiego in incidenti di massa sono multifattoriali e che i fattori preesistenti potrebbero contribuire più dell'esposizione stessa all'evento, sottolineando l'importanza di misure di promozione della salute mirate per chi esercita la psicoterapia con questo personale.",
       "category": "altro",
       "editorialGroup": "psicoterapia",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "tags": [
         "altro"
       ],
-      "importance": 52,
+      "importance": 55,
       "mustInclude": false,
-      "estimatedSeconds": 77,
+      "estimatedSeconds": 94,
       "source": {
         "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12142?rft_dat=source%3Ddrss"
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12169?rft_dat=source%3Ddrss"
       },
       "analysis": {
-        "mainFact": "Una ricerca su BJPsych Open mostra che pazienti con disturbo bipolare o schizofrenia, clinicamente instabili e fumatori, saltano più spesso le visite di follow-up, distortendo i dati degli studi real-world.",
+        "mainFact": "Uno studio su BJPsych Open mostra che il personale di emergenza impiegato dopo l'attacco del 20 dicembre 2024 presenta sintomi di stress post-traumatico e depressione significativamente più elevati rispetto ai colleghi non impiegati, con una prevalenza di probabile PTSD del 7,2% contro lo 0%.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Una ricerca su BJPsych Open mostra che pazienti con disturbo bipolare o schizofrenia, clinicamente instabili e fumatori, saltano più spesso le visite di follow-up, distortendo i dati degli studi real-world."
+          "Uno studio su BJPsych Open mostra che il personale di emergenza impiegato dopo l'attacco del 20 dicembre 2024 presenta sintomi di stress post-traumatico e depressione significativamente più elevati rispetto ai colleghi non impiegati, con una prevalenza di probabile PTSD del 7,2% contro lo 0%."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
-        "numbersAndDates": []
+        "numbersAndDates": [
+          "20",
+          "2024",
+          "7,2",
+          "0"
+        ]
       }
     },
     {
-      "id": "story-423928101fc01bf2",
-      "title": "Fnomceo: nel 2027 focus su equità d'accesso alle cure e nuovo Codice deontologico",
-      "summary": "Il presidente della Federazione nazionale degli Ordini dei medici, Filippo Anelli, annuncia per il 2027 l'impegno contro le disuguaglianze nell'accesso alle cure, il rafforzamento del Servizio sanitario nazionale e l'approvazione del nuovo Codice di deontologia medica.",
-      "content": "Il presidente della Federazione nazionale degli Ordini dei medici chirurghi e degli odontoiatri, Filippo Anelli, ha delineato le priorità per il 2027. Al centro dell'impegno della Federazione c'è il contrasto alle disuguaglianze nell'accesso alle cure, attraverso il rafforzamento del Servizio sanitario nazionale e la valorizzazione dei professionisti. Anelli ha ricordato che milioni di cittadini rinunciano alle cure e ha citato l'obbligo costituzionale di rimuovere gli ostacoli all'uguaglianza. I medici, ha aggiunto, si aspettano una valorizzazione del ruolo non solo contrattuale e retributiva, con stipendi allineati alla media europea, ma anche nel governo clinico. Per il 2027 è prevista inoltre l'approvazione del nuovo Codice di deontologia medica, che metterà al centro il tempo di relazione con il paziente come tempo di cura. La Federazione ha anche ribadito il proprio impegno per la pace, espresso nel Manifesto",
-      "spokenText": "Il presidente della Federazione nazionale degli Ordini dei medici chirurghi e degli odontoiatri, Filippo Anelli, ha delineato le priorità per il 2027. Al centro dell'impegno della Federazione c'è il contrasto alle disuguaglianze nell'accesso alle cure, attraverso il rafforzamento del Servizio sanitario nazionale e la valorizzazione dei professionisti. Anelli ha ricordato che milioni di cittadini rinunciano alle cure e ha citato l'obbligo costituzionale di rimuovere gli ostacoli all'uguaglianza. I medici, ha aggiunto, si aspettano una valorizzazione del ruolo non solo contrattuale e retributiva, con stipendi allineati alla media europea, ma anche nel governo clinico. Per il 2027 è prevista inoltre l'approvazione del nuovo Codice di deontologia medica, che metterà al centro il tempo di relazione con il paziente come tempo di cura. La Federazione ha anche ribadito il proprio impegno per la pace, espresso nel Manifesto",
-      "category": "altro",
+      "id": "story-37377d67bd2173c5",
+      "title": "Manovra 2027: oltre 146 miliardi per il Fondo Sanitario Nazionale",
+      "summary": "La Legge di bilancio 2027 stanzia 2,865 miliardi di euro aggiuntivi per il Servizio Sanitario Nazionale, portando il fondo a oltre 146,7 miliardi, con misure su liste d'attesa, screening oncologici, salute mentale e farmaci innovativi.",
+      "content": "La Legge di bilancio 2027, approvata in via definitiva, destina 2 miliardi e 865 milioni di euro aggiuntivi al Fondo Sanitario Nazionale per il prossimo anno, portando la dotazione complessiva a oltre 146,7 miliardi di euro. Tra le misure principali, 300 milioni di euro sono previsti per il 2027 per erogare prestazioni aggiuntive nel Servizio Sanitario Nazionale con l'obiettivo di ridurre le liste di attesa. Per i pazienti oncologici, la vaccinazione gratuita contro il papillomavirus viene estesa a donne e uomini fino al compimento dei 30 anni, mentre 6 milioni di euro nel 2027 e 5 milioni nel 2028 serviranno a integrare i sistemi di invito agli screening e di prenotazione con il Fascicolo sanitario elettronico e i Centri Unici di Prenotazione. La ricetta per i controlli programmabili dei pazienti oncologici o in sorveglianza clinica sarà valida fino a 12 mesi. Sul fronte della salute mentale, è previsto un Osservatorio nazionale per monitorare il ritiro sociale giovanile, con un fondo di 100.000 euro annui per il 2027 e il 2028, insieme a un milione di euro nel 2027 e 2 milioni nel 2028 per il supporto psicologico nei luoghi di lavoro e nelle università. Per i farmaci innovativi, fino a 70 milioni di euro all'anno per il triennio 2027-2029 garantiranno l'accesso tempestivo a medicinali per patologie gravi e invalidanti senza valide alternative. Infine, i fondi per le cure palliative e la terapia del dolore salgono a 30 milioni di euro all'anno dal 2027.",
+      "spokenText": "La Legge di bilancio 2027, approvata in via definitiva, destina 2 miliardi e 865 milioni di euro aggiuntivi al Fondo Sanitario Nazionale per il prossimo anno, portando la dotazione complessiva a oltre 146,7 miliardi di euro. Tra le misure principali, 300 milioni di euro sono previsti per il 2027 per erogare prestazioni aggiuntive nel Servizio Sanitario Nazionale con l'obiettivo di ridurre le liste di attesa. Per i pazienti oncologici, la vaccinazione gratuita contro il papillomavirus viene estesa a donne e uomini fino al compimento dei 30 anni, mentre 6 milioni di euro nel 2027 e 5 milioni nel 2028 serviranno a integrare i sistemi di invito agli screening e di prenotazione con il Fascicolo sanitario elettronico e i Centri Unici di Prenotazione. La ricetta per i controlli programmabili dei pazienti oncologici o in sorveglianza clinica sarà valida fino a 12 mesi. Sul fronte della salute mentale, è previsto un Osservatorio nazionale per monitorare il ritiro sociale giovanile, con un fondo di 100.000 euro annui per il 2027 e il 2028, insieme a un milione di euro nel 2027 e 2 milioni nel 2028 per il supporto psicologico nei luoghi di lavoro e nelle università. Per i farmaci innovativi, fino a 70 milioni di euro all'anno per il triennio 2027-2029 garantiranno l'accesso tempestivo a medicinali per patologie gravi e invalidanti senza valide alternative. Infine, i fondi per le cure palliative e la terapia del dolore salgono a 30 milioni di euro all'anno dal 2027.",
+      "category": "salute",
       "editorialGroup": "salute",
-      "publishedAt": "2026-12-28T11:25:20.000Z",
+      "publishedAt": "2026-12-29T14:30:01.000Z",
       "tags": [
-        "altro"
+        "salute"
       ],
-      "importance": 52,
+      "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 54,
+      "estimatedSeconds": 98,
       "source": {
         "name": "ANSA Salute",
-        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/28/ordini-dei-medici-impegno-quotidiano-per-costruire-una-societa-di-pace_b37b6670-92ff-4a45-955e-567476c15e6a.html"
+        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/29/da-misure-per-personale-sanitario-a-semplificazioni-per-i-pazienti-la-manovra-2027_801c19bc-28cf-41f4-97b5-ca1c2c983dfe.html"
       },
       "analysis": {
-        "mainFact": "Il presidente della Federazione nazionale degli Ordini dei medici, Filippo Anelli, annuncia per il 2027 l'impegno contro le disuguaglianze nell'accesso alle cure, il rafforzamento del Servizio sanitario nazionale e l'approvazione del nuovo Codice di deontologia medica.",
+        "mainFact": "La Legge di bilancio 2027 stanzia 2,865 miliardi di euro aggiuntivi per il Servizio Sanitario Nazionale, portando il fondo a oltre 146,7 miliardi, con misure su liste d'attesa, screening oncologici, salute mentale e farmaci innovativi.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Il presidente della Federazione nazionale degli Ordini dei medici, Filippo Anelli, annuncia per il 2027 l'impegno contro le disuguaglianze nell'accesso alle cure, il rafforzamento del Servizio sanitario nazionale e l'approvazione del nuovo Codice di deontologia medica."
+          "La Legge di bilancio 2027 stanzia 2,865 miliardi di euro aggiuntivi per il Servizio Sanitario Nazionale, portando il fondo a oltre 146,7 miliardi, con misure su liste d'attesa, screening oncologici, salute mentale e farmaci innovativi."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "2027"
+          "2027",
+          "2,865",
+          "146,7"
         ]
       }
     },
     {
-      "id": "story-167190f2e56e1df7",
-      "title": "Commissioni Affari sociali: bilancio 2026 tra caregiver, Hiv e fine vita",
-      "summary": "Le Commissioni Affari sociali e Sanità di Camera e Senato hanno chiuso il 2026 con l'approvazione della legge sui caregiver familiari e l'esame della proposta di legge su Hiv e infezioni sessualmente trasmissibili, mentre restano aperti i dossier sul fine vita, sul suicidio medicalmente assistito e sulla riforma farmaceutica.",
-      "content": "Le Commissioni Affari sociali e Sanità di Camera e Senato hanno tracciato il bilancio dell'attività del 2026, focalizzandosi su prevenzione, tutela della salute e sostegno alle famiglie. Il risultato più concreto è l'approvazione definitiva da parte del Senato il 23 dicembre della legge sul riconoscimento e la tutela dei caregiver familiari, che introduce misure per valorizzare chi assiste persone non autosufficienti o con disabilità, anche con forme di sostegno economico. La XII Commissione di Montecitorio ha inoltre concluso l'esame della proposta di legge su Hiv, Aids, Hpv e infezioni sessualmente trasmissibili, conferendo il mandato al relatore per l'Aula; il testo punta a rafforzare prevenzione e diagnosi precoce, promuovendo l'accesso agli screening e contrastando le discriminazioni. Restano invece aperti diversi dossier che rischiano di slittare con la fine della legislatura. Tra questi, il disegno di legge sul fine vita e quello sul suicidio medicalmente assistito, il cui confronto politico resta complesso. In attesa di completare l'iter ci sono anche la riforma farmaceutica, già approvata dal Senato per migliorare l'accesso ai medicinali, e le iniziative sulla riforma della medicina generale, l'assistenza territoriale e la salute mentale. Alla Camera è in esame il Registro unico nazionale dei dispositivi medici impiantabili, mentre prosegue l'esame del disegno di legge per la riorganizzazione dell'assistenza territoriale e ospedaliera.",
-      "spokenText": "Le Commissioni Affari sociali e Sanità di Camera e Senato hanno tracciato il bilancio dell'attività del 2026, focalizzandosi su prevenzione, tutela della salute e sostegno alle famiglie. Il risultato più concreto è l'approvazione definitiva da parte del Senato il 23 dicembre della legge sul riconoscimento e la tutela dei caregiver familiari, che introduce misure per valorizzare chi assiste persone non autosufficienti o con disabilità, anche con forme di sostegno economico. La XII Commissione di Montecitorio ha inoltre concluso l'esame della proposta di legge su Hiv, Aids, Hpv e infezioni sessualmente trasmissibili, conferendo il mandato al relatore per l'Aula; il testo punta a rafforzare prevenzione e diagnosi precoce, promuovendo l'accesso agli screening e contrastando le discriminazioni. Restano invece aperti diversi dossier che rischiano di slittare con la fine della legislatura. Tra questi, il disegno di legge sul fine vita e quello sul suicidio medicalmente assistito, il cui confronto politico resta complesso. In attesa di completare l'iter ci sono anche la riforma farmaceutica, già approvata dal Senato per migliorare l'accesso ai medicinali, e le iniziative sulla riforma della medicina generale, l'assistenza territoriale e la salute mentale. Alla Camera è in esame il Registro unico nazionale dei dispositivi medici impiantabili, mentre prosegue l'esame del disegno di legge per la riorganizzazione dell'assistenza territoriale e ospedaliera.",
-      "category": "altro",
+      "id": "story-f2ba7d97fb0d9fd4",
+      "title": "Cucinare in casa riduce del 39% il rischio cardiovascolare in 10 anni",
+      "summary": "Uno studio pubblicato sull'European Journal of Preventive Cardiology, condotto su 23mila persone, ha associato la preparazione di 11-21 pasti a settimana in casa a un minore consumo di alimenti ultraprocessati e a un profilo alimentare meno infiammatorio, con una riduzione del rischio cardiovascolare del 39% a 10 anni. I risultati sono stati presentati al congresso internazionale 'Prevention through the cardiovascular continuum' organizzato dalla Fondazione Menarini a Madrid.",
+      "content": "Preparare i pasti in casa potrebbe ridurre del 39 per cento il rischio cardiovascolare nell'arco di dieci anni. È quanto emerge da uno studio pubblicato sull'European Journal of Preventive Cardiology, condotto su 23mila persone e presentato al congresso internazionale 'Prevention through the cardiovascular continuum', organizzato dalla Fondazione Menarini a Madrid. La ricerca ha associato la preparazione di undici a ventuno pasti a settimana in casa a un minore consumo di alimenti ultraprocessati e a un profilo alimentare meno infiammatorio. Giuseppe Rosano, co-presidente del congresso e professore di Farmacologia all'Università San Raffaele di Roma, spiega che non conta soltanto cosa si mette nel piatto, ma anche distinguere tra cibo cucinato e cibo industriale. Secondo lo studioso, anche un'alimentazione corretta può essere associata a un rischio maggiore di malattie cardiovascolari e diabete di tipo 2 se comprende una quota frequente ed elevata di cibi ultraprocessati. Rosano puntualizza che non ogni piatto cucinato in casa è automaticamente salutare, né che mangiare fuori o ricorrere occasionalmente a piatti pronti sia incompatibile con una buona alimentazione. L'importante, sottolinea, è non delegare del tutto ad altri ciò che si mangia. Recuperare un rapporto consapevole con la preparazione dei pasti può essere una componente aggiuntiva della prevenzione cardiovascolare, che parte dalle scelte quotidiane ben prima che compaiano i fattori di rischio o la malattia, e può diventare una risorsa di salute pubblica. Il messaggio assume un significato particolare durante le feste, quando la cucina torna spesso al centro della vita familiare. Promuovere la cucina domestica significa anche favorire condizioni che rendano accessibili ingredienti di qualità e strumenti per preparare pasti equilibrati.",
+      "spokenText": "Preparare i pasti in casa potrebbe ridurre del 39 per cento il rischio cardiovascolare nell'arco di dieci anni. È quanto emerge da uno studio pubblicato sull'European Journal of Preventive Cardiology, condotto su 23mila persone e presentato al congresso internazionale 'Prevention through the cardiovascular continuum', organizzato dalla Fondazione Menarini a Madrid. La ricerca ha associato la preparazione di undici a ventuno pasti a settimana in casa a un minore consumo di alimenti ultraprocessati e a un profilo alimentare meno infiammatorio. Giuseppe Rosano, co-presidente del congresso e professore di Farmacologia all'Università San Raffaele di Roma, spiega che non conta soltanto cosa si mette nel piatto, ma anche distinguere tra cibo cucinato e cibo industriale. Secondo lo studioso, anche un'alimentazione corretta può essere associata a un rischio maggiore di malattie cardiovascolari e diabete di tipo 2 se comprende una quota frequente ed elevata di cibi ultraprocessati. Rosano puntualizza che non ogni piatto cucinato in casa è automaticamente salutare, né che mangiare fuori o ricorrere occasionalmente a piatti pronti sia incompatibile con una buona alimentazione. L'importante, sottolinea, è non delegare del tutto ad altri ciò che si mangia. Recuperare un rapporto consapevole con la preparazione dei pasti può essere una componente aggiuntiva della prevenzione cardiovascolare, che parte dalle scelte quotidiane ben prima che compaiano i fattori di rischio o la malattia, e può diventare una risorsa di salute pubblica. Il messaggio assume un significato particolare durante le feste, quando la cucina torna spesso al centro della vita familiare. Promuovere la cucina domestica significa anche favorire condizioni che rendano accessibili ingredienti di qualità e strumenti per preparare pasti equilibrati.",
+      "category": "scienza",
       "editorialGroup": "salute",
-      "publishedAt": "2026-12-28T09:14:28.000Z",
+      "publishedAt": "2026-12-29T10:54:48.000Z",
       "tags": [
-        "altro"
+        "scienza"
       ],
-      "importance": 52,
+      "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 85,
+      "estimatedSeconds": 106,
       "source": {
         "name": "ANSA Salute",
-        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/28/caregiver-hiv-e-fine-vita-bilancio-2026-delle-commissioni-affari-sociali_570d3f39-0226-43ab-bbc8-b584f98c21f5.html"
+        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/alimentazione/2026/12/29/cucinare-in-casa-puo-ridurre-del-39-il-rischio-cardiovascolare-in-10-anni_5ba6fed9-ec17-4fee-8496-6380ce52f7a4.html"
       },
       "analysis": {
-        "mainFact": "Le Commissioni Affari sociali e Sanità di Camera e Senato hanno chiuso il 2026 con l'approvazione della legge sui caregiver familiari e l'esame della proposta di legge su Hiv e infezioni sessualmente trasmissibili, mentre restano aperti i dossier sul fine vita, sul suicidio medicalmente assistito e sulla riforma farmaceutica.",
+        "mainFact": "Uno studio pubblicato sull'European Journal of Preventive Cardiology, condotto su 23mila persone, ha associato la preparazione di 11-21 pasti a settimana in casa a un minore consumo di alimenti ultraprocessati e a un profilo alimentare meno infiammatorio, con una riduzione del rischio cardiovascolare del 39% a 10 anni. I risultati sono stati presentati al congresso internazionale 'Prevention through the cardiovascular continuum' organizzato dalla Fondazione Menarini a Madrid.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Le Commissioni Affari sociali e Sanità di Camera e Senato hanno chiuso il 2026 con l'approvazione della legge sui caregiver familiari e l'esame della proposta di legge su Hiv e infezioni sessualmente trasmissibili, mentre restano aperti i dossier sul fine vita, sul suicidio medicalmente assistito e sulla riforma farmaceutica."
+          "Uno studio pubblicato sull'European Journal of Preventive Cardiology, condotto su 23mila persone, ha associato la preparazione di 11-21 pasti a settimana in casa a un minore consumo di alimenti ultraprocessati e a un profilo alimentare meno infiammatorio, con una riduzione del rischio cardiovascolare del 39% a 10 anni. I risultati sono stati presentati al congresso internazionale 'Prevention through the cardiovascular continuum' organizzato dalla Fondazione Menarini a Madrid."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "2026"
+          "11",
+          "21",
+          "39",
+          "10"
         ]
       }
     },
     {
-      "id": "story-0c1f2c8eaf88f547",
-      "title": "IA risolve problemi matematici storici, ma a scuola cresce l’allarme",
-      "summary": "L’IA ha firmato dimostrazioni epocali, tra cui Navier-Stokes e l’ipotesi di Riemann, mentre un esperimento ha mostrato come un agente possa ottenere una laurea online al posto di uno studente, alimentando i timori negli Stati Uniti.",
-      "content": "L’intelligenza artificiale sta segnando successi straordinari in matematica: Science ha scelto proprio questa rivoluzione come Breakthrough of the year. A settembre OpenAI ha dichiarato di aver risolto il problema di Navier-Stokes, uno dei sette problemi del millennio, facendo lavorare 10.000 agenti per 88 ore, anche se non richiederà il premio da un milione di dollari. Il 20 novembre il matematico di Anthropic Levent Alpöge ha annunciato di aver risolto con Claude l’ipotesi di Riemann, irrisolta da 167 anni. Le affermazioni sono state controllate, ma mancano spesso spiegazioni chiare e i matematici devono ancora comprendere gli output delle macchine, divisi tra entusiasmo e timore che l’intuizione umana lasci il posto alla potenza di calcolo. Parallelamente cresce l’allarme nelle scuole. Un esperto di software si è iscritto a un corso di laurea breve online presso la Newlane University, nello Utah, e ha demandato tutto a un agente AI istruito per sembrare uno studente medio, con errori e tempi normali. Dopo 22 corsi e 22 videochiamate, a settembre 2026 ha ottenuto il titolo senza mai studiare. L’uomo ha dichiarato che sarebbe assurdo considerare il traguardo significativo, perché ha mancato lo scopo degli studi: imparare, pensare e riflettere. Negli Stati Uniti distretti scolastici, genitori e autorità stanno mettendo un freno ai chatbot, e i genitori di otto Stati, tra cui la California, hanno fatto causa a Google per l’utilizzo dell’IA.",
-      "spokenText": "L’intelligenza artificiale sta segnando successi straordinari in matematica: Science ha scelto proprio questa rivoluzione come Breakthrough of the year. A settembre OpenAI ha dichiarato di aver risolto il problema di Navier-Stokes, uno dei sette problemi del millennio, facendo lavorare 10.000 agenti per 88 ore, anche se non richiederà il premio da un milione di dollari. Il 20 novembre il matematico di Anthropic Levent Alpöge ha annunciato di aver risolto con Claude l’ipotesi di Riemann, irrisolta da 167 anni. Le affermazioni sono state controllate, ma mancano spesso spiegazioni chiare e i matematici devono ancora comprendere gli output delle macchine, divisi tra entusiasmo e timore che l’intuizione umana lasci il posto alla potenza di calcolo. Parallelamente cresce l’allarme nelle scuole. Un esperto di software si è iscritto a un corso di laurea breve online presso la Newlane University, nello Utah, e ha demandato tutto a un agente AI istruito per sembrare uno studente medio, con errori e tempi normali. Dopo 22 corsi e 22 videochiamate, a settembre 2026 ha ottenuto il titolo senza mai studiare. L’uomo ha dichiarato che sarebbe assurdo considerare il traguardo significativo, perché ha mancato lo scopo degli studi: imparare, pensare e riflettere. Negli Stati Uniti distretti scolastici, genitori e autorità stanno mettendo un freno ai chatbot, e i genitori di otto Stati, tra cui la California, hanno fatto causa a Google per l’utilizzo dell’IA.",
-      "category": "tecnologia",
+      "id": "story-cc3318b2af13292e",
+      "title": "Il vaiolo ovino ritrovato nelle pergamene medievali",
+      "summary": "Uno studio pubblicato su Science Advances ha identificato il DNA del virus del vaiolo ovino in manoscritti medievali, tra cui gli York Gospels, ricostruendo quasi quattromila anni di storia del patogeno attraverso l'analisi di 754 campioni e 21 nuovi genomi virali.",
+      "content": "Un gruppo di ricerca dello University College Dublin, insieme a storici e conservatori di manoscritti, ha ritrovato il genoma del vaiolo ovino in alcune pagine di pergamena medievali, tra cui gli York Gospels, preparati intorno all'anno Mille probabilmente a Canterbury. La scoperta è possibile perché la pergamena è pelle animale trattata, che conserva il DNA dell'animale e, se infetto, anche quello dei patogeni. I ricercatori hanno analizzato 754 campioni, tra nuovi e già pubblicati, per un arco di oltre quattordicimila anni, ricavandone 21 nuovi genomi virali dall'Età del Bronzo all'epoca moderna. Il virus è comparso in diciassette fogli di pergamena e in un campione di carta, tutti medievali, prodotti tra l'VIII e il XV secolo in Gran Bretagna, Alto Reno, Austria e Francia. Negli York Gospels sono risultati positivi tre fogli, due della parte originale e uno di un documento aggiunto secoli dopo. Una sorpresa riguarda la specie: la firma genetica del virus, che colpisce le pecore, compare su dieci fogli di pelle di vitello, quattro di capra e tre di pecora. Il gruppo propone spiegazioni come rare infezioni in altre specie, contaminazione nelle vasche di calce, contatto tra pagine vicine o uso di materiali ovini nelle riparazioni. I genomi più antichi provengono invece da due denti di pecora dell'Età del Bronzo, trovati in Kazakistan e nell'Altai russo, considerati i più antichi genomi di Poxviridae mai recuperati. Il vaiolo ovino non infetta l'uomo, ma per le greggi è devastante, con morbilità tra il 75 e il 90 per cento e mortalità intorno al 50 per cento, fino al 100 per cento tra gli agnelli.",
+      "spokenText": "Un gruppo di ricerca dello University College Dublin, insieme a storici e conservatori di manoscritti, ha ritrovato il genoma del vaiolo ovino in alcune pagine di pergamena medievali, tra cui gli York Gospels, preparati intorno all'anno Mille probabilmente a Canterbury. La scoperta è possibile perché la pergamena è pelle animale trattata, che conserva il DNA dell'animale e, se infetto, anche quello dei patogeni. I ricercatori hanno analizzato 754 campioni, tra nuovi e già pubblicati, per un arco di oltre quattordicimila anni, ricavandone 21 nuovi genomi virali dall'Età del Bronzo all'epoca moderna. Il virus è comparso in diciassette fogli di pergamena e in un campione di carta, tutti medievali, prodotti tra l'VIII e il XV secolo in Gran Bretagna, Alto Reno, Austria e Francia. Negli York Gospels sono risultati positivi tre fogli, due della parte originale e uno di un documento aggiunto secoli dopo. Una sorpresa riguarda la specie: la firma genetica del virus, che colpisce le pecore, compare su dieci fogli di pelle di vitello, quattro di capra e tre di pecora. Il gruppo propone spiegazioni come rare infezioni in altre specie, contaminazione nelle vasche di calce, contatto tra pagine vicine o uso di materiali ovini nelle riparazioni. I genomi più antichi provengono invece da due denti di pecora dell'Età del Bronzo, trovati in Kazakistan e nell'Altai russo, considerati i più antichi genomi di Poxviridae mai recuperati. Il vaiolo ovino non infetta l'uomo, ma per le greggi è devastante, con morbilità tra il 75 e il 90 per cento e mortalità intorno al 50 per cento, fino al 100 per cento tra gli agnelli.",
+      "category": "scienza",
       "editorialGroup": "scienza",
-      "publishedAt": "2026-12-24T07:00:00.000Z",
+      "publishedAt": "2026-12-23T07:00:00.000Z",
       "tags": [
-        "tecnologia"
+        "scienza"
       ],
-      "importance": 55,
+      "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 91,
+      "estimatedSeconds": 106,
       "source": {
         "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it/articoli/artificiale-troppo-artificiale-possibili-danni-ia-soprattutto-scuola/"
+        "url": "https://www.scienzainrete.it/articoli/virus-pergamena-vaiolo-ovino/"
       },
       "analysis": {
-        "mainFact": "L’IA ha firmato dimostrazioni epocali, tra cui Navier-Stokes e l’ipotesi di Riemann, mentre un esperimento ha mostrato come un agente possa ottenere una laurea online al posto di uno studente, alimentando i timori negli Stati Uniti.",
+        "mainFact": "Uno studio pubblicato su Science Advances ha identificato il DNA del virus del vaiolo ovino in manoscritti medievali, tra cui gli York Gospels, ricostruendo quasi quattromila anni di storia del patogeno attraverso l'analisi di 754 campioni e 21 nuovi genomi virali.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "L’IA ha firmato dimostrazioni epocali, tra cui Navier-Stokes e l’ipotesi di Riemann, mentre un esperimento ha mostrato come un agente possa ottenere una laurea online al posto di uno studente, alimentando i timori negli Stati Uniti."
+          "Uno studio pubblicato su Science Advances ha identificato il DNA del virus del vaiolo ovino in manoscritti medievali, tra cui gli York Gospels, ricostruendo quasi quattromila anni di storia del patogeno attraverso l'analisi di 754 campioni e 21 nuovi genomi virali."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "754",
+          "21"
+        ]
+      }
+    },
+    {
+      "id": "story-0dd56b6fcafd6d4d",
+      "title": "Nuovo trattamento per celle solari organiche più efficienti",
+      "summary": "Una molecola chiamata cEF stabilizza il basso livello di funzione lavoro degli ossidi metallici usati nelle celle solari organiche, eliminando la necessità di attivazione con luce UV e migliorando efficienza e conduttività.",
+      "content": "Un team di ricerca dell'Università di Scienza e Tecnologia di Huazhong, a Wuhan, ha sviluppato un nuovo trattamento per le celle solari organiche, descritto sulla rivista Nature. Il problema principale di questi dispositivi è che l'ossigeno presente sulla superficie degli strati di trasporto elettronici, realizzati in ossido di zinco o titanio, innalza la funzione lavoro e peggiora il trasporto degli elettroni. Finora l'unico modo per abbassare questo valore era l'esposizione a luce ultravioletta o blu profonda, un limite per l'uso pratico. I ricercatori hanno utilizzato una molecola, la cEF, che in ambiente alcalino produce fenossidi. Queste sostanze si assemblano sulla superficie degli ossidi metallici, sopprimendo l'adsorbimento di ossigeno e stabilizzando la funzione lavoro a valori bassi, tra 3,6 e 3,8 elettronvolt. Il trattamento ha inoltre aumentato la conduttività elettrica dell'ossido di zinco di oltre tre ordini di grandezza. Grazie a questa innovazione, le celle solari organiche flessibili hanno raggiunto un'efficienza del 19,25 per cento sotto illuminazione solare standard, mentre i moduli certificati hanno toccato il 16,03 per cento. In condizioni di illuminazione interna senza raggi UV, l'efficienza è salita al 23,43 per cento per le celle e al 20,77 per cento per i moduli. Secondo gli autori, il metodo potrebbe essere applicato anche ad altri dispositivi optoelettronici che utilizzano ossidi metallici di tipo n come strati di trasporto elettronico.",
+      "spokenText": "Un team di ricerca dell'Università di Scienza e Tecnologia di Huazhong, a Wuhan, ha sviluppato un nuovo trattamento per le celle solari organiche, descritto sulla rivista Nature. Il problema principale di questi dispositivi è che l'ossigeno presente sulla superficie degli strati di trasporto elettronici, realizzati in ossido di zinco o titanio, innalza la funzione lavoro e peggiora il trasporto degli elettroni. Finora l'unico modo per abbassare questo valore era l'esposizione a luce ultravioletta o blu profonda, un limite per l'uso pratico. I ricercatori hanno utilizzato una molecola, la cEF, che in ambiente alcalino produce fenossidi. Queste sostanze si assemblano sulla superficie degli ossidi metallici, sopprimendo l'adsorbimento di ossigeno e stabilizzando la funzione lavoro a valori bassi, tra 3,6 e 3,8 elettronvolt. Il trattamento ha inoltre aumentato la conduttività elettrica dell'ossido di zinco di oltre tre ordini di grandezza. Grazie a questa innovazione, le celle solari organiche flessibili hanno raggiunto un'efficienza del 19,25 per cento sotto illuminazione solare standard, mentre i moduli certificati hanno toccato il 16,03 per cento. In condizioni di illuminazione interna senza raggi UV, l'efficienza è salita al 23,43 per cento per le celle e al 20,77 per cento per i moduli. Secondo gli autori, il metodo potrebbe essere applicato anche ad altri dispositivi optoelettronici che utilizzano ossidi metallici di tipo n come strati di trasporto elettronico.",
+      "category": "altro",
+      "editorialGroup": "scienza",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "tags": [
+        "altro"
+      ],
+      "importance": 52,
+      "mustInclude": false,
+      "estimatedSeconds": 88,
+      "source": {
+        "name": "Nature",
+        "url": "https://www.nature.com/articles/s41586-026-11569-2"
+      },
+      "analysis": {
+        "mainFact": "Una molecola chiamata cEF stabilizza il basso livello di funzione lavoro degli ossidi metallici usati nelle celle solari organiche, eliminando la necessità di attivazione con luce UV e migliorando efficienza e conduttività.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Una molecola chiamata cEF stabilizza il basso livello di funzione lavoro degli ossidi metallici usati nelle celle solari organiche, eliminando la necessità di attivazione con luce UV e migliorando efficienza e conduttività."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
@@ -163,97 +205,67 @@
       }
     },
     {
-      "id": "story-e3c32b00ca010c44",
-      "title": "Naldini eletto nella National Academy of Medicine per i vettori lentivirali",
-      "summary": "Luigi Naldini è stato eletto membro internazionale della National Academy of Medicine per lo sviluppo e la traslazione clinica dei vettori lentivirali, inclusa una terapia per la sindrome di Wiskott-Aldrich approvata dalla FDA nel dicembre 2025 e portata all'autorizzazione da Fondazione Telethon.",
-      "content": "Luigi Naldini, direttore dell'Istituto San Raffaele Telethon per la Terapia Genica a Milano, è stato eletto membro internazionale della National Academy of Medicine degli Stati Uniti. Il riconoscimento, annunciato lo scorso ottobre, premia il suo contributo allo sviluppo e alla traslazione clinica dei vettori lentivirali. L'idea nasce a metà degli anni Novanta, quando Naldini, allora all'Istituto Salk di San Diego, propose di privare l'HIV della capacità di moltiplicarsi per usarlo come corriere di geni sani nelle cellule umane. Il virus modificato compie un solo round infettivo e lascia nella cellula l'informazione terapeutica, senza produrre nuovi virus. Da questi laboratori sono uscite terapie per l'ADA-SCID, per la leucodistrofia metacromatica e per la sindrome di Wiskott-Aldrich. Quest'ultima è stata approvata dalla Food and Drug Administration nel dicembre del 2025. Un aspetto inedito è che a condurla fino all'autorizzazione statunitense non è stata un'azienda farmaceutica, ma Fondazione Telethon, primo ente non profit al mondo a percorrere quella strada per intero. Naldini spiega che la terapia genica usa i geni come farmaci per sostituire l'informazione genetica difettosa alla radice di malattie spesso devastanti. Il riconoscimento internazionale, sottolinea, è motivo di orgoglio perché l'attenzione dagli Stati Uniti verso l'Europa e l'Italia non è mai così alta.",
-      "spokenText": "Luigi Naldini, direttore dell'Istituto San Raffaele Telethon per la Terapia Genica a Milano, è stato eletto membro internazionale della National Academy of Medicine degli Stati Uniti. Il riconoscimento, annunciato lo scorso ottobre, premia il suo contributo allo sviluppo e alla traslazione clinica dei vettori lentivirali. L'idea nasce a metà degli anni Novanta, quando Naldini, allora all'Istituto Salk di San Diego, propose di privare l'HIV della capacità di moltiplicarsi per usarlo come corriere di geni sani nelle cellule umane. Il virus modificato compie un solo round infettivo e lascia nella cellula l'informazione terapeutica, senza produrre nuovi virus. Da questi laboratori sono uscite terapie per l'ADA-SCID, per la leucodistrofia metacromatica e per la sindrome di Wiskott-Aldrich. Quest'ultima è stata approvata dalla Food and Drug Administration nel dicembre del 2025. Un aspetto inedito è che a condurla fino all'autorizzazione statunitense non è stata un'azienda farmaceutica, ma Fondazione Telethon, primo ente non profit al mondo a percorrere quella strada per intero. Naldini spiega che la terapia genica usa i geni come farmaci per sostituire l'informazione genetica difettosa alla radice di malattie spesso devastanti. Il riconoscimento internazionale, sottolinea, è motivo di orgoglio perché l'attenzione dagli Stati Uniti verso l'Europa e l'Italia non è mai così alta.",
-      "category": "altro",
-      "editorialGroup": "scienza",
-      "publishedAt": "2026-12-24T07:00:00.000Z",
-      "tags": [
-        "altro"
-      ],
-      "importance": 52,
-      "mustInclude": false,
-      "estimatedSeconds": 81,
-      "source": {
-        "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it/articoli/naldini-usare-geni-come-farmaci/"
-      },
-      "analysis": {
-        "mainFact": "Luigi Naldini è stato eletto membro internazionale della National Academy of Medicine per lo sviluppo e la traslazione clinica dei vettori lentivirali, inclusa una terapia per la sindrome di Wiskott-Aldrich approvata dalla FDA nel dicembre 2025 e portata all'autorizzazione da Fondazione Telethon.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Luigi Naldini è stato eletto membro internazionale della National Academy of Medicine per lo sviluppo e la traslazione clinica dei vettori lentivirali, inclusa una terapia per la sindrome di Wiskott-Aldrich approvata dalla FDA nel dicembre 2025 e portata all'autorizzazione da Fondazione Telethon."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "2025"
-        ]
-      }
-    },
-    {
-      "id": "story-119cb0bf819ab229",
-      "title": "Singapore accusa Megaspeed nello scandalo chip Nvidia",
-      "summary": "Singapore ha formulato due capi d'imputazione contro Megaspeed per il trasferimento di server contenenti chip Nvidia, nel quadro di un'indagine su presunte esportazioni verso la Cina e corruzione. Il caso coinvolge anche l'ex amministratore delegato Alice Huang e il rapporto con il ceo di Nvidia Jensen Huang.",
-      "content": "Singapore è diventato il primo Paese a sporgere accuse penali contro Megaspeed, la società tecnologica al centro dello scandalo che coinvolge Nvidia. Lunedì l'azienda ha ricevuto due capi d'imputazione in base a una legge anticorruzione per il movimento di chip Nvidia. Le accuse riguardano il presunto trasferimento, avvenuto nel 2024, di 576 server contenenti chip Nvidia del valore di circa 162 milioni di dollari a Superphi, un'altra società registrata a Singapore, già incriminata a novembre. Secondo i documenti del tribunale, Megaspeed e Aperia International avrebbero cospirato per spostare server ottenuti attraverso condotte criminali. Aperia, con sede a Singapore, è accusata dal governo statunitense di aver dirottato chip verso la Cina. Gli Stati Uniti stanno indagando separatamente su Megaspeed per presunte violazioni dei controlli sull'export. Singapore indaga sulla società dall'inizio del 2025 per dichiarazioni false sugli acquisti di server e altri reati correlati. La polizia di Singapore ha precisato che Megaspeed è la settima società incriminata nell'ambito dell'indagine sui chip Nvidia e che cinque individui sono stati accusati in relazione al caso. Le indagini sono in corso e i procedimenti sono stati aggiornati di otto settimane per dare tempo ai legali di Megaspeed di esaminare le accuse. In caso di condanna, l'azienda rischia una multa fino a un milione di dollari di Singapore o il doppio del valore dei proventi criminali, se superiore. L'ex amministratore delegato Alice Huang, sospettata dalle autorità statunitensi di essere una spia cinese, affermazione negata da Pechino, ha lasciato l'azienda nel 2025. Il ceo di Nvidia Jensen Huang ha dichiarato di sapere poco del suo ruolo nella società e di non aver trovato prove del coinvolgimento di Megaspeed nello smaltimento di chip verso la Cina, una valutazione contestata dai procuratori statunitensi.",
-      "spokenText": "Singapore è diventato il primo Paese a sporgere accuse penali contro Megaspeed, la società tecnologica al centro dello scandalo che coinvolge Nvidia. Lunedì l'azienda ha ricevuto due capi d'imputazione in base a una legge anticorruzione per il movimento di chip Nvidia. Le accuse riguardano il presunto trasferimento, avvenuto nel 2024, di 576 server contenenti chip Nvidia del valore di circa 162 milioni di dollari a Superphi, un'altra società registrata a Singapore, già incriminata a novembre. Secondo i documenti del tribunale, Megaspeed e Aperia International avrebbero cospirato per spostare server ottenuti attraverso condotte criminali. Aperia, con sede a Singapore, è accusata dal governo statunitense di aver dirottato chip verso la Cina. Gli Stati Uniti stanno indagando separatamente su Megaspeed per presunte violazioni dei controlli sull'export. Singapore indaga sulla società dall'inizio del 2025 per dichiarazioni false sugli acquisti di server e altri reati correlati. La polizia di Singapore ha precisato che Megaspeed è la settima società incriminata nell'ambito dell'indagine sui chip Nvidia e che cinque individui sono stati accusati in relazione al caso. Le indagini sono in corso e i procedimenti sono stati aggiornati di otto settimane per dare tempo ai legali di Megaspeed di esaminare le accuse. In caso di condanna, l'azienda rischia una multa fino a un milione di dollari di Singapore o il doppio del valore dei proventi criminali, se superiore. L'ex amministratore delegato Alice Huang, sospettata dalle autorità statunitensi di essere una spia cinese, affermazione negata da Pechino, ha lasciato l'azienda nel 2025. Il ceo di Nvidia Jensen Huang ha dichiarato di sapere poco del suo ruolo nella società e di non aver trovato prove del coinvolgimento di Megaspeed nello smaltimento di chip verso la Cina, una valutazione contestata dai procuratori statunitensi.",
-      "category": "tecnologia",
+      "id": "story-8bcad99b663905a6",
+      "title": "Borse europee poco mosse in attesa dei verbali Fed",
+      "summary": "Le Borse europee chiudono l'ultima seduta del 2026 in attesa dei verbali della Fed, mentre il petrolio cala per l'aumento delle scorte negli Usa e lo spread tra Btp e Bund sale a 108 punti.",
+      "content": "Le Borse europee rallentano il passo, ma tentano di difendere i guadagni nell'ultima seduta a pieno regime del 2026. A Milano, che chiude il 31 dicembre, il Ftse Mib si appresta a concludere l'anno con un bilancio positivo, mentre Francoforte si avvicina al massimo storico toccato a novembre. Oltreoceano, i future indicano un avvio poco mosso per Wall Street, con il Nasdaq in lieve rialzo dopo i cali della vigilia. I riflettori sono puntati sulla pubblicazione dei verbali della Fed, attesa per le 20 italiane, che potrebbero fornire indizi sul percorso dei tassi per il 2027. Il mercato sconta almeno altri due rialzi, sebbene otto dei 19 membri del Fomc prevedano tre aumenti. Sul fronte energetico, il petrolio viaggia in calo nonostante gli attacchi alle petroliere in Medio Oriente, a causa dell'aumento delle scorte di greggio negli Stati Uniti. Il Brent scende in area 88 dollari al barile e il Wti intorno ai 78 dollari. In sensibile calo anche il gas, che ad Amsterdam scende in area 63 euro al Megawattora. Sul mercato valutario, l'euro scambia a 1,0607 dollari. Infine, lo spread tra Btp e Bund sale a 108 punti, con il rendimento del decennale italiano al 4,38 per cento.",
+      "spokenText": "Le Borse europee rallentano il passo, ma tentano di difendere i guadagni nell'ultima seduta a pieno regime del 2026. A Milano, che chiude il 31 dicembre, il Ftse Mib si appresta a concludere l'anno con un bilancio positivo, mentre Francoforte si avvicina al massimo storico toccato a novembre. Oltreoceano, i future indicano un avvio poco mosso per Wall Street, con il Nasdaq in lieve rialzo dopo i cali della vigilia. I riflettori sono puntati sulla pubblicazione dei verbali della Fed, attesa per le 20 italiane, che potrebbero fornire indizi sul percorso dei tassi per il 2027. Il mercato sconta almeno altri due rialzi, sebbene otto dei 19 membri del Fomc prevedano tre aumenti. Sul fronte energetico, il petrolio viaggia in calo nonostante gli attacchi alle petroliere in Medio Oriente, a causa dell'aumento delle scorte di greggio negli Stati Uniti. Il Brent scende in area 88 dollari al barile e il Wti intorno ai 78 dollari. In sensibile calo anche il gas, che ad Amsterdam scende in area 63 euro al Megawattora. Sul mercato valutario, l'euro scambia a 1,0607 dollari. Infine, lo spread tra Btp e Bund sale a 108 punti, con il rendimento del decennale italiano al 4,38 per cento.",
+      "category": "attualita",
       "editorialGroup": "finanza",
-      "publishedAt": "2026-12-28T03:37:58.000Z",
+      "publishedAt": "2026-12-30T06:53:00.000Z",
       "tags": [
-        "tecnologia"
+        "attualita"
       ],
-      "importance": 55,
+      "importance": 85,
       "mustInclude": false,
-      "estimatedSeconds": 114,
-      "source": {
-        "name": "BBC News - Business",
-        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
-      },
-      "analysis": {
-        "mainFact": "Singapore ha formulato due capi d'imputazione contro Megaspeed per il trasferimento di server contenenti chip Nvidia, nel quadro di un'indagine su presunte esportazioni verso la Cina e corruzione. Il caso coinvolge anche l'ex amministratore delegato Alice Huang e il rapporto con il ceo di Nvidia Jensen Huang.",
-        "whyItMatters": "",
-        "confirmedFacts": [
-          "Singapore ha formulato due capi d'imputazione contro Megaspeed per il trasferimento di server contenenti chip Nvidia, nel quadro di un'indagine su presunte esportazioni verso la Cina e corruzione. Il caso coinvolge anche l'ex amministratore delegato Alice Huang e il rapporto con il ceo di Nvidia Jensen Huang."
-        ],
-        "uncertainties": [],
-        "peopleAndOrganizations": [],
-        "numbersAndDates": []
-      }
-    },
-    {
-      "id": "story-f27b06257c007209",
-      "title": "Prysmian acquisisce il business fibra ottica di Tkh Group",
-      "summary": "Prysmian ha sottoscritto un accordo per rilevare il business della fibra ottica di Tkh Group e i relativi asset in un'operazione interamente in contanti per un enterprise value di 225 milioni di euro, con closing previsto nel 2026.",
-      "content": "Prysmian annuncia una nuova acquisizione nel settore dei cavi. La multinazionale ha sottoscritto un accordo per rilevare il business della fibra ottica di Tkh Group e i relativi asset in un'operazione interamente in contanti, per un enterprise value di 225 milioni di euro. Il prezzo finale di acquisto sarà determinato al closing dell'operazione, su base debt-free e cash-free, considerando un livello normalizzato del capitale circolante netto. Secondo le stime riportate, il business acquisito dovrebbe registrare ricavi pari a 126 milioni di euro e un Ebitda di 33 milioni nel 2026, con una posizione finanziaria netta prevista di 11,4 milioni al 31 dicembre dello stesso anno. L'operazione punta a rafforzare la capacità di Prysmian di rispondere alle esigenze degli hyperscaler e dei clienti globali. Il ceo Massimo Battaini ha spiegato che l'azienda sta registrando una domanda globale straordinaria di fibra e cavi ottici, definendo il settore un business in rapida crescita e altamente redditizio. L'acquisizione consentirà di migliorare l'efficienza operativa e la capacità produttiva del business Digital Solutions, offrendo accordi di fornitura di più lungo periodo. Prysmian ha già annunciato iniziative commerciali fino al 2035, tra cui un accordo da 5,5 miliardi di euro con Molex, e sono in corso discussioni con i clienti su ulteriori iniziative future non ancora comunicate al mercato.",
-      "spokenText": "Prysmian annuncia una nuova acquisizione nel settore dei cavi. La multinazionale ha sottoscritto un accordo per rilevare il business della fibra ottica di Tkh Group e i relativi asset in un'operazione interamente in contanti, per un enterprise value di 225 milioni di euro. Il prezzo finale di acquisto sarà determinato al closing dell'operazione, su base debt-free e cash-free, considerando un livello normalizzato del capitale circolante netto. Secondo le stime riportate, il business acquisito dovrebbe registrare ricavi pari a 126 milioni di euro e un Ebitda di 33 milioni nel 2026, con una posizione finanziaria netta prevista di 11,4 milioni al 31 dicembre dello stesso anno. L'operazione punta a rafforzare la capacità di Prysmian di rispondere alle esigenze degli hyperscaler e dei clienti globali. Il ceo Massimo Battaini ha spiegato che l'azienda sta registrando una domanda globale straordinaria di fibra e cavi ottici, definendo il settore un business in rapida crescita e altamente redditizio. L'acquisizione consentirà di migliorare l'efficienza operativa e la capacità produttiva del business Digital Solutions, offrendo accordi di fornitura di più lungo periodo. Prysmian ha già annunciato iniziative commerciali fino al 2035, tra cui un accordo da 5,5 miliardi di euro con Molex, e sono in corso discussioni con i clienti su ulteriori iniziative future non ancora comunicate al mercato.",
-      "category": "altro",
-      "editorialGroup": "finanza",
-      "publishedAt": "2026-12-28T07:53:00.000Z",
-      "tags": [
-        "altro"
-      ],
-      "importance": 52,
-      "mustInclude": false,
-      "estimatedSeconds": 85,
+      "estimatedSeconds": 80,
       "source": {
         "name": "Il Sole 24 Ore - Finanza",
-        "url": "https://www.ilsole24ore.com/art/prysmian-nuova-acquisizione-cavi-domanda-globale-straordinaria-AJhOxeyC"
+        "url": "https://www.ilsole24ore.com/art/borse-asiatiche-incerte-fine-anno-yen-rialzo-attesi-verbali-fed-AJZX5Z0C"
       },
       "analysis": {
-        "mainFact": "Prysmian ha sottoscritto un accordo per rilevare il business della fibra ottica di Tkh Group e i relativi asset in un'operazione interamente in contanti per un enterprise value di 225 milioni di euro, con closing previsto nel 2026.",
+        "mainFact": "Le Borse europee chiudono l'ultima seduta del 2026 in attesa dei verbali della Fed, mentre il petrolio cala per l'aumento delle scorte negli Usa e lo spread tra Btp e Bund sale a 108 punti.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Prysmian ha sottoscritto un accordo per rilevare il business della fibra ottica di Tkh Group e i relativi asset in un'operazione interamente in contanti per un enterprise value di 225 milioni di euro, con closing previsto nel 2026."
+          "Le Borse europee chiudono l'ultima seduta del 2026 in attesa dei verbali della Fed, mentre il petrolio cala per l'aumento delle scorte negli Usa e lo spread tra Btp e Bund sale a 108 punti."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "225",
-          "2026"
+          "2026",
+          "108"
+        ]
+      }
+    },
+    {
+      "id": "story-41811ca25b5f73ff",
+      "title": "Kering perde in Borsa dopo frasi del Ceo sui clienti facoltosi",
+      "summary": "Le azioni di Kering, proprietaria di Gucci, sono calate del 4% dopo che il Ceo Luca de Meo ha definito i clienti che spendono decine di migliaia di euro \"pazzi\" e paragonati a mucche da mungere. L'azienda ha precisato che le dichiarazioni non riflettono il tenore del discorso, mentre la famiglia Pinault conferma la fiducia nel manager.",
+      "content": "Le azioni di Kering, gruppo proprietario di Gucci, Balenciaga e YSL, sono scese del 4% martedì mattina prima di recuperare parzialmente, dopo la diffusione di un video in cui l'amministratore delegato Luca de Meo definisce i clienti più facoltosi \"pazzi\" e paragona il rapporto con loro a una mungitura di mucche. Le dichiarazioni, verificate dal Financial Times con persone presenti, risalgono a un incontro aziendale tenutosi all'inizio di dicembre. Kering ha fatto sapere che i commenti, decontestualizzati, non riflettono la sostanza né lo spirito della discussione, mentre un portavoce della famiglia Pinault, azionista di riferimento, ha confermato la fiducia in de Meo. Nel filmato, tradotto dalla BBC, il manager descrive clienti disposti a spendere da 20 mila a 100 mila euro all'anno, definendoli persone con una sorta di patologia ma anche amici con cui andare a cena o al festival di Venezia. Secondo la buyer e blogger Priya Raj, i clienti potrebbero sentirsi imbarazzati e arrabbiati, poiché cene, regali e appuntamenti privati apparirebbero solo strumenti di estrazione, rendendoli facili da perdere per i concorrenti. L'episodio si inserisce in un contesto di difficoltà per il settore del lusso europeo, colpito da anni dal calo della domanda in Cina e dalla contrazione dei consumi, con Kering impegnata nel rilancio di alcuni dei suoi marchi dopo il calo delle vendite.",
+      "spokenText": "Le azioni di Kering, gruppo proprietario di Gucci, Balenciaga e YSL, sono scese del 4% martedì mattina prima di recuperare parzialmente, dopo la diffusione di un video in cui l'amministratore delegato Luca de Meo definisce i clienti più facoltosi \"pazzi\" e paragona il rapporto con loro a una mungitura di mucche. Le dichiarazioni, verificate dal Financial Times con persone presenti, risalgono a un incontro aziendale tenutosi all'inizio di dicembre. Kering ha fatto sapere che i commenti, decontestualizzati, non riflettono la sostanza né lo spirito della discussione, mentre un portavoce della famiglia Pinault, azionista di riferimento, ha confermato la fiducia in de Meo. Nel filmato, tradotto dalla BBC, il manager descrive clienti disposti a spendere da 20 mila a 100 mila euro all'anno, definendoli persone con una sorta di patologia ma anche amici con cui andare a cena o al festival di Venezia. Secondo la buyer e blogger Priya Raj, i clienti potrebbero sentirsi imbarazzati e arrabbiati, poiché cene, regali e appuntamenti privati apparirebbero solo strumenti di estrazione, rendendoli facili da perdere per i concorrenti. L'episodio si inserisce in un contesto di difficoltà per il settore del lusso europeo, colpito da anni dal calo della domanda in Cina e dalla contrazione dei consumi, con Kering impegnata nel rilancio di alcuni dei suoi marchi dopo il calo delle vendite.",
+      "category": "altro",
+      "editorialGroup": "finanza",
+      "publishedAt": "2026-12-30T13:27:36.000Z",
+      "tags": [
+        "altro"
+      ],
+      "importance": 52,
+      "mustInclude": false,
+      "estimatedSeconds": 87,
+      "source": {
+        "name": "BBC News - Business",
+        "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+      },
+      "analysis": {
+        "mainFact": "Le azioni di Kering, proprietaria di Gucci, sono calate del 4% dopo che il Ceo Luca de Meo ha definito i clienti che spendono decine di migliaia di euro \"pazzi\" e paragonati a mucche da mungere. L'azienda ha precisato che le dichiarazioni non riflettono il tenore del discorso, mentre la famiglia Pinault conferma la fiducia nel manager.",
+        "whyItMatters": "",
+        "confirmedFacts": [
+          "Le azioni di Kering, proprietaria di Gucci, sono calate del 4% dopo che il Ceo Luca de Meo ha definito i clienti che spendono decine di migliaia di euro \"pazzi\" e paragonati a mucche da mungere. L'azienda ha precisato che le dichiarazioni non riflettono il tenore del discorso, mentre la famiglia Pinault conferma la fiducia nel manager."
+        ],
+        "uncertainties": [],
+        "peopleAndOrganizations": [],
+        "numbersAndDates": [
+          "4"
         ]
       }
     }
