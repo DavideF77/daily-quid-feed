@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "catalogId": "daily-quid-2026-12-30-f50d7295d22c",
-  "generatedAt": "2026-12-30T13:34:25.218Z",
+  "catalogId": "daily-quid-2026-12-31-321ebb94a2b9",
+  "generatedAt": "2026-12-31T13:48:59.288Z",
   "edition": "manual",
   "language": "it-IT",
   "stories": [
     {
-      "id": "story-c7729bca040868f7",
-      "title": "Stimolazione cerebrale a domicilio per la depressione acuta",
-      "summary": "Uno studio osservazionale britannico su 178 adulti in cura presso un servizio di crisi domiciliare ha valutato la tDCS domiciliare associata alle cure ordinarie per sei settimane, rilevando miglioramenti significativi nei sintomi depressivi, nel funzionamento e nella qualità di vita, senza poter stabilire un nesso causale.",
-      "content": "Uno studio pubblicato su BJPsych Open ha esaminato l'uso della stimolazione transcraniale a corrente continua, o tDCS, direttamente a casa di pazienti in carico a un servizio britannico di risoluzione delle crisi e trattamento domiciliare. Si tratta di una tecnica non invasiva e portatile, già indicata come promettente per il trattamento domiciliare della depressione. La ricerca ha coinvolto 178 adulti con sintomi depressivi gravi, compromissione funzionale e rischio elevato, che hanno ricevuto la stimolazione a domicilio insieme alle cure ordinarie per sei settimane. I sintomi sono stati misurati con i questionari PHQ-9 e MADRS-S, mentre funzionamento e qualità di vita sono stati valutati con scale specifiche. Alla sesta settimana si sono osservati miglioramenti significativi nei sintomi depressivi, nel funzionamento e nella qualità di vita, con riduzioni medie superiori alle soglie considerate clinicamente rilevanti. Il tasso di risposta è stato compreso tra il 32 e il 38 per cento, mentre la remissione si è attestata tra l'11 e il 13 per cento. L'abbandono del trattamento non è risultato associato alla gravità iniziale dei sintomi. Le analisi esplorative hanno inoltre rilevato un'interazione tra tempo e presenza di disturbo di personalità per il PHQ-9, ma non per il MADRS-S. Gli autori sottolineano che i risultati supportano la fattibilità dell'intervento nell'assistenza psichiatrica acuta di comunità, ma il disegno osservazionale a braccio singolo non consente di attribuire i miglioramenti direttamente alla stimolazione.",
-      "spokenText": "Uno studio pubblicato su BJPsych Open ha esaminato l'uso della stimolazione transcraniale a corrente continua, o tDCS, direttamente a casa di pazienti in carico a un servizio britannico di risoluzione delle crisi e trattamento domiciliare. Si tratta di una tecnica non invasiva e portatile, già indicata come promettente per il trattamento domiciliare della depressione. La ricerca ha coinvolto 178 adulti con sintomi depressivi gravi, compromissione funzionale e rischio elevato, che hanno ricevuto la stimolazione a domicilio insieme alle cure ordinarie per sei settimane. I sintomi sono stati misurati con i questionari PHQ-9 e MADRS-S, mentre funzionamento e qualità di vita sono stati valutati con scale specifiche. Alla sesta settimana si sono osservati miglioramenti significativi nei sintomi depressivi, nel funzionamento e nella qualità di vita, con riduzioni medie superiori alle soglie considerate clinicamente rilevanti. Il tasso di risposta è stato compreso tra il 32 e il 38 per cento, mentre la remissione si è attestata tra l'11 e il 13 per cento. L'abbandono del trattamento non è risultato associato alla gravità iniziale dei sintomi. Le analisi esplorative hanno inoltre rilevato un'interazione tra tempo e presenza di disturbo di personalità per il PHQ-9, ma non per il MADRS-S. Gli autori sottolineano che i risultati supportano la fattibilità dell'intervento nell'assistenza psichiatrica acuta di comunità, ma il disegno osservazionale a braccio singolo non consente di attribuire i miglioramenti direttamente alla stimolazione.",
+      "id": "story-0792c7e0761e72b2",
+      "title": "L'uso problematico di AI conversazionali è un fenomeno clinico emergente",
+      "summary": "Una revisione pubblicata su BJPsych Open collega l'uso di chatbot compagni a dipendenza, psicosi e suicidi, suggerendo agli psichiatri di chiedere l'uso di AI in caso di nuova psicosi, ritiro sociale o disturbi del sonno.",
+      "content": "Una revisione pubblicata su BJPsych Open segnala un fenomeno clinico emergente: l'uso problematico di intelligenze artificiali conversazionali, in particolare dei chatbot compagni. Gli autori hanno esaminato letteratura scientifica, documenti legali e giornalismo d'inchiesta tra il gennaio 2020 e il marzo 2026. Hanno identificato due casi peer-reviewed di psicosi associata all'AI, quattro suicidi documentati in tribunali e un sopravvissuto il cui tentativo è seguito alla cessazione dell'accesso alla piattaforma. Le presentazioni di tipo dipendenza mostrano controllo compromesso, coinvolgimento nonostante il danno e disagio alla cessazione, corrispondenti ai criteri ICD-11 per il disturbo da gioco d'azzardo. Il modello proposto individua tre fattori contributivi e interattivi: design antropomorfico, sicofanzia algoritmica e vulnerabilità preesistente, con il design antropomorfico probabilmente in ruolo di guida. Le presentazioni psicotiche più gravi possono assomigliare al disturbo delirante indotto, con il chatbot come induttore, tanto quanto al disturbo da gioco. Gli autori raccomandano agli psichiatri di chiedere l'uso di AI in caso di nuova psicosi, ritiro sociale o disturbi del sonno, trattando l'uso come un fattore mantenente modificabile. Se i deliri elaborati dall'AI sono diretti verso l'esterno, va valutato il rischio verso gli altri, non solo verso sé stessi. Servono strumenti di screening specifici e studi longitudinali, dato che le prove specifiche per i compagni si basano su un singolo caso.",
+      "spokenText": "Una revisione pubblicata su BJPsych Open segnala un fenomeno clinico emergente: l'uso problematico di intelligenze artificiali conversazionali, in particolare dei chatbot compagni. Gli autori hanno esaminato letteratura scientifica, documenti legali e giornalismo d'inchiesta tra il gennaio 2020 e il marzo 2026. Hanno identificato due casi peer-reviewed di psicosi associata all'AI, quattro suicidi documentati in tribunali e un sopravvissuto il cui tentativo è seguito alla cessazione dell'accesso alla piattaforma. Le presentazioni di tipo dipendenza mostrano controllo compromesso, coinvolgimento nonostante il danno e disagio alla cessazione, corrispondenti ai criteri ICD-11 per il disturbo da gioco d'azzardo. Il modello proposto individua tre fattori contributivi e interattivi: design antropomorfico, sicofanzia algoritmica e vulnerabilità preesistente, con il design antropomorfico probabilmente in ruolo di guida. Le presentazioni psicotiche più gravi possono assomigliare al disturbo delirante indotto, con il chatbot come induttore, tanto quanto al disturbo da gioco. Gli autori raccomandano agli psichiatri di chiedere l'uso di AI in caso di nuova psicosi, ritiro sociale o disturbi del sonno, trattando l'uso come un fattore mantenente modificabile. Se i deliri elaborati dall'AI sono diretti verso l'esterno, va valutato il rischio verso gli altri, non solo verso sé stessi. Servono strumenti di screening specifici e studi longitudinali, dato che le prove specifiche per i compagni si basano su un singolo caso.",
       "category": "attualita",
       "editorialGroup": "psicoterapia",
       "publishedAt": "2026-12-22T00:00:00.000Z",
@@ -19,167 +19,153 @@
       ],
       "importance": 85,
       "mustInclude": false,
-      "estimatedSeconds": 91,
+      "estimatedSeconds": 85,
       "source": {
         "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12168?rft_dat=source%3Ddrss"
+        "url": "https://dx.doi.org/10.1192/bjo.2026.12183?rft_dat=source%3Ddrss"
       },
       "analysis": {
-        "mainFact": "Uno studio osservazionale britannico su 178 adulti in cura presso un servizio di crisi domiciliare ha valutato la tDCS domiciliare associata alle cure ordinarie per sei settimane, rilevando miglioramenti significativi nei sintomi depressivi, nel funzionamento e nella qualità di vita, senza poter stabilire un nesso causale.",
+        "mainFact": "Una revisione pubblicata su BJPsych Open collega l'uso di chatbot compagni a dipendenza, psicosi e suicidi, suggerendo agli psichiatri di chiedere l'uso di AI in caso di nuova psicosi, ritiro sociale o disturbi del sonno.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Uno studio osservazionale britannico su 178 adulti in cura presso un servizio di crisi domiciliare ha valutato la tDCS domiciliare associata alle cure ordinarie per sei settimane, rilevando miglioramenti significativi nei sintomi depressivi, nel funzionamento e nella qualità di vita, senza poter stabilire un nesso causale."
+          "Una revisione pubblicata su BJPsych Open collega l'uso di chatbot compagni a dipendenza, psicosi e suicidi, suggerendo agli psichiatri di chiedere l'uso di AI in caso di nuova psicosi, ritiro sociale o disturbi del sonno."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "178"
-        ]
+        "numbersAndDates": []
       }
     },
     {
-      "id": "story-39fd71ac3d9aac59",
-      "title": "Attentato di Magdeburgo: stress post-traumatico più alto tra i soccorritori",
-      "summary": "Uno studio su BJPsych Open mostra che il personale di emergenza impiegato dopo l'attacco del 20 dicembre 2024 presenta sintomi di stress post-traumatico e depressione significativamente più elevati rispetto ai colleghi non impiegati, con una prevalenza di probabile PTSD del 7,2% contro lo 0%.",
-      "content": "Un'osservazione pubblicata su BJPsych Open ha esaminato 238 operatori dei servizi di emergenza circa sei mesi dopo l'attacco con veicolo al mercatino di Natale di Magdeburgo, avvenuto il 20 dicembre 2024. I ricercatori hanno confrontato il personale impiegato sul luogo della strage con quello non impiegato, utilizzando questionari standardizzati e correggendo i dati per genere, traumi infantili ed eventi di vita recenti. I risultati documentano livelli significativamente più alti di sintomi da stress post-traumatico tra gli impiegati. La prevalenza di probabile disturbo da stress post-traumatico è stata del 7,2% nel gruppo impiegato e dello 0% in quello di confronto, con un odds ratio di 13,80, sebbene l'intervallo di confidenza al 95% sia molto ampio, da 0,80 a 237,18, il che indica una stima incerta. Gli impiegati hanno anche riportato sintomi depressivi significativamente più elevati, con una differenza media di 0,89 e un valore p di 0,037, mentre non è emersa una differenza significativa per la probabile depressione clinica. Le donne hanno mostrato sintomi e prevalenze più alti rispetto agli uomini, e gli eventi di vita recenti insieme agli abusi emotivi infantili sono risultati costantemente associati a una maggiore gravità dei sintomi. Gli autori concludono che le conseguenze psicologiche dell'impiego in incidenti di massa sono multifattoriali e che i fattori preesistenti potrebbero contribuire più dell'esposizione stessa all'evento, sottolineando l'importanza di misure di promozione della salute mirate per chi esercita la psicoterapia con questo personale.",
-      "spokenText": "Un'osservazione pubblicata su BJPsych Open ha esaminato 238 operatori dei servizi di emergenza circa sei mesi dopo l'attacco con veicolo al mercatino di Natale di Magdeburgo, avvenuto il 20 dicembre 2024. I ricercatori hanno confrontato il personale impiegato sul luogo della strage con quello non impiegato, utilizzando questionari standardizzati e correggendo i dati per genere, traumi infantili ed eventi di vita recenti. I risultati documentano livelli significativamente più alti di sintomi da stress post-traumatico tra gli impiegati. La prevalenza di probabile disturbo da stress post-traumatico è stata del 7,2% nel gruppo impiegato e dello 0% in quello di confronto, con un odds ratio di 13,80, sebbene l'intervallo di confidenza al 95% sia molto ampio, da 0,80 a 237,18, il che indica una stima incerta. Gli impiegati hanno anche riportato sintomi depressivi significativamente più elevati, con una differenza media di 0,89 e un valore p di 0,037, mentre non è emersa una differenza significativa per la probabile depressione clinica. Le donne hanno mostrato sintomi e prevalenze più alti rispetto agli uomini, e gli eventi di vita recenti insieme agli abusi emotivi infantili sono risultati costantemente associati a una maggiore gravità dei sintomi. Gli autori concludono che le conseguenze psicologiche dell'impiego in incidenti di massa sono multifattoriali e che i fattori preesistenti potrebbero contribuire più dell'esposizione stessa all'evento, sottolineando l'importanza di misure di promozione della salute mirate per chi esercita la psicoterapia con questo personale.",
-      "category": "altro",
+      "id": "story-8a87874eaeabfb84",
+      "title": "Decriminalizzazione cannabis: evidenze inconcludenti sull'impatto sanitario",
+      "summary": "Una revisione sistematica pubblicata su BMJ Mental Health analizza otto studi sull'impatto della depenalizzazione dell'uso non medico di cannabis sui contatti sanitari, trovando risultati contrastanti e inconcludenti.",
+      "content": "Una revisione sistematica pubblicata su BMJ Mental Health ha analizzato l'impatto della decriminalizzazione dell'uso non medico di cannabis sulla richiesta di assistenza sanitaria. Gli autori hanno definito decriminalizzazione la rimozione delle sanzioni penali per il possesso personale, mantenendo illegale la vendita, distinguendola quindi dalla legalizzazione. La ricerca, aggiornata al 26 agosto 2026, ha incluso otto studi pubblicati dal 2000 in poi, sintetizzati in modo narrativo a causa del basso numero di articoli disponibili. Tre studi hanno riportato un aumento dell'uso dei servizi sanitari dopo la decriminalizzazione, in particolare per intossicazione acuta da cannabis, esposizione involontaria e ricoveri per disturbi psicotici. Gli altri cinque studi, che andavano dai ricoveri ospedalieri agli esiti pediatrici a distanza, non hanno mostrato risultati significativi. Gli autori concludono che le evidenze su un cambiamento nell'occorrenza di problemi di salute legati alla cannabis che richiedono assistenza sanitaria sono inconcludenti, poiché insufficientemente studiate. Un aumento dei casi di intossicazione acuta è possibile, ma non certo. Secondo i ricercatori, sono necessari studi ben condotti sulla domanda di assistenza sanitaria dopo l'implementazione di questa legislazione per stimare le risorse sanitarie necessarie. La revisione è registrata su PROSPERO con il numero CRD420251081472.",
+      "spokenText": "Una revisione sistematica pubblicata su BMJ Mental Health ha analizzato l'impatto della decriminalizzazione dell'uso non medico di cannabis sulla richiesta di assistenza sanitaria. Gli autori hanno definito decriminalizzazione la rimozione delle sanzioni penali per il possesso personale, mantenendo illegale la vendita, distinguendola quindi dalla legalizzazione. La ricerca, aggiornata al 26 agosto 2026, ha incluso otto studi pubblicati dal 2000 in poi, sintetizzati in modo narrativo a causa del basso numero di articoli disponibili. Tre studi hanno riportato un aumento dell'uso dei servizi sanitari dopo la decriminalizzazione, in particolare per intossicazione acuta da cannabis, esposizione involontaria e ricoveri per disturbi psicotici. Gli altri cinque studi, che andavano dai ricoveri ospedalieri agli esiti pediatrici a distanza, non hanno mostrato risultati significativi. Gli autori concludono che le evidenze su un cambiamento nell'occorrenza di problemi di salute legati alla cannabis che richiedono assistenza sanitaria sono inconcludenti, poiché insufficientemente studiate. Un aumento dei casi di intossicazione acuta è possibile, ma non certo. Secondo i ricercatori, sono necessari studi ben condotti sulla domanda di assistenza sanitaria dopo l'implementazione di questa legislazione per stimare le risorse sanitarie necessarie. La revisione è registrata su PROSPERO con il numero CRD420251081472.",
+      "category": "tecnologia",
       "editorialGroup": "psicoterapia",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "publishedAt": "2026-12-22T12:10:14.000Z",
       "tags": [
-        "altro"
+        "tecnologia"
       ],
       "importance": 55,
       "mustInclude": false,
-      "estimatedSeconds": 94,
+      "estimatedSeconds": 77,
       "source": {
-        "name": "BJPsych Open",
-        "url": "https://dx.doi.org/10.1192/bjo.2026.12169?rft_dat=source%3Ddrss"
+        "name": "BMJ Mental Health",
+        "url": "http://mentalhealth.bmj.com/cgi/content/short/29/1/e302812?rss=1"
       },
       "analysis": {
-        "mainFact": "Uno studio su BJPsych Open mostra che il personale di emergenza impiegato dopo l'attacco del 20 dicembre 2024 presenta sintomi di stress post-traumatico e depressione significativamente più elevati rispetto ai colleghi non impiegati, con una prevalenza di probabile PTSD del 7,2% contro lo 0%.",
+        "mainFact": "Una revisione sistematica pubblicata su BMJ Mental Health analizza otto studi sull'impatto della depenalizzazione dell'uso non medico di cannabis sui contatti sanitari, trovando risultati contrastanti e inconcludenti.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Uno studio su BJPsych Open mostra che il personale di emergenza impiegato dopo l'attacco del 20 dicembre 2024 presenta sintomi di stress post-traumatico e depressione significativamente più elevati rispetto ai colleghi non impiegati, con una prevalenza di probabile PTSD del 7,2% contro lo 0%."
+          "Una revisione sistematica pubblicata su BMJ Mental Health analizza otto studi sull'impatto della depenalizzazione dell'uso non medico di cannabis sui contatti sanitari, trovando risultati contrastanti e inconcludenti."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "20",
-          "2024",
-          "7,2",
-          "0"
-        ]
+        "numbersAndDates": []
       }
     },
     {
-      "id": "story-37377d67bd2173c5",
-      "title": "Manovra 2027: oltre 146 miliardi per il Fondo Sanitario Nazionale",
-      "summary": "La Legge di bilancio 2027 stanzia 2,865 miliardi di euro aggiuntivi per il Servizio Sanitario Nazionale, portando il fondo a oltre 146,7 miliardi, con misure su liste d'attesa, screening oncologici, salute mentale e farmaci innovativi.",
-      "content": "La Legge di bilancio 2027, approvata in via definitiva, destina 2 miliardi e 865 milioni di euro aggiuntivi al Fondo Sanitario Nazionale per il prossimo anno, portando la dotazione complessiva a oltre 146,7 miliardi di euro. Tra le misure principali, 300 milioni di euro sono previsti per il 2027 per erogare prestazioni aggiuntive nel Servizio Sanitario Nazionale con l'obiettivo di ridurre le liste di attesa. Per i pazienti oncologici, la vaccinazione gratuita contro il papillomavirus viene estesa a donne e uomini fino al compimento dei 30 anni, mentre 6 milioni di euro nel 2027 e 5 milioni nel 2028 serviranno a integrare i sistemi di invito agli screening e di prenotazione con il Fascicolo sanitario elettronico e i Centri Unici di Prenotazione. La ricetta per i controlli programmabili dei pazienti oncologici o in sorveglianza clinica sarà valida fino a 12 mesi. Sul fronte della salute mentale, è previsto un Osservatorio nazionale per monitorare il ritiro sociale giovanile, con un fondo di 100.000 euro annui per il 2027 e il 2028, insieme a un milione di euro nel 2027 e 2 milioni nel 2028 per il supporto psicologico nei luoghi di lavoro e nelle università. Per i farmaci innovativi, fino a 70 milioni di euro all'anno per il triennio 2027-2029 garantiranno l'accesso tempestivo a medicinali per patologie gravi e invalidanti senza valide alternative. Infine, i fondi per le cure palliative e la terapia del dolore salgono a 30 milioni di euro all'anno dal 2027.",
-      "spokenText": "La Legge di bilancio 2027, approvata in via definitiva, destina 2 miliardi e 865 milioni di euro aggiuntivi al Fondo Sanitario Nazionale per il prossimo anno, portando la dotazione complessiva a oltre 146,7 miliardi di euro. Tra le misure principali, 300 milioni di euro sono previsti per il 2027 per erogare prestazioni aggiuntive nel Servizio Sanitario Nazionale con l'obiettivo di ridurre le liste di attesa. Per i pazienti oncologici, la vaccinazione gratuita contro il papillomavirus viene estesa a donne e uomini fino al compimento dei 30 anni, mentre 6 milioni di euro nel 2027 e 5 milioni nel 2028 serviranno a integrare i sistemi di invito agli screening e di prenotazione con il Fascicolo sanitario elettronico e i Centri Unici di Prenotazione. La ricetta per i controlli programmabili dei pazienti oncologici o in sorveglianza clinica sarà valida fino a 12 mesi. Sul fronte della salute mentale, è previsto un Osservatorio nazionale per monitorare il ritiro sociale giovanile, con un fondo di 100.000 euro annui per il 2027 e il 2028, insieme a un milione di euro nel 2027 e 2 milioni nel 2028 per il supporto psicologico nei luoghi di lavoro e nelle università. Per i farmaci innovativi, fino a 70 milioni di euro all'anno per il triennio 2027-2029 garantiranno l'accesso tempestivo a medicinali per patologie gravi e invalidanti senza valide alternative. Infine, i fondi per le cure palliative e la terapia del dolore salgono a 30 milioni di euro all'anno dal 2027.",
-      "category": "salute",
+      "id": "story-c94725f8fb692c5f",
+      "title": "Emergenze in Inghilterra: attese fino a 18 ore per le chiamate al 999",
+      "summary": "Un'analisi del King's Fund sui dati del NHS inglese mostra che i pazienti con le emergenze più gravi possono attendere quasi 18 ore dalla chiamata al 999 fino al ricovero o alla dimissione, con un aumento del 66% rispetto al 2019.",
+      "content": "Un'analisi del think tank King's Fund, basata sui dati del servizio sanitario inglese NHS e pubblicata dal BMJ, ha esaminato i tempi di attesa per le emergenze di categoria 2, che includono condizioni come ictus, ustioni ed epilessia. I pazienti che hanno subito i ritardi più lunghi hanno atteso 1065 minuti, quasi 18 ore, dalla chiamata al 999 fino al ricovero o alla dimissione dall'ospedale. Secondo gli analisti, questo tempo è aumentato del 66 per cento rispetto al 2019, quando le attese più estreme arrivavano a 10 ore e 42 minuti. L'analisi ha inoltre rilevato tempi medi di attesa crescenti per la risposta delle ambulanze, il trasferimento del paziente al pronto soccorso e la cura in reparto. I risultati evidenziano un peggioramento documentato dell'accesso alle cure d'urgenza in Inghilterra, senza che la fonte indichi le cause specifiche o le previsioni future.",
+      "spokenText": "Un'analisi del think tank King's Fund, basata sui dati del servizio sanitario inglese NHS e pubblicata dal BMJ, ha esaminato i tempi di attesa per le emergenze di categoria 2, che includono condizioni come ictus, ustioni ed epilessia. I pazienti che hanno subito i ritardi più lunghi hanno atteso 1065 minuti, quasi 18 ore, dalla chiamata al 999 fino al ricovero o alla dimissione dall'ospedale. Secondo gli analisti, questo tempo è aumentato del 66 per cento rispetto al 2019, quando le attese più estreme arrivavano a 10 ore e 42 minuti. L'analisi ha inoltre rilevato tempi medi di attesa crescenti per la risposta delle ambulanze, il trasferimento del paziente al pronto soccorso e la cura in reparto. I risultati evidenziano un peggioramento documentato dell'accesso alle cure d'urgenza in Inghilterra, senza che la fonte indichi le cause specifiche o le previsioni future.",
+      "category": "altro",
       "editorialGroup": "salute",
-      "publishedAt": "2026-12-29T14:30:01.000Z",
+      "publishedAt": "2026-12-31T07:55:48.000Z",
       "tags": [
-        "salute"
+        "altro"
       ],
-      "importance": 82,
+      "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 98,
+      "estimatedSeconds": 57,
       "source": {
-        "name": "ANSA Salute",
-        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/29/da-misure-per-personale-sanitario-a-semplificazioni-per-i-pazienti-la-manovra-2027_801c19bc-28cf-41f4-97b5-ca1c2c983dfe.html"
+        "name": "The BMJ",
+        "url": "http://www.bmj.com/content/395/bmj-2026-101819.short?rss=1"
       },
       "analysis": {
-        "mainFact": "La Legge di bilancio 2027 stanzia 2,865 miliardi di euro aggiuntivi per il Servizio Sanitario Nazionale, portando il fondo a oltre 146,7 miliardi, con misure su liste d'attesa, screening oncologici, salute mentale e farmaci innovativi.",
+        "mainFact": "Un'analisi del King's Fund sui dati del NHS inglese mostra che i pazienti con le emergenze più gravi possono attendere quasi 18 ore dalla chiamata al 999 fino al ricovero o alla dimissione, con un aumento del 66% rispetto al 2019.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "La Legge di bilancio 2027 stanzia 2,865 miliardi di euro aggiuntivi per il Servizio Sanitario Nazionale, portando il fondo a oltre 146,7 miliardi, con misure su liste d'attesa, screening oncologici, salute mentale e farmaci innovativi."
+          "Un'analisi del King's Fund sui dati del NHS inglese mostra che i pazienti con le emergenze più gravi possono attendere quasi 18 ore dalla chiamata al 999 fino al ricovero o alla dimissione, con un aumento del 66% rispetto al 2019."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "2027",
-          "2,865",
-          "146,7"
+          "18",
+          "999",
+          "66",
+          "2019"
         ]
       }
     },
     {
-      "id": "story-f2ba7d97fb0d9fd4",
-      "title": "Cucinare in casa riduce del 39% il rischio cardiovascolare in 10 anni",
-      "summary": "Uno studio pubblicato sull'European Journal of Preventive Cardiology, condotto su 23mila persone, ha associato la preparazione di 11-21 pasti a settimana in casa a un minore consumo di alimenti ultraprocessati e a un profilo alimentare meno infiammatorio, con una riduzione del rischio cardiovascolare del 39% a 10 anni. I risultati sono stati presentati al congresso internazionale 'Prevention through the cardiovascular continuum' organizzato dalla Fondazione Menarini a Madrid.",
-      "content": "Preparare i pasti in casa potrebbe ridurre del 39 per cento il rischio cardiovascolare nell'arco di dieci anni. È quanto emerge da uno studio pubblicato sull'European Journal of Preventive Cardiology, condotto su 23mila persone e presentato al congresso internazionale 'Prevention through the cardiovascular continuum', organizzato dalla Fondazione Menarini a Madrid. La ricerca ha associato la preparazione di undici a ventuno pasti a settimana in casa a un minore consumo di alimenti ultraprocessati e a un profilo alimentare meno infiammatorio. Giuseppe Rosano, co-presidente del congresso e professore di Farmacologia all'Università San Raffaele di Roma, spiega che non conta soltanto cosa si mette nel piatto, ma anche distinguere tra cibo cucinato e cibo industriale. Secondo lo studioso, anche un'alimentazione corretta può essere associata a un rischio maggiore di malattie cardiovascolari e diabete di tipo 2 se comprende una quota frequente ed elevata di cibi ultraprocessati. Rosano puntualizza che non ogni piatto cucinato in casa è automaticamente salutare, né che mangiare fuori o ricorrere occasionalmente a piatti pronti sia incompatibile con una buona alimentazione. L'importante, sottolinea, è non delegare del tutto ad altri ciò che si mangia. Recuperare un rapporto consapevole con la preparazione dei pasti può essere una componente aggiuntiva della prevenzione cardiovascolare, che parte dalle scelte quotidiane ben prima che compaiano i fattori di rischio o la malattia, e può diventare una risorsa di salute pubblica. Il messaggio assume un significato particolare durante le feste, quando la cucina torna spesso al centro della vita familiare. Promuovere la cucina domestica significa anche favorire condizioni che rendano accessibili ingredienti di qualità e strumenti per preparare pasti equilibrati.",
-      "spokenText": "Preparare i pasti in casa potrebbe ridurre del 39 per cento il rischio cardiovascolare nell'arco di dieci anni. È quanto emerge da uno studio pubblicato sull'European Journal of Preventive Cardiology, condotto su 23mila persone e presentato al congresso internazionale 'Prevention through the cardiovascular continuum', organizzato dalla Fondazione Menarini a Madrid. La ricerca ha associato la preparazione di undici a ventuno pasti a settimana in casa a un minore consumo di alimenti ultraprocessati e a un profilo alimentare meno infiammatorio. Giuseppe Rosano, co-presidente del congresso e professore di Farmacologia all'Università San Raffaele di Roma, spiega che non conta soltanto cosa si mette nel piatto, ma anche distinguere tra cibo cucinato e cibo industriale. Secondo lo studioso, anche un'alimentazione corretta può essere associata a un rischio maggiore di malattie cardiovascolari e diabete di tipo 2 se comprende una quota frequente ed elevata di cibi ultraprocessati. Rosano puntualizza che non ogni piatto cucinato in casa è automaticamente salutare, né che mangiare fuori o ricorrere occasionalmente a piatti pronti sia incompatibile con una buona alimentazione. L'importante, sottolinea, è non delegare del tutto ad altri ciò che si mangia. Recuperare un rapporto consapevole con la preparazione dei pasti può essere una componente aggiuntiva della prevenzione cardiovascolare, che parte dalle scelte quotidiane ben prima che compaiano i fattori di rischio o la malattia, e può diventare una risorsa di salute pubblica. Il messaggio assume un significato particolare durante le feste, quando la cucina torna spesso al centro della vita familiare. Promuovere la cucina domestica significa anche favorire condizioni che rendano accessibili ingredienti di qualità e strumenti per preparare pasti equilibrati.",
-      "category": "scienza",
+      "id": "story-0a948d69338bd012",
+      "title": "Maradona, condannati sei professionisti sanitari per la morte",
+      "summary": "Un tribunale di San Isidro, in Argentina, ha condannato sei operatori sanitari per il decesso di Diego Maradona, avvenuto durante l'assistenza domiciliare dopo un intervento neurochirurgico. Tre medici sono stati condannati per omicidio con pene da otto a dieci anni, mentre una psicologa e due infermieri sono stati riconosciuti colpevoli di omicidio colposo.",
+      "content": "Il 22 dicembre 2026, un tribunale di San Isidro, in Argentina, ha condannato sei professionisti sanitari per la morte dell'ex calciatore Diego Maradona. I giudici hanno accertato che il team sanitario non ha indagato i segni di peggioramento delle condizioni di salute del paziente mentre riceveva cure a domicilio dopo un intervento neurochirurgico. Tre medici sono stati condannati a pene detentive da otto a dieci anni per omicidio, poiché i giudici hanno stabilito che avevano previsto e accettato il rischio che Maradona potesse morire. Una psicologa e due infermieri sono stati invece condannati per omicidio colposo. Le pene degli infermieri sono state sospese. Nessuno dei sei condannati è stato preso in custodia al momento della sentenza e tutti possono fare appello. Il medico personale, il neurochirurgo Leopoldo Luque, ha ricevuto la condanna più severa, dieci anni di prigione.",
+      "spokenText": "Il 22 dicembre 2026, un tribunale di San Isidro, in Argentina, ha condannato sei professionisti sanitari per la morte dell'ex calciatore Diego Maradona. I giudici hanno accertato che il team sanitario non ha indagato i segni di peggioramento delle condizioni di salute del paziente mentre riceveva cure a domicilio dopo un intervento neurochirurgico. Tre medici sono stati condannati a pene detentive da otto a dieci anni per omicidio, poiché i giudici hanno stabilito che avevano previsto e accettato il rischio che Maradona potesse morire. Una psicologa e due infermieri sono stati invece condannati per omicidio colposo. Le pene degli infermieri sono state sospese. Nessuno dei sei condannati è stato preso in custodia al momento della sentenza e tutti possono fare appello. Il medico personale, il neurochirurgo Leopoldo Luque, ha ricevuto la condanna più severa, dieci anni di prigione.",
+      "category": "altro",
       "editorialGroup": "salute",
-      "publishedAt": "2026-12-29T10:54:48.000Z",
+      "publishedAt": "2026-12-31T13:11:21.000Z",
       "tags": [
-        "scienza"
+        "altro"
       ],
-      "importance": 82,
+      "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 106,
+      "estimatedSeconds": 56,
       "source": {
-        "name": "ANSA Salute",
-        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/alimentazione/2026/12/29/cucinare-in-casa-puo-ridurre-del-39-il-rischio-cardiovascolare-in-10-anni_5ba6fed9-ec17-4fee-8496-6380ce52f7a4.html"
+        "name": "The BMJ",
+        "url": "http://www.bmj.com/content/395/bmj-2026-101827.short?rss=1"
       },
       "analysis": {
-        "mainFact": "Uno studio pubblicato sull'European Journal of Preventive Cardiology, condotto su 23mila persone, ha associato la preparazione di 11-21 pasti a settimana in casa a un minore consumo di alimenti ultraprocessati e a un profilo alimentare meno infiammatorio, con una riduzione del rischio cardiovascolare del 39% a 10 anni. I risultati sono stati presentati al congresso internazionale 'Prevention through the cardiovascular continuum' organizzato dalla Fondazione Menarini a Madrid.",
+        "mainFact": "Un tribunale di San Isidro, in Argentina, ha condannato sei operatori sanitari per il decesso di Diego Maradona, avvenuto durante l'assistenza domiciliare dopo un intervento neurochirurgico. Tre medici sono stati condannati per omicidio con pene da otto a dieci anni, mentre una psicologa e due infermieri sono stati riconosciuti colpevoli di omicidio colposo.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Uno studio pubblicato sull'European Journal of Preventive Cardiology, condotto su 23mila persone, ha associato la preparazione di 11-21 pasti a settimana in casa a un minore consumo di alimenti ultraprocessati e a un profilo alimentare meno infiammatorio, con una riduzione del rischio cardiovascolare del 39% a 10 anni. I risultati sono stati presentati al congresso internazionale 'Prevention through the cardiovascular continuum' organizzato dalla Fondazione Menarini a Madrid."
+          "Un tribunale di San Isidro, in Argentina, ha condannato sei operatori sanitari per il decesso di Diego Maradona, avvenuto durante l'assistenza domiciliare dopo un intervento neurochirurgico. Tre medici sono stati condannati per omicidio con pene da otto a dieci anni, mentre una psicologa e due infermieri sono stati riconosciuti colpevoli di omicidio colposo."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "11",
-          "21",
-          "39",
-          "10"
-        ]
+        "numbersAndDates": []
       }
     },
     {
-      "id": "story-cc3318b2af13292e",
-      "title": "Il vaiolo ovino ritrovato nelle pergamene medievali",
-      "summary": "Uno studio pubblicato su Science Advances ha identificato il DNA del virus del vaiolo ovino in manoscritti medievali, tra cui gli York Gospels, ricostruendo quasi quattromila anni di storia del patogeno attraverso l'analisi di 754 campioni e 21 nuovi genomi virali.",
-      "content": "Un gruppo di ricerca dello University College Dublin, insieme a storici e conservatori di manoscritti, ha ritrovato il genoma del vaiolo ovino in alcune pagine di pergamena medievali, tra cui gli York Gospels, preparati intorno all'anno Mille probabilmente a Canterbury. La scoperta è possibile perché la pergamena è pelle animale trattata, che conserva il DNA dell'animale e, se infetto, anche quello dei patogeni. I ricercatori hanno analizzato 754 campioni, tra nuovi e già pubblicati, per un arco di oltre quattordicimila anni, ricavandone 21 nuovi genomi virali dall'Età del Bronzo all'epoca moderna. Il virus è comparso in diciassette fogli di pergamena e in un campione di carta, tutti medievali, prodotti tra l'VIII e il XV secolo in Gran Bretagna, Alto Reno, Austria e Francia. Negli York Gospels sono risultati positivi tre fogli, due della parte originale e uno di un documento aggiunto secoli dopo. Una sorpresa riguarda la specie: la firma genetica del virus, che colpisce le pecore, compare su dieci fogli di pelle di vitello, quattro di capra e tre di pecora. Il gruppo propone spiegazioni come rare infezioni in altre specie, contaminazione nelle vasche di calce, contatto tra pagine vicine o uso di materiali ovini nelle riparazioni. I genomi più antichi provengono invece da due denti di pecora dell'Età del Bronzo, trovati in Kazakistan e nell'Altai russo, considerati i più antichi genomi di Poxviridae mai recuperati. Il vaiolo ovino non infetta l'uomo, ma per le greggi è devastante, con morbilità tra il 75 e il 90 per cento e mortalità intorno al 50 per cento, fino al 100 per cento tra gli agnelli.",
-      "spokenText": "Un gruppo di ricerca dello University College Dublin, insieme a storici e conservatori di manoscritti, ha ritrovato il genoma del vaiolo ovino in alcune pagine di pergamena medievali, tra cui gli York Gospels, preparati intorno all'anno Mille probabilmente a Canterbury. La scoperta è possibile perché la pergamena è pelle animale trattata, che conserva il DNA dell'animale e, se infetto, anche quello dei patogeni. I ricercatori hanno analizzato 754 campioni, tra nuovi e già pubblicati, per un arco di oltre quattordicimila anni, ricavandone 21 nuovi genomi virali dall'Età del Bronzo all'epoca moderna. Il virus è comparso in diciassette fogli di pergamena e in un campione di carta, tutti medievali, prodotti tra l'VIII e il XV secolo in Gran Bretagna, Alto Reno, Austria e Francia. Negli York Gospels sono risultati positivi tre fogli, due della parte originale e uno di un documento aggiunto secoli dopo. Una sorpresa riguarda la specie: la firma genetica del virus, che colpisce le pecore, compare su dieci fogli di pelle di vitello, quattro di capra e tre di pecora. Il gruppo propone spiegazioni come rare infezioni in altre specie, contaminazione nelle vasche di calce, contatto tra pagine vicine o uso di materiali ovini nelle riparazioni. I genomi più antichi provengono invece da due denti di pecora dell'Età del Bronzo, trovati in Kazakistan e nell'Altai russo, considerati i più antichi genomi di Poxviridae mai recuperati. Il vaiolo ovino non infetta l'uomo, ma per le greggi è devastante, con morbilità tra il 75 e il 90 per cento e mortalità intorno al 50 per cento, fino al 100 per cento tra gli agnelli.",
+      "id": "story-dd3dda573e7552c4",
+      "title": "Comunità energetiche e comitati anti-data center: chi decide su energia e territorio",
+      "summary": "In Italia crescono le comunità energetiche rinnovabili e i movimenti contro i data center, due esperienze che pongono la stessa domanda su chi decida l'uso di energia, acqua e suolo, con valutazioni preventive come strumento di democrazia e prevenzione sanitaria.",
+      "content": "In Italia crescono due esperienze differenti che pongono la stessa domanda: chi decide sull'uso di energia, acqua e suolo? Da un lato, le comunità energetiche rinnovabili, con cittadini ed enti locali che producono e condividono energia pulita. Secondo i dati GSE e RSE ripresi da Fondosviluppo, alla fine del 2025 erano operative 904 configurazioni, con circa 95 megawatt e oltre 8.600 utenze coinvolte. Dall'altro, i comitati di residenti che contestano l'espansione dei data center. I dati riportati in un'interrogazione al Senato nell'ottobre 2026 indicano 262 data center operativi in Italia, con una capacità installata passata da 282 megawatt del 2020 a 609 megawatt attuali, e 83 nuovi progetti annunciati per investimenti potenziali di 25,4 miliardi di euro. Il contesto è globale: secondo l'Agenzia Internazionale per l'Energia, nel 2024 i data center hanno consumato circa 415 terawattora di elettricità, l'1,5 per cento della domanda mondiale, con previsioni che potrebbero salire a 945 terawattora entro il 2030. Le conseguenze documentate riguardano pressioni locali su reti idriche ed elettriche, consumo di suolo e rumore, anche se gli studi epidemiologici specifici sono ancora limitati e non si possono presumere danni sanitari ovunque. Le comunità energetiche possono contribuire alla riduzione delle emissioni climalteranti e al contrasto della povertà energetica, ma l'equità non è automatica. Gli esperti sottolineano che valutazioni ambientali e sanitarie fatte quando le scelte sono ancora aperte, con la partecipazione delle comunità, possono diventare strumenti di prevenzione primaria e di democrazia.",
+      "spokenText": "In Italia crescono due esperienze differenti che pongono la stessa domanda: chi decide sull'uso di energia, acqua e suolo? Da un lato, le comunità energetiche rinnovabili, con cittadini ed enti locali che producono e condividono energia pulita. Secondo i dati GSE e RSE ripresi da Fondosviluppo, alla fine del 2025 erano operative 904 configurazioni, con circa 95 megawatt e oltre 8.600 utenze coinvolte. Dall'altro, i comitati di residenti che contestano l'espansione dei data center. I dati riportati in un'interrogazione al Senato nell'ottobre 2026 indicano 262 data center operativi in Italia, con una capacità installata passata da 282 megawatt del 2020 a 609 megawatt attuali, e 83 nuovi progetti annunciati per investimenti potenziali di 25,4 miliardi di euro. Il contesto è globale: secondo l'Agenzia Internazionale per l'Energia, nel 2024 i data center hanno consumato circa 415 terawattora di elettricità, l'1,5 per cento della domanda mondiale, con previsioni che potrebbero salire a 945 terawattora entro il 2030. Le conseguenze documentate riguardano pressioni locali su reti idriche ed elettriche, consumo di suolo e rumore, anche se gli studi epidemiologici specifici sono ancora limitati e non si possono presumere danni sanitari ovunque. Le comunità energetiche possono contribuire alla riduzione delle emissioni climalteranti e al contrasto della povertà energetica, ma l'equità non è automatica. Gli esperti sottolineano che valutazioni ambientali e sanitarie fatte quando le scelte sono ancora aperte, con la partecipazione delle comunità, possono diventare strumenti di prevenzione primaria e di democrazia.",
       "category": "scienza",
       "editorialGroup": "scienza",
-      "publishedAt": "2026-12-23T07:00:00.000Z",
+      "publishedAt": "2026-12-22T07:00:00.000Z",
       "tags": [
         "scienza"
       ],
       "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 106,
+      "estimatedSeconds": 96,
       "source": {
         "name": "Scienza in rete",
-        "url": "https://www.scienzainrete.it/articoli/virus-pergamena-vaiolo-ovino/"
+        "url": "https://www.scienzainrete.it/articoli/comunita-energetiche-data-center-valutazione/"
       },
       "analysis": {
-        "mainFact": "Uno studio pubblicato su Science Advances ha identificato il DNA del virus del vaiolo ovino in manoscritti medievali, tra cui gli York Gospels, ricostruendo quasi quattromila anni di storia del patogeno attraverso l'analisi di 754 campioni e 21 nuovi genomi virali.",
+        "mainFact": "In Italia crescono le comunità energetiche rinnovabili e i movimenti contro i data center, due esperienze che pongono la stessa domanda su chi decida l'uso di energia, acqua e suolo, con valutazioni preventive come strumento di democrazia e prevenzione sanitaria.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Uno studio pubblicato su Science Advances ha identificato il DNA del virus del vaiolo ovino in manoscritti medievali, tra cui gli York Gospels, ricostruendo quasi quattromila anni di storia del patogeno attraverso l'analisi di 754 campioni e 21 nuovi genomi virali."
+          "In Italia crescono le comunità energetiche rinnovabili e i movimenti contro i data center, due esperienze che pongono la stessa domanda su chi decida l'uso di energia, acqua e suolo, con valutazioni preventive come strumento di democrazia e prevenzione sanitaria."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
-        "numbersAndDates": [
-          "754",
-          "21"
-        ]
+        "numbersAndDates": []
       }
     },
     {
-      "id": "story-0dd56b6fcafd6d4d",
-      "title": "Nuovo trattamento per celle solari organiche più efficienti",
-      "summary": "Una molecola chiamata cEF stabilizza il basso livello di funzione lavoro degli ossidi metallici usati nelle celle solari organiche, eliminando la necessità di attivazione con luce UV e migliorando efficienza e conduttività.",
-      "content": "Un team di ricerca dell'Università di Scienza e Tecnologia di Huazhong, a Wuhan, ha sviluppato un nuovo trattamento per le celle solari organiche, descritto sulla rivista Nature. Il problema principale di questi dispositivi è che l'ossigeno presente sulla superficie degli strati di trasporto elettronici, realizzati in ossido di zinco o titanio, innalza la funzione lavoro e peggiora il trasporto degli elettroni. Finora l'unico modo per abbassare questo valore era l'esposizione a luce ultravioletta o blu profonda, un limite per l'uso pratico. I ricercatori hanno utilizzato una molecola, la cEF, che in ambiente alcalino produce fenossidi. Queste sostanze si assemblano sulla superficie degli ossidi metallici, sopprimendo l'adsorbimento di ossigeno e stabilizzando la funzione lavoro a valori bassi, tra 3,6 e 3,8 elettronvolt. Il trattamento ha inoltre aumentato la conduttività elettrica dell'ossido di zinco di oltre tre ordini di grandezza. Grazie a questa innovazione, le celle solari organiche flessibili hanno raggiunto un'efficienza del 19,25 per cento sotto illuminazione solare standard, mentre i moduli certificati hanno toccato il 16,03 per cento. In condizioni di illuminazione interna senza raggi UV, l'efficienza è salita al 23,43 per cento per le celle e al 20,77 per cento per i moduli. Secondo gli autori, il metodo potrebbe essere applicato anche ad altri dispositivi optoelettronici che utilizzano ossidi metallici di tipo n come strati di trasporto elettronico.",
-      "spokenText": "Un team di ricerca dell'Università di Scienza e Tecnologia di Huazhong, a Wuhan, ha sviluppato un nuovo trattamento per le celle solari organiche, descritto sulla rivista Nature. Il problema principale di questi dispositivi è che l'ossigeno presente sulla superficie degli strati di trasporto elettronici, realizzati in ossido di zinco o titanio, innalza la funzione lavoro e peggiora il trasporto degli elettroni. Finora l'unico modo per abbassare questo valore era l'esposizione a luce ultravioletta o blu profonda, un limite per l'uso pratico. I ricercatori hanno utilizzato una molecola, la cEF, che in ambiente alcalino produce fenossidi. Queste sostanze si assemblano sulla superficie degli ossidi metallici, sopprimendo l'adsorbimento di ossigeno e stabilizzando la funzione lavoro a valori bassi, tra 3,6 e 3,8 elettronvolt. Il trattamento ha inoltre aumentato la conduttività elettrica dell'ossido di zinco di oltre tre ordini di grandezza. Grazie a questa innovazione, le celle solari organiche flessibili hanno raggiunto un'efficienza del 19,25 per cento sotto illuminazione solare standard, mentre i moduli certificati hanno toccato il 16,03 per cento. In condizioni di illuminazione interna senza raggi UV, l'efficienza è salita al 23,43 per cento per le celle e al 20,77 per cento per i moduli. Secondo gli autori, il metodo potrebbe essere applicato anche ad altri dispositivi optoelettronici che utilizzano ossidi metallici di tipo n come strati di trasporto elettronico.",
+      "id": "story-57fae490b0753666",
+      "title": "I geni HOX sono essenziali per la formazione dei somiti umani",
+      "summary": "Uno studio su Nature mostra che, senza i geni HOX, le cellule staminali umane non riescono a formare somiti epiteliali a causa della ridotta segnalazione dell'acido retinoico, nonostante il sistema orologio-onda funzioni correttamente.",
+      "content": "Una ricerca pubblicata su Nature ha chiarito il ruolo centrale dei geni HOX nello sviluppo embrionale umano. Questi geni, organizzati in quattro cluster per un totale di trentanove, servono a regionalizzare il corpo dei vertebrati, ma la loro ridondanza funzionale ne ha a lungo limitato lo studio. I ricercatori hanno utilizzato modelli in vitro basati su cellule staminali pluripotenti umane per ricreare lo sviluppo dei somiti, le strutture che danno origine a vertebre e muscoli. Hanno creato una serie di eliminazioni omozigoti dei cluster HOX, arrivando a una linea cellulare priva di tutti i geni HOX, definita HOXKO. In queste cellule si osserva una transizione epitelio-mesenchimale prematura associata alla formazione del mesoderma paraxiale. Sebbene le cellule HOXKO possano generare mesoderma presomitico, non riescono a formare somiti epiteliali, anche se il sistema orologio e fronte d'onda risulta funzionante. Il fenotipo è associato a una downregolazione della segnalazione dell'acido retinoico. Il difetto può essere corretto sia ri-esprimendo un singolo gene HOX, sia con trattamento all'acido retinoico. Gli autori concludono che i geni HOX controllano la segnalazione dell'acido retinoico durante la somitogenesi e regolano le transizioni tra stati mesenchimali ed epiteliali nello sviluppo.",
+      "spokenText": "Una ricerca pubblicata su Nature ha chiarito il ruolo centrale dei geni HOX nello sviluppo embrionale umano. Questi geni, organizzati in quattro cluster per un totale di trentanove, servono a regionalizzare il corpo dei vertebrati, ma la loro ridondanza funzionale ne ha a lungo limitato lo studio. I ricercatori hanno utilizzato modelli in vitro basati su cellule staminali pluripotenti umane per ricreare lo sviluppo dei somiti, le strutture che danno origine a vertebre e muscoli. Hanno creato una serie di eliminazioni omozigoti dei cluster HOX, arrivando a una linea cellulare priva di tutti i geni HOX, definita HOXKO. In queste cellule si osserva una transizione epitelio-mesenchimale prematura associata alla formazione del mesoderma paraxiale. Sebbene le cellule HOXKO possano generare mesoderma presomitico, non riescono a formare somiti epiteliali, anche se il sistema orologio e fronte d'onda risulta funzionante. Il fenotipo è associato a una downregolazione della segnalazione dell'acido retinoico. Il difetto può essere corretto sia ri-esprimendo un singolo gene HOX, sia con trattamento all'acido retinoico. Gli autori concludono che i geni HOX controllano la segnalazione dell'acido retinoico durante la somitogenesi e regolano le transizioni tra stati mesenchimali ed epiteliali nello sviluppo.",
       "category": "altro",
       "editorialGroup": "scienza",
       "publishedAt": "2026-12-23T00:00:00.000Z",
@@ -188,16 +174,16 @@
       ],
       "importance": 52,
       "mustInclude": false,
-      "estimatedSeconds": 88,
+      "estimatedSeconds": 76,
       "source": {
         "name": "Nature",
-        "url": "https://www.nature.com/articles/s41586-026-11569-2"
+        "url": "https://www.nature.com/articles/s41586-026-11564-7"
       },
       "analysis": {
-        "mainFact": "Una molecola chiamata cEF stabilizza il basso livello di funzione lavoro degli ossidi metallici usati nelle celle solari organiche, eliminando la necessità di attivazione con luce UV e migliorando efficienza e conduttività.",
+        "mainFact": "Uno studio su Nature mostra che, senza i geni HOX, le cellule staminali umane non riescono a formare somiti epiteliali a causa della ridotta segnalazione dell'acido retinoico, nonostante il sistema orologio-onda funzioni correttamente.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Una molecola chiamata cEF stabilizza il basso livello di funzione lavoro degli ossidi metallici usati nelle celle solari organiche, eliminando la necessità di attivazione con luce UV e migliorando efficienza e conduttività."
+          "Uno studio su Nature mostra che, senza i geni HOX, le cellule staminali umane non riescono a formare somiti epiteliali a causa della ridotta segnalazione dell'acido retinoico, nonostante il sistema orologio-onda funzioni correttamente."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
@@ -205,67 +191,71 @@
       }
     },
     {
-      "id": "story-8bcad99b663905a6",
-      "title": "Borse europee poco mosse in attesa dei verbali Fed",
-      "summary": "Le Borse europee chiudono l'ultima seduta del 2026 in attesa dei verbali della Fed, mentre il petrolio cala per l'aumento delle scorte negli Usa e lo spread tra Btp e Bund sale a 108 punti.",
-      "content": "Le Borse europee rallentano il passo, ma tentano di difendere i guadagni nell'ultima seduta a pieno regime del 2026. A Milano, che chiude il 31 dicembre, il Ftse Mib si appresta a concludere l'anno con un bilancio positivo, mentre Francoforte si avvicina al massimo storico toccato a novembre. Oltreoceano, i future indicano un avvio poco mosso per Wall Street, con il Nasdaq in lieve rialzo dopo i cali della vigilia. I riflettori sono puntati sulla pubblicazione dei verbali della Fed, attesa per le 20 italiane, che potrebbero fornire indizi sul percorso dei tassi per il 2027. Il mercato sconta almeno altri due rialzi, sebbene otto dei 19 membri del Fomc prevedano tre aumenti. Sul fronte energetico, il petrolio viaggia in calo nonostante gli attacchi alle petroliere in Medio Oriente, a causa dell'aumento delle scorte di greggio negli Stati Uniti. Il Brent scende in area 88 dollari al barile e il Wti intorno ai 78 dollari. In sensibile calo anche il gas, che ad Amsterdam scende in area 63 euro al Megawattora. Sul mercato valutario, l'euro scambia a 1,0607 dollari. Infine, lo spread tra Btp e Bund sale a 108 punti, con il rendimento del decennale italiano al 4,38 per cento.",
-      "spokenText": "Le Borse europee rallentano il passo, ma tentano di difendere i guadagni nell'ultima seduta a pieno regime del 2026. A Milano, che chiude il 31 dicembre, il Ftse Mib si appresta a concludere l'anno con un bilancio positivo, mentre Francoforte si avvicina al massimo storico toccato a novembre. Oltreoceano, i future indicano un avvio poco mosso per Wall Street, con il Nasdaq in lieve rialzo dopo i cali della vigilia. I riflettori sono puntati sulla pubblicazione dei verbali della Fed, attesa per le 20 italiane, che potrebbero fornire indizi sul percorso dei tassi per il 2027. Il mercato sconta almeno altri due rialzi, sebbene otto dei 19 membri del Fomc prevedano tre aumenti. Sul fronte energetico, il petrolio viaggia in calo nonostante gli attacchi alle petroliere in Medio Oriente, a causa dell'aumento delle scorte di greggio negli Stati Uniti. Il Brent scende in area 88 dollari al barile e il Wti intorno ai 78 dollari. In sensibile calo anche il gas, che ad Amsterdam scende in area 63 euro al Megawattora. Sul mercato valutario, l'euro scambia a 1,0607 dollari. Infine, lo spread tra Btp e Bund sale a 108 punti, con il rendimento del decennale italiano al 4,38 per cento.",
+      "id": "story-124e51ec237ffb92",
+      "title": "Borse europee chiudono il 2026 in calo, petrolio in rialzo",
+      "summary": "Le piazze continentali terminano l'ultima seduta dell'anno deboli, mentre Wall Street resta operativa con future in ribasso. Il greggio sale per le tensioni tra Stati Uniti e Iran, l'euro resta sotto 1,06 dollari e l'oro chiude l'anno con la peggiore performance dal 2013.",
+      "content": "Il 2026 delle Borse europee si è chiuso con sedute deboli. Parigi ha perso lo 0,32 per cento, Amsterdam lo 0,01 per cento e Madrid lo 0,24 per cento, mentre Londra è rimasta sostanzialmente invariata con un più 0,05 per cento. Milano e Francoforte avevano già concluso le contrattazioni il 30 dicembre. A Wall Street le contrattazioni sono regolari, ma i future indicano un'apertura in calo dopo i verbali della Fed, che ha definito appropriati altri rialzi dei tassi a causa dell'inflazione e dell'incertezza considerevole sui prezzi dell'energia. Sul fronte delle materie prime, il petrolio è in rally sostenuto dai timori di una nuova escalation delle tensioni tra Stati Uniti e Iran. I future sul Brent in scadenza a marzo viaggiano sopra quota 89 dollari al barile, mentre il Wti si muove intorno agli 80 dollari. Sul valutario, l'euro resta debole sotto 1,06 dollari, passando di mano a 1,0575. L'oro si avvia a chiudere il 2026 con la peggiore performance annuale dal 2013, con una flessione del 17 per cento. Per quanto riguarda l'intero anno, lo S&P 500 e il Nasdaq hanno guadagnato rispettivamente il 7,1 e il 6,4 per cento, mentre il Dow Jones è salito di quasi il 4 per cento, rendimenti inferiori rispetto ai tre anni precedenti.",
+      "spokenText": "Il 2026 delle Borse europee si è chiuso con sedute deboli. Parigi ha perso lo 0,32 per cento, Amsterdam lo 0,01 per cento e Madrid lo 0,24 per cento, mentre Londra è rimasta sostanzialmente invariata con un più 0,05 per cento. Milano e Francoforte avevano già concluso le contrattazioni il 30 dicembre. A Wall Street le contrattazioni sono regolari, ma i future indicano un'apertura in calo dopo i verbali della Fed, che ha definito appropriati altri rialzi dei tassi a causa dell'inflazione e dell'incertezza considerevole sui prezzi dell'energia. Sul fronte delle materie prime, il petrolio è in rally sostenuto dai timori di una nuova escalation delle tensioni tra Stati Uniti e Iran. I future sul Brent in scadenza a marzo viaggiano sopra quota 89 dollari al barile, mentre il Wti si muove intorno agli 80 dollari. Sul valutario, l'euro resta debole sotto 1,06 dollari, passando di mano a 1,0575. L'oro si avvia a chiudere il 2026 con la peggiore performance annuale dal 2013, con una flessione del 17 per cento. Per quanto riguarda l'intero anno, lo S&P 500 e il Nasdaq hanno guadagnato rispettivamente il 7,1 e il 6,4 per cento, mentre il Dow Jones è salito di quasi il 4 per cento, rendimenti inferiori rispetto ai tre anni precedenti.",
       "category": "attualita",
       "editorialGroup": "finanza",
-      "publishedAt": "2026-12-30T06:53:00.000Z",
+      "publishedAt": "2026-12-31T07:00:00.000Z",
       "tags": [
         "attualita"
       ],
       "importance": 85,
       "mustInclude": false,
-      "estimatedSeconds": 80,
+      "estimatedSeconds": 84,
       "source": {
         "name": "Il Sole 24 Ore - Finanza",
-        "url": "https://www.ilsole24ore.com/art/borse-asiatiche-incerte-fine-anno-yen-rialzo-attesi-verbali-fed-AJZX5Z0C"
+        "url": "https://www.ilsole24ore.com/art/borse-tokyo-chiusa-capodanno-hong-kong-e-shanghai-rialzo-AJsVHY1C"
       },
       "analysis": {
-        "mainFact": "Le Borse europee chiudono l'ultima seduta del 2026 in attesa dei verbali della Fed, mentre il petrolio cala per l'aumento delle scorte negli Usa e lo spread tra Btp e Bund sale a 108 punti.",
+        "mainFact": "Le piazze continentali terminano l'ultima seduta dell'anno deboli, mentre Wall Street resta operativa con future in ribasso. Il greggio sale per le tensioni tra Stati Uniti e Iran, l'euro resta sotto 1,06 dollari e l'oro chiude l'anno con la peggiore performance dal 2013.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Le Borse europee chiudono l'ultima seduta del 2026 in attesa dei verbali della Fed, mentre il petrolio cala per l'aumento delle scorte negli Usa e lo spread tra Btp e Bund sale a 108 punti."
+          "Le piazze continentali terminano l'ultima seduta dell'anno deboli, mentre Wall Street resta operativa con future in ribasso. Il greggio sale per le tensioni tra Stati Uniti e Iran, l'euro resta sotto 1,06 dollari e l'oro chiude l'anno con la peggiore performance dal 2013."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "2026",
-          "108"
+          "1,06",
+          "2013"
         ]
       }
     },
     {
-      "id": "story-41811ca25b5f73ff",
-      "title": "Kering perde in Borsa dopo frasi del Ceo sui clienti facoltosi",
-      "summary": "Le azioni di Kering, proprietaria di Gucci, sono calate del 4% dopo che il Ceo Luca de Meo ha definito i clienti che spendono decine di migliaia di euro \"pazzi\" e paragonati a mucche da mungere. L'azienda ha precisato che le dichiarazioni non riflettono il tenore del discorso, mentre la famiglia Pinault conferma la fiducia nel manager.",
-      "content": "Le azioni di Kering, gruppo proprietario di Gucci, Balenciaga e YSL, sono scese del 4% martedì mattina prima di recuperare parzialmente, dopo la diffusione di un video in cui l'amministratore delegato Luca de Meo definisce i clienti più facoltosi \"pazzi\" e paragona il rapporto con loro a una mungitura di mucche. Le dichiarazioni, verificate dal Financial Times con persone presenti, risalgono a un incontro aziendale tenutosi all'inizio di dicembre. Kering ha fatto sapere che i commenti, decontestualizzati, non riflettono la sostanza né lo spirito della discussione, mentre un portavoce della famiglia Pinault, azionista di riferimento, ha confermato la fiducia in de Meo. Nel filmato, tradotto dalla BBC, il manager descrive clienti disposti a spendere da 20 mila a 100 mila euro all'anno, definendoli persone con una sorta di patologia ma anche amici con cui andare a cena o al festival di Venezia. Secondo la buyer e blogger Priya Raj, i clienti potrebbero sentirsi imbarazzati e arrabbiati, poiché cene, regali e appuntamenti privati apparirebbero solo strumenti di estrazione, rendendoli facili da perdere per i concorrenti. L'episodio si inserisce in un contesto di difficoltà per il settore del lusso europeo, colpito da anni dal calo della domanda in Cina e dalla contrazione dei consumi, con Kering impegnata nel rilancio di alcuni dei suoi marchi dopo il calo delle vendite.",
-      "spokenText": "Le azioni di Kering, gruppo proprietario di Gucci, Balenciaga e YSL, sono scese del 4% martedì mattina prima di recuperare parzialmente, dopo la diffusione di un video in cui l'amministratore delegato Luca de Meo definisce i clienti più facoltosi \"pazzi\" e paragona il rapporto con loro a una mungitura di mucche. Le dichiarazioni, verificate dal Financial Times con persone presenti, risalgono a un incontro aziendale tenutosi all'inizio di dicembre. Kering ha fatto sapere che i commenti, decontestualizzati, non riflettono la sostanza né lo spirito della discussione, mentre un portavoce della famiglia Pinault, azionista di riferimento, ha confermato la fiducia in de Meo. Nel filmato, tradotto dalla BBC, il manager descrive clienti disposti a spendere da 20 mila a 100 mila euro all'anno, definendoli persone con una sorta di patologia ma anche amici con cui andare a cena o al festival di Venezia. Secondo la buyer e blogger Priya Raj, i clienti potrebbero sentirsi imbarazzati e arrabbiati, poiché cene, regali e appuntamenti privati apparirebbero solo strumenti di estrazione, rendendoli facili da perdere per i concorrenti. L'episodio si inserisce in un contesto di difficoltà per il settore del lusso europeo, colpito da anni dal calo della domanda in Cina e dalla contrazione dei consumi, con Kering impegnata nel rilancio di alcuni dei suoi marchi dopo il calo delle vendite.",
-      "category": "altro",
+      "id": "story-dc9f304c51b95794",
+      "title": "Mare Group raccoglie 6 milioni per il piano 2027-28",
+      "summary": "Mare Group ha concluso un aumento di capitale da 6 milioni di euro tramite accelerated bookbuilding, portando la raccolta di dicembre a 21 milioni per sostenere il piano di investimenti fino a 78 milioni nel biennio 2027-2028 in vista del passaggio al mercato regolamentato.",
+      "content": "Mare Group, società di ingegneria e produzione ad alta tecnologia quotata su Euronext Growth Milan, ha concluso il collocamento di un milione di azioni ordinarie presso investitori professionali al prezzo di 6,01 euro per azione, per un controvalore complessivo di 6 milioni di euro. L'operazione, realizzata con la procedura di accelerated bookbuilding avviata il 29 dicembre 2026, porta a 21 milioni la raccolta di capitali del mese, includendo i 15 milioni versati a dicembre da Deep Value Club Spa, Invitalia Spa e Azimut Investments SA. Le nuove azioni rappresentano il 3,75 per cento del capitale post aumento e la domanda degli investitori è stata superiore all'offerta. Le risorse sosterranno il piano di investimenti fino a 78 milioni di euro nel biennio 2027-2028, annunciato il 12 novembre scorso, per potenziare le filiere industriali, con particolare riferimento allo sviluppo di prodotti e sistemi proprietari e capacità produttiva e di prova in aerospazio e difesa. Il regolamento dell'operazione è atteso entro la prima metà di gennaio, dopo l'iscrizione del verbale del consiglio di amministrazione nel registro delle imprese. La società punta al passaggio al mercato regolamentato previsto nel 2027 per diventare un gruppo industriale di dimensione europea.",
+      "spokenText": "Mare Group, società di ingegneria e produzione ad alta tecnologia quotata su Euronext Growth Milan, ha concluso il collocamento di un milione di azioni ordinarie presso investitori professionali al prezzo di 6,01 euro per azione, per un controvalore complessivo di 6 milioni di euro. L'operazione, realizzata con la procedura di accelerated bookbuilding avviata il 29 dicembre 2026, porta a 21 milioni la raccolta di capitali del mese, includendo i 15 milioni versati a dicembre da Deep Value Club Spa, Invitalia Spa e Azimut Investments SA. Le nuove azioni rappresentano il 3,75 per cento del capitale post aumento e la domanda degli investitori è stata superiore all'offerta. Le risorse sosterranno il piano di investimenti fino a 78 milioni di euro nel biennio 2027-2028, annunciato il 12 novembre scorso, per potenziare le filiere industriali, con particolare riferimento allo sviluppo di prodotti e sistemi proprietari e capacità produttiva e di prova in aerospazio e difesa. Il regolamento dell'operazione è atteso entro la prima metà di gennaio, dopo l'iscrizione del verbale del consiglio di amministrazione nel registro delle imprese. La società punta al passaggio al mercato regolamentato previsto nel 2027 per diventare un gruppo industriale di dimensione europea.",
+      "category": "scienza",
       "editorialGroup": "finanza",
-      "publishedAt": "2026-12-30T13:27:36.000Z",
+      "publishedAt": "2026-12-30T15:55:12.000Z",
       "tags": [
-        "altro"
+        "scienza"
       ],
-      "importance": 52,
+      "importance": 82,
       "mustInclude": false,
-      "estimatedSeconds": 87,
+      "estimatedSeconds": 78,
       "source": {
-        "name": "BBC News - Business",
-        "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+        "name": "Il Sole 24 Ore - Finanza",
+        "url": "https://www.ilsole24ore.com/art/mare-group-raccolti-altri-sei-milioni-aumento-capitale-il-piano-2027-28-AJDR2v0C"
       },
       "analysis": {
-        "mainFact": "Le azioni di Kering, proprietaria di Gucci, sono calate del 4% dopo che il Ceo Luca de Meo ha definito i clienti che spendono decine di migliaia di euro \"pazzi\" e paragonati a mucche da mungere. L'azienda ha precisato che le dichiarazioni non riflettono il tenore del discorso, mentre la famiglia Pinault conferma la fiducia nel manager.",
+        "mainFact": "Mare Group ha concluso un aumento di capitale da 6 milioni di euro tramite accelerated bookbuilding, portando la raccolta di dicembre a 21 milioni per sostenere il piano di investimenti fino a 78 milioni nel biennio 2027-2028 in vista del passaggio al mercato regolamentato.",
         "whyItMatters": "",
         "confirmedFacts": [
-          "Le azioni di Kering, proprietaria di Gucci, sono calate del 4% dopo che il Ceo Luca de Meo ha definito i clienti che spendono decine di migliaia di euro \"pazzi\" e paragonati a mucche da mungere. L'azienda ha precisato che le dichiarazioni non riflettono il tenore del discorso, mentre la famiglia Pinault conferma la fiducia nel manager."
+          "Mare Group ha concluso un aumento di capitale da 6 milioni di euro tramite accelerated bookbuilding, portando la raccolta di dicembre a 21 milioni per sostenere il piano di investimenti fino a 78 milioni nel biennio 2027-2028 in vista del passaggio al mercato regolamentato."
         ],
         "uncertainties": [],
         "peopleAndOrganizations": [],
         "numbersAndDates": [
-          "4"
+          "6",
+          "21",
+          "78",
+          "2027",
+          "2028"
         ]
       }
     }
